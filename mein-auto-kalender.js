@@ -547,7 +547,7 @@
       var thgStartYear = new Date().getFullYear();
       for (var ty = 0; ty < HORIZON_YEARS; ty++) {
         add(new Date(thgStartYear + ty, 9, 15, 12), 'THG-Prämie beantragen',
-          'Jährliche THG-Prämie für dein E-Auto beantragen – Frist beim Umweltbundesamt ist der 15. November, bei den meisten Anbietern früher. Details: autoknigge.de/artikel-thg-praemie.html',
+          'Jährliche THG-Prämie für dein E-Auto beantragen – Frist beim Umweltbundesamt ist der 15. November, die meisten Anbieter nehmen Anträge aber nur bis etwa 1. November an. Details: autoknigge.de/artikel-thg-praemie.html',
           21);
       }
     }
