@@ -219,6 +219,12 @@ h1:has(+ .knigge-quote-card)::after {
   background: rgba(10,28,22,0.98);
 }
 
+/* Niedrige Fensterhöhe (z. B. Browser-Zoom 150 % und mehr, Querformat): Header scrollt mit,
+   damit er nicht dauerhaft den halben Bildschirm verdeckt */
+@media (max-height: 800px) {
+  .site-header { position: static; }
+}
+
 .header-inner {
   max-width: var(--max-width);
   margin: 0 auto;
