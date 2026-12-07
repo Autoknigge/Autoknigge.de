@@ -219,11 +219,11 @@ h1:has(+ .knigge-quote-card)::after {
   background: rgba(10,28,22,0.98);
 }
 
-/* Niedrige Fensterhöhe (z. B. Browser-Zoom 150 % und mehr, Querformat): Header scrollt mit,
-   damit er nicht dauerhaft den halben Bildschirm verdeckt */
-@media (max-height: 800px) {
-  .site-header { position: static; }
-}
+/* Niedrige Fensterhöhe (z. B. Browser-Zoom 150 % und mehr): Header blendet beim Runterscrollen
+   aus und kommt beim Hochscrollen sofort zurück (siehe script.js) */
+.site-header { transition: transform .25s ease, padding var(--transition-fast), background var(--transition-fast); }
+.site-header.is-hidden { transform: translateY(-110%); }
+
 
 .header-inner {
   max-width: var(--max-width);
@@ -3027,4 +3027,19 @@ section[id], div[id].anchor-target, h2[id], h3[id] { scroll-margin-top: 96px; }
   .knigge-quote-anhaenger .kqa-photo{order:-1;min-height:400px;background-position:center 12%}
   .knigge-quote-anhaenger .kqa-text{padding:1.5rem 1.25rem 1.7rem}
   .knigge-quote-anhaenger blockquote{font-size:1.3rem}
+}
+
+/* Desktop: Logo, Menü und Suche in einer Zeile */
+@media (min-width: 981px) {
+  .header-inner { flex-wrap: nowrap; gap: 1rem; align-items: center; }
+  .header-logo-link { flex: 0 0 auto; }
+  .header-logo-mini { height: 40px; max-width: 150px; }
+  .main-nav { flex: 1 1 auto; min-width: 0; }
+  .main-nav ul { justify-content: flex-start; gap: 0.15rem 0.2rem; }
+  .main-nav ul li a { font-size: 0.84rem; padding: 0.35rem 0.45rem; }
+  .header-search-link { flex: 0 0 auto; margin-left: 0.25rem; }
+}
+
+@media (min-width: 1300px) {
+  .header-inner { max-width: 1500px; padding: 0 1.25rem; }
 }

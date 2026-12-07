@@ -8,8 +8,18 @@ document.addEventListener('DOMContentLoaded', function () {
   var EXIT = 20;
   var ticking = false;
 
+  var lastY = 0;
+  var lowMq = window.matchMedia ? window.matchMedia('(max-height: 800px)') : null;
   function updateHeader() {
     var y = window.scrollY;
+    if (header) {
+      if (lowMq && lowMq.matches && y > 200 && y > lastY + 6) {
+        header.classList.add('is-hidden');
+      } else if (y < lastY - 6 || y <= 200 || !(lowMq && lowMq.matches)) {
+        header.classList.remove('is-hidden');
+      }
+    }
+    lastY = y;
     if (header) {
       if (y > ENTER) {
         header.classList.add('is-scrolled');
