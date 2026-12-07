@@ -3036,10 +3036,10 @@ section[id], div[id].anchor-target, h2[id], h3[id] { scroll-margin-top: 96px; }
   .header-logo-mini { height: 40px; max-width: 150px; }
   .main-nav { flex: 1 1 auto; min-width: 0; }
   .main-nav ul { justify-content: flex-start; gap: 0.15rem 0.2rem; }
-  .main-nav ul li a { font-size: 0.84rem; padding: 0.35rem 0.45rem; }
+  .main-nav ul li a { font-size: 0.78rem; padding: 0.35rem 0.3rem; }
   .header-search-link { flex: 0 0 auto; margin-left: 0.25rem; }
 }
 
 @media (min-width: 1300px) {
-  .header-inner { max-width: 1500px; padding: 0 1.25rem; }
+  .header-inner { max-width: 1560px; padding: 0 1rem; }
 }
