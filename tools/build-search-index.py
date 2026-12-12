@@ -28,6 +28,10 @@ KEYWORDS={
  'artikel-e-auto-vs-benziner.html':'Vergleichsrechner Kostenvergleich Autovergleich Elektro Benzin Diesel Gesamtkosten Rechner',
  'artikel-reifen.html':'Schluffen Gummis Pneus Walzen Latschen Profiltiefe Reifendruck Bereifung',
  'artikel-bussgeldkatalog.html':'Knöllchen Strafzettel Verwarngeld Blitzer Geblitzt Raser Flensburg Punkte Lappen Ordnungswidrigkeit',
+ 'artikel-umweltplakette.html':'Umweltplakette Feinstaubplakette grüne Plakette Umweltzone Deutschland Inland Inlandsregeln Plakette kleben Plakette kaufen Bußgeld ohne Plakette E-Kennzeichen Elektroauto Plakette befreit Plug-in-Hybrid keine Plakette 35. BImSchV Fahrverbot Zone Feinstaub',
+ 'artikel-umweltzonen-ausland.html':'Umweltzone Ausland Umweltzonen Ausland Crit Air Critair Crit\'Air Frankreich Vignette ZFE Belgien LEZ Registrierung Niederlande Milieuzone Österreich Schweiz Italien Plakette Ausland Urlaub Reise Umweltplakette Ausland ZTL',
+ 'artikel-maut-vignetten-ausland.html':'Maut Ausland Vignette Autobahnvignette Mautbox Flatrate Österreich Schweiz Tschechien Slowenien Ungarn Italien Frankreich Telepass Go-Box Mautgebühr Urlaubsfahrt Reise Vignette kaufen',
+ 'kategorie-reise.html':'Reise Urlaub Ausland Auto Urlaubsfahrt Maut Vignette Umweltzone Plakette Ausland Tankrechner',
 }
 SKIP={'script','style','noscript','header','footer','nav','svg','button','form'}
 class T(HTMLParser):

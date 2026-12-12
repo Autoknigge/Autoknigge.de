@@ -3,6 +3,9 @@
    Mehrwort-Begriffe sind erlaubt ("bremsen quietschen"). Groß-/Kleinschreibung und Umlaute sind egal.
    Nur Begriffe in dieselbe Gruppe, die für Besucher wirklich dasselbe meinen. */
 const SEARCH_SYNONYM_GROUPS=[
+ ["Umweltplakette","Feinstaubplakette","Umweltzonenplakette","grüne Plakette","Plakette Umweltzone"],
+ ["Umweltzone Ausland","Crit'Air","Critair","Crit Air","Umweltplakette Ausland","ZFE","Milieuzone"],
+ ["Maut Ausland","Vignette","Autobahnvignette","Mautbox","Mautgebühr Ausland"],
  ["Kaufvertrag","Autokaufvertrag","Kfz-Kaufvertrag","Fahrzeugkaufvertrag","Kaufvertrag Auto","Kaufvertragsvorlage","Kaufvertrag Vorlage"],
  ["Vollmacht","Vollmachtsvorlage","Zulassungsvollmacht","Vollmacht Zulassung","Bevollmächtigung"],
  ["Notfallcheckliste","Unfallcheckliste","Unfallprotokoll","Unfallbericht","Checkliste Unfall"],
