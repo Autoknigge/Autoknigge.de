@@ -3043,3 +3043,13 @@ section[id], div[id].anchor-target, h2[id], h3[id] { scroll-margin-top: 96px; }
 @media (min-width: 1300px) {
   .header-inner { max-width: 1560px; padding: 0 1rem; }
 }
+
+.nv-update{margin:2.5rem 0}
+.nv-update h2{margin-bottom:.8rem}
+.nv-table-wrap{overflow-x:auto;margin:1.2rem 0;border:1px solid #dce9e3;border-radius:12px}
+.nv-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:620px}
+.nv-table caption{caption-side:top;text-align:left;padding:.8rem 1rem;font-weight:700;background:#f4f8f6}
+.nv-table th,.nv-table td{padding:.55rem .8rem;text-align:left;border-top:1px solid #e6eeea}
+.nv-table thead th{background:#edf8f3;font-size:.85rem}
+.nv-table tbody tr:nth-child(even){background:#fafcfb}
+.nv-source{font-size:.85rem;color:#4a5b55}
