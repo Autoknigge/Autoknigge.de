@@ -71,9 +71,8 @@
 </header>
 <main>
 <div class="wrap">
-<section class="fv-poster" aria-label="Fahrzeugvergleich"><h1 class="fv-sr">Fahrzeugvergleich</h1>
-<figure><img src="knigge-fahrzeugvergleich-poster.jpg?v=20261014" width="832" height="1248" alt="Fahrzeugvergleich: Knigge hält eine Waage mit zwei Autos, Tesla Y und XPeng G6. Gesamtkosten über deine Haltedauer inklusive Wertverlust, trage deine eigenen Werte ein." fetchpriority="high"></figure></section>
-<style>.fv-poster{margin:1rem auto 1.4rem;max-width:520px}@media(min-width:900px){.fv-poster{max-width:340px}}.fv-poster figure{margin:0}.fv-poster img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 14px 36px rgba(15,36,29,.18)}.fv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+
+<style>.fv-top{display:block}.fv-poster{margin:1rem auto 1.4rem;max-width:520px}.fv-poster figure{margin:0}.fv-poster img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 14px 36px rgba(15,36,29,.18)}.fv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media(min-width:1000px){.fv-top{display:grid;grid-template-columns:300px minmax(0,1fr);gap:1.4rem;align-items:start}.fv-top .fv-poster{margin:1rem 0 0;max-width:300px;position:sticky;top:5.5rem}.fv-top .vg-grid{margin-top:1rem}}</style>
 </div>
 <div class="wrap">
 <section id="fahrzeugvergleich">
@@ -110,7 +109,8 @@
 .vg-r span:first-child{min-width:0}.vg-r span:last-child{white-space:nowrap;font-weight:600}
 @media(max-width:800px){.vg-grid,.vg-shared{grid-template-columns:1fr}}
 </style>
-<div class="vg-grid"><div class="vg-car vg-a"><h3>Auto A</h3>
+<div class="fv-top"><section class="fv-poster" aria-label="Fahrzeugvergleich"><h1 class="fv-sr">Fahrzeugvergleich</h1>
+<figure><img src="knigge-fahrzeugvergleich-poster.jpg?v=20261014" width="832" height="1248" alt="Fahrzeugvergleich: Knigge hält eine Waage mit zwei Autos, Tesla Y und XPeng G6. Gesamtkosten über deine Haltedauer inklusive Wertverlust, trage deine eigenen Werte ein." fetchpriority="high"></figure></section><div class="vg-grid"><div class="vg-car vg-a"><h3>Auto A</h3>
 <div class="vg-g" data-g="A"><select class="vg-gsel" aria-label="Gespeichertes Auto laden" autocomplete="off"><option value="">Gespeichertes Auto laden …</option></select><div class="vg-gb"><button type="button" class="vg-gsave">💾 Speichern</button><button type="button" class="vg-gdel">🗑 Löschen</button></div><span class="vg-gs" aria-live="polite"></span></div>
 <div class="vg-f"><label for="vgA_n">Bezeichnung</label><input id="vgA_n" type="text" value="Elektroauto" maxlength="30" autocomplete="off"></div>
 <div class="vg-f"><label for="vgA_a">Antrieb</label><select id="vgA_a" autocomplete="off"><option value="e" selected>Elektro (BEV)</option><option value="b">Benziner</option><option value="d">Diesel</option><option value="p">Plug-in-Hybrid (PHEV)</option><option value="h">Vollhybrid (ohne Stecker)</option></select></div>
@@ -164,7 +164,7 @@
 <div class="vg-f"><label for="vgC_st">Kfz-Steuer (€/Jahr)</label><input id="vgC_st" type="text" inputmode="decimal" autocomplete="off" value="130"></div>
 <div class="vg-f"><label for="vgC_wa">Wartung, Reparaturen &amp; TÜV (€/Jahr)</label><input id="vgC_wa" type="text" inputmode="decimal" autocomplete="off" value="500"></div>
 <div class="vg-f"><label for="vgC_th">THG-Prämie (€/Jahr)</label><input id="vgC_th" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="vg-h">Nur reine E-Autos, etwa 250 bis 400 €.</span></div>
-</div>
+</div></div>
 <div class="vg-addc"><button type="button" id="vgAddC">➕ Drittes Auto vergleichen</button></div>
 <div class="vg-shared">
 <div class="vg-f"><label for="vgKm">Fahrleistung pro Jahr (km)</label><input id="vgKm" type="text" inputmode="decimal" autocomplete="off" value="15000"></div>
