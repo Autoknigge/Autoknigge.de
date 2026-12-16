@@ -6,8 +6,8 @@ root=sys.argv[1] if len(sys.argv)>1 else '.'
 old=open(os.path.join(root,'search-index.js'),encoding='utf-8').read()
 old=json.loads(old[old.index('['):old.rindex(']')+1])
 known={x['url']:x['cat'] for x in old if x['cat']!='Glossar' and '#' not in x['url'] and x['url'].endswith('.html')}
-EXCL={'404.html','suche.html','datenschutz.html','impressum.html'}
-pages=list(known.items())
+EXCL={'artikel-umweltzonen-ausland.html','404.html','suche.html','datenschutz.html','impressum.html'}
+pages=[(u,c) for u,c in known.items() if u not in EXCL]
 for f in sorted(os.listdir(root)):
     if f.endswith('.html') and f not in known and f not in EXCL:
         t=open(os.path.join(root,f),encoding='utf-8').read()
@@ -32,8 +32,7 @@ KEYWORDS={
  'artikel-e-auto-vs-benziner.html':'Vergleichsrechner Kostenvergleich Autovergleich Elektro Benzin Diesel Gesamtkosten Rechner',
  'artikel-reifen.html':'Schluffen Gummis Pneus Walzen Latschen Profiltiefe Reifendruck Bereifung',
  'artikel-bussgeldkatalog.html':'Knöllchen Strafzettel Verwarngeld Blitzer Geblitzt Raser Flensburg Punkte Lappen Ordnungswidrigkeit',
- 'artikel-umweltplakette.html':'Umweltplakette Feinstaubplakette grüne Plakette Umweltzone Deutschland Inland Inlandsregeln Plakette kleben Plakette kaufen Bußgeld ohne Plakette E-Kennzeichen Elektroauto Plakette befreit Plug-in-Hybrid keine Plakette 35. BImSchV Fahrverbot Zone Feinstaub',
- 'artikel-umweltzonen-ausland.html':'Umweltzone Ausland Umweltzonen Ausland Crit Air Critair Crit\'Air Frankreich Vignette ZFE Belgien LEZ Registrierung Niederlande Milieuzone Österreich Schweiz Italien Plakette Ausland Urlaub Reise Umweltplakette Ausland ZTL',
+ 'artikel-umweltplakette.html':'Umweltzone Ausland Umweltzonen Ausland Crit Air Critair Crit\'Air Frankreich ZFE Belgien LEZ Niederlande Milieuzone Österreich Schweiz Italien ZTL Urlaub Reise Feinstaubplakette Umweltplakette Feinstaubplakette grüne Plakette Umweltzone Deutschland Inland Inlandsregeln Plakette kleben Plakette kaufen Bußgeld ohne Plakette E-Kennzeichen Elektroauto Plakette befreit Plug-in-Hybrid keine Plakette 35. BImSchV Fahrverbot Zone Feinstaub',
  'artikel-maut-vignetten-ausland.html':'Maut Ausland Vignette Autobahnvignette Mautbox Flatrate Österreich Schweiz Tschechien Slowenien Ungarn Italien Frankreich Telepass Go-Box Mautgebühr Urlaubsfahrt Reise Vignette kaufen',
  'kategorie-reise.html':'Reise Urlaub Ausland Auto Urlaubsfahrt Maut Vignette Umweltzone Plakette Ausland Tankrechner',
  'artikel-parkvorschriften.html':'Parken Parkverbot Parkregeln Halteverbot Abstand Kreuzung 5 Meter Bushaltestelle 15 Meter Zebrastreifen Durchfahrt Durchfahrtsbreite Restbreite Feuerwehr Müllwagen Einfahrt Grundstückseinfahrt Bordstein Gehweg Gehwegparken Falschparken Knöllchen Strafzettel Parkscheibe einstellen Parkscheibe Österreich Schweiz Blaue Zone Kurzparkzone Parken verboten Parken erlaubt 3 Minuten Halten Parken Anhänger zwei Wochen rechts parken Einbahnstraße',
