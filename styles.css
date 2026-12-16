@@ -3025,7 +3025,7 @@ section[id], div[id].anchor-target, h2[id], h3[id] { scroll-margin-top: 96px; }
 .knigge-quote-anhaenger .kqa-photo{min-height:480px;background:url('knigge-anhaenger-tempo100.jpg') center 14%/cover no-repeat}
 @media (max-width:760px){
   .knigge-quote-anhaenger{grid-template-columns:1fr}
-  .knigge-quote-anhaenger .kqa-photo{order:-1;min-height:400px;background-position:center 12%}
+  .knigge-quote-anhaenger .kqa-photo{order:-1;min-height:400px;background-position:center 0%}
   .knigge-quote-anhaenger .kqa-text{padding:1.5rem 1.25rem 1.7rem}
   .knigge-quote-anhaenger blockquote{font-size:1.3rem}
 }
@@ -3159,3 +3159,4 @@ details.ergz-quellen>summary:focus-visible{outline:2px solid #176246;outline-off
 /* Kategorie-Untermenüs: lange Listen scrollbar, nie breiter als der Bildschirm */
 .main-nav ul li.nav-dd > ul.nav-dd-list{max-height:75vh;overflow-y:auto;max-width:min(92vw,360px)}
 @media(min-width:901px){.main-nav ul li.nav-dd > ul.nav-dd-list li a{white-space:normal}}
+.knigge-quote-ueber.knigge-quote-hero-compact .knigge-quote-image{background-image:url('knigge-checkliste-kauf.jpg');background-position:center 14%}
