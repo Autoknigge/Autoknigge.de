@@ -129,10 +129,10 @@
 <section style="margin:2rem 0">
 <h2 class="hu-sr">So liest du das Ergebnis</h2>
 <div class="ak-tile-grid-2">
-<div class="ak-tile" data-for="all"><div class="icon">📏</div><h3>Möglichst genau messen</h3><p>Am zuverlässigsten wird der Wert, wenn du jeweils bei (annähernd) vollem Tank oder Akku misst – so gleichen sich Toleranzen beim Betanken aus.</p></div>
-<div class="ak-tile" data-for="all"><div class="icon">🌡️</div><h3>Schwankungen sind normal</h3><p>Kälte, Autobahntempo, Klimaanlage, Zuladung oder viel Stadtverkehr erhöhen den Verbrauch spürbar – ein einzelner Wert ist eine Momentaufnahme.</p></div>
+<div class="ak-tile" data-for="all"><div class="icon">📏</div><h3>Möglichst genau messen</h3><p><span data-m="verbrenner">Am zuverlässigsten wird der Wert, wenn du jeweils bei (annähernd) vollem Tank misst – so gleichen sich Toleranzen beim Betanken aus.</span><span data-m="elektro">Am zuverlässigsten wird der Wert, wenn du jeweils bei (annähernd) vollem Akku misst – so gleichen sich Toleranzen beim Laden aus.</span><span data-m="hybrid">Am zuverlässigsten wird der Wert, wenn du jeweils bei (annähernd) vollem Tank oder Akku misst – so gleichen sich Toleranzen beim Betanken und Laden aus.</span></p></div>
+<div class="ak-tile" data-for="all"><div class="icon">🌡️</div><h3>Schwankungen sind normal</h3><p><span data-m="verbrenner">Kälte, Autobahntempo, Klimaanlage, Zuladung oder viel Stadtverkehr erhöhen den Verbrauch spürbar – ein einzelner Wert ist eine Momentaufnahme.</span><span data-m="elektro">Kälte (Heizung und Batterie), Autobahntempo, Klimaanlage, Zuladung oder Anhänger erhöhen den Verbrauch spürbar, im Stadtverkehr sinkt er oft durch Rekuperation – ein einzelner Wert ist eine Momentaufnahme.</span><span data-m="hybrid">Kälte, Autobahntempo, Klimaanlage, Zuladung und vor allem der Anteil elektrisch gefahrener Strecke verändern die Verbräuche spürbar – ein einzelner Wert ist eine Momentaufnahme.</span></p></div>
 <div class="ak-tile" data-for="elektro hybrid"><div class="icon">🔋</div><h3>Ladeverluste beim E-Auto</h3><p>Die im Auto angezeigte „geladene" Energie ist meist etwas geringer als die von der Ladesäule abgerechnete kWh-Menge – nutze nach Möglichkeit die Rechnung.</p></div>
-<div class="ak-tile" data-for="all"><div class="icon">📊</div><h3>Mit dem WLTP-Wert vergleichen</h3><p>Der Werksangabe-Verbrauch (WLTP) entsteht unter Laborbedingungen und liegt im Alltag oft spürbar niedriger als das, was du hier misst.</p></div>
+<div class="ak-tile" data-for="all"><div class="icon">📊</div><h3>Mit dem WLTP-Wert vergleichen</h3><p><span data-m="verbrenner">Der WLTP-Verbrauch der Werksangabe entsteht unter Laborbedingungen und liegt im Alltag oft spürbar niedriger als das, was du hier misst.</span><span data-m="elektro">Der WLTP-Stromverbrauch der Werksangabe entsteht unter Laborbedingungen und liegt im Alltag oft spürbar niedriger als das, was du hier misst.</span><span data-m="hybrid">Die WLTP-Werte von Plug-in-Hybriden hängen stark davon ab, wie viel elektrisch gefahren wird. Im Alltag liegen sie oft spürbar niedriger als das, was du hier misst.</span></p></div>
 <div class="ak-tile" data-for="all"><div class="icon">💶</div><h3>Kosten hochrechnen</h3><p>Mit dem ermittelten Verbrauch und deinem Preis lässt sich der <a href="auto-kostenrechner.html" class="content-link">Auto-Kostenrechner</a> noch genauer befüllen.</p></div>
 <div class="ak-tile" data-for="hybrid"><div class="icon">🔌</div><h3>Warum getrennte Werte beim Hybrid?</h3><p>Liter und kWh lassen sich nicht addieren – deshalb zeigt der Rechner beide Verbräuche einzeln und nur die Kosten zusammen. Mehr zu Plug-in-Hybriden im <a href="kfz-glossar.html#phev" class="content-link">Kfz-Glossar</a>.</p></div>
 <div class="ak-tile" data-for="elektro hybrid"><div class="icon">🔋</div><h3>SoC &amp; SoH</h3><p>Was Akkustand und Batteriegesundheit genau bedeuten, erklärt das <a href="kfz-glossar.html#soc" class="content-link">Kfz-Glossar</a>.</p></div>
@@ -270,6 +270,9 @@ function calcTank(p) {
     document.querySelectorAll('.ak-tile[data-for]').forEach(function (t) {
       var f = t.getAttribute('data-for');
       t.hidden = !(f === 'all' || f.split(' ').indexOf(mode) > -1);
+    });
+    document.querySelectorAll('.ak-tile [data-m]').forEach(function (sp) {
+      sp.hidden = sp.getAttribute('data-m') !== mode;
     });
   }
   applyTiles();
