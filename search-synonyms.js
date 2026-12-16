@@ -3,6 +3,8 @@
    Mehrwort-Begriffe sind erlaubt ("bremsen quietschen"). Groß-/Kleinschreibung und Umlaute sind egal.
    Nur Begriffe in dieselbe Gruppe, die für Besucher wirklich dasselbe meinen. */
 const SEARCH_SYNONYM_GROUPS=[
+ ["Wohnwagen","Caravan","Wohnanhänger","Campinganhänger","Wohnwagengespann"],
+ ["Anhänger","Anhängerkupplung","AHK","Pkw-Anhänger","Gespann"],
  ["Neuwagen Rabatt","Neuwagenrabatt","Neuwagen Angebote","Autorabatt","Herstellerbonus","Herstellerprämie","E-Auto Bonus"],
  ["Umweltplakette","Feinstaubplakette","Umweltzonenplakette","grüne Plakette","Plakette Umweltzone"],
  ["Umweltzone Ausland","Crit'Air","Critair","Crit Air","Umweltplakette Ausland","ZFE","Milieuzone"],
