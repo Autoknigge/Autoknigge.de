@@ -80,9 +80,9 @@
 </section>
 
 <div id="quizStart">
-<h2 style="margin-bottom:.8rem">Kategorie wählen</h2>
-<p class="quiz-intro-text">Jede Runde hat 10 Fragen aus der gewählten Kategorie, bei „Alles gemischt" aus allen Themen zufällig zusammengestellt (ohne die anspruchsvollen Profi-Fragen, die du separat wählen kannst). Sofortiges Feedback nach jeder Antwort, am Ende deine Auswertung.</p>
-<div class="quiz-cats" id="quizCatButtons">
+<h2 style="margin-bottom:.8rem">Kategorien wählen</h2>
+<p class="quiz-intro-text">Tippe eine oder mehrere Kategorien an und starte die Runde. Jede Runde hat 10 zufällige Fragen aus deiner Auswahl. „Alles gemischt" wählt alle Themen außer den anspruchsvollen Profi-Fragen, die du extra dazuwählen kannst. Sofortiges Feedback nach jeder Antwort, am Ende deine Auswertung.</p>
+<div class="quiz-cats" id="quizCatButtons" role="group" aria-label="Kategorien">
 <button class="quiz-cat-btn" data-cat="all"><span class="n">🎲</span> Alles gemischt</button>
 <button class="quiz-cat-btn" data-cat="technik"><span class="n">⚙️</span> Motoren &amp; Technik</button>
 <button class="quiz-cat-btn" data-cat="physik"><span class="n">🌀</span> Fahrphysik &amp; Fahrdynamik</button>
@@ -94,6 +94,7 @@
 <button class="quiz-cat-btn" data-cat="elektro"><span class="n">🔌</span> Elektromobilität &amp; Laden</button>
 <button class="quiz-cat-btn" data-cat="profi"><span class="n">🔧</span> Profi-Technik <small>(nicht in „Alles gemischt")</small></button>
 </div>
+<button class="quiz-next-btn show" id="quizStartBtn" type="button" disabled style="margin-top:1rem;opacity:.5">Kategorie antippen, dann starten</button>
 </div>
 
 <div id="quizPanel" class="quiz-panel" hidden>
@@ -176,8 +177,8 @@
     return a;
   }
 
-  function startRound(cat) {
-    var pool = cat === 'all' ? QUESTIONS.filter(function (q) { return q.cat !== 'profi'; }) : QUESTIONS.filter(function (q) { return q.cat === cat; });
+  function startRound(cats) {
+    var pool = QUESTIONS.filter(function (q) { return cats.indexOf(q.cat) > -1; });
     round = shuffle(pool).slice(0, Math.min(ROUND_SIZE, pool.length));
     idx = 0; score = 0; answered = false;
     startEl.hidden = true; resultEl.hidden = true; panelEl.hidden = false;
@@ -253,22 +254,47 @@
     resultMsgEl.textContent = msg;
   }
 
-  restartBtn.addEventListener('click', function () {
-    var activeCat = document.querySelector('.quiz-cat-btn.active');
-    startRound(activeCat ? activeCat.getAttribute('data-cat') : 'all');
-  });
+  var selected = [];
+  var startBtn = document.getElementById('quizStartBtn');
+  var allCats = [].map.call(catBtns, function (b) { return b.getAttribute('data-cat'); }).filter(function (c) { return c !== 'all'; });
+  var mixCats = allCats.filter(function (c) { return c !== 'profi'; });
+
+  function refresh() {
+    catBtns.forEach(function (b) {
+      var c = b.getAttribute('data-cat'), on;
+      if (c === 'all') on = mixCats.every(function (m) { return selected.indexOf(m) > -1; }) && selected.indexOf('profi') < 0;
+      else on = selected.indexOf(c) > -1;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var n = selected.length;
+    startBtn.disabled = n === 0;
+    startBtn.style.opacity = n ? '1' : '.5';
+    startBtn.textContent = n === 0 ? 'Kategorie antippen, dann starten' : 'Quiz starten (' + n + (n === 1 ? ' Kategorie' : ' Kategorien') + ')';
+  }
+
+  restartBtn.addEventListener('click', function () { if (selected.length) startRound(selected); });
 
   homeBtn.addEventListener('click', function () {
-    resultEl.hidden = true; startEl.hidden = false;
+    resultEl.hidden = true; startEl.hidden = false; refresh();
   });
 
   catBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      catBtns.forEach(function (b) { b.classList.remove('active'); });
-      btn.classList.add('active');
-      startRound(btn.getAttribute('data-cat'));
+      var c = btn.getAttribute('data-cat');
+      if (c === 'all') {
+        var isAll = btn.classList.contains('active');
+        selected = isAll ? [] : mixCats.slice();
+      } else {
+        var k = selected.indexOf(c);
+        if (k > -1) selected.splice(k, 1); else selected.push(c);
+      }
+      refresh();
     });
   });
+
+  startBtn.addEventListener('click', function () { if (selected.length) startRound(selected); });
+  refresh();
 })();
 </script>
 </body>
