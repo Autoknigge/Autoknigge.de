@@ -3112,3 +3112,8 @@ main:has(>.knigge-quote-hero-a){padding-top:0}
 .knigge-quote-hero,.knigge-quote-hero-a{width:calc(100% - 4rem);max-width:calc(var(--max-width) - 4rem);margin:1.4rem auto 2.4rem;border-radius:24px}
 }
 .ak-tile .hu-list{grid-column:1/-1;flex-basis:100%;margin:.4rem 0 0;font-size:.86rem;line-height:1.55;color:var(--text-muted)}.ak-tile .ak-src{font-size:.78rem}
+@media (min-width:900px){
+.wrap:has(>.wp-hero){display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:2rem;align-items:start}
+.wrap:has(>.wp-hero)>*{grid-column:2;min-width:0}
+.wrap:has(>.wp-hero)>.wp-hero{grid-column:1;grid-row:1/span 30;float:none;margin:.4rem 0 1rem;position:sticky;top:96px;width:auto}
+}
