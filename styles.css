@@ -181,7 +181,8 @@ h1:has(+ .knigge-quote-card)::after {
 }
 
 /* ===== ARTICLE BODY (impressum/datenschutz) ===== */
-.article-body { padding: 2.5rem 0; }
+.article-body { padding: 2.5rem 2rem; }
+@media (max-width: 600px) { .article-body { padding-left: 1.25rem; padding-right: 1.25rem; } }
 .article-body h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1.5rem; }
 .article-body h2 {
   font-size: 1.3rem;
