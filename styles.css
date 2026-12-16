@@ -3163,3 +3163,5 @@ details.ergz-quellen>summary:focus-visible{outline:2px solid #176246;outline-off
 .knigge-quote-wechseln.knigge-quote-hero-compact .knigge-quote-image{background-image:url('knigge-checkliste-kauf.jpg');background-position:center 14%}
 .knigge-quote-autowaesche.knigge-quote-hero-compact .knigge-quote-image,.knigge-quote-rabatt.knigge-quote-hero-compact .knigge-quote-image,.knigge-quote-zulassung.knigge-quote-hero-compact .knigge-quote-image{background-image:url('knigge-checkliste-kauf.jpg');background-position:center 14%}
 
+main > .knigge-quote-hero{width:calc(100% - 4rem);max-width:calc(var(--max-width) - 4rem);margin-left:auto;margin-right:auto}
+@media(max-width:980px){main > .knigge-quote-hero{width:calc(100% - 2.5rem)}}
