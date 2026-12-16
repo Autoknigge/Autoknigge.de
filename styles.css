@@ -3143,3 +3143,15 @@ main:has(>.knigge-quote-hero-a){padding-top:0}
 .knigge-quote-berater .knigge-quote-shade{background:linear-gradient(180deg,rgba(5,12,10,.82) 0%,rgba(5,12,10,.3) 24%,rgba(5,12,10,0) 42%),linear-gradient(90deg,rgba(5,12,10,.94) 0%,rgba(5,12,10,.78) 38%,rgba(5,12,10,.18) 62%,rgba(5,12,10,.04) 100%)}
 .knigge-quote-berater .knigge-quote-content{margin:0;width:min(52%,610px);background:none;backdrop-filter:none}
 @media(max-width:760px){.knigge-quote-berater .knigge-quote-content{width:100%}}
+
+/* Quellen: einklappbare Kachel */
+details.ergz-quellen{display:block;grid-column:1/-1;background:#f3f6f4;border:1px solid #d6e0db;border-radius:16px;padding:0}
+details.ergz-quellen>summary{display:grid;grid-template-columns:40px 1fr 1.5rem;column-gap:.8rem;align-items:center;padding:1.1rem 1.2rem;cursor:pointer;list-style:none}
+details.ergz-quellen>summary::-webkit-details-marker{display:none}
+details.ergz-quellen>summary::after{content:"▾";grid-column:3;justify-self:end;font-size:1.1rem;color:#3d5a4f;transition:transform .2s}
+details.ergz-quellen[open]>summary::after{transform:rotate(180deg)}
+details.ergz-quellen>summary .ergz-ic{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.8);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+details.ergz-quellen>summary h3{margin:0;font-size:1.05rem}
+details.ergz-quellen>summary:focus-visible{outline:2px solid #176246;outline-offset:2px;border-radius:16px}
+.ergz-qbody{padding:0 1.2rem 1.1rem;font-size:.92rem;line-height:1.6}
+.ergz-qbody>*:first-child{margin-top:0}
