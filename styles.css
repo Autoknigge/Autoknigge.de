@@ -3113,9 +3113,17 @@ main:has(>.knigge-quote-hero-a){padding-top:0}
 }
 .ak-tile .hu-list{grid-column:1/-1;flex-basis:100%;margin:.4rem 0 0;font-size:.86rem;line-height:1.55;color:var(--text-muted)}.ak-tile .ak-src{font-size:.78rem}
 @media (min-width:900px){
-.wrap:has(>.wp-hero){display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:2rem;align-items:start}
-.wrap:has(>.wp-hero)>*{grid-column:2;min-width:0}
-.wrap:has(>.wp-hero)>.wp-hero{grid-column:1;grid-row:1/span 30;float:none;margin:.4rem 0 1rem;position:sticky;top:96px;width:auto}
+.wrap:has(>.wp-hero):not(:has(>.wp-hero+section>.grid)){display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:2rem;align-items:start}
+.wrap:has(>.wp-hero):not(:has(>.wp-hero+section>.grid))>*{grid-column:2;min-width:0}
+.wrap:has(>.wp-hero):not(:has(>.wp-hero+section>.grid))>.wp-hero{grid-column:1;grid-row:1/span 30;float:none;margin:.4rem 0 1rem;position:sticky;top:96px;width:auto}
+/* Kategorien mit Kachelraster: Kacheln umfließen das Poster */
+.wrap:has(>.wp-hero+section>.grid){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:stretch}
+.wrap:has(>.wp-hero+section>.grid)>*{grid-column:1/-1;min-width:0}
+.wrap:has(>.wp-hero+section>.grid)>.wp-hero{grid-column:1;grid-row:1/span 3;float:none;margin:0;width:auto;align-self:stretch;display:block;min-height:0}
+.wrap:has(>.wp-hero+section>.grid)>.wp-hero img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center top;display:block}
+.wrap:has(>.wp-hero+section>.grid)>.wp-hero+section,.wrap:has(>.wp-hero+section>.grid)>.wp-hero+section>.grid{display:contents}
+.wrap:has(>.wp-hero+section>.grid)>.wp-hero+section>.grid>.card{grid-column:auto;margin:0}
+.wrap:has(>.wp-hero+section>.grid)>.wp-hero+section>:not(.grid){grid-column:1/-1}
 }
 .kq-lead{margin:.9rem 0 0;max-width:34rem;color:rgba(255,255,255,.85);font-size:.98rem;line-height:1.55}
 .knigge-quote-hero-tall .knigge-quote-image{min-height:600px}
