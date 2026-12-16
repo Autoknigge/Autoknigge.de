@@ -3129,3 +3129,7 @@ main:has(>.knigge-quote-hero-a){padding-top:0}
 .knigge-quote-hero-tall .knigge-quote-image{min-height:600px}
 .knigge-quote-hero-tall .knigge-quote-content{padding-top:7rem}
 @media (max-width:768px){.knigge-quote-hero-tall .knigge-quote-image{min-height:640px}}
+.kq-head{position:absolute;top:0;left:0;right:0;padding:1.6rem 2.25rem 0;z-index:1}
+.kq-head .kq-h1{position:static;padding:0}
+.kq-sub{margin:.8rem 0 0;max-width:min(34rem,72%);color:#fff;font-family:var(--font-display);font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.25;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(0,0,0,.28)}
+@media(max-width:768px){.kq-head{padding:1.25rem 1.25rem 0}.kq-sub{font-size:1.1rem;max-width:100%}}
