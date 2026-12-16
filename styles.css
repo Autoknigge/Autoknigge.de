@@ -3160,3 +3160,6 @@ details.ergz-quellen>summary:focus-visible{outline:2px solid #176246;outline-off
 .main-nav ul li.nav-dd > ul.nav-dd-list{max-height:75vh;overflow-y:auto;max-width:min(92vw,360px)}
 @media(min-width:901px){.main-nav ul li.nav-dd > ul.nav-dd-list li a{white-space:normal}}
 .knigge-quote-ueber.knigge-quote-hero-compact .knigge-quote-image{background-image:url('knigge-checkliste-kauf.jpg');background-position:center 14%}
+.knigge-quote-wechseln.knigge-quote-hero-compact .knigge-quote-image{background-image:url('knigge-checkliste-kauf.jpg');background-position:center 14%}
+.knigge-quote-autowaesche.knigge-quote-hero-compact .knigge-quote-image,.knigge-quote-rabatt.knigge-quote-hero-compact .knigge-quote-image,.knigge-quote-zulassung.knigge-quote-hero-compact .knigge-quote-image{background-image:url('knigge-checkliste-kauf.jpg');background-position:center 14%}
+.oil-hero-image{background-position:center 0% !important}
