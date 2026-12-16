@@ -3103,3 +3103,7 @@ section[id], div[id].anchor-target, h2[id], h3[id] { scroll-margin-top: 96px; }
 @media (max-width:768px){.knigge-quote-hero .knigge-quote-image{min-height:470px}.knigge-quote-hero .knigge-quote-shade{background:linear-gradient(180deg,rgba(5,12,10,.82) 0%,rgba(5,12,10,.3) 24%,rgba(5,12,10,0) 40%),linear-gradient(0deg,rgba(5,12,10,.94) 0%,rgba(5,12,10,.72) 45%,rgba(5,12,10,.08) 100%)}.kq-h1{padding:1.25rem 1.25rem 0}}
 main:has(>.knigge-quote-hero){padding-top:0}
 .knigge-page-artikel-kindersitz-vorschriften.knigge-quote-hero .knigge-quote-image{background-position:center 6%}
+
+.kqa-h1{margin:0;color:#fff;font-family:var(--font-display);font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.knigge-quote-hero-a{margin:0 0 2.4rem;border-radius:0 0 24px 24px;border-top:0}
+main:has(>.knigge-quote-hero-a){padding-top:0}
