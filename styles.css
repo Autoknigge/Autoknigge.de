@@ -3138,3 +3138,8 @@ main:has(>.knigge-quote-hero-a){padding-top:0}
 .ak-tile[hidden]{display:none!important}
 .knigge-quote-tank.knigge-quote-hero-compact .knigge-quote-image{background-position:center 8%}
 .knigge-quote-kauf.knigge-quote-hero-compact .knigge-quote-image{background-position:center 14%}
+
+/* Fahrzeugtyp-Berater: Zitat links im Header */
+.knigge-quote-berater .knigge-quote-shade{background:linear-gradient(180deg,rgba(5,12,10,.82) 0%,rgba(5,12,10,.3) 24%,rgba(5,12,10,0) 42%),linear-gradient(90deg,rgba(5,12,10,.94) 0%,rgba(5,12,10,.78) 38%,rgba(5,12,10,.18) 62%,rgba(5,12,10,.04) 100%)}
+.knigge-quote-berater .knigge-quote-content{margin:0;width:min(52%,610px);background:none;backdrop-filter:none}
+@media(max-width:760px){.knigge-quote-berater .knigge-quote-content{width:100%}}
