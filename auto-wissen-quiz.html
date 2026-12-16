@@ -7,7 +7,7 @@
 <title>Auto-Wissen-Quiz – Geschichte, Technik, Motorsport & Motorrad | Autoknigge</title>
 <meta name="description" content="Teste dein Fahrzeug-Wissen: 163 Fragen zu Geschichte, Technik, Fahrphysik, Motorsport, Motorrädern, Mythen, Kuriositäten, Profi-Technik und Elektromobilität. Kostenlos, ohne Anmeldung.">
 <link rel="canonical" href="https://autoknigge.de/auto-wissen-quiz.html">
-<link rel="stylesheet" href="styles.css?v=20261216w">
+<link rel="stylesheet" href="styles.css?v=20261216x">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f241d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Auto-Wissen-Quiz", "about": "Automobile", "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "educationalSubject", "targetName": "Fahrzeugtechnik und Automobilgeschichte"}, "publisher": {"@type": "Organization", "name": "Autoknigge", "url": "https://autoknigge.de/"}, "url": "https://autoknigge.de/auto-wissen-quiz.html"}</script>
@@ -26,7 +26,25 @@
 .quiz-cat-btn{display:flex;align-items:center;gap:.6rem;padding:1rem 1.1rem;border-radius:14px;border:1px solid rgba(10,28,22,.1);background:#fff;cursor:pointer;font:inherit;font-weight:700;font-size:.94rem;text-align:left;color:var(--text-dark);transition:transform .15s ease,box-shadow .15s ease}
 .quiz-cat-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
 .quiz-cat-btn .n{font-size:1.4rem}
-.quiz-cat-btn.active{border-color:#d4af37;background:#fffaf0}
+.quiz-cat-btn.active{}
+/* Kategorien: Orangetöne, von links oben nach rechts unten heller, 3D-Optik */
+.quiz-cat-btn{border:1px solid rgba(120,50,0,.28);color:#3a1a00;box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(120,50,0,.18),0 3px 6px rgba(120,50,0,.18)}
+.quiz-cats .quiz-cat-btn:nth-child(1){background:linear-gradient(135deg,#e8650a,color-mix(in srgb,#e8650a 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(2){background:linear-gradient(135deg,#ee7a14,color-mix(in srgb,#ee7a14 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(3){background:linear-gradient(135deg,#f38d22,color-mix(in srgb,#f38d22 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(4){background:linear-gradient(135deg,#f79f35,color-mix(in srgb,#f79f35 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(5){background:linear-gradient(135deg,#faaf4a,color-mix(in srgb,#faaf4a 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(6){background:linear-gradient(135deg,#fcbe60,color-mix(in srgb,#fcbe60 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(7){background:linear-gradient(135deg,#fdcb78,color-mix(in srgb,#fdcb78 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(8){background:linear-gradient(135deg,#fed792,color-mix(in srgb,#fed792 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(9){background:linear-gradient(135deg,#ffe2ad,color-mix(in srgb,#ffe2ad 82%,#fff))}
+.quiz-cats .quiz-cat-btn:nth-child(10){background:linear-gradient(135deg,#ffecc8,color-mix(in srgb,#ffecc8 82%,#fff))}
+.quiz-cat-btn:hover{box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(120,50,0,.18),0 6px 12px rgba(120,50,0,.25)}
+.quiz-cats .quiz-start-btn{background:linear-gradient(135deg,#ffecc8,#fff4de);color:#3a1a00;border:1px solid rgba(120,50,0,.28);font-weight:800;box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(120,50,0,.18),0 3px 6px rgba(120,50,0,.18)}
+.quiz-cats .quiz-start-btn:not(:disabled){opacity:1;border:2px solid #5a2600}
+.quiz-cat-btn.active{border:2px solid #5a2600;outline:2px solid #5a2600;outline-offset:-5px;font-weight:800}
+.quiz-cat-btn.active::after{content:"✓";margin-left:auto;font-weight:800}
+
 
 .quiz-panel{background:#fff;border:1px solid rgba(10,28,22,.08);border-radius:20px;padding:1.8rem;box-shadow:var(--shadow-sm);margin-bottom:2rem}
 .quiz-progress-wrap{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;gap:1rem}
