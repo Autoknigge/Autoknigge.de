@@ -6,7 +6,7 @@ root=sys.argv[1] if len(sys.argv)>1 else '.'
 old=open(os.path.join(root,'search-index.js'),encoding='utf-8').read()
 old=json.loads(old[old.index('['):old.rindex(']')+1])
 known={x['url']:x['cat'] for x in old if x['cat']!='Glossar' and '#' not in x['url'] and x['url'].endswith('.html')}
-EXCL={'artikel-umweltzonen-ausland.html','404.html','suche.html','datenschutz.html','impressum.html'}
+EXCL={'artikel-parken-alltag.html','artikel-umweltzonen-ausland.html','404.html','suche.html','datenschutz.html','impressum.html'}
 pages=[(u,c) for u,c in known.items() if u not in EXCL]
 for f in sorted(os.listdir(root)):
     if f.endswith('.html') and f not in known and f not in EXCL:
