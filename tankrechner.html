@@ -96,7 +96,7 @@
 <button type="button" class="tk-mode-btn" data-mode="hybrid"><span class="n">🔌</span> Hybrid (Plug-in)</button>
 </div>
 
-<div class="tk-field"><label for="tkStrecke">Zurückgelegte Strecke seit dem letzten Volltanken/Vollladen (km)</label><input id="tkStrecke" type="number" inputmode="decimal" min="0" step="any" placeholder="z. B. 520"><span class="tk-hint">Am genauesten: von Tankstelle/Ladestation zu Tankstelle/Ladestation, jeweils bei (annähernd) gleichem Füllstand.</span></div>
+<div class="tk-field"><label for="tkStrecke">Zurückgelegte Strecke seit dem letzten <span id="tkVollWort">Volltanken</span> (km)</label><input id="tkStrecke" type="number" inputmode="decimal" min="0" step="any" placeholder="z. B. 520"><span class="tk-hint">Am genauesten: von Tankstelle/Ladestation zu Tankstelle/Ladestation, jeweils bei (annähernd) gleichem Füllstand.</span></div>
 
 <p class="tk-hint" id="tkHybridNote" hidden style="margin:-.3rem 0 1rem">Trage beides ein: die in diesem Zeitraum getankte Menge Kraftstoff <strong>und</strong> die geladene Strommenge. So bekommst du beide Verbrauchswerte getrennt und die Kosten zusammengerechnet.</p>
 
@@ -271,6 +271,7 @@ function calcTank(p) {
       var f = t.getAttribute('data-for');
       t.hidden = !(f === 'all' || f.split(' ').indexOf(mode) > -1);
     });
+    $('tkVollWort').textContent = mode === 'elektro' ? 'Vollladen' : (mode === 'hybrid' ? 'Volltanken/Vollladen' : 'Volltanken');
     document.querySelectorAll('.ak-tile [data-m]').forEach(function (sp) {
       sp.hidden = sp.getAttribute('data-m') !== mode;
     });
