@@ -52,5 +52,14 @@ const SEARCH_SYNONYM_GROUPS=[
  ["Tempomat","Geschwindigkeitsregelanlage","Cruise Control","GRA"],
  ["Wertverlust","AfA","Abschreibung","Absetzung für Abnutzung","Wertminderung"],
  ["Diesel","Gasöl","Selbstzünder"],
- ["Reifen","Schluffen","Pneus","Gummis"]
+ ["Reifen","Schluffen","Pneus","Gummis"],
+ ["Hauptuntersuchung","HU","TÜV","TÜV Prüfung","Kfz Prüfung","Fahrzeugprüfung","Prüfplakette","TÜV Plakette","HU Plakette","TÜV Termin"],
+ ["Abgasuntersuchung","Abgastest","Abgasprüfung","AU Bericht","AU Plakette"],
+ ["TÜV Kosten","HU Kosten","HU Gebühren","TÜV Gebühren","TÜV Preis","HU Preis","AU Kosten","AU Gebühren","Was kostet TÜV"],
+ ["Nachprüfung","Nachuntersuchung","Nachprüfung TÜV","Mängelbeseitigung","Mängel beheben"],
+ ["Mängelbericht","Prüfbericht","HU Bericht","TÜV Bericht"],
+ ["TÜV Report","TÜV-Report","Mängelstatistik","Durchfallquote","Mängelquote","TÜV Statistik","TÜV Ranking","TÜV Sieger"],
+ ["HU Reform","EU Reform HU","strengere HU","strengere TÜV Regeln","PTI Richtlinie","neue HU Regeln","HU Änderungen","Hauptuntersuchung Reform","TÜV Reform"],
+ ["Elektroauto TÜV","E-Auto TÜV","E-Auto Hauptuntersuchung","Elektroauto Hauptuntersuchung","Hochvolt Prüfung","Isolationsmessung","Potenzialausgleich"],
+ ["Prüforganisation","Prüfstelle","Prüfstützpunkt","Prüfstation","TÜV Station"]
 ];
