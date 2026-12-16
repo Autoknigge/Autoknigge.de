@@ -35,6 +35,9 @@ KEYWORDS={
  'artikel-umweltzonen-ausland.html':'Umweltzone Ausland Umweltzonen Ausland Crit Air Critair Crit\'Air Frankreich Vignette ZFE Belgien LEZ Registrierung Niederlande Milieuzone Österreich Schweiz Italien Plakette Ausland Urlaub Reise Umweltplakette Ausland ZTL',
  'artikel-maut-vignetten-ausland.html':'Maut Ausland Vignette Autobahnvignette Mautbox Flatrate Österreich Schweiz Tschechien Slowenien Ungarn Italien Frankreich Telepass Go-Box Mautgebühr Urlaubsfahrt Reise Vignette kaufen',
  'kategorie-reise.html':'Reise Urlaub Ausland Auto Urlaubsfahrt Maut Vignette Umweltzone Plakette Ausland Tankrechner',
+ 'artikel-parkvorschriften.html':'Parken Parkverbot Parkregeln Halteverbot Abstand Kreuzung 5 Meter Bushaltestelle 15 Meter Zebrastreifen Durchfahrt Durchfahrtsbreite Restbreite Feuerwehr Müllwagen Einfahrt Grundstückseinfahrt Bordstein Gehweg Gehwegparken Falschparken Knöllchen Strafzettel Parkscheibe einstellen Parkscheibe Österreich Schweiz Blaue Zone Kurzparkzone Parken verboten Parken erlaubt 3 Minuten Halten Parken Anhänger zwei Wochen rechts parken Einbahnstraße',
+ 'artikel-das-glaubt-dir-kein-autofahrer.html':'kurios ungewöhnlich Verkehrsregeln überraschend wenig bekannt Regeln Wusstest du Parkscheibe Österreich Blaue Zone Schweiz Gehweg Anhänger',
+ 'artikel-auto-verkaufen.html':'Auto verkaufen verkauft Verkauf melden Veräußerungsanzeige Verkaufsanzeige Verkaufsmeldung Zulassungsstelle Versicherung informieren Kfz-Steuer Nachhaftung Ummeldung Käufer meldet nicht um Privatverkauf Kaufvertrag Händler Export',
 }
 SKIP={'script','style','noscript','header','footer','nav','svg','button','form'}
 class T(HTMLParser):
