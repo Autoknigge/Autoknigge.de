@@ -3094,3 +3094,12 @@ section[id], div[id].anchor-target, h2[id], h3[id] { scroll-margin-top: 96px; }
 .ergz-sec:nth-of-type(6n+6)>.ergz-grid>.ergz-tile:not(.ergz-warn):nth-of-type(6n+4){background:#fdf3e7;border-color:#f3dfc0}
 .ergz-sec:nth-of-type(6n+6)>.ergz-grid>.ergz-tile:not(.ergz-warn):nth-of-type(6n+5){background:#f6eef8;border-color:#e3cdec}
 .ergz-sec:nth-of-type(6n+6)>.ergz-grid>.ergz-tile:not(.ergz-warn):nth-of-type(6n+6){background:#f1f7e8;border-color:#dbebc4}
+
+/* Knigge-Bild als Seitenkopf mit Überschrift im Bild */
+.knigge-quote-hero{margin:0 0 2.4rem;border-radius:0 0 24px 24px;border-top:0}
+.knigge-quote-hero .knigge-quote-image{min-height:460px;display:flex;align-items:flex-end}
+.knigge-quote-hero .knigge-quote-shade{background:linear-gradient(180deg,rgba(5,12,10,.82) 0%,rgba(5,12,10,.35) 22%,rgba(5,12,10,0) 42%),linear-gradient(90deg,rgba(5,12,10,.93) 0%,rgba(5,12,10,.72) 31%,rgba(5,12,10,.18) 57%,rgba(5,12,10,.04) 100%)}
+.kq-h1{position:absolute;top:0;left:0;right:0;margin:0;padding:1.6rem 2.25rem 0;color:#fff;font-family:var(--font-display);font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 16px rgba(0,0,0,.45);z-index:1}
+@media (max-width:768px){.knigge-quote-hero .knigge-quote-image{min-height:470px}.knigge-quote-hero .knigge-quote-shade{background:linear-gradient(180deg,rgba(5,12,10,.82) 0%,rgba(5,12,10,.3) 24%,rgba(5,12,10,0) 40%),linear-gradient(0deg,rgba(5,12,10,.94) 0%,rgba(5,12,10,.72) 45%,rgba(5,12,10,.08) 100%)}.kq-h1{padding:1.25rem 1.25rem 0}}
+main:has(>.knigge-quote-hero){padding-top:0}
+.knigge-page-artikel-kindersitz-vorschriften.knigge-quote-hero .knigge-quote-image{background-position:center 6%}
