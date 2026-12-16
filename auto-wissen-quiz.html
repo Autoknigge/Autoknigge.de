@@ -50,7 +50,7 @@
 .quiz-explain{margin-top:1.2rem;padding:1rem 1.1rem;border-radius:12px;background:#f7f8f7;border-left:4px solid #d4af37;font-size:.9rem;line-height:1.6;color:var(--text-body,#425852);display:none}
 .quiz-explain.show{display:block}
 .quiz-next-btn{margin-top:1.3rem;display:none;background:linear-gradient(135deg,#d4af37,#f3e5ab 50%,#aa7c11);color:#0f241d;border:none;border-radius:10px;padding:.85rem 1.6rem;font-weight:800;font-size:.96rem;cursor:pointer}
-.quiz-next-btn.show{display:inline-block}
+.quiz-next-btn.show{display:inline-block}.quiz-start-btn{grid-column:-2/-1;justify-self:end;align-self:center;margin-top:0;opacity:.5}@media(max-width:520px){.quiz-start-btn{justify-self:stretch}}
 .quiz-next-btn:hover{filter:brightness(1.05)}
 
 .quiz-result{text-align:center;padding:1rem 0}
@@ -93,8 +93,9 @@
 <button class="quiz-cat-btn" data-cat="kurios"><span class="n">🎩</span> Kuriositäten &amp; Rekorde</button>
 <button class="quiz-cat-btn" data-cat="elektro"><span class="n">🔌</span> Elektromobilität &amp; Laden</button>
 <button class="quiz-cat-btn" data-cat="profi"><span class="n">🔧</span> Profi-Technik <small>(nicht in „Alles gemischt")</small></button>
+<button class="quiz-next-btn show quiz-start-btn" id="quizStartBtn" type="button" disabled>Kategorie antippen, dann starten</button>
+
 </div>
-<button class="quiz-next-btn show" id="quizStartBtn" type="button" disabled style="margin-top:1rem;opacity:.5">Kategorie antippen, dann starten</button>
 </div>
 
 <div id="quizPanel" class="quiz-panel" hidden>
@@ -269,7 +270,7 @@
     });
     var n = selected.length;
     startBtn.disabled = n === 0;
-    startBtn.style.opacity = n ? '1' : '.5';
+    startBtn.style.opacity = n ? '1' : '';
     startBtn.textContent = n === 0 ? 'Kategorie antippen, dann starten' : 'Quiz starten (' + n + (n === 1 ? ' Kategorie' : ' Kategorien') + ')';
   }
 
