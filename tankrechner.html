@@ -7,7 +7,7 @@
 <title>Tankrechner & Verbrauchsrechner – Verbrauch pro 100 km berechnen | Autoknigge</title>
 <meta name="description" content="Tankrechner für Verbrenner, E-Autos und Plug-in-Hybride: Strecke sowie getankte und/oder geladene Menge eingeben und den tatsächlichen Verbrauch pro 100 km berechnen – inklusive Kosten. Kostenlos, ohne Anmeldung.">
 <link rel="canonical" href="https://autoknigge.de/tankrechner.html">
-<link rel="stylesheet" href="styles.css?v=20261216r">
+<link rel="stylesheet" href="styles.css?v=20261216t">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f241d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tankrechner", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "description": "Berechnet den tatsächlichen Verbrauch von Verbrennern, E-Autos und Plug-in-Hybriden aus Strecke sowie getankter und/oder geladener Menge, inklusive Kosten pro 100 km.", "url": "https://autoknigge.de/tankrechner.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Autoknigge", "url": "https://autoknigge.de/", "logo": {"@type": "ImageObject", "url": "https://autoknigge.de/logo.png"}}}</script>
@@ -76,7 +76,7 @@
 </ul></nav><a class="header-search-link" href="suche.html" aria-label="Autoknigge durchsuchen">🔍 Suchen</a>
 </div></header>
 <main>
-<section aria-label="Knigge-Tipp zum Tankrechner" class="knigge-quote-card knigge-quote-hero knigge-quote-hero-tall knigge-quote-tank">
+<section aria-label="Knigge-Tipp zum Tankrechner" class="knigge-quote-card knigge-quote-hero knigge-quote-hero-compact knigge-quote-tank">
 <div aria-label="Knigge beim Laden seines E-Autos" class="knigge-quote-image" role="img">
 <div class="knigge-quote-shade"></div>
 <h1 class="kq-h1">⛽ Tankrechner</h1>
@@ -127,15 +127,15 @@
 </div>
 
 <section style="margin:2rem 0">
-<h2>So liest du das Ergebnis</h2>
+<h2 class="hu-sr">So liest du das Ergebnis</h2>
 <div class="ak-tile-grid-2">
-<div class="ak-tile"><div class="icon">📏</div><h3>Möglichst genau messen</h3><p>Am zuverlässigsten wird der Wert, wenn du jeweils bei (annähernd) vollem Tank oder Akku misst – so gleichen sich Toleranzen beim Betanken aus.</p></div>
-<div class="ak-tile"><div class="icon">🌡️</div><h3>Schwankungen sind normal</h3><p>Kälte, Autobahntempo, Klimaanlage, Zuladung oder viel Stadtverkehr erhöhen den Verbrauch spürbar – ein einzelner Wert ist eine Momentaufnahme.</p></div>
-<div class="ak-tile"><div class="icon">🔋</div><h3>Ladeverluste beim E-Auto</h3><p>Die im Auto angezeigte „geladene" Energie ist meist etwas geringer als die von der Ladesäule abgerechnete kWh-Menge – nutze nach Möglichkeit die Rechnung.</p></div>
-<div class="ak-tile"><div class="icon">📊</div><h3>Mit dem WLTP-Wert vergleichen</h3><p>Der Werksangabe-Verbrauch (WLTP) entsteht unter Laborbedingungen und liegt im Alltag oft spürbar niedriger als das, was du hier misst.</p></div>
-<div class="ak-tile"><div class="icon">💶</div><h3>Kosten hochrechnen</h3><p>Mit dem ermittelten Verbrauch und deinem Preis lässt sich der <a href="auto-kostenrechner.html" class="content-link">Auto-Kostenrechner</a> noch genauer befüllen.</p></div>
-<div class="ak-tile"><div class="icon">🔌</div><h3>Warum getrennte Werte beim Hybrid?</h3><p>Liter und kWh lassen sich nicht addieren – deshalb zeigt der Rechner beide Verbräuche einzeln und nur die Kosten zusammen. Mehr zu Plug-in-Hybriden im <a href="kfz-glossar.html#phev" class="content-link">Kfz-Glossar</a>.</p></div>
-<div class="ak-tile"><div class="icon">🔋</div><h3>SoC &amp; SoH</h3><p>Was Akkustand und Batteriegesundheit genau bedeuten, erklärt das <a href="kfz-glossar.html#soc" class="content-link">Kfz-Glossar</a>.</p></div>
+<div class="ak-tile" data-for="all"><div class="icon">📏</div><h3>Möglichst genau messen</h3><p>Am zuverlässigsten wird der Wert, wenn du jeweils bei (annähernd) vollem Tank oder Akku misst – so gleichen sich Toleranzen beim Betanken aus.</p></div>
+<div class="ak-tile" data-for="all"><div class="icon">🌡️</div><h3>Schwankungen sind normal</h3><p>Kälte, Autobahntempo, Klimaanlage, Zuladung oder viel Stadtverkehr erhöhen den Verbrauch spürbar – ein einzelner Wert ist eine Momentaufnahme.</p></div>
+<div class="ak-tile" data-for="elektro hybrid"><div class="icon">🔋</div><h3>Ladeverluste beim E-Auto</h3><p>Die im Auto angezeigte „geladene" Energie ist meist etwas geringer als die von der Ladesäule abgerechnete kWh-Menge – nutze nach Möglichkeit die Rechnung.</p></div>
+<div class="ak-tile" data-for="all"><div class="icon">📊</div><h3>Mit dem WLTP-Wert vergleichen</h3><p>Der Werksangabe-Verbrauch (WLTP) entsteht unter Laborbedingungen und liegt im Alltag oft spürbar niedriger als das, was du hier misst.</p></div>
+<div class="ak-tile" data-for="all"><div class="icon">💶</div><h3>Kosten hochrechnen</h3><p>Mit dem ermittelten Verbrauch und deinem Preis lässt sich der <a href="auto-kostenrechner.html" class="content-link">Auto-Kostenrechner</a> noch genauer befüllen.</p></div>
+<div class="ak-tile" data-for="hybrid"><div class="icon">🔌</div><h3>Warum getrennte Werte beim Hybrid?</h3><p>Liter und kWh lassen sich nicht addieren – deshalb zeigt der Rechner beide Verbräuche einzeln und nur die Kosten zusammen. Mehr zu Plug-in-Hybriden im <a href="kfz-glossar.html#phev" class="content-link">Kfz-Glossar</a>.</p></div>
+<div class="ak-tile" data-for="elektro hybrid"><div class="icon">🔋</div><h3>SoC &amp; SoH</h3><p>Was Akkustand und Batteriegesundheit genau bedeuten, erklärt das <a href="kfz-glossar.html#soc" class="content-link">Kfz-Glossar</a>.</p></div>
 </div>
 </section>
 
@@ -266,6 +266,14 @@ function calcTank(p) {
       '<div class="tk-compare">💡 ' + wltpNote + '</div>';
   }
 
+  function applyTiles() {
+    document.querySelectorAll('.ak-tile[data-for]').forEach(function (t) {
+      var f = t.getAttribute('data-for');
+      t.hidden = !(f === 'all' || f.split(' ').indexOf(mode) > -1);
+    });
+  }
+  applyTiles();
+
   document.querySelectorAll('.tk-mode-btn[data-mode]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       mode = btn.getAttribute('data-mode');
@@ -273,6 +281,7 @@ function calcTank(p) {
       $('tkVerbrennerFields').hidden = mode === 'elektro';
       $('tkElektroFields').hidden = mode === 'verbrenner';
       $('tkHybridNote').hidden = mode !== 'hybrid';
+      applyTiles();
       render();
     });
   });
