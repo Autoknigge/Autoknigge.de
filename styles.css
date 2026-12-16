@@ -3155,3 +3155,7 @@ details.ergz-quellen>summary h3{margin:0;font-size:1.05rem}
 details.ergz-quellen>summary:focus-visible{outline:2px solid #176246;outline-offset:2px;border-radius:16px}
 .ergz-qbody{padding:0 1.2rem 1.1rem;font-size:.92rem;line-height:1.6}
 .ergz-qbody>*:first-child{margin-top:0}
+
+/* Kategorie-Untermenüs: lange Listen scrollbar, nie breiter als der Bildschirm */
+.main-nav ul li.nav-dd > ul.nav-dd-list{max-height:75vh;overflow-y:auto;max-width:min(92vw,360px)}
+@media(min-width:901px){.main-nav ul li.nav-dd > ul.nav-dd-list li a{white-space:normal}}
