@@ -1,9 +1,19 @@
 {
  "kataloge": [
   {
+   "name": "Autolackierer",
+   "datei": "autolackierer.json",
+   "beschreibung": "174 Positionen. Autolackierer und Karosserie: Teil- und Komplettlackierung, Smart Repair, Folierung, Material"
+  },
+  {
    "name": "Automotive",
    "datei": "automotive.json",
    "beschreibung": "437 Positionen. Autowerkstatt und Autoaufbereitung: Diagnose, Inspektion, Bremsen, Reifen, Elektrik, Karosserie, Aufbereitung"
+  },
+  {
+   "name": "Bau",
+   "datei": "bau.json",
+   "beschreibung": "177 Positionen. Maurer, Rohbau und Trockenbau: Mauerwerk, Beton, Putz, Fliesen, Trockenbau, Abbruch"
   },
   {
    "name": "Bestatter",
@@ -69,11 +79,6 @@
    "name": "Maler",
    "datei": "maler.json",
    "beschreibung": "106 Positionen. Maler und Lackierer: Innen, Fassade, Lack, Boden, Sanierung"
-  },
-  {
-   "name": "Maurer",
-   "datei": "maurer.json",
-   "beschreibung": "129 Positionen. Maurer und Rohbau: Mauerwerk, Beton, Putz, Fliesen, Abbruch"
   },
   {
    "name": "Partyservice",
