@@ -1,0 +1,1352 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Fensterbau",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Fenstermonteur",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Glaser",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Schreiner / Tischler",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Helfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß / aufmessen",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Express / Notdienst",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Höhenarbeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Lieferung / Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kran / Hubwagen (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gerüst (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altfenster / Altmaterial",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung / Schutzabdeckung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Bauschutt / Entsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Putz- und Malerarbeiten nach Einbau (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Genehmigung / Gebühren (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kleinteilepauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Holz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Holz-Alu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Aluminium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Dreh-Kipp (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Festverglasung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Fensterbank innen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Fensterbank außen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Dachflächenfenster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Dachflächenfenster Eindeckrahmen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Rundbogenfenster / Sonderform",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Sprossen (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Sicherheitsverglasung (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Schallschutz (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster 3-fach Verglasung (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Wärmeschutzglas (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Einbruchhemmung RC2 (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Maßanfertigung (Zuschlag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Einbau (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Ausbau Altfenster (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Laibung / Anschluss herstellen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fensterbank Montage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Innenverkleidung / Laibung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Außenanschluss / Abdichtung (m)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Insektenschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Rollladenkasten integriert",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenster Raffstore / Jalousie",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Fenster – Neubau und Austausch",
+   "text": "Fenstergriff / Beschlag",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür Holz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür Aluminium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür mit Seitenteil / Oberlicht",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür Sicherheitsausstattung (Mehrfachverriegelung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür Einbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Haustür Austausch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Terrassentür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Balkontür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Hebe-Schiebe-Tür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Schiebetür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Falttür / Faltwand (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Kellertür / Nebeneingang (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Garagentür / Seitentür",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Innentür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Innentür Einbau",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Brandschutztür (T30)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Rauchschutztür",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Zimmertür Zarge / Futter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Türschloss / Zylinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Türdrücker / Beschlag",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Türspion / Türkette",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Türschließer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Dichtungen / Türbürste",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Türreparatur / Einstellen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Türen",
+   "text": "Türen aufarbeiten / lackieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Aluminium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Vorbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Aufsatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Motor / Funksteuerung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Gurtwickler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Behang tauschen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Welle / Panzer reparieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Rollladen Revisionsöffnung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Raffstore / Außenjalousie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Klappladen / Fensterladen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Fensterläden aufarbeiten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Plissee / Innenjalousie",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Insektenschutz Fenster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Insektenschutz Tür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Lichtschacht / Kellerfenster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "130 Rollläden und Sonnenschutz",
+   "text": "Markise / Sonnenschutz (Hinweis, Bau)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster einstellen / justieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Beschlag tauschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Dichtung tauschen (je m)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Griff tauschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Scheibe tauschen (Isolierglas)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Scheibe tauschen (Einfachglas)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Glasbruch Notverglasung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Rahmen reparieren (Holz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Holz streichen / lasieren (je Fenster)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Kunststoff reinigen / pflegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Sprosse ersetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster Kippsperre / Fehlbedienungssperre",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster nachrüsten (Sicherheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fensterbank reparieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Wärmedämmung / Abdichtung nachbessern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Kondenswasser / Beschlag beseitigen (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster ausbauen / einlagern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fenster wieder einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Wartungsvertrag Fenster (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Reparatur und Service",
+   "text": "Fensterinspektion / Zustandsprüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Isolierglas 2-fach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Isolierglas 3-fach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Sicherheitsglas ESG (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Verbundsicherheitsglas VSG (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Schallschutzglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Sonnenschutzglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Satiniertes Glas / Milchglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Ornamentglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Spiegel / Wandspiegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Glasduschwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Glasgeländer / Balkonverglasung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Glasdach / Überdachung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Glasvordach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Glas-Schiebewand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Brandschutzglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Glasbausteine (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Verglasung Wintergarten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Terrassenverglasung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Glas und Sonderverglasung",
+   "text": "Absturzsicherung Glas",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Fenstertausch Beratung / Bestandsaufnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Energieeffizienz-Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Förderantrag KfW / BAFA (Unterstützung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Wärmeschutznachweis / U-Wert-Nachweis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Bauantrag / Baugenehmigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Denkmalschutz-Abstimmung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Muster / Musterfenster stellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Bemusterung / Farbauswahl",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Abnahme / Übergabe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Dokumentation / Einbaubescheinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Garantie / Gewährleistung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Zeitplanung / Bauablauf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Planung, Förderung und Abnahme",
+   "text": "Koordination Gewerke (Maler, Putz, Dach)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Montageschaum",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dichtband / Dichtfolie (je m)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Silikon / Acryl",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Fensterdichtung (je m)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Befestigung / Rahmendübel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schrauben / Winkel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Fensterbankhalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Unterlegklötze",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Abdeckleisten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Klebeband Innen / Außen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Fensterbeschlag-Satz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Fenstergriff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Fensterbank innen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Fensterbank außen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Insektenschutzgitter Material",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Kleinmaterial (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  }
+ ]
+}
