@@ -1,0 +1,1496 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Bestatter",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Bestatter / Bestattermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Bestattungsfachkraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Träger / Fahrer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Trauerredner / Trauerbegleiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Hygiene / Versorgung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Notfall",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Überführung innerhalb der Region",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Überführung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Erstversorgung / Abholung am Sterbeort",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Abholung aus Wohnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Abholung aus Krankenhaus / Heim",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Abholung nachts / Wochenende",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Hygienische Versorgung des Verstorbenen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Einkleidung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Einbettung in den Sarg",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Kühlung (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Aufbahrung im Abschiedsraum",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Aufbahrung im Hause",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Überführung in ein anderes Land (Auslandsüberführung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Überführung im Inland (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Rückholung / Rücküberführung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Thanatopraxie / Einbalsamierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Erstversorgung und Überführung",
+   "text": "Abschiednahme / Raum (Stunden)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Kiefer / Fichte)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Eiche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Eiche rustikal)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Buche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Ahorn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Kirsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Kiefer, einfach)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarg (Kunststoff / Zink)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Kindersarg",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Überführungssarg",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sargdecke",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sargschmuck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sarggriffe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Sargausstattung (Kissen, Decke)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Hygienetuch / Sargwäsche",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Urne (Keramik)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Urne (Holz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Urne (Metall)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Urne (Bio-Urne / Seebestattung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Überurne",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Aschekapsel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Särge und Urnen",
+   "text": "Urnenkissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Erdbestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Feuerbestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Seebestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Baumbestattung / Naturbestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Urnenbeisetzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Anonyme Bestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Sozialbestattung / einfache Bestattung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Bestattung im Ausland (Betreuung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Bestattung im engsten Kreis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Bestattung mit Trauerfeier (Komplettpaket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "130 Bestattungsarten (Pauschalen)",
+   "text": "Direktkremierung (ohne Trauerfeier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerfeier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerfeier in der Trauerhalle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerfeier in der Kirche (Organisation)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerredner / Trauerrede",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerrede schreiben",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Musik (Organist / Sänger)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Musik (CD / Zuspielung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Musik (Live-Musiker)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Beschallung / Technik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Beamer / Bilderschau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerhalle / Raum (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Kapelle / Zeremonienraum",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Begleitung am Grab",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Sargträger (Träger)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Trauerzug / Begleitfahrzeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Livestream der Trauerfeier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Trauerfeier und Zeremonie",
+   "text": "Verabschiedung am Sarg",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Sargschmuck / Gesteck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Kranz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Trauergesteck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Trauerstrauß",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Urnenschmuck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Blumenschale",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Trauerkarten (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Kerzen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Foto auf Staffelei",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Gedenktafel / Blumenschmuck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Dekoration Trauerhalle",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Blumen und Dekoration",
+   "text": "Grabschmuck (Pflege)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Behördengänge (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Sterbeurkunde beantragen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Sterbeurkunde (Exemplar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Anmeldung Standesamt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Abmeldung Krankenkasse / Rentenversicherung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Abmeldung Versicherungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Abmeldung Strom / Telefon / Rundfunk",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Antrag Sterbegeld",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Antrag Hinterbliebenenrente",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Beantragung Erbschein (Unterstützung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Nachlassregelung (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Beschaffung Genehmigungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Leichenschein / Überführungsschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Anmeldung Krematorium",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Anmeldung beim Friedhof / Grabstelle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Abmeldung Mitgliedschaften / Zeitungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Vertretung gegenüber Behörden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Behördengänge und Formalitäten",
+   "text": "Todesanzeige aufgeben",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Trauerkarten gestalten und drucken",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Trauerkarten (Satz zu 50)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Trauerkarten (Satz zu 100)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Danksagungen gestalten und drucken",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Danksagungen (Satz zu 50)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Traueranzeige (Zeitung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Traueranzeige online",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Trauerbild / Foto aufbereiten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Erinnerungsbild / Trauerbild gestalten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Kondolenzbuch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Sterbebild / Gedenkbild",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Liedblatt / Programmheft Trauerfeier",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "320 Drucksachen und Todesanzeige",
+   "text": "Gästebuch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Friedhofsgebühren (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabstelle / Grabnutzungsrecht (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabausheben / Beisetzungsgebühr (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Trauerhallennutzung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Krematoriumsgebühr (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabmal / Grabstein (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabstein-Beschriftung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabbepflanzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabpflege (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabpflege (Einmalig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabumrandung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabplatte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Grabkreuz / Holzkreuz (vorläufig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Urnenwand / Kolumbarium (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Urnenstele / Urnengrab",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Gebühr Naturfriedhof / Baumbestattung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Gebühr Seebestattung / Reederei (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Standesamt-Gebühren (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Gebühr ärztliche Leichenschau (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Friedhof und Grab",
+   "text": "Zweite Leichenschau / Amtsarzt (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "419"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Trauerbegleitung / Seelsorge (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Beratungsgespräch (Erstberatung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Beratungsgespräch Vorsorge",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Bestattungsvorsorge-Vertrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Bestattungsverfügung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Vorsorgeberatung (Haus)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Sterbegeldversicherung (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Testament / Patientenverfügung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Nachlass beraten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Haushaltsauflösung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Wohnungsauflösung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Entrümpelung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Trauerbegleitung und Vorsorge",
+   "text": "Nachsorge / Trauergruppe (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Leichenwagen (Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Trauerwagen / Begleitwagen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Fahrer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Pietätswagen für Trauergäste",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Fahrzeug mit Chauffeur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Kutsche / Sonderfahrzeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Sargträger (Personal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Trauerredner (Honorar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Zeremonienmeister / Bestattungsleiter",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Personal für Aufbahrung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Personal Feier / Empfang",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "610 Fahrzeuge und Personal",
+   "text": "Kondolenzdienst",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Erinnerungsschmuck (Asche-Anhänger)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "700"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Erinnerungsdiamant (Vermittlung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Gedenkkerze",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Fotorahmen Trauer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Erinnerungsbox",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Trauerschmuck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Handabdruck / Fußabdruck",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Erinnerungsstein",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "710 Erinnerung",
+   "text": "Gedenkbuch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rechnung Fremdleistungen (durchlaufende Posten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Barauslage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Auslagen (Erstattung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  }
+ ]
+}
