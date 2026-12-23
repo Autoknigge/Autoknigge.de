@@ -1,0 +1,1672 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Kurier- und Lieferdienst",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Kurierfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Paketzusteller (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Lieferfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrradkurier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Motorradkurier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Transporterfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "LKW-Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beifahrer / Packer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Möbelträger / Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Disponent / Leitstelle (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Lagerarbeiter / Kommissionierer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Wartezeit (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Wartezeit (je Minute)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Sonn- und Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Express / Sofortkurier",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Tagespauschale Kurier (Fahrer + Fahrzeug)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Tagespauschale Transporter",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Tagespauschale Lastenrad / E-Bike",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Tagespauschale Motorradkurier",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Halbtagespauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Wochenpauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Monatspauschale (Dauerkurier)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Rahmenvertrag / Dauerauftrag",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Mindestumsatz / Mindestpauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Tages- und Monatspauschalen",
+   "text": "Tourenpauschale (feste Tour)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Anfahrtspauschale / Abholpauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Kilometerpreis (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Fahrzeugpauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "029"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Maut / Fährgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "030"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Parkgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "031"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Kraftstoffzuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "032"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Innenstadt / Umweltzone",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "033"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Stau / Verkehrslage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "034"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Sperrgut / Übergröße",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "035"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Gefahrgut (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "036"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Temperaturkontrolle / Kühlware",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "037"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Wert / Versicherung (Wertversand)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "038"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Nachnahme (Inkasso)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "039"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Inselzustellung / Außenbereich",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "040"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Zweitversuch / Wiederholzustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "041"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Rücksendung (je Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "042"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Standgeld / Lagerung (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "043"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Abholschein / Dokumentation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "044"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Lieferschein / Zustellnachweis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "045"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Verpackungsmaterial (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "046"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Verpackungspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "047"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Versandkarton / Palette (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "048"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Sendungsverfolgung / Tracking (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "049"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Bearbeitungsgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "050"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zahlungsgebühr (Karte / Barzahlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Expresskurier innerhalb der Stadt (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Expresskurier Stadt + Umland (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Sofortkurier / Direktfahrt (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Direktfahrt Stadt (Festpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Direktfahrt Region (Festpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Direktfahrt bundesweit (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Standard (3–4 Stunden)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Standard (Same-Day)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Overnight / Nachtkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Abendzustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Zeitfenster (2 Stunden)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Fahrradkurier (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Fahrradkurier Zone (je Zone)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Motorradkurier (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Dokumentenkurier / Aktenkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Medizinischer Kurier (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Laborkurier / Proben (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Apothekenkurier / Medikamente (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Blutkonserven / Organtransport (Hinweis, Fachbetrieb)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Gerichtskurier / Behördenkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Notariatskurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Ersatzteilkurier / Werkstattkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Blumen- / Geschenkkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Wertpakete (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Wertsachen / Schmuck (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Kunstwerke / Kunsttransport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Instrumente / Musikinstrumente",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Fahrzeugteile",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Kurierdienste (Same-Day)",
+   "text": "Kurier Messegut",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket bis 2 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket bis 5 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket bis 10 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket bis 20 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket bis 31,5 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Sperrgut (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Express (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Nachnahme (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Wertversand (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Samstagszustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Sonntags- / Feiertagszustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Abendzustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Wunschtermin / Zeitfenster",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Abholung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Rücksendung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paket Selbstabholer / Paketshop (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paketzustellung Letzte Meile (je Stopp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paketzustellung (je Stopp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paketzustellung Mehrfachabholung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paketzustellung Retouren-Service",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Zustellung an Packstation (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Lieferung an Nachbarn / Ablage (Zustellnachweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Paketzustellung Auslandsversand (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Zollabwicklung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Importumsatzsteuer (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Paketzustellung",
+   "text": "Versandversicherung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung (je Bestellung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung Nachtzuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung Mindestbestellwert-Zuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung Fahrradkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Getränkelieferung (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Lebensmittel-Lieferung (Supermarkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Wochenmarkt-Lieferung / Abokiste",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Apothekenlieferung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Blumenlieferung (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Geschenklieferung / Paketshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Einkaufsservice / Besorgungsfahrt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Besorgungsfahrt (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Einkaufsservice Senioren (je Einkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Botengang (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Botengang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Zeitung / Zeitschriften zustellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Brötchen- / Frühstücksservice (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Büro-Lieferung / Catering-Lieferung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Möbellieferung (Haus, je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Möbellieferung mit Aufbau (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Elektrogeräte-Lieferung (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Elektrogeräte-Lieferung mit Anschluss",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Getränkemarkt-Lieferung (je Kiste)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Baustoff-Lieferung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Brennstofflieferung / Pellets (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "130 Lieferdienst (Essen und Waren)",
+   "text": "Waschmaschine / Kühlschrank liefern und anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Transporter 3,5 t (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Transporter 3,5 t (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Transporter 3,5 t (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Kleintransporter (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Sprinter / Kastenwagen (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "LKW 7,5 t (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "LKW bis 12 t (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Anhänger (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Möbeltransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Umzugstransport (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Sperrmülltransport / Entsorgungsfahrt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Palettenversand (je Palette)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Stückgut / Teilladung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Komplettladung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Kühltransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Schwertransport / Sondertransport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Pkw-Überführung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Fahrzeugtransport / Autotransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Maschinentransport (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Kran / Ladekran / Hubwagen (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Ladehilfe / Be- und Entladung (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Verpackung / Verladung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Transportversicherung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Lieferung Ausland (EU, je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Transport und Spedition (klein)",
+   "text": "Grenzüberschreitender Transport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Lagerung (je Palettenplatz / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Lagerung (je Quadratmeter / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Kommissionierung (je Auftrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Verpacken / Konfektionieren (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Etikettierung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Retourenabwicklung (je Retoure)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Fulfillment (je Bestellung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Wareneingang / Inventur (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Lagerverwaltung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Zwischenlager / Hub (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Versandabwicklung / Frankierung (je Sendung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Retourenlager / Aufarbeitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Lieferdienst-App / Software (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Routenplanung (je Tour)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Tourenplanung / Disposition (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Zustell- und Abholservice für Firmen (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Postservice / Hauspost (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Logistik und Lager",
+   "text": "Postlauf / interne Zustellung (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Medikamenten- / Arzneimitteltransport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Probentransport Labor (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Transport Kühlware Pharma (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Wertgutbegleitung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Geldtransport (Hinweis, nur zugelassen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Dokumententransport vertraulich (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Akten- und Datenträgervernichtung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Archivtransport / Aktenlager (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Kunst- / Gemäldetransport mit Verpackung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Klaviertransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Tiertransport (Hinweis, Genehmigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Blumen- und Pflanzentransport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Messe- und Eventtransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Bühnen- und Technik-Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Ausstellungsstücke / Exponate",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Baustellenbelieferung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Ersatzteil-Notdienst (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Schlüsselübergabe / Schlüsselkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Sperrmüll / Hausrat abholen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Rücknahme Altgeräte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Spezielle Kurier- und Transportdienste",
+   "text": "Fahrdienst für Pakete / Mitarbeiter-Kurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Routenplanung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mengenrabatt / Staffelpreis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
