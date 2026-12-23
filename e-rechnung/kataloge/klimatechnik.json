@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Klimatechnik",
+ "name": "Klimatechnik und Lüftung",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -685,6 +685,326 @@
    "nr": "313"
   },
   {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsanlage mit Wärmerückgewinnung einbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Wohnraumlüftung zentral einbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Wohnraumlüftung dezentral einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsgerät Kompaktgerät (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsgerät Deckenmontage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsgerät Wandmontage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsgerät Fortluft / Zuluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr Wickelfalz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr Wickelfalz DN 100 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr Wickelfalz DN 160 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr Wickelfalz DN 200 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr Wickelfalz DN 250 / 315 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr flexibel / Alu-Flexrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsrohr Kunststoff-Kanal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal eckig Wickelfalz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal eckig Blech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Formstück / Bogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Abzweig / T-Stück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Reduzierung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Brandschutzklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Volumenstromregler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Drosselklappe / Regelklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Schalldämpfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Isolierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Dämmung Mineralwolle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Dämmung Armaflex (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungskanal Aufhängung / Schellen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsauslass / Tellerventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsauslass / Zuluftdurchlass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsauslass / Abluftdurchlass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsgitter / Außengitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Lüftungsgitter Wandgitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Außenluftansaugung / Fortluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Außenluft-Dachhaube (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Fortluft-Dachhaube (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Küchenabluft / Dunstabzug Rohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Küchenabluft Kanal Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Küchenabluft Fettfilter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Fettabscheider / Fettfilter reinigen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "320 Lüftungsbau und Kanäle",
+   "text": "Badlüfter / Einzelraumlüfter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
    "kat": "410 Kälte und Kühlung",
    "text": "Kühlzelle installieren",
    "einheit": "LS",
@@ -867,6 +1187,326 @@
    "preis": 0,
    "ust": 19,
    "nr": "508"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizungsanlage komplett neu installieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Gaskessel / Gas-Brennwertkessel einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Gaskessel austauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Ölkessel / Öl-Brennwert einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Holzvergaser / Pelletkessel einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Hackschnitzelheizung (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Kaminofen / Kachelofen anschließen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Wärmepumpe Luft-Wasser einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Wärmepumpe Sole-Wasser einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Wärmepumpe Erdsonde / Erdkollektor (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Wärmepumpe Pufferspeicher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Wärmepumpe hydraulischer Abgleich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Brennwerttherme / Gastherme tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Etagenheizung / Gastherme (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fernwärme-Hausanschluss / Übergabestation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Flachheizkörper (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Handtuchheizkörper (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Badheizkörper elektrisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Gliederheizkörper (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "529"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Konvektor / Unterflur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "530"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Thermostatventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "531"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Thermostatkopf / Heizkörperventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper Rücklaufverschraubung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "533"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper entlüften / spülen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper abnehmen / wieder anbringen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkörper lackieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fußbodenheizung verlegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fußbodenheizung Nassverlegung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fußbodenheizung Trockenbau-System (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fußbodenheizung Verteiler / Stellantriebe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fußbodenheizung Heizkreis abdrücken (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Fußbodenheizung Aufheizprotokoll / Funktionsheizen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "542"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Wandheizung / Deckenheizung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkreisverteiler / Regelung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Heizkreispumpe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Hocheffizienzpumpe einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Umwälzpumpe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "520 Heizungsbau (Schnittstelle Klima)",
+   "text": "Ausdehnungsgefäß tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "548"
   },
   {
    "kat": "610 Gewerbe und Kanalanlagen",

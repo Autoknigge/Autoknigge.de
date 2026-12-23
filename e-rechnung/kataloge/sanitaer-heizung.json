@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Sanitär und Heizung",
+ "name": "Sanitär, Heizung und Lüftung",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -645,6 +645,654 @@
    "nr": "219"
   },
   {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsanlage komplett neu installieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Gaskessel / Gas-Brennwertkessel einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Gaskessel austauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Ölkessel / Öl-Brennwert einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Holzvergaser / Pelletkessel einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Hackschnitzelheizung (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Kaminofen / Kachelofen anschließen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Wärmepumpe Luft-Wasser einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Wärmepumpe Sole-Wasser einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Wärmepumpe Erdsonde / Erdkollektor (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Wärmepumpe Pufferspeicher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Wärmepumpe hydraulischer Abgleich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Brennwerttherme / Gastherme tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Etagenheizung / Gastherme (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fernwärme-Hausanschluss / Übergabestation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Flachheizkörper (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Handtuchheizkörper (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Badheizkörper elektrisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Gliederheizkörper (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Konvektor / Unterflur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Thermostatventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Thermostatkopf / Heizkörperventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper Rücklaufverschraubung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper entlüften / spülen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper abnehmen / wieder anbringen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkörper lackieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fußbodenheizung verlegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fußbodenheizung Nassverlegung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fußbodenheizung Trockenbau-System (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fußbodenheizung Verteiler / Stellantriebe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fußbodenheizung Heizkreis abdrücken (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Fußbodenheizung Aufheizprotokoll / Funktionsheizen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Wandheizung / Deckenheizung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkreisverteiler / Regelung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizkreispumpe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Hocheffizienzpumpe einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Umwälzpumpe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Ausdehnungsgefäß tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Sicherheitsventil tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Hydraulischer Abgleich (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Hydraulischer Abgleich Verfahren B (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizlastberechnung (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsregler / Außenfühler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Thermostat / Raumregler / Smart Home (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Smart-Heizungssteuerung installieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Warmwasserspeicher / Boiler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Warmwasserspeicher Solar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Zirkulationspumpe / Zirkulationsleitung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Trinkwassererwärmung Frischwasserstation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Pufferspeicher einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Solarthermie Kollektoren montieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Solarthermie Speicher / Regelung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Abgasanlage / Schornsteinanschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Abgasanlage Edelstahl / Kunststoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Schornsteinsanierung / Rohr einziehen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Abgasmessung / Messprotokoll (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Ölbehälter / Öltank einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Öltank Reinigung / Entsorgung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "279"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Gasanschluss / Gasleitung verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Gasleitung Druckprüfung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Gaszähler / Anschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Rohrleitungen Heizung Kupfer / Stahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Rohrleitungen Heizung Mehrschicht / PEX (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Rohrleitungen Dämmung nach GEG (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Befestigung / Schellen / Konsole (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungs-Wartung Gas (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungs-Wartung Öl (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungs-Wartung Wärmepumpe (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungs-Wartung Pelletheizung (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsanlage entlüften / spülen / Wasseraufbereitung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsanlage Nachfüllen / Frostschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsanlage außer Betrieb nehmen / abbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsanlage Entsorgung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "294"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsförderung / BAFA / KfW Antrag begleiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Energieberatung Heizung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Heizungsprüfung §60a GEG / Heizungscheck (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Störungsdienst Heizung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Notdienst Heizung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "220 Heizungsbau",
+   "text": "Zuschlag Heizungsnotdienst Nacht / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2100"
+  },
+  {
    "kat": "310 Rohrreinigung und Störung",
    "text": "Rohrreinigung (Pauschale)",
    "einheit": "LS",
@@ -803,6 +1451,558 @@
    "preis": 0,
    "ust": 19,
    "nr": "407"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage mit Wärmerückgewinnung einbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Wohnraumlüftung zentral einbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Wohnraumlüftung dezentral einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsgerät Kompaktgerät (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsgerät Deckenmontage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsgerät Wandmontage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsgerät Fortluft / Zuluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr Wickelfalz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr Wickelfalz DN 100 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr Wickelfalz DN 160 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr Wickelfalz DN 200 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr Wickelfalz DN 250 / 315 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr flexibel / Alu-Flexrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsrohr Kunststoff-Kanal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal eckig Wickelfalz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal eckig Blech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Formstück / Bogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Abzweig / T-Stück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Reduzierung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Brandschutzklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Volumenstromregler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Drosselklappe / Regelklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Schalldämpfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Isolierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Dämmung Mineralwolle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Dämmung Armaflex (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskanal Aufhängung / Schellen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsauslass / Tellerventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsauslass / Zuluftdurchlass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsauslass / Abluftdurchlass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsgitter / Außengitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsgitter Wandgitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Außenluftansaugung / Fortluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Außenluft-Dachhaube (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Fortluft-Dachhaube (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Küchenabluft / Dunstabzug Rohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Küchenabluft Kanal Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Küchenabluft Fettfilter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Fettabscheider / Fettfilter reinigen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "446"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Badlüfter / Einzelraumlüfter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "447"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Badlüfter Nachlaufsteuerung / Feuchtesensor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "448"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Kellerlüftung / Entfeuchtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "449"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Gewerbe / Büro (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "450"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Gastronomie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Werkstatt / Halle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Schwimmbad / Feuchtraum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Reinraum (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Absauganlage Werkstatt / Holz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Absaugung Schweißrauch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsregelung / Steuerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsregelung Bedieneinheit (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsfilter G4 / F7 wechseln (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsfilter wechseln (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsfilter Filterwechsel Abo (Jahr)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Reinigung Kanal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Reinigung (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Wartung (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Inbetriebnahme / Einregulierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Volumenstrom messen / Protokoll (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Hygieneprüfung VDI 6022 (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Abnahme / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsanlage Brandschutz / Brandschutzdurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "469"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Mauerdurchbruch / Kernbohrung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "470"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Wanddurchführung Lüftung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "471"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungskonzept / Planung DIN 1946-6 (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "472"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Lüftungsplanung Stunde (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "473"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Aufmaß / Beratung Lüftung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "474"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Störungsdienst Lüftung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "475"
+  },
+  {
+   "kat": "420 Lüftungsbau",
+   "text": "Notdienst Lüftung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "476"
   },
   {
    "kat": "510 Gas und Wasser Prüfungen",
