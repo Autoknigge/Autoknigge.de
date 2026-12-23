@@ -1,0 +1,2376 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Messebau",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Messebauer / Standbauer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Messebau-Meister / Bauleiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Schreiner / Tischler Messebau",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Elektriker / Elektrofachkraft Messe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Monteur / Standmonteur",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Aufbauhelfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maler / Lackierer Messebau",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Grafiker / Designer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrer / Spedition",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Technischer Leiter / Projektleiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Standbetreuer / Serviceteam vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Überstunden",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Arbeiten in Höhe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Anfahrt / Transport zur Messe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Spedition / Transport Standmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Spedition / Sondertransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegut Anlieferung / Rücktransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegut Lagerung / Einlagerung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegut Einlagerung Vollcontainer (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Hubwagen / Gabelstapler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Gabelstapler (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Kranleistung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Standgebühren / Fläche (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Strom / Wasser / Druckluft (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Internet / WLAN / Telefon (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Reinigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Müllentsorgung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "028"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Bewachung / Sicherheit (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "029"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Genehmigung / Brandschutz (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "030"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Zufahrt / Parkkarten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "031"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Messegelände Auf- und Abbaugenehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "032"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Aufbau Vorbereitung / Werkstatt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "033"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Standplanung / Zeichnungen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "034"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Statik / Standsicherheit (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "035"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Zuschlag Kleinstand / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "036"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Versicherung Messegut / Transportversicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "037"
+  },
+  {
+   "kat": "020 Anfahrt, Spedition und Nebenkosten",
+   "text": "Ausfallgebühr / Stornierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "038"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Reihenstand 9 m² (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Reihenstand 12 m² (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Eckstand 16 m² (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Eckstand 24 m² (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Kopfstand 32 m² (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Blockstand 48 m² (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Inselstand 64 m² und mehr (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Wandsystem / Octanorm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Wandsystem Rückwand (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Wand Sandwich / Fertigwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Wand weiß / farbig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Decke / Velum (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Abhängung / Traversen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Teppichboden / Messeteppich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Bodenbelag Vinyl / Parkett (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Podest / Doppelboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Rampe / Barrierefreiheit (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Lagerraum / Kabine (je Stand)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Tür / Schiebetür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Vorhang / Trennwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Theke / Counter (je Theke)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Regal / Vitrine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Besprechungstisch / Möbel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Logo / Blende / Fries (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Fahnen / Banner (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Gestaltung / Standdesign (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Auf- und Abbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Auf- und Abbau (je Stand)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Standbau Systemstand",
+   "text": "Systemstand Wiederverwendung / Mietstand (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Konzept / Entwurf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Entwurf Handzeichnung / Skizze (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand 3D-Visualisierung / Rendering (je Ansicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand CAD-Planung / Ausführungspläne (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Holzbau / Tischlerarbeiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wand Holz / MDF (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wand Gipskarton / Rigips (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wand Lackierung / Anstrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wand Tapezieren / Beschichten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wandbekleidung Stoff / Spannstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wandbekleidung Folie / Digitaldruck (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Wandbekleidung Naturstein / Holz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Decke Rigips / abgehängt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Decke Segel / Textil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Decke Lichtdecke / LED (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Boden Parkett / Laminat (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Boden Fliesen / Stein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Boden Epoxid / Lackboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Boden Kunstrasen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Boden Podest zweistöckig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Doppelstock / Obergeschoss (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Treppe / Geländer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Brüstung / Glas (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Glaswand / Schiebeglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Glastür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Theke Holz / Sonderbau (je Theke)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Rezeption / Empfang (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Bar / Barmöbel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Küchenzeile / Cateringbereich (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Möbel Sonderanfertigung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Vitrine / Regal Sonderbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Produktpodest / Sockel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Exponatträger / Halterung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Konstruktion Stahl / Aluminium (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Konstruktion Traverse / Truss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Konstruktion abgehängt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Statik / Prüfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Brandschutz imprägnieren / B1 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Brandschutz Nachweis / Zertifikat (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Aufbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Abbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Standbau Individual und Holzbau",
+   "text": "Individualstand Entsorgung Abbau (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Tisch Bistro / Stehtisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Tisch Besprechung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Stuhl Standard (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Stuhl Barhocker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Sofa / Lounge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Sessel / Loungesessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Theke / Counter Miete (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Garderobe / Garderobenständer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Regal Miete (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Vitrine Miete (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Prospektständer Miete (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Kühlschrank / Kühlgerät (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Kaffeemaschine / Getränketechnik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Spülbecken / Wasseranschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Pflanzen / Dekoration (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Teppich / Loungeteppich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Lounge-Set (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Besprechungs-Set (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Bar-Set (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Standtransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Aufbau / Abbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Reinigung nach Miete (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Kaution / Schaden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Wochenendmiete (je Wochenende)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Wochenmiete (je Woche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "130 Messestand Ausstattung und Möbel",
+   "text": "Möbel Tagesmiete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Strahler / Spot (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung LED-Panel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung LED-Streifen / Lichtband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Hinterleuchtung / Leuchtwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Lichtdecke / Light-Box (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Schienensystem / Spots (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Akzentbeleuchtung / Effekt (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Lichtkonzept / Planung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Beleuchtung Steuerung / Dimmer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Anschluss Stand 2 kW (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Anschluss Stand 5 kW (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Anschluss Stand 10 kW (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Verteilung / Unterverteilung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Steckdose / Mehrfachsteckdose (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Verlängerungskabel / Kabelbrücke (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Messung / Prüfung DGUV V3 (je Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Elektroabnahme Messe (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Strom Notstrom / Aggregat (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Wasseranschluss / Abwasser (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Druckluft Anschluss (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Internet / LAN / WLAN Anschluss (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Telefon / Telekommunikation (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Monitor 43 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Monitor 55 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Monitor 75 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Videowall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Touchscreen / Terminal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Beamer / Leinwand (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Beschallung / Musik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Mikrofon / Präsentation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Laptop / Tablet (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Content-Erstellung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Techniker vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Mieten Tagesmiete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Mieten Wochenendmiete (je Wochenende)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Technik, Licht und Strom am Stand",
+   "text": "Medientechnik Mieten Wochenmiete (je Woche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Entwurf / Layout (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Entwurf / Layout (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Wandgrafik Digitaldruck (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Spannstoff / Textilrahmen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Rückwand / Messewand bedruckt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Folierung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Folierung Boden / Bodengrafik (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Folierung Glas / Glasdekor (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Logo / Schriftzug dreidimensional (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Leuchtbuchstaben (je Buchstabe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Leuchtkasten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Fahne / Hängebanner (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Hängeschild / Hängewerbung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Roll-up (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik X-Banner / Aufsteller (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Messewand Pop-up (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Messetheke bedruckt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Beachflag (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Prospektständer / Flyerhalter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Standbeschilderung / Wegweiser (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Namensschilder / Namensschild Aussteller (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Druckdaten / Aufbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Freigabe / Korrektur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Montage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Demontage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "220 Grafik, Druck und Beschriftung",
+   "text": "Standgrafik Express-Zuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standbetreuer / Hostess (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standbetreuer / Hostess (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standbetreuer / Promoter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standbetreuer / Dolmetscher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standbetreuer / Sicherheitsmitarbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standreinigung täglich (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standreinigung täglich (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standreinigung Endreinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standreinigung Grundreinigung vor Messe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Standreinigung Teppich / Boden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Catering Standcatering (Hinweis, siehe Partyservice)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Catering Getränke / Wasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Catering Kaffee / Heißgetränke (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Catering Snacks / Fingerfood (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Catering Standpersonal (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Besucherlenkung / Counter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Registrierung / Lead-Erfassung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Lead-Scanner / Mietgerät (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Fotografie / Standfotos (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Videoaufnahme / Messefilm (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Einladungs- / Besucherwerbung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Management / Organisation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Management / Organisation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Anmeldung / Aufstellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Beratung / Standkonzept (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Nachbereitung / Auswertung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Rückbau / Abbau Koordination (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Messeservice und Standbetreuung",
+   "text": "Messe-Aufbau Koordination (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Lagerung Palette (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Lagerung Kiste (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Lagerung m² (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Verpackung / Packkisten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Packkisten Miete (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Verpackung / Folie / Polster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Kommissionieren / Zusammenstellen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Etikettierung / Kennzeichnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Sammeltransport zur Messe (je Palette)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Sammeltransport zur Messe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Expresstransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Rücktransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Zwischenlager nach Messe (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Zolldokumente / Carnet ATA (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Zollabfertigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Einfuhrabgaben (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Versicherung Messe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Verzollung internationale Messe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Entsorgung Standabbau (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Entsorgung Messeteppich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Entsorgung Verpackung / Karton (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Entsorgung Holz / Platten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Entsorgung Sonderabfall (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Entsorgung Reinigung / Endreinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Standgut Wiederverwendung / Recycling (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Gabelstapler Messegelände / Staplerfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Kranleistung Messegelände (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Hubarbeitsbühne / Scherenbühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Rollgerüst / Leitergerüst (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Logistik, Lager und Entsorgung",
+   "text": "Montagewerkzeug / Equipment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte MDF (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte Sperrholz / Multiplex (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte Gipskarton (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte OSB (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte Hartfaser (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte Aluverbund / Dibond (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Standbauplatte Kunststoff / Hartschaum (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Konstruktionsholz Latten / Kantholz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Konstruktionsholz Messelatte (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Profil Aluminium / Systemprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Profil Octanorm / Maxima (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Profil Octanorm Bodenplatte / Platte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Profil Stahl / Rohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Spannrahmen Aluminium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Textil / Spannstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Farbe / Lack Standbau (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Messeteppich Rolle (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Messeteppich Meterware (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Schaumstoff / Polster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Schrauben / Verbindungsmittel (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Montagekleber / Dichtmasse (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Klebeband / Doppelklebeband (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Doppelseitiges Teppichklebeband (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "510 Material",
+   "text": "LED-Leuchten Standbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Kabel / Verteiler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Beschriftungsfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Logo-Buchstaben Material (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Verbrauchsmaterial Messebau (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Verschnitt / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Standkonzept (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Planungspauschale / Standplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Urheberrecht / Nutzungsrechte Entwurf (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}
