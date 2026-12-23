@@ -1,0 +1,2904 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Wärme-, Kälte- und Schallschutzisolierer",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Isoliermeister / Wärme-, Kälte- und Schallschutzisolierer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Isolierer / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Isolierhelfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Spengler / Blecharbeiten Isolierung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Bauleiter / Planer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Energieberater",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Gutachter / Prüfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Arbeiten in Höhe / Gerüst",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Arbeiten in engen Räumen / Schächten",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Gesundheitsschutz / Schutzausrüstung (Mineralwolle)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gerüst / Hubarbeitsbühne (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Aufzug / Kran (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Container / Entsorgung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Dämmstoffreste (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altdämmung / Mineralwolle (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Abfalltransport / Sondermüll (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Staubschutz / Abdichtung Baustelle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Aufmaß / Besichtigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Dokumentation / Fotodoku (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Messprotokoll / Bescheinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Dach / Zwischensparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Dach / Zwischensparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Dach / Zwischensparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Dach / Zwischensparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Dach / Zwischensparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung XPS Dach / Zwischensparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Aufsparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Aufsparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Aufsparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Aufsparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Aufsparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Dach / Untersparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Dach / Untersparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Dach / Untersparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Dach / Untersparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle oberste Geschossdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle oberste Geschossdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle oberste Geschossdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum oberste Geschossdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor oberste Geschossdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung XPS oberste Geschossdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Kellerdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Kellerdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Kellerdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Kellerdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Kellerdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung XPS Kellerdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Fassade WDVS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Fassade WDVS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Fassade WDVS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Fassade WDVS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Fassade WDVS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Fassade hinterlüftet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Fassade hinterlüftet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Fassade hinterlüftet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Fassade hinterlüftet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Fassade hinterlüftet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung XPS Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Schaumglas Innendämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Mineralwolle Boden / Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Steinwolle Boden / Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Glaswolle Boden / Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung PIR / PUR-Hartschaum Boden / Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung EPS / Styropor Boden / Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung XPS Boden / Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Einblasdämmung Hohlschicht / Kerndämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Einblasdämmung Dach / Gefache (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Einblasdämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Einblasdämmung Boden / Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Aufblasdämmung Dachboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Schüttung Dachboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Schüttung Zwischenböden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Dachboden begehbar (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Dachboden nicht begehbar (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Dachboden Zugang / Klappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Dachboden Luke gedämmt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Fensterlaibung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Rollladenkasten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Heizkörpernische (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Sockel / Perimeter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Sockel / Perimeter (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Flachdach Gefälledämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Flachdach Warmdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Flachdach Umkehrdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Garage / Carport Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Fertighaus / Holzbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Dachausbau komplett (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Dampfbremse / Dampfsperre (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Luftdichtheit / Folien (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Klebebänder / Abdichtung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Unterkonstruktion / Lattung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Putz / Abschluss (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Gipskarton / Verkleidung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Verschalung / Beplankung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Wärmebrücken beseitigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Thermografie vor / nach (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Blower-Door-Test (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "110 Wärmedämmung Gebäude",
+   "text": "Dämmung Energieberatung / Förderantrag (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Heizung Mineralwolle (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Heizung PE-Schaum (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Heizung Armaflex (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Heizung Alu-Mantel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Warmwasser (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Zirkulation (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Kaltwasser (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Kaltwasser Kondenswasserschutz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Sanitär / Abwasser Schallschutz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Solar / Hochtemperatur (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Fernwärme (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Dampf (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Edelstahlmantel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Aluminiummantel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Verzinkter Mantel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Bögen / Formstücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Armaturen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Flansche / Ventile (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1100"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Pumpen / Behälter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Heizkessel / Speicher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Pufferspeicher / Warmwasserspeicher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Wärmetauscher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Wasserboiler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1105"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Schlauchdämmung / Schläuche (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1106"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Rohrbegleitheizung / Heizband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1107"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Frostschutz / Außenleitungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1108"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Rohrdämmung Hochdruck / Dampf Industrie (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1109"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Behälterdämmung Tanks / Silos (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1110"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Behälterdämmung Heiztank / Öltank (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Behälterdämmung Pufferspeicher (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1112"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Behälterdämmung Boiler / Warmwasserspeicher (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Lüftung Wickelfalz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1114"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Lüftung eckig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1115"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Lüftung Mineralwolle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1116"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Lüftung Armaflex (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1117"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Lüftung brandschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1118"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Klima Kälte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1119"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Kanaldämmung Rohre in Schächten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1120"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Wärmedämmung nach GEG / Gebäudeenergiegesetz (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1121"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Dämmung Prüfung / Messung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1122"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Dämmung Nachisolierung Bestand (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1123"
+  },
+  {
+   "kat": "120 Haustechnik- und Rohrleitungsdämmung",
+   "text": "Dämmung Demontage / Entsorgung Altdämmung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1124"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kältemittelleitung PE (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kältemittelleitung Armaflex (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kältemittelleitung Schaumglas (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kälteanlage Rohrleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlhaus Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlhaus Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlhaus Boden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlhaus PIR-Paneele (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlhaus Türen / Tore (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlhaus Türen / Schiebetor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Tiefkühlhaus (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Tiefkühlhaus Boden Frostschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlzelle / Kühlraum (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlzelle Mobile Kühlzelle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlcontainer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlmöbel / Theke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlfahrzeug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kühlfahrzeug Aufbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Eishalle / Eisbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Eishalle Rohrleitungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Prozesskälte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Prozesskälte Kaltwassernetz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kaltwassersatz Behälter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Rückkühlwerk / Kühlturm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kondensatleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Diffusionsdicht / Dampfsperre (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Diffusionsdicht Aluminium-Kaschierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Diffusionsdicht Bitumen-Kaschierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Mantelblech Edelstahl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Mantelblech Aluminium (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Kleber / Dichtmasse (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Prüfung Dichtigkeit (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Wartung / Nachbesserung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Demontage Altisolierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Lebensmittel / HACCP (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Kälteisolierung",
+   "text": "Kälteisolierung Pharma / Reinraum (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Dämmung Mineralwolle Platten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Rohrschale Mineralwolle (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzbekleidung Stahlträger (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzbekleidung Stahlstützen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzbekleidung Lüftungskanal (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzbekleidung Kabelrinnen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Rohrabschottung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Kabelabschottung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Mischabschottung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Deckenabschottung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Wanddurchbruch verschließen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzputz / Spritzputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzlack / Beschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Brandschutzklappen Dämmung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Feuerwiderstand El / REI (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Kennzeichnung / Schilder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Brandschutz Dokumentation / Nachweise (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Behälter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Rohrleitungen Hochtemperatur (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Kessel / Öfen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Wärmetauscher (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Turbinen / Maschinen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Abgasleitung / Schornstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Rauchrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Heißluftleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Isolierkissen / Wiederverwendbar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Isolierkissen Armaturen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Kesselhaus / Anlagenbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Kraftwerk / Kleinanlagen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Schiffbau (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Mantel Edelstahl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Mantel Aluminium (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Mantel Zinkblech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Mantel Folie / PVC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Tragkonstruktion / Distanzhalter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Gerüstbau (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "272"
+  },
+  {
+   "kat": "220 Brandschutz und Industrieisolierung",
+   "text": "Industrieisolierung Abnahme / Prüfung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Trittschalldämmung Boden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Trittschalldämmung Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Trittschalldämmung Randstreifen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Trittschalldämmung Treppe (je Stufe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Luftschalldämmung Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Luftschalldämmung Vorsatzschale (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Luftschalldämmung Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Luftschalldämmung abgehängte Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Trennwand / Schallschutzwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Doppelwand / Schalldämmwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmtür / Tür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmfenster / Fenster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schallschutzdecke / Akustikdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Akustikpaneele Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Akustikpaneele Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Akustiksegel / Deckensegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Akustikvorhang (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Akustikputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Akustikplatte / Akustikdämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schaumstoff / Absorber (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Raumakustik Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Raumakustik Messung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Raumakustik Konzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Studio / Tonstudio (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Studio / Raum-in-Raum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Probenraum / Proberaum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Kino / Heimkino (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Büro / Besprechungsraum (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Arztpraxis / Sprechzimmer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Restaurant / Gastronomie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schule / Kindergarten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Turnhalle / Sporthalle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Industrie / Maschinen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Maschinenschallhaube / Kapsel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schallschutzkabine / Kabine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämpfer / Lüftung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämpfer Kulissen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmung Rohrleitungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmung Abwasserrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmung Installationswand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmung Heizkörper-Nische (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmung Rollladenkasten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schalldämmung Steckdosen / Dosen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Entkopplung / Schwingungsdämpfung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Entkopplung Maschinen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Entkopplung Gebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Fugenabdichtung / Akustikfugen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Dichtungsband / Schallschutzband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Schallmessung Bau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Messung Bauakustik DIN 4109 (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Nachweis / Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Lärmschutz Außen / Lärmschutzwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Lärmschutz Zaun (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "310 Schallschutz und Akustik",
+   "text": "Schallschutz Wärme- und Schallschutz kombiniert (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Mineralwolle Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Steinwolle Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Glaswolle Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff PIR / PUR-Hartschaum Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff EPS / Styropor Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff XPS Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Schaumglas Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Kalziumsilikat Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Holzfaser Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Zellulose Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Hanf / Naturdämmstoff Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Perlite / Blähton Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Vakuumdämmung Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Aerogel Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Kork Platte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Mineralwolle Rolle (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Steinwolle Rolle (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff Glaswolle Rolle (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmstoff PIR / PUR-Hartschaum Rolle (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Rohrschale Mineralwolle (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Rohrschale PE (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Rohrschale Armaflex (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Rohrschale Schaumglas (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Rohrschale Alu-kaschiert (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmmatte / Lamellenmatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Isolierkissen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Isoliermantel Edelstahl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Isoliermantel Aluminium (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Isoliermantel Zink (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Isoliermantel PVC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dampfbremsfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dampfsperrfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Klebeband Dampfbremse (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Klebeband Alu (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Kleber / Dämmkleber (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Kleber / Armaflex-Kleber (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dübel / Tellerdübel (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schrauben / Dämmstoffschrauben (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Blechschrauben / Bandeisen (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Befestigung Schellen / Bänder (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Rapid-Band / Schnellspanner (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Spannbänder / Edelstahlbänder (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Verzinkter Draht / Bindedraht (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Brandschutzmasse / Mörtel (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Brandschutzmanschette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Brandschutzkissen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schalldämmplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "446"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Trittschalldämmplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "447"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Akustikplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "448"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Randdämmstreifen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "449"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Verschnitt / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "450"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Verbrauchsmaterial / Kleinmaterial (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Dämmung Mineralwolle alt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Dämmung KMF / künstliche Mineralfaser (Hinweis, Sachkunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Dämmung Asbest-Hinweis (Hinweis, nur Fachfirma)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Dämmung PUR / Styropor (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Dämmung Rohrdämmung alt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Dämmung Kesselisolierung alt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Schutzmaßnahmen / Schleuse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Schutzausrüstung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Entsorgung / Verpackung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Rückbau Abfallnachweis (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Schimmelbefall Dämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Feuchtigkeitsschaden Dämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Nachdämmung / Verstärkung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Hohlräume verfüllen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Wärmebrücken sanieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Heizungsrohre nachdämmen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Dachboden nachträglich dämmen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Kellerdecke nachträglich dämmen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Sanierung Fassade nachträglich dämmen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Notdienst Rohrbruch Dämmung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Notdienst Wasserschaden Dämmung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "510 Rückbau, Sanierung und Gesundheit",
+   "text": "Notdienst Isolierung Heizungsausfall (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Aufmaß (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
