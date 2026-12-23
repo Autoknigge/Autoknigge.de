@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Fotograf",
+ "name": "Fotograf und Videograf",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -85,12 +85,92 @@
    "nr": "009"
   },
   {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Videograf / Kameramann (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Kameraassistent (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Cutter / Videoeditor (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Tonmeister / Tontechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Drohnenpilot (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Regie / Produktion (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Motion Designer / Colorist (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Fotoassistent (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Retusche (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Make-up / Styling (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
    "kat": "020 Anfahrt und Nebenkosten",
    "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010"
+   "nr": "020"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -98,7 +178,7 @@
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "011"
+   "nr": "021"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -106,7 +186,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "012"
+   "nr": "022"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -114,7 +194,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "013"
+   "nr": "023"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -122,7 +202,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "014"
+   "nr": "024"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -130,7 +210,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "015"
+   "nr": "025"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -138,7 +218,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "016"
+   "nr": "026"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -146,7 +226,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "017"
+   "nr": "027"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -154,7 +234,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "018"
+   "nr": "028"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -162,7 +242,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "019"
+   "nr": "029"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -170,7 +250,135 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "020"
+   "nr": "030"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Equipment-Pauschale Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "031"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kamera-Set / Kameraausrüstung (Tagespauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "032"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Licht-Set / Beleuchtung (Tagespauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "033"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Ton-Set / Mikrofone (Tagespauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "034"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gimbal / Stabilisator (Tagespauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "035"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Drohne mit Pilot (Tagespauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "036"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Teleprompter (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "037"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Greenscreen / Studio (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "038"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Studio-Miete (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "039"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Studio-Miete (Tagespauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "040"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Location-Miete / Genehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "041"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Drohnen-Aufstiegsgenehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "042"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Versicherung Equipment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "043"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Speichermedien / Datenübertragung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "044"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Online-Lieferung (Cloud / Link)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "045"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Archivierung Rohmaterial (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "046"
   },
   {
    "kat": "110 Porträt und Familie",
@@ -395,6 +603,726 @@
    "preis": 0,
    "ust": 19,
    "nr": "127"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Videodreh (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Videodreh (Halbtag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Videodreh (Tagessatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Imagefilm Dreh (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Imagefilm komplett (Konzept, Dreh, Schnitt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Produktvideo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Erklärvideo / Tutorial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Werbespot / Clip (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Social-Media-Video (je Clip)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Reel / Short (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Recruiting-Video / Employer Branding",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Interview aufnehmen (je Interview)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Testimonial / Kundenstimme (je Video)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Eventvideo / Aftermovie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Konzertmitschnitt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Livestream / Streaming (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Livestream Mehrkamera (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Webinar / Online-Konferenz Produktion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Hochzeitsvideo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Hochzeitsvideo Trailer / Highlight-Film",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Familienvideo / Geburtstag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Taufe / Feier Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Trauerfeier / Gedenkvideo",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Immobilienvideo / Rundgang",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Immobilien-Drohnenflug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Luftaufnahmen Drohne (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Baufortschritt / Zeitraffer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Zeitraffer / Timelapse (je Projekt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Dokumentarfilm / Reportage (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Kurzfilm / Musikvideo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Musikvideo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Behind the Scenes / Making-of",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Schulungsvideo / Lehrfilm",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Sportvideo / Highlight-Film",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Gastronomie- / Food-Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Tourismus- / Regionalvideo",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Webvideo / YouTube-Content (je Folge)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Podcast Videoaufnahme (je Folge)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Vortrag / Konferenz mitschneiden (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Gerichtsvideo / Beweissicherung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "360-Grad-Video / VR (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "130 Video – Aufnahme und Produktion",
+   "text": "Virtuelle Tour (Immobilie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Videoschnitt (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Videoschnitt (je Minute fertiges Video)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Schnitt Social-Media-Clip (je Clip)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Rohschnitt / Rough Cut",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Feinschnitt / Fine Cut",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Farbkorrektur / Color Grading (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Farbkorrektur (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Tonmischung / Audio-Mastering",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Sounddesign / Tonbearbeitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Musiklizenz / Musikauswahl (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "179"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Stockmaterial / Bildmaterial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "180"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Untertitel / Untertitelung (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Übersetzung Untertitel (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Motion Graphics / Animation (je Sekunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Intro / Outro / Vorspann",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Logo-Animation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Lower Thirds / Einblendungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Greenscreen-Freistellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "VFX / Compositing (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Stabilisierung / Reparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Korrekturen nach Abnahme (je Runde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Zusätzliche Schnittversion (Kurzfassung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Formatanpassung (Hoch-/Querformat, je Version)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Export / Rendering (je Version)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Digitale Übergabe / Download",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "DVD / Blu-ray / USB-Stick (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Archivierung Projekt (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Rohmaterial-Herausgabe (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "140 Video – Nachbearbeitung",
+   "text": "Veröffentlichung / Upload (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Konzeptentwicklung (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Drehbuch / Skript schreiben (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1100"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Storyboard erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Shotlist / Drehplan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Location-Scouting (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Casting / Darstellersuche (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Sprecher / Voice-over (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1105"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Sprecheraufnahme (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1106"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Darsteller / Models (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1107"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Maske / Styling (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1108"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Requisite / Ausstattung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1109"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Catering Set (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1110"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Produktionsleitung (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Regie (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1112"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Briefing / Abstimmungstermin",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Besichtigung vor Dreh (Recce)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1114"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Drehgenehmigung einholen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1115"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Versicherung Dreh (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1116"
+  },
+  {
+   "kat": "150 Video – Konzept und Planung",
+   "text": "Vorbereitung Livestream (Technik-Check)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1117"
   },
   {
    "kat": "210 Business und Werbung",
@@ -877,6 +1805,134 @@
    "nr": "511"
   },
   {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Video (einfach, Social Media)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "512"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Video (ausschließlich)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "513"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Video Web (zeitlich begrenzt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "514"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Video TV / Kino",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "515"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Werbung (Paid Ads)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "516"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Imagefilm Unternehmen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "517"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Intern / Schulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "518"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Musik (Drittlizenz, Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "519"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Buy-out / Rechteübertragung komplett",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "520"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Zweitverwertung / Verlängerung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "521"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Territorium (weltweit / EU)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "522"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Nutzungsrechte Kampagne (je Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "523"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Recht am eigenen Bild (Einwilligung dokumentieren)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "524"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Model-Release / Property-Release",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "525"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Musikfreigabe / GEMA (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "526"
+  },
+  {
+   "kat": "520 Nutzungsrechte – Video",
+   "text": "Archivnutzung / Lizenz Archivmaterial",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "527"
+  },
+  {
    "kat": "610 Pakete",
    "text": "Paket Basic",
    "einheit": "LS",
@@ -947,6 +2003,126 @@
    "preis": 0,
    "ust": 19,
    "nr": "608"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Hochzeitspaket Foto + Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Hochzeitspaket Video (komplett)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Eventpaket Foto + Video (ganztägig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Business-Paket Foto + Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Imagefilm-Paket (Basis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Imagefilm-Paket (Premium)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Social-Media-Paket (monatlich, Clips + Fotos)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Content-Abo (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Jahrespaket Content-Produktion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Produkt-Paket (Foto + Video, je Produkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Immobilien-Paket (Foto + Video + Drohne)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Recruiting-Paket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Gastro-Paket (Foto + Video)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Kinder- / Familienpaket Foto + Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "620 Video- und Foto-Pakete",
+   "text": "Gutschein Foto / Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
   },
   {
    "kat": "910 Sonstiges",
