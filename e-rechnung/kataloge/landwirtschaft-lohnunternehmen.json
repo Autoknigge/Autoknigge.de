@@ -2061,2220 +2061,3108 @@
    "nr": "357"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
+   "kat": "375 Heu, Gras und Grünland",
    "text": "Gras mähen Mähwerk (je ha)",
    "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Frontmähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Scheibenmähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "378"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Trommelmähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "379"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Mähaufbereiter (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "380"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Kombination Front-Heck (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "381"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Böschung / Randstreifen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "382"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras mähen Hang / Hangmäher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "383"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras wenden Kreiselheuer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "384"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras zetten / Zettwender (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "385"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras schwaden Kreiselschwader (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "386"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras schwaden Doppelschwader (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "387"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras schwaden Bandschwader (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "388"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras pressen Rundballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "389"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras pressen Quaderballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "390"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras pressen Quaderballen Heu (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "391"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras pressen Quaderballen Stroh (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "392"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu pressen Rundballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "393"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu pressen Quaderballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "394"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu pressen Quaderballen groß (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "395"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu wenden / schwaden / pressen komplett (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "396"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Rundballen wickeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "397"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Ballen transportieren (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "398"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Ballen einfahren / stapeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "399"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Belüftung / Heutrocknung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Ballen liefern frei Hof (je Ballen)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "401"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Frontmähwerk (je ha)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Ballen Pferdeheu (je Ballen)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "402"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Scheibenmähwerk (je ha)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Ballen Pferdeheu Qualität / Analyse (je Probe)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "403"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Trommelmähwerk (je ha)",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heu Ballen entsorgen (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "404"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Mähaufbereiter (je ha)",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide pflegen / Mulchen (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "405"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Kombination Front-Heck (je ha)",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide nachsäen / Übersaat (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "406"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Böschung / Randstreifen (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide striegeln / abschleppen (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "407"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras mähen Hang / Hangmäher (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide walzen (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "408"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras wenden Kreiselheuer (je ha)",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide düngen / Düngerstreuer (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "409"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras zetten / Zettwender (je ha)",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide Pflegeschnitt / Nachmahd (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "410"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras schwaden Kreiselschwader (je ha)",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide Unkraut / Disteln bekämpfen (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "411"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras schwaden Doppelschwader (je ha)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide Zaun auf-/abbauen (je lfm)",
+   "einheit": "MTR",
    "preis": 0,
    "ust": 19,
    "nr": "412"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras schwaden Bandschwader (je ha)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide Zaun Weidezaun Elektro (je lfm)",
+   "einheit": "MTR",
    "preis": 0,
    "ust": 19,
    "nr": "413"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras pressen Rundballen (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Weide Zaun Draht / Holz (je lfm)",
+   "einheit": "MTR",
    "preis": 0,
    "ust": 19,
    "nr": "414"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras pressen Quaderballen (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Grünland Umbruch / Neuansaat (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "415"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras pressen Quaderballen Heu (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Grünland Scheibenegge / Fräse (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "416"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras pressen Quaderballen Stroh (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Grünland Wiese walzen / planieren (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "417"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu pressen Rundballen (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Grünland Maulwurf / Wühlmaus (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "418"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu pressen Quaderballen (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Grünland Pflege Kleinflächen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "419"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu pressen Quaderballen groß (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Streuobstwiese mähen / mulchen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "420"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu wenden / schwaden / pressen komplett (je ha)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Landschaftspflege / Mulcher (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "421"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Rundballen wickeln (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Mulcher Frontmulcher (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "422"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Ballen transportieren (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Mulcher Böschungsmulcher (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "423"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Ballen einfahren / stapeln (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Mulcher Auslegermäher / Ausleger (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "424"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Belüftung / Heutrocknung (Hinweis)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Heckenschnitt / Auslegerschere (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "425"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Ballen liefern frei Hof (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras Grassamen liefern (je kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "426"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Ballen Pferdeheu (je Ballen)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras Saatgutmischung Weide (je kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "427"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Ballen Pferdeheu Qualität / Analyse (je Probe)",
-   "einheit": "C62",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras Saatgutmischung Wiese (je kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "428"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heu Ballen entsorgen (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "375 Heu, Gras und Grünland",
+   "text": "Gras Saatgutmischung Pferdeweide (je kg)",
+   "einheit": "KGM",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "429"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide pflegen / Mulchen (je ha)",
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflügen Beetpflug (je ha)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "430"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide nachsäen / Übersaat (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "431"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide striegeln / abschleppen (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "432"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide walzen (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "433"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide düngen / Düngerstreuer (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "434"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide Pflegeschnitt / Nachmahd (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "435"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide Unkraut / Disteln bekämpfen (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "436"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide Zaun auf-/abbauen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "437"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide Zaun Weidezaun Elektro (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "438"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Weide Zaun Draht / Holz (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "439"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Grünland Umbruch / Neuansaat (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "440"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Grünland Scheibenegge / Fräse (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "441"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Grünland Wiese walzen / planieren (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "442"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Grünland Maulwurf / Wühlmaus (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "443"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Grünland Pflege Kleinflächen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "444"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Streuobstwiese mähen / mulchen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "445"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Landschaftspflege / Mulcher (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "446"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Mulcher Frontmulcher (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "447"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Mulcher Böschungsmulcher (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "448"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Mulcher Auslegermäher / Ausleger (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "449"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Heckenschnitt / Auslegerschere (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "450"
-  },
-  {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras Grassamen liefern (je kg)",
-   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "451"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras Saatgutmischung Weide (je kg)",
-   "einheit": "KGM",
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflügen Drehpflug (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "452"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras Saatgutmischung Wiese (je kg)",
-   "einheit": "KGM",
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Grubbern / Grubber (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "453"
   },
   {
-   "kat": "400 Heu, Gras und Grünland",
-   "text": "Gras Saatgutmischung Pferdeweide (je kg)",
-   "einheit": "KGM",
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Grubbern Stoppelbearbeitung (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "454"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflügen Beetpflug (je ha)",
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Kreiselegge (je ha)",
    "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Scheibenegge (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Kreiselegge + Drille (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Saatbettbereitung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Fräsen / Bodenfräse (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Fräsen Gartenfräse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Walzen / Cambridgewalze (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Walzen Glattwalze (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Drillmaschine (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Einzelkornsaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Streuer / Übersaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Direktsaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Zwischenfrucht / Gründüngung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Wildacker / Blühstreifen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Säen Blühstreifen / Greening (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "469"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Mineraldünger (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "470"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Kalk / Kalken (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "471"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Kali / Phosphat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "472"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Harnstoff (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "473"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Pneumatik (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "474"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Feldspritze (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "475"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Selbstfahrer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "476"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Unkraut (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "477"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Fungizid / Insektizid (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "478"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Wachstumsregler (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "479"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Pflanzenschutz-Genehmigung (Hinweis Sachkunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "480"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz Mittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "481"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "482"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Hacken Hackgerät (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "483"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Hacken Reihenhacke (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "484"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Striegeln Bio-Betrieb (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "485"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Flächenbearbeitung nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "486"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Bodenprobe entnehmen (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "487"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Bodenanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "488"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Dränage spülen / reinigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "489"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Steine sammeln / Steinlese (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "490"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Steine sammeln Steinsammler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "491"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Flächenvorbereitung / Planieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "492"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Feldwege instand setzen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "493"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Gräben ziehen / räumen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "494"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Rodung / Baumstümpfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "495"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Kalkung Pauschale (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "496"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Zwischenfrucht umbrechen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "497"
+  },
+  {
+   "kat": "450 Bodenbearbeitung und Aussaat",
+   "text": "Stilllegungsfläche mulchen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "498"
+  },
+  {
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Futter / Silage Hänger (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "501"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflügen Drehpflug (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Getreide / Korn Hänger (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "502"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Grubbern / Grubber (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Rüben / Kartoffeln (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "503"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Grubbern Stoppelbearbeitung (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Stroh / Heu Ballen (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "504"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Eggen / Kreiselegge (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Dünger / Kalk (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "505"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Eggen / Scheibenegge (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Holz / Hackschnitzel (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "506"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Eggen / Kreiselegge + Drille (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Holz / Stammholz (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "507"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Eggen / Saatbettbereitung (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Maschinen Tieflader (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "508"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Fräsen / Bodenfräse (je ha)",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Tiere / Tiertransporter (Hinweis, Zulassung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "509"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Fräsen Gartenfräse (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Biomasse / Substrate (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "510"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Walzen / Cambridgewalze (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Erde / Mutterboden (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "511"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Walzen Glattwalze (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Material Kipper (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "512"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Drillmaschine (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Container (je Container)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "513"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Einzelkornsaat (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Transport Fuhrunternehmen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "514"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Streuer / Übersaat (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Muldenkipper / Kipper 3-Achs (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "515"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Direktsaat (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Kipper Anhänger 12 t (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "516"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Zwischenfrucht / Gründüngung (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Kipper Anhänger 18 t (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "517"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Wildacker / Blühstreifen (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Schubboden-Anhänger (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "518"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Säen Blühstreifen / Greening (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Abschiebewagen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "519"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Düngerstreuen Mineraldünger (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Ladewagen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "520"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Düngerstreuen Kalk / Kalken (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Ladewagen Gras / Heu (je Ladung)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "521"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Düngerstreuen Kali / Phosphat (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Dungladewagen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "522"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Düngerstreuen Harnstoff (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Muldenwagen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "523"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Düngerstreuen Pneumatik (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Rundballenwagen / Ballenwagen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "524"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz spritzen Feldspritze (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Containerfahrzeug (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "525"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz spritzen Selbstfahrer (je ha)",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Tankwagen Wasser (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "526"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz spritzen Unkraut (je ha)",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Tankwagen Diesel / Heizöl (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "527"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz spritzen Fungizid / Insektizid (je ha)",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Tankwagen Milch (Hinweis, Molkerei)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "528"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz spritzen Wachstumsregler (je ha)",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Wasser ausbringen / Weide (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "529"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz spritzen Pflanzenschutz-Genehmigung (Hinweis Sachkunde)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Wasserfass Weide (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "530"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz Mittel (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Beregnungsanlage (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "531"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Pflanzenschutz Dokumentation (Pauschale)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Rohrleitung verlegen (je lfm)",
+   "einheit": "MTR",
    "preis": 0,
    "ust": 19,
    "nr": "532"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Hacken Hackgerät (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Rohrleitung abbauen (je lfm)",
+   "einheit": "MTR",
    "preis": 0,
    "ust": 19,
    "nr": "533"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Hacken Reihenhacke (je ha)",
-   "einheit": "LS",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Regner / Kanone (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "534"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Striegeln Bio-Betrieb (je ha)",
+   "kat": "500 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Wasserentnahme (Hinweis, Genehmigung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "535"
   },
   {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Flächenbearbeitung nach Aufwand (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Holzspalten / Spalter (Stunde)",
    "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "536"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Bodenprobe entnehmen (je Probe)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "537"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Bodenanalyse (je Probe)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "538"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Dränage spülen / reinigen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "539"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Steine sammeln / Steinlese (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "540"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Steine sammeln Steinsammler (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "541"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Flächenvorbereitung / Planieren (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "542"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Feldwege instand setzen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "543"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Gräben ziehen / räumen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "544"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Rodung / Baumstümpfe (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "545"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Kalkung Pauschale (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "546"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Zwischenfrucht umbrechen (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "547"
-  },
-  {
-   "kat": "500 Bodenbearbeitung und Aussaat",
-   "text": "Stilllegungsfläche mulchen (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "548"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Futter / Silage Hänger (je Fuhre)",
-   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "551"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Getreide / Korn Hänger (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Brennholz liefern Meterholz (je Raummeter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "552"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Rüben / Kartoffeln (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Brennholz liefern Ofenfertig (je Raummeter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "553"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Stroh / Heu Ballen (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Hackschnitzel häckseln (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "554"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Dünger / Kalk (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Hackschnitzel liefern (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "555"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Holz / Hackschnitzel (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Holz häckseln Häcksler (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "556"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Holz / Stammholz (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Holz rücken / Rückezug (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "557"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Maschinen Tieflader (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Holz rücken Forstschlepper (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "558"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Tiere / Tiertransporter (Hinweis, Zulassung)",
-   "einheit": "LS",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Holz rücken Seilwinde (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "559"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Biomasse / Substrate (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Holz fällen Forstmaschine (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "560"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Erde / Mutterboden (je Fuhre)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Baumfällung / Fällen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "561"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Material Kipper (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Wurzelstock fräsen / Stubbenfräse (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "562"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Container (je Container)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Forstmulcher (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "563"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Transport Fuhrunternehmen (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Forstmulcher / Waldrand (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "564"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Muldenkipper / Kipper 3-Achs (Stunde)",
-   "einheit": "HUR",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Weihnachtsbaum liefern (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "565"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Kipper Anhänger 12 t (Stunde)",
-   "einheit": "HUR",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Schnittgut abfahren (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "566"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Kipper Anhänger 18 t (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Strauchschnitt häckseln (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "567"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Schubboden-Anhänger (Stunde)",
-   "einheit": "HUR",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Biomasse / Grünschnitt abfahren (je Fuhre)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "568"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Abschiebewagen (Stunde)",
-   "einheit": "HUR",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Kompost liefern (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "569"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Ladewagen (Stunde)",
-   "einheit": "HUR",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Kompost ausbringen (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "570"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Ladewagen Gras / Heu (je Ladung)",
-   "einheit": "C62",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Rindenmulch liefern (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "571"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Dungladewagen (Stunde)",
-   "einheit": "HUR",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Mutterboden liefern (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "572"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Muldenwagen (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Mutterboden ausbringen / planieren (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "573"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Rundballenwagen / Ballenwagen (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Erdarbeiten Hof / Planum (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "574"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Containerfahrzeug (Stunde)",
+   "kat": "550 Forst, Holz und Landschaftspflege",
+   "text": "Hofbefestigung / Schotter (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "575"
   },
   {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Tankwagen Wasser (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "576"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Tankwagen Diesel / Heizöl (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "577"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Tankwagen Milch (Hinweis, Molkerei)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "578"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Wasser ausbringen / Weide (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "579"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Wasserfass Weide (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "580"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Beregnung Beregnungsanlage (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "581"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Beregnung Rohrleitung verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "582"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Beregnung Rohrleitung abbauen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "583"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Beregnung Regner / Kanone (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "584"
-  },
-  {
-   "kat": "550 Transport und Logistik Landwirtschaft",
-   "text": "Beregnung Wasserentnahme (Hinweis, Genehmigung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "585"
-  },
-  {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Holzspalten / Spalter (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Pferdeeinstellplatz / Box (Monat, Hinweis)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "601"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Brennholz liefern Meterholz (je Raummeter)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Pferdepension Vollpension (Monat, Hinweis)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "602"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Brennholz liefern Ofenfertig (je Raummeter)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Pferdepension Teilpension (Monat, Hinweis)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "603"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Hackschnitzel häckseln (je m³)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Weidegang / Weidegebühr (Monat)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "604"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Hackschnitzel liefern (je m³)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Paddock / Auslauf (Monat)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "605"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Holz häckseln Häcksler (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Stallmiete / Futtermiete (Monat)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "606"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Holz rücken / Rückezug (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Misten / Boxenpflege (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "607"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Holz rücken Forstschlepper (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Füttern / Fütterungsdienst (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "608"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Holz rücken Seilwinde (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Weide pflegen / Koppelpflege (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "609"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Holz fällen Forstmaschine (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Zaun reparieren / Weidezaun (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "610"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Baumfällung / Fällen (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Tränke / Wasserversorgung reparieren (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "611"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Wurzelstock fräsen / Stubbenfräse (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Reitplatz pflegen / Reitplatz abziehen (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "612"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Forstmulcher (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Reitplatz Sand / Boden (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "613"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Forstmulcher / Waldrand (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Reithalle Boden pflegen (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "614"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Weihnachtsbaum liefern (Hinweis)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Hufschmied / Hufbeschlag (Hinweis, siehe Pferdesport)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "615"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Schnittgut abfahren (je Fuhre)",
-   "einheit": "C62",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Tierarztbesuch Stall (Hinweis, siehe Tierarzt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "616"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Strauchschnitt häckseln (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Schafe scheren (je Tier)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "617"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Biomasse / Grünschnitt abfahren (je Fuhre)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Schafe Klauenpflege (je Tier)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "618"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Kompost liefern (je m³)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Schafe weiden / Wanderschäfer (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "619"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Kompost ausbringen (je m³)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Kühe melken / Melkdienst (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "620"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Rindenmulch liefern (je m³)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Kühe Klauenpflege / Klauenschneiden (je Tier)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "621"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Mutterboden liefern (je m³)",
-   "einheit": "LS",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Kälber tränken / Kälberdienst (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "622"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Mutterboden ausbringen / planieren (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Rinder treiben / Viehhandel (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "623"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Erdarbeiten Hof / Planum (Stunde)",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Geflügel ausstallen / Hühner fangen (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "624"
   },
   {
-   "kat": "600 Forst, Holz und Landschaftspflege",
-   "text": "Hofbefestigung / Schotter (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Hühner ausstallen / Mastgeflügel (je 1000 Tiere)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "625"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Pferdeeinstellplatz / Box (Monat, Hinweis)",
-   "einheit": "C62",
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Eier abholen / Direktvermarkter (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Bienenvölker aufstellen / Bestäubung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "600 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Wild / Jagd / Wildschaden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schlepper mieten ohne Fahrer (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "651"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Pferdepension Vollpension (Monat, Hinweis)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schlepper mieten ohne Fahrer (je Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "652"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Pferdepension Teilpension (Monat, Hinweis)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Häcksler mieten ohne Fahrer (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "653"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Weidegang / Weidegebühr (Monat)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Mähdrescher mieten ohne Fahrer (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "654"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Paddock / Auslauf (Monat)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Güllefass mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "655"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Stallmiete / Futtermiete (Monat)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Güllefass mieten (je Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "656"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Misten / Boxenpflege (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Miststreuer mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "657"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Füttern / Fütterungsdienst (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Presse mieten Rundballen (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "658"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Weide pflegen / Koppelpflege (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Presse mieten Quaderballen (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "659"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Zaun reparieren / Weidezaun (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Wickler mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "660"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Tränke / Wasserversorgung reparieren (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Wender / Schwader mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "661"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Reitplatz pflegen / Reitplatz abziehen (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Mähwerk mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "662"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Reitplatz Sand / Boden (je m³)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Pflug / Grubber mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "663"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Reithalle Boden pflegen (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Sämaschine mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "664"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Hufschmied / Hufbeschlag (Hinweis, siehe Pferdesport)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Düngerstreuer mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "665"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Tierarztbesuch Stall (Hinweis, siehe Tierarzt)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Feldspritze mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "666"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Schafe scheren (je Tier)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Walze mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "667"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Schafe Klauenpflege (je Tier)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Anhänger mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "668"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Schafe weiden / Wanderschäfer (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Ladewagen mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "669"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Kühe melken / Melkdienst (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Teleskoplader mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "670"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Kühe Klauenpflege / Klauenschneiden (je Tier)",
-   "einheit": "C62",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Hoflader mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "671"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Kälber tränken / Kälberdienst (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Radlader mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "672"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Rinder treiben / Viehhandel (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Bagger mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "673"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Geflügel ausstallen / Hühner fangen (Stunde)",
-   "einheit": "HUR",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Häcksler Hänger mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "674"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Hühner ausstallen / Mastgeflügel (je 1000 Tiere)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Mulcher mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "675"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Eier abholen / Direktvermarkter (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Holzspalter mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "676"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Bienenvölker aufstellen / Bestäubung (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Strohstreuer mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "677"
   },
   {
-   "kat": "650 Pferde- und Tierhaltung (Dienstleistung)",
-   "text": "Wild / Jagd / Wildschaden (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Futtermischer / Futterwagen mieten (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "678"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Schlepper mieten ohne Fahrer (je Tag)",
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Rührwerk mieten (je Tag)",
    "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "679"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Pumpe / Pumpfass mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "680"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schlauchwagen / Verschlauchung mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "681"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Kaution Maschine (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "682"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Versicherung Mietmaschine (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "683"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Kraftstoff Mietmaschine (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "684"
+  },
+  {
+   "kat": "650 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schaden / Wartung Mietmaschine (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "685"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Maissilage (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "701"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Schlepper mieten ohne Fahrer (je Stunde)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Grassilage (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "702"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Häcksler mieten ohne Fahrer (Hinweis)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern GPS / Ganzpflanzensilage (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "703"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Mähdrescher mieten ohne Fahrer (Hinweis)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Getreide / Körner (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "704"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Güllefass mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Zuckerrüben / Rübenschnitzel (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "705"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Güllefass mieten (je Stunde)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Hühnertrockenkot (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "706"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Miststreuer mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Rindergülle (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "707"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Presse mieten Rundballen (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Schweinegülle (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "708"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Presse mieten Quaderballen (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Festmist (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "709"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Wickler mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Landschaftspflegematerial (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "710"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Wender / Schwader mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat anliefern Bioabfall (Hinweis, Genehmigung)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "711"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Mähwerk mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat einbringen / Feststoffeintrag (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "712"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Pflug / Grubber mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat Radlader / Fütterung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "713"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Sämaschine mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat Futtermischer Fermenter (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "714"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Düngerstreuer mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat Probenahme / Gasertragsanalyse (je Probe)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "715"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Feldspritze mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat Trockensubstanz / TS-Bestimmung (je Probe)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "716"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Walze mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Substrat Lagerhaltung / Silo (Monat)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "717"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Anhänger mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Fahrsilo anlegen und verdichten (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "718"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Ladewagen mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Fahrsilo abdecken (je m²)",
+   "einheit": "MTK",
    "preis": 0,
    "ust": 19,
    "nr": "719"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Teleskoplader mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Siloplatte reinigen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "720"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Hoflader mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest abholen (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "721"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Radlader mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest ausbringen Schleppschlauch (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "722"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Bagger mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest ausbringen Schleppschuh (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "723"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Häcksler Hänger mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest ausbringen Injektor (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "724"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Mulcher mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest separieren / Feststoff (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "725"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Holzspalter mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Feststoff ausbringen (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "726"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Strohstreuer mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Feststoff abfahren (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "727"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Futtermischer / Futterwagen mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Lager Behälter reinigen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "728"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Rührwerk mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Lager Rührwerk (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "729"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Pumpe / Pumpfass mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Nährstoffanalyse (je Probe)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "730"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Schlauchwagen / Verschlauchung mieten (je Tag)",
-   "einheit": "DAY",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Düngebedarfsplanung (Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "731"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Kaution Maschine (Hinweis)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Gärrest Transport weite Strecke (je m³ und km)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "732"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Versicherung Mietmaschine (Pauschale)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Fermenter reinigen / entschlammen (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "733"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Kraftstoff Mietmaschine (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Fermenter Rührwerk Wartung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "734"
   },
   {
-   "kat": "700 Maschinenmiete und Lohnarbeit ohne Fahrer",
-   "text": "Schaden / Wartung Mietmaschine (Hinweis)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Fermenter Sauerstoffeintrag / Entschwefelung (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "735"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Häckselkette organisieren (je ha)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Betriebsführung (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "736"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Betriebsführung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "737"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Anlagenwart / Operator (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "738"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Rufbereitschaft (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "739"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Wartung BHKW (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "740"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Wartung Gasaufbereitung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "741"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Prüfung / Gasdichtigkeit (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "742"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Messung / Emission (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "743"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Dokumentation / Betriebstagebuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "744"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Sicherheitsunterweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "745"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Störungsdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "746"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Notdienst (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "747"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Inbetriebnahme Begleitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "748"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Beratung / Optimierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "749"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Substratmanagement (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "750"
+  },
+  {
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Wärmenutzung / Nahwärme (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "751"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Häckselkette Koordination (Stunde)",
-   "einheit": "HUR",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Direktvermarktung (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "752"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Häckselkette Disponent (Stunde)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biogasanlage Abrechnung / EEG-Beratung (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "753"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Maishäckseln Komplettpaket mit Transport (je ha)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biomasse häckseln Holzhackschnitzel (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "754"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Maishäckseln Komplettpaket mit Transport + Walzen (je ha)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biomasse Pelletieren (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "755"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Grasernte Komplettpaket (je ha)",
-   "einheit": "LS",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biomasse Strohballen liefern Heizwerk (je Ballen)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "756"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik GPS Komplettpaket (je ha)",
+   "kat": "700 Biogasanlage und Biomasse",
+   "text": "Biomasse Energiepflanzen anbauen (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "757"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Druschkette Mähdrescher + Transport (je ha)",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Häckselkette organisieren (je ha)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "758"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Druschkette Transport Getreide (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "759"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Strohbergung Komplettpaket (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "760"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Rübenernte Komplettpaket (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "761"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Kartoffelernte Komplettpaket (je ha)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "762"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Zwischenlagerung / Feldrandmiete (Monat)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "763"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Feldrandlager / Miete (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "764"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Transportwagen mit Fahrer (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "765"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Transportwagen 20 m³ (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "766"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Transportwagen 30 m³ (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "767"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Transportwagen 40 m³ (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "768"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Transportzug 3-Achser (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "769"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Überladewagen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "770"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Überladewagen / Überladebunker (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "771"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Feldrand-Umschlag / Radlader (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "772"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Verdichtung Silo Walzschlepper (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "773"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Verdichtung Silo Walzschlepper 15 t (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "774"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Verdichtung Silo Walzschlepper 20 t (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "775"
-  },
-  {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Abdeckung Silo (je m²)",
-   "einheit": "MTK",
    "preis": 0,
    "ust": 19,
    "nr": "776"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Wiegen / Brückenwaage (je Wägung)",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Häckselkette Koordination (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "777"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Erntedokumentation / Flächennachweis (Pauschale)",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Häckselkette Disponent (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "778"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Erntedokumentation GPS (je ha)",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Maishäckseln Komplettpaket mit Transport (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "779"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Ertragskartierung (je ha)",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Maishäckseln Komplettpaket mit Transport + Walzen (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "780"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Qualitätsmessung Wassergehalt (je Probe)",
-   "einheit": "C62",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Grasernte Komplettpaket (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "781"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Durchsatzmessung / Telemetrie (Pauschale)",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik GPS Komplettpaket (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "782"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Wetterberatung / Erntefenster (Stunde)",
-   "einheit": "HUR",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Druschkette Mähdrescher + Transport (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "783"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Zuschlag Spitzenzeit (je ha)",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Druschkette Transport Getreide (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "784"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Zuschlag Nachteinsatz (Stunde)",
-   "einheit": "HUR",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Strohbergung Komplettpaket (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "785"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Zuschlag Wochenende / Feiertag (Stunde)",
-   "einheit": "HUR",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Rübenernte Komplettpaket (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "786"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Verkehrssicherung / Straßenreinigung (Stunde)",
-   "einheit": "HUR",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Kartoffelernte Komplettpaket (je ha)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "787"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Straßenverschmutzung beseitigen (Stunde)",
-   "einheit": "HUR",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Zwischenlagerung / Feldrandmiete (Monat)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "788"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Leerfahrt / Rückfahrt (Pauschale)",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Feldrandlager / Miete (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "789"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Rufbereitschaft Erntezeit (Monat)",
-   "einheit": "C62",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Transportwagen mit Fahrer (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "790"
   },
   {
-   "kat": "750 Erntelogistik und Transportketten",
-   "text": "Erntelogistik Lohnunternehmer Vollkosten Maschine (je ha)",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Transportwagen 20 m³ (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "791"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Kostenvoranschlag / Angebot",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Transportwagen 30 m³ (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "792"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Transportwagen 40 m³ (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "793"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Transportzug 3-Achser (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "794"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Überladewagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "795"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Überladewagen / Überladebunker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "796"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Feldrand-Umschlag / Radlader (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "797"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Verdichtung Silo Walzschlepper (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "798"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Verdichtung Silo Walzschlepper 15 t (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "799"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Verdichtung Silo Walzschlepper 20 t (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "800"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Abdeckung Silo (je m²)",
+   "einheit": "MTK",
    "preis": 0,
    "ust": 19,
    "nr": "801"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Beratung / Flächenbesichtigung",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Wiegen / Brückenwaage (je Wägung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "802"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Gutachten / Ernteschaden (Hinweis)",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Erntedokumentation / Flächennachweis (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "803"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Rabatt",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Erntedokumentation GPS (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "804"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Abschlagszahlung",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Ertragskartierung (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "805"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Schlussrechnung",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Qualitätsmessung Wassergehalt (je Probe)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "806"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Gutschrift",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Durchsatzmessung / Telemetrie (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "807"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Wartezeit",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Wetterberatung / Erntefenster (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "808"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Mehraufwand nach Absprache",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Zuschlag Spitzenzeit (je ha)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "809"
   },
   {
-   "kat": "800 Sonstiges",
-   "text": "Stornierung / Ausfallgebühr (Wetter, Hinweis)",
-   "einheit": "LS",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Zuschlag Nachteinsatz (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "810"
   },
   {
-   "kat": "800 Sonstiges",
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Zuschlag Wochenende / Feiertag (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "811"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Verkehrssicherung / Straßenreinigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "812"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Straßenverschmutzung beseitigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "813"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Leerfahrt / Rückfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "814"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Rufbereitschaft Erntezeit (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "815"
+  },
+  {
+   "kat": "775 Erntelogistik und Transportketten",
+   "text": "Erntelogistik Lohnunternehmer Vollkosten Maschine (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "816"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Feldbesichtigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "826"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Sortenwahl (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "827"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Sortenempfehlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "828"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Fruchtfolge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "829"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Zwischenfrucht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "830"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Greening / GAP (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "831"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Bodenanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "832"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Aussaatstärke berechnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "833"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Saatzeitpunkt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "834"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Düngung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "835"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Pflanzenschutz (Stunde, Sachkunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "836"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Ertragsbewertung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "837"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgutberatung Feldtag / Demo (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "838"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Mais (je 50.000 Körner / Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "839"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Weizen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "840"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Gerste (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "841"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Roggen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "842"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Raps (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "843"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Zuckerrüben (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "844"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Zwischenfrucht (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "845"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Gras (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "846"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Klee / Luzerne (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "847"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Wildackermischung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "848"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Blühmischung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "849"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Zertifiziert / Z-Saatgut (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "850"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut liefern Bio-Saatgut (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "851"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut beizen / Beizanlage (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "852"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut reinigen / aufbereiten (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "853"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut Keimfähigkeit prüfen (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "854"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut Probenahme / Untersuchung (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "855"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut Lagerung (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "856"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Saatgut Transport (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "857"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Pflanzenschutzberatung Feldbegehung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "858"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Pflanzenschutzberatung Schaderreger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "859"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Pflanzenschutzberatung Spritzfolge (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "860"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Pflanzenschutz Spritzen Feldspritze mit Beratung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "861"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Pflanzenschutz Dokumentation / Pflanzenschutzaufzeichnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "862"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Düngeberatung Düngeplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "863"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Düngeberatung Düngeverordnung / Nährstoffbilanz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "864"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Düngeberatung Sperrfristen / Dokumentation (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "865"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Düngeberatung N-min Probe (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "866"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Düngeberatung Teilflächenspezifisch / Precision Farming (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "867"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Precision Farming Applikationskarte (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "868"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Precision Farming Bodenkartierung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "869"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Precision Farming GPS Lenksystem (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "870"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Precision Farming Drohnenflug (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "871"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Precision Farming Ertragskarte (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "872"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Betriebsberatung Landwirtschaft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "873"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Förderantrag / Agrarförderung begleiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "874"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Sammelantrag Agrarförderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "875"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Bodenschutzberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "876"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Humusaufbau / Zwischenfrucht Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "877"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Gewässerschutzberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "878"
+  },
+  {
+   "kat": "825 Saatgut, Beratung und Pflanzenbau",
+   "text": "Pflanzenbauliche Beratung nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "879"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Beratung / Flächenbesichtigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Gutachten / Ernteschaden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr (Wetter, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  },
+  {
+   "kat": "900 Sonstiges",
    "text": "Wetterausfall / Wartezeit (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "811"
+   "nr": "911"
   }
  ]
 }

@@ -1,0 +1,3872 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Futtermittel, Mischfutter und Ergänzungsfutter",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Fütterungsberater / Tierernährung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Außendienst / Verkaufsberater",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Innendienst / Disponent",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Fahrer LKW / Silozug",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Mischmeister / Futtermischer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Lagerist / Verlader",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Probenehmer / Laborassistenz",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Monteur Silo / Technik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit Hof / Entladung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Lieferung frei Hof (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Lieferung frei Silo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mindermengenzuschlag (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Samstag / Sonntag / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kurzfristig / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag schwierige Zufahrt / Entladung erschwert",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Anblasen hoher Silo",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Leerfahrt / Rückfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Standgebühr / Wartezeit Fahrzeug (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Dieselzuschlag / Energiezuschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mautgebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fracht Spedition (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "064"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altverpackung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "065"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter 18 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter 20 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter 22 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter energiereich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter Maisbetont (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter Grasbetont (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter Hochleistung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter pansengeschützt (bypass) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter GVO-frei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Milchleistungsfutter für Roboter / Melkroboter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Melkstand-Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Trockensteher-Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Transitfutter / Vorbereiter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Frischmelker-Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kraftfutter Mix Kühe (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Mastrind Ergänzer (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rindermastfutter Anfangsmast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rindermastfutter Endmast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Bullenmastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Mutterkuh-Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Mutterkuh Ergänzungsfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinderaufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Färsenaufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Jungrinderfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kälberaufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kälberstarter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kälbermüsli (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kälbermastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rindereiweißfutter (Eiweißkonzentrat) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinder-Pellets (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinder-Pressling (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinderfutter 18/3 (Standardfutter) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinderfutter 20/4 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinderfutter Weide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Rinderfutter Winter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Energiefutter Rind (Getreidebasis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Stärkefutter Rind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kraftfutter GVO-frei Rind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Mischfutter Rind",
+   "text": "Kraftfutter Bio Rind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "139"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Ferkelstarter (Prestarter) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Ferkelaufzuchtfutter 1 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Ferkelaufzuchtfutter 2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Ferkelaufzuchtfutter 3 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Ferkelfutter GVO-frei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Absetzferkelfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Läuferfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Vormastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Mastschweinefutter Anfangsmast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Mastschweinefutter Mittelmast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Mastschweinefutter Endmast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinemastfutter 17 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinemastfutter 15 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinemastfutter NPN-reduziert (RAM) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Sauenfutter tragend (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Sauenfutter säugend (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Sauenfutter Galt (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Sauenfutter Zuchtläufer (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Sauenfutter Hochleistung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Ebermastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Eberfutter Zuchteber (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinefutter Flüssigfütterung (Ergänzer) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinefutter Bio (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinefutter GVO-frei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinefutter regional (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweineergänzer 40 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweinekonzentrat 30 % (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweine Alleinfutter Pellets (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Schweine Alleinfutter Mehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Freilandschweinefutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Minischweine-Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Mischfutter Schwein",
+   "text": "Wildschweinfutter / Schwarzwild (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "182"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Kükenstarter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Kükenaufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Junghennenfutter Aufzucht (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Junghennenfutter Vorlege (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Phase 1 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Phase 2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter 16,5 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Mehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Pellets (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter GVO-frei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Bio (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Freiland (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Legehennenfutter Hobby / Kleinhaltung (25-kg-Sack) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Masthähnchenfutter Starter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Masthähnchenfutter Grower (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Masthähnchenfutter Finisher (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Hähnchenmastfutter Pellets (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Putenstarter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Putenaufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Putenmastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Putenendmastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Entenstarter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Entenmastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Gänsefutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Wachtelfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Perlhuhnfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Taubenfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Zuchtgeflügelfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Elterntierfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Geflügel-Ergänzer 40 % Rohprotein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Geflügel-Konzentrat (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Kükenkorn (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Körnermischung Hühner (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Weichfutter Geflügel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Mischfutter Geflügel",
+   "text": "Muschelschalen / Grit (Hühner) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "235"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Lämmerfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Lämmeraufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Lämmermastfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Mutterschaffutter tragend (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Mutterschaffutter laktierend (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Schaffutter Pellets (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Schaffutter Müsli (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Ziegenfutter Milchziegen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Ziegenfutter Aufzucht (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Ziegenmüsli (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Ziegenmineral Kraftfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdefutter Basis (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdemüsli (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdemüsli haferfrei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdemüsli getreidefrei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdepellets (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Fohlenaufzuchtfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Zuchtstutenfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Sportpferdefutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Turnierpferdefutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Seniorenpferdefutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Ponyfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Offenstallfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdekraftfutter Haferbasiert (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdefutter Muskelaufbau (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "275"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdefutter Stoffwechsel / Hufrehe (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "276"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Pferdefutter für Futterverwerter (Leichtfutter) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "277"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Kaninchenfutter Zucht (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "278"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Kaninchenfutter Mast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "279"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Hasenfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "280"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Meerschweinchenfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "281"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Damwildfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "282"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Rehwildfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "283"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Fischfutter Forelle (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "284"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Fischfutter Karpfen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "285"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Alpakafutter / Lamafutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "286"
+  },
+  {
+   "kat": "250 Mischfutter Schaf, Ziege, Pferd und Sonstige",
+   "text": "Hundefutter Arbeitshund (Hof) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "287"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Milchvieh 6 % Phosphor (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Milchvieh 8 % Phosphor (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Milchvieh 4 % Phosphor (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Trockensteher (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Weide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Mutterkuh (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Mastrind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Jungrind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Kälber (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Schwein Sau (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Schwein Mast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Ferkel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Geflügel Legehenne (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Geflügel Mast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Schaf (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Ziege (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Pferd (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Pferd Sport (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Pferd Zucht (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Kaninchen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Wild (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralstoffmischung selbstmischend (zur Beimischung) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Kupferfrei Schaf (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter bio (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter GVO-frei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "325"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter lose (Silo) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "326"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Sack 25 kg (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "327"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Eimer 10 kg (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "328"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Mineralfutter Eimer 25 kg (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "329"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Viehsalz lose (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "330"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Viehsalz Sack 25 kg (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "331"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Salzleckstein 10 kg (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "332"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Salzleckstein mit Spurenelementen (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "333"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Leckschale Rind (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "334"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Leckschale Schaf (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "335"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Leckeimer Pferd (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "336"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Leckeimer Rind (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "337"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Futterkalk kohlensauer (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "338"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Futterkalk Magnesium (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "339"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Magnesiumoxid Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "340"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Bicarbonat / Natriumbikarbonat Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "341"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Dicalciumphosphat Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "342"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Monocalciumphosphat Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "343"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Algenkalk Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "344"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Magnesium Pulver Weide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "345"
+  },
+  {
+   "kat": "300 Ergänzungsfuttermittel und Mineralfutter",
+   "text": "Selen-Futterergänzer (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "346"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Vitaminkonzentrat A-D3-E Rind (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Vitaminkonzentrat A-D3-E Schwein (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Vitaminkonzentrat Geflügel (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Vitamin E + Selen Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Vitamin B-Komplex Ergänzer (Flasche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Biotin Ergänzer Hufe und Klauen (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Zink Ergänzer Klauen (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Klauengesundheit Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Probiotikum Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Probiotikum Kälber (Dose)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Präbiotikum Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Hefe Futterzusatz (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Hefekultur Pansen (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Pansenpuffer (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Pansenstabilisator (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Mykotoxinbinder (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Silierzusatz / Siliermittel (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Enzympräparat Futter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Futtersäuren / Säuremischung Schwein (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Futtersäuren Geflügel (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Kräutermischung Futter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Ätherische Öle Futterzusatz (Flasche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "372"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Knoblauch Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "373"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Leinöl Futterzusatz (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "374"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Lachsöl Futterzusatz Pferd (Flasche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "375"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Bierhefe Pferd (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "376"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Elektrolyt Kälber (Beutel)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "377"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Elektrolyt Kälber (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "378"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Elektrolyt Schwein (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "379"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Elektrolyt Geflügel (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "380"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Elektrolyt Weide (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "381"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Energiedrink Kuh (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "382"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Propylenglykol Kuh (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "383"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Kälber-Kolostrum-Pulver (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "384"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Kolostrum-Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "385"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Eisen Ferkel Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "386"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Leberschutz Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "387"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Immunstärkung Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "388"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Fruchtbarkeit Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "389"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Frischmelker-Drink (Beutel)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "390"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Darmgesundheit Futterzusatz (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "391"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Fellpflege / Haut Ergänzer Pferd (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "392"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Gelenkfutter Pferd (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "393"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Magen Pferd Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "394"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Atemwege Pferd Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "395"
+  },
+  {
+   "kat": "350 Nahrungsergänzung und Zusatzstoffe",
+   "text": "Hufschmiede-Ergänzer (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "396"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Weizen Futtergetreide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Gerste Futtergetreide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Hafer (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Roggen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Triticale (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Körnermais (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Maisschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Weizenschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Gerstenschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Haferschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Weizenkleie (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Roggenkleie (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Haferflocken Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Sojaschrot 44 % (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Sojaschrot 48 % (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Sojaschrot GVO-frei (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "416"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Rapsextraktionsschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "417"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Rapskuchen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "418"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Sonnenblumenschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "419"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Leinkuchen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "420"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Maiskleber (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "421"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Maiskleberfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "422"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Trockenschnitzel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "423"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Melasseschnitzel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "424"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Zuckerrübenpresslinge (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "425"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Biertreber getrocknet (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "426"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Biertreber frisch (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "427"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Weizenfuttermehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "428"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Maiskeimkuchen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "429"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Erbsen Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "430"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Ackerbohnen Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "431"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Lupinen Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "432"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Sojabohnen getoastet (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "433"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Rapssaat Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "434"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Leinsaat Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "435"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Melasse (flüssig) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "436"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Futterfett pflanzlich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "437"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Futterfett tierisch (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "438"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Palmfett bypass (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "439"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Pflanzenöl Futter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "440"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Luzernegrünmehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "441"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Grünmehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "442"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Trockengras (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "443"
+  },
+  {
+   "kat": "400 Einzelfuttermittel und Rohstoffe",
+   "text": "Futterkartoffelflocken (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "444"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Heu Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Heu Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Heu Kleinballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Pferdeheu Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Pferdeheu Kleinballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Heulage Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Grassilage Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Maissilage Fahrsilo (je 1000 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Luzerneheu Ballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Luzernecobs (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Grascobs (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Heucobs (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "462"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Strohpellets Futter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "463"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Futterstroh Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "464"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Futterstroh Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "465"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Futterstroh Kleinballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "466"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Stroh Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "467"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Stroh Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "468"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Strohpellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "469"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Hobelspäne (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "470"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Sägemehl (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "471"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Holzpellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "472"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Hanfstreu (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "473"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Flachsschäben (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "474"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Torf (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "475"
+  },
+  {
+   "kat": "450 Raufutter und Einstreu",
+   "text": "Einstreu Kalk / Stallkalk (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "476"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Aufzucht 25 kg (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Mast 25 kg (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Vollmilchqualität (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher mit Magermilchpulver (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher ohne Soja (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher bio (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Lamm (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Ziege (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Fohlen (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Ferkel (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Milchaustauscher Wild / Aufzucht (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälbertränke Starter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälbermüsli Start (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälbermüsli Aufzucht (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälberkorn (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälber-TMR (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Aufzuchtpellets Kälber (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Tränkeeimer Kalb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "518"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Tränkenuckel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "519"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Tränkeflasche Kalb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "520"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälberiglu / Kälberhütte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "521"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Tränkeautomat Reinigungsmittel (Kanister)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "522"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Tränkeautomat Pulverdosierung (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "523"
+  },
+  {
+   "kat": "500 Milchaustauscher und Kälberaufzucht",
+   "text": "Kälbergrippe-Vorsorge Beratung (Stunde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "524"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Mischfutter Milchvieh (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "551"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Mischfutter Mastrind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "552"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Mischfutter Schwein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "553"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Mischfutter Legehennen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "554"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Mischfutter Geflügelmast (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "555"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Ergänzer Mineral (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "556"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Einzelfuttermittel Getreide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "557"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Bio-Eiweißfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "558"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "GVO-freies Mischfutter (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "559"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter ohne Palmöl (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "560"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter ohne Soja (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "561"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter regional (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "562"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter VLOG-zertifiziert (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "563"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter Neuland (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "564"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter Weidemilch (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "565"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter QS-zertifiziert (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "566"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter GMP+ (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "567"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter Tierwohl (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "568"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Mischfutter Initiative (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "569"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Sonderfutter nach Rezeptur (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "570"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Sonderfutter Kleinmenge (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "571"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Lohnmischung nach Kundenrezeptur (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "572"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Lohnmischen Eigengetreide (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "573"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Lohnmischen Mineral (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "574"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Futter nach Rezeptur Pelletierung (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "575"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Wildfutter Winterfütterung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "576"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Wildacker-Saat (Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "577"
+  },
+  {
+   "kat": "550 Bio-, GVO-freie und Spezialfutter",
+   "text": "Fütterung Weidetiere Ergänzer (Aufpreis) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "578"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung lose Silozug (je 1000 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung lose Kleinsilowagen (je 1000 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung lose Wechselcontainer (je 1000 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung Sackware 25 kg palettiert (Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung Sackware 40 kg palettiert (Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung Big Bag 600 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung Big Bag 1000 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lieferung Kleinmenge Selbstabholer (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Selbstabholung Lager (je 100 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "609"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Abholung am Mischwerk (je 1000 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "610"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Pelletgröße 3 mm (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "611"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Pelletgröße 6 mm (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "612"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Pelletgröße 8 mm (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "613"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Pelletgröße 12 mm (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "614"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Krümel (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "615"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Mehlform (ohne Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "616"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Granulat (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "617"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Extrudat (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "618"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Expander-Futter (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "619"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Hygienisiert (Aufpreis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "620"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Palette 25 kg-Säcke Pfand (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "621"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Big Bag Pfand (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "622"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Paletten Pfand (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "623"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Silo Miete Futtersilo 6 t (je Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "624"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Silo Miete Futtersilo 10 t (je Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "625"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Silo Stellung / Aufbau (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "626"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Silo Reinigung (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "627"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Silo Befüllung Anblasen (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "628"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Silo Anschluss Schnecke (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "629"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Futterschnecke Miete (je Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "630"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lagerung Mischfutter (je Woche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "631"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Lagerung Palette (je Woche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "632"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Rückgabe Restmengen (Gutschrift)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "633"
+  },
+  {
+   "kat": "600 Lieferform und Verpackung",
+   "text": "Rücknahme Big Bag leer (Gutschrift)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "634"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futterberatung Betrieb (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "651"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Rationsberechnung Milchvieh (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "652"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Rationsberechnung Mast (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "653"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Rationsberechnung Schwein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "654"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Rationsberechnung Geflügel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "655"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Fütterungsberatung Stall vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "656"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Fütterungscontrolling Monat (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "657"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "TMR-Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "658"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Weidemanagement Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "659"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Kälberaufzucht Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "660"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Biogas / Fütterung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "661"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Ferkelaufzucht Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "662"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Legehennen Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "663"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Pferdefütterung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "664"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Stallklima Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "665"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futtermittelanalyse Weender (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "666"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futtermittelanalyse erweitert (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "667"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Silageanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "668"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Heuanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "669"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Mykotoxin-Test (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "670"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Mineralstoff-Analyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "671"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Probenahme vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "672"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Probenversand Labor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "673"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Wasseranalyse Tränkewasser (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "674"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Milchinhaltsstoffe Auswertung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "675"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Kotprobe Auswertung (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "676"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Schulung Fütterung (je Teilnehmer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "677"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Kundentag / Vortrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "678"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Stallbegehung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "679"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futterplan Erstellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "680"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futterplan Aktualisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "681"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Betriebsvergleich Futterkosten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "682"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Notdienst Fütterung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "683"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futterbandmischen / Mischwagen Einsatz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "684"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Futterlieferung mit Dosierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "685"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Siloreinigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "686"
+  },
+  {
+   "kat": "650 Beratung, Analyse und Dienstleistung",
+   "text": "Schädlingsbekämpfung Futterlager (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "687"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Lieferschein / Warenbegleitschein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Chargendokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Rückstellprobe Lagerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Futtermitteldeklaration Etikett (je Sorte)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Futtermittelbuch führen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Rückverfolgbarkeit Nachweis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "QS-Nachweis Kopie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "GMP+-Nachweis Kopie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Bio-Zertifikat Kopie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "VLOG-Nachweis Kopie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Sachkunde Nachweis Kopie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "711"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Behördenanfrage Futtermittelkontrolle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "712"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Rezeptur Freigabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "713"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Rezeptur Änderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "714"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Silo-Warnschild / Kennzeichnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "715"
+  },
+  {
+   "kat": "700 Dokumentation und Zertifikate",
+   "text": "Aufbewahrung Dokumente (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "716"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "751"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Beratung / Flächenbesichtigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "752"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Gutachten / Ernteschaden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "753"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "754"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "755"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "756"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "757"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "758"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "759"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr (Wetter, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "760"
+  },
+  {
+   "kat": "750 Sonstiges",
+   "text": "Wetterausfall / Wartezeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "761"
+  }
+ ]
+}
