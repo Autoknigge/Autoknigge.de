@@ -1,0 +1,2056 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Elektro-Großhandel",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit und Service",
+   "text": "Technische Beratung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit und Service",
+   "text": "Projektberatung / Angebotserstellung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit und Service",
+   "text": "Lagerservice / Kommissionierung (Zeit)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit und Service",
+   "text": "Schulung / Produktschulung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit und Service",
+   "text": "Aufmaß / Materiallisten erstellen",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Lieferung Express / Same-Day",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Lieferung auf die Baustelle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Selbstabholung (Verladung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Versandkosten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Verpackung / Palette",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Frachtkosten Spedition",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Mindermengenzuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Kabeltrommel Pfand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Kabeltrommel Rückgabe (Gutschrift)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Kabel auf Länge zuschneiden (Schnittkosten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Etikettierung / Beschriftung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Eilzuschlag / Sonderbeschaffung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Rücknahme / Retoure (Bearbeitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Wiedereinlagerung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Lieferung und Nebenkosten",
+   "text": "Lieferschein-Kopie / Dokumentation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Mantelleitung NYM-J 3×1,5",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Mantelleitung NYM-J 3×2,5",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Mantelleitung NYM-J 5×1,5",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Mantelleitung NYM-J 5×2,5",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Mantelleitung NYM-J 5×4",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Mantelleitung NYM-J 5×6",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Erdkabel NYY-J 5×16",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Erdkabel NYY-J 4×25",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Erdkabel NYY-J 5×50",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Aderleitung H07V-K (Einzelader)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Schlauchleitung H05VV-F",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Gummischlauchleitung H07RN-F",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Datenkabel Cat 6",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Datenkabel Cat 7",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Koaxialkabel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Lautsprecherkabel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Steuerleitung (LiYY / LiYCY)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Solarkabel 4 mm²",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Solarkabel 6 mm²",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Brandschutzkabel (E30 / E90)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Halogenfreie Leitung (NHXMH)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Glasfaserkabel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Telefonkabel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Flachbandleitung / Baustromleitung",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "LED-Leitung / Flachleitung",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Lichtleitkabel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Alarmkabel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Kabel und Leitungen",
+   "text": "Bus-Leitung (KNX)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Schutzkontakt-Steckdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Steckdose Doppel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Steckdose mit USB",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Schalter Aus",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Schalter Wechsel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Schalter Serie",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Kreuzschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Taster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Dimmer (Dreh / Taster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Bewegungsmelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Abdeckrahmen 1-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Abdeckrahmen 2-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Abdeckrahmen 3-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Abdeckrahmen 4-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Rahmen / Rahmenleiste",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Geräteeinbaudose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Hohlwanddose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Abzweigdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Verteilerdose Aufputz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Feuchtraum-Steckdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Feuchtraum-Schalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "CEE-Steckdose 16 A",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "CEE-Stecker 16 A",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "CEE-Steckdose 32 A",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Antennensteckdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Netzwerkdose (RJ45)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Telefondose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Herdanschlussdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Installationsmaterial",
+   "text": "Wohnraumabzweigdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Wago-Klemmen 2-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Wago-Klemmen 3-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Wago-Klemmen 5-fach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Lüsterklemmen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Aderendhülsen (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Kabelschuhe (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Quetschverbinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Schrumpfschlauch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Isolierband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Kabelbinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Kabelschellen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Rohrschellen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Dübel (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Schrauben (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Befestigungsmaterial (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Zugentlastung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Kabeleinführung / Verschraubung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Kabelverbinder wasserdicht",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Gelbox / Gelmuffe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "130 Verbindungs- und Befestigungstechnik",
+   "text": "Kabelmarkierung / Beschriftung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Installationsrohr / Leerrohr (Kunststoff)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Leerrohr flexibel",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Wellrohr (Schutz)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Kabelkanal Aufputz",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Brüstungskanal",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Kabelrinne",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Kabelleiter",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Gitterrinne",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Stahlpanzerrohr",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Flexrohr",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Rohrbogen / Fittings",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Kabelschutzrohr (Erdkabel)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Kabelabdeckung / Warnband",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "140 Rohre und Kanäle",
+   "text": "Hohlraumrohr",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Kleinverteiler",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Zählerschrank",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Hauptverteiler / Schaltschrank",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Leitungsschutzschalter B16",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Leitungsschutzschalter C16",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Leitungsschutzschalter B10",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Leitungsschutzschalter 3-polig",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "FI-Schutzschalter 30 mA",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "FI/LS-Kombi",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Hauptschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Überspannungsschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Schütz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Zeitschaltuhr",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Stromstoßschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Reiheneinbaugerät allgemein",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "NH-Sicherung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Schmelzsicherung D01 / D02",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Netzteil / Trafo",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Relais",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Motorschutzschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Sammelschiene / Phasenschiene",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Verteiler und Schaltgeräte",
+   "text": "Sicherungslasttrenner",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "SPS / Steuerung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Frequenzumrichter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Sensor (induktiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Sensor (optisch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Endschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Not-Aus-Schalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Leuchtmelder / Meldeleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Befehlsgerät / Drucktaster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Industriesteckverbinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "M12 Steckverbinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Klemmen (Reihenklemmen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Hutschienen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Schaltschrank-Zubehör",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Motor / Antrieb",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Netzgerät (24 V DC)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Industrie und Automation",
+   "text": "Messgerät (Einbau)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Leuchtmittel E27",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Leuchtmittel E14",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Leuchtmittel GU10",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Röhre T8",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Panel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Einbaustrahler",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Deckenleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Wandleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Feuchtraumleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Pendelleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Strahler / Flutlicht",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Streifen / Lichtband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "LED-Treiber / Netzteil",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Notleuchte / Fluchtwegleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Straßenleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Gartenleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Außenleuchte mit Bewegungsmelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Hallenleuchte / Hallenstrahler",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Leuchtstoffröhre",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Halogenleuchtmittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Beleuchtung",
+   "text": "Sockel / Fassung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Klingel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Türsprechanlage Audio",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Videosprechanlage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Türöffner",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Rauchmelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Rauchmelder vernetzt",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Kohlenmonoxid-Melder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Wassermelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Smart-Home-Zentrale",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Smart-Home-Aktor (Schalten)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Smart-Home-Aktor (Dimmen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Smart-Home-Sensor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Rollladenmotor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Rollladenschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Heizungsregler / Thermostat",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "KNX-Aktor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "KNX-Sensor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "KNX-Netzteil",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Alarmanlage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Haus- und Gebäudetechnik",
+   "text": "Videoüberwachung (Kamera)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Switch (Netzwerk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "WLAN-Access-Point",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Router",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Patchkabel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Patchpanel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Netzwerkschrank",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "SAT-Schüssel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "SAT-LNB",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Multischalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Antennenverstärker",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Koaxialstecker",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "TAE-Dose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Glasfaser-Patchkabel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "420 Netzwerk und Kommunikation",
+   "text": "Medienkonverter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Solarmodul",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Wechselrichter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Stromspeicher",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Wallbox 11 kW",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Wallbox 22 kW",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Ladekabel Typ 2",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Solarkabel (Meter)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "MC4-Stecker (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Montagesystem Flachdach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Montagesystem Schrägdach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "DC-Trenner",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Energiemanager / Smart-Meter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Überspannungsschutz PV",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Balkonkraftwerk (Set)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Erneuerbare Energien und E-Mobilität",
+   "text": "Notstromaggregat",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Abisolierzange",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Seitenschneider",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Crimpzange",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Schraubendreher-Satz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Spannungsprüfer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Multimeter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Installationstester",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Isolationsmessgerät",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Kabelsucher",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Wasserwaage / Laser",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Bohrmaschine / Akkuschrauber",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Stemmhammer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Leiter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Arbeitsschutz (Handschuhe, Brille)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Werkzeugkoffer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Taschenlampe / Stirnlampe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "610 Werkzeug und Messtechnik",
+   "text": "Dosenbohrer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Batterien",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "700"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Ersatz-Sicherungen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Kleinmaterial Sortiment",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Beschriftungsschilder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Warnschilder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Dichtmasse / Silikon",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Gleitmittel Kabel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Reinigungsmittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "710 Zubehör und Verbrauchsmaterial",
+   "text": "Verpackungsmaterial",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Angebot / Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Projektpreis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Skonto",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Bonus",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rücknahme-Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rechnungskorrektur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
