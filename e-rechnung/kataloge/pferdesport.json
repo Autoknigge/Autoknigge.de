@@ -749,2252 +749,4036 @@
    "nr": "173"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
+   "kat": "175 Pensionspferdehaltung",
    "text": "Boxenpension (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Boxenmiete (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Offenstall (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Paddockbox (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Weidehaltung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Weidegang / Koppelnutzung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Sommerweide (Saison)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Winterweide / Auslauf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Vollpension",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Teilpension",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Selbstversorger-Pension",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Futter Heu (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Futter Hafer / Kraftfutter (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Stroh / Einstreu (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Späne / Spezialeinstreu (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Misten (je Mal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Fütterung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Eindecken / Abdecken (je Mal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Stalldecke waschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Rausstellen / Reinholen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Medikamentengabe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Sattelkammer / Schrank (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Anhängerstellplatz (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Sondereinstreu",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Zusatzfuttergabe (Aufpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Pferdeüberwachung / Nachtkontrolle",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "201"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Boxenmiete (Monat)",
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Krankenbetreuung / Bandagen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "202"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Offenstall (je Monat)",
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Stallapotheke Nutzung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "203"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Paddockbox (je Monat)",
+   "kat": "175 Pensionspferdehaltung",
+   "text": "Transport zum Tierarzt (Kunden-Pferd)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "204"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Weidehaltung (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "205"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Weidegang / Koppelnutzung (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "206"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Sommerweide (Saison)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "207"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Winterweide / Auslauf",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "208"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Vollpension",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "209"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Teilpension",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "210"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Selbstversorger-Pension",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "211"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Futter Heu (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "212"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Futter Hafer / Kraftfutter (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "213"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Stroh / Einstreu (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "214"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Späne / Spezialeinstreu (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "215"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Misten (je Mal)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "216"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Fütterung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "217"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Eindecken / Abdecken (je Mal)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "218"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Stalldecke waschen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "219"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Rausstellen / Reinholen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "220"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Medikamentengabe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "221"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Sattelkammer / Schrank (Miete)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "222"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Anhängerstellplatz (Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "223"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Sondereinstreu",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "224"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Zusatzfuttergabe (Aufpreis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "225"
-  },
-  {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Pferdeüberwachung / Nachtkontrolle",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Deckhengst Zuchtbereitschaft (je Stute)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "226"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Krankenbetreuung / Bandagen",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Deckgebühr Natursprung (je Stute)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "227"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Stallapotheke Nutzung",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Deckgebühr Frischsamen (je Stute)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "228"
   },
   {
-   "kat": "200 Pensionspferdehaltung",
-   "text": "Transport zum Tierarzt (Kunden-Pferd)",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Deckgebühr Tiefgefriersamen (je Stute)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "229"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Deckhengst Zuchtbereitschaft (je Stute)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Besamungsgebühr / Besamung (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Besamung Samenversand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "231"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Hengstbetreuung Stallplatz (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Stutenpension Zuchtstute (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Stutenpension mit Fohlen (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Stutenpension Abfohlen (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Trächtigkeitsuntersuchung (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Rosse-Kontrolle / Rossemanagement (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Embryotransfer (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Embryotransfer Spenderstute (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Embryotransfer Empfängerstute (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Tupfproben / Zuchthygiene (je Stute)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Deckakte / Deckschein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Zuchtverband Eintragung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "243"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Fohlenschein / Abstammung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "244"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Chip / Transponder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Equidenpass (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "246"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Deckstation Brandzeichen / Registrierung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "247"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Geburtsbetreuung / Abfohlbox (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Geburtsbetreuung Nachtwache (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Geburtsbetreuung Hilfe bei Geburt (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Erstversorgung / Kolostrum (je Fohlen)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "251"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Deckgebühr Natursprung (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenweide (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "252"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Deckgebühr Frischsamen (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenpension (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "253"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Deckgebühr Tiefgefriersamen (je Stute)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Absetzen / Absetzer (je Fohlen)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "254"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Besamungsgebühr / Besamung (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Jungpferdeaufzucht Weide (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "255"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Besamung Samenversand (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Jungpferd Aufzuchtstall (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "256"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Hengstbetreuung Stallplatz (je Tag)",
-   "einheit": "DAY",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenprägung / Handling (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "257"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Stutenpension Zuchtstute (je Tag)",
-   "einheit": "DAY",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenhufpflege (je Fohlen)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "258"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Stutenpension mit Fohlen (je Tag)",
-   "einheit": "DAY",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenimpfung / Wurmkur (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "259"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Stutenpension Abfohlen (je Stute)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenschau / Körung (je Fohlen)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "260"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Trächtigkeitsuntersuchung (je Stute)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenvorstellung / Fotos (je Fohlen)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "261"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Rosse-Kontrolle / Rossemanagement (je Stute)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenverkauf / Vermittlung (je Fohlen)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "262"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Embryotransfer (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Fohlen Aufzucht Fohlenmilch / Ammenstute (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "263"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Embryotransfer Spenderstute (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Hengstaufzucht / Hengstprüfung (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "264"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Embryotransfer Empfängerstute (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Körvorbereitung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "265"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Tupfproben / Zuchthygiene (je Stute)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Hengstleistungsprüfung (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "266"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Deckakte / Deckschein (Pauschale)",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Hengstvorführung (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "267"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Zuchtverband Eintragung (Weiterberechnung)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Hengsttransport (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
    "nr": "268"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Fohlenschein / Abstammung (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Samengewinnung / Besamungsstation (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "269"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Chip / Transponder (Stück)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Samenlagerung / Samendepot (je Monat)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "270"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Equidenpass (Weiterberechnung)",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Hengst Samenuntersuchung / Spermiogramm (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
    "nr": "271"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Deckstation Brandzeichen / Registrierung (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Zuchtberatung Anpaarungsberatung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "272"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Geburtsbetreuung / Abfohlbox (je Tag)",
-   "einheit": "DAY",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Zuchtberatung Zuchtplanung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "273"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Geburtsbetreuung Nachtwache (je Tag)",
-   "einheit": "DAY",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Zuchtberatung Genetik / Blutuntersuchung (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "274"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Geburtsbetreuung Hilfe bei Geburt (je Einsatz)",
-   "einheit": "C62",
+   "kat": "225 Zucht, Gestüt und Fohlenaufzucht",
+   "text": "Zucht Zuchtberatung Stutenbuch / Dokumentation (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "275"
   },
   {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Erstversorgung / Kolostrum (je Fohlen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "276"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenweide (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "277"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenpension (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "278"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Absetzen / Absetzer (je Fohlen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "279"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Jungpferdeaufzucht Weide (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "280"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Jungpferd Aufzuchtstall (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "281"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenprägung / Handling (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "282"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenhufpflege (je Fohlen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "283"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenimpfung / Wurmkur (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "284"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenschau / Körung (je Fohlen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "285"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenvorstellung / Fotos (je Fohlen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "286"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenverkauf / Vermittlung (je Fohlen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "287"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Fohlen Aufzucht Fohlenmilch / Ammenstute (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "288"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Hengstaufzucht / Hengstprüfung (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "289"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Körvorbereitung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "290"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Hengstleistungsprüfung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "291"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Hengstvorführung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "292"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Hengsttransport (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "293"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Samengewinnung / Besamungsstation (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "294"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Samenlagerung / Samendepot (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "295"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Hengst Samenuntersuchung / Spermiogramm (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "296"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Zuchtberatung Anpaarungsberatung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "297"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Zuchtberatung Zuchtplanung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "298"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Zuchtberatung Genetik / Blutuntersuchung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "299"
-  },
-  {
-   "kat": "250 Zucht, Gestüt und Fohlenaufzucht",
-   "text": "Zucht Zuchtberatung Stutenbuch / Dokumentation (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "300"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
+   "kat": "300 Ausbildung, Anreiten und Training",
    "text": "Ausbildung Jungpferd Anreiten Grundausbildung (je Monat)",
    "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Einfahren (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Erstes Aufsitzen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Gewöhnen an Sattel / Trense (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Longenarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Doppellonge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Bodenarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Freiheitsdressur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Verladetraining (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Gelassenheitstraining (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Gelände / Ausritt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Hängerverladetraining (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Aufbau Muskulatur (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Probereiten (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Jungpferd Anreiten Verkaufspferd Vorstellung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Dressur L (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Dressur M (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Dressur S (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Springen A/L (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Springen M/S (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Vielseitigkeit (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Gelände / Cross (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Korrekturbereiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Korrekturpferd / Problempferd (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Rehabilitation / Aufbautraining (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Verladetraining / Hänger (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Turniervorbereitung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Turniereinsatz / Vorstellung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Turnierbegleitung / Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Turnierbegleitung / Coaching (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Videoanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Trainingsplan / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Reitpferd Reitunterricht Ausbildungsstall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferd Fahren Einfahren / Ausbildung Kutsche (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferd Fahren Fahrunterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferd Fahren Fahrtraining Zweispänner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferd Fahren Fahrtraining Vierspänner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferd Fahren Gespannführung / Kutschentraining (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferd Fahren Fahrabzeichen / Prüfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "339"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Western Reining (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Western Cutting / Working Cowhorse (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Western Trail / Horsemanship (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Western Westernunterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Gangpferde Islandpferd / Tölt (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Gangpferde Gangpferdeunterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Barock / Iberer / Spanische Reitkunst (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Alte Reitkunst / Akademische (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Distanzreiten / Ausdauertraining (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Distanzreiten Betreuung am Wettkampf (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Voltigieren Pferd (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Voltigieren Unterricht Gruppe (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "351"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Einfahren (je Monat)",
-   "einheit": "LS",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Voltigieren Einzelunterricht (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "352"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Erstes Aufsitzen (je Einsatz)",
-   "einheit": "C62",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Voltigieren Turnier / Startgeld (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "353"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Gewöhnen an Sattel / Trense (je Einsatz)",
-   "einheit": "C62",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferdesport Fahrtraining Wasserarbeit / Gelassenheit (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "354"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Longenarbeit (Stunde)",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferdesport Mounted Games / Spielreiten (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "355"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Doppellonge (Stunde)",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferdesport Horseball / Reitsportspiele (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "356"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Bodenarbeit (Stunde)",
-   "einheit": "HUR",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferdesport Reitabzeichen / Reiterpass (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "357"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Freiheitsdressur (Stunde)",
-   "einheit": "HUR",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferdesport Reitabzeichen Lehrgang (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "358"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Verladetraining (je Einsatz)",
-   "einheit": "C62",
+   "kat": "300 Ausbildung, Anreiten und Training",
+   "text": "Ausbildung Pferdesport Reitabzeichen Prüfungsvorbereitung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "359"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Gelassenheitstraining (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "360"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Gelände / Ausritt (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "361"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Hängerverladetraining (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "362"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Aufbau Muskulatur (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "363"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Probereiten (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "364"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Jungpferd Anreiten Verkaufspferd Vorstellung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "365"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Dressur L (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "366"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Dressur M (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "367"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Dressur S (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "368"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Springen A/L (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "369"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Springen M/S (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "370"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Vielseitigkeit (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "371"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Gelände / Cross (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "372"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Korrekturbereiten (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "373"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Korrekturpferd / Problempferd (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "374"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Rehabilitation / Aufbautraining (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "375"
-  },
-  {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Verladetraining / Hänger (je Einsatz)",
-   "einheit": "C62",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Misten Box (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "376"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Turniervorbereitung (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Misten Paddock (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "377"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Turniereinsatz / Vorstellung (je Einsatz)",
-   "einheit": "C62",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Misten Offenstall / Auslauf (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "378"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Turnierbegleitung / Betreuung (je Tag)",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Misten Weide absammeln (je Tag)",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "379"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Turnierbegleitung / Coaching (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Einstreu wechseln Box (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "380"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Videoanalyse (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Einstreu Späne einbringen (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "381"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Trainingsplan / Beratung (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Einstreu Stroh einbringen (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "382"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Reitpferd Reitunterricht Ausbildungsstall (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Einstreu Pellets / Entmistung (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "383"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferd Fahren Einfahren / Ausbildung Kutsche (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Einstreu Matratze / Gummimatte (je m²)",
+   "einheit": "MTK",
    "preis": 0,
    "ust": 19,
    "nr": "384"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferd Fahren Fahrunterricht (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Füttern täglich (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "385"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferd Fahren Fahrtraining Zweispänner (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Füttern Heu (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "386"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferd Fahren Fahrtraining Vierspänner (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Füttern Kraftfutter (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "387"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferd Fahren Gespannführung / Kutschentraining (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Füttern Medikamentengabe (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "388"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferd Fahren Fahrabzeichen / Prüfung (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Tränken / Wasser kontrollieren (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "389"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Western Reining (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Weidegang / Aus- und Eintreiben (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "390"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Western Cutting / Working Cowhorse (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Weidegang / Paddockwechsel (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "391"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Western Trail / Horsemanship (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Weidegang / Eindecken / Abdecken (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "392"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Western Westernunterricht (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Weidegang / Fliegendecke (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "393"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Gangpferde Islandpferd / Tölt (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd Eindecken / Decke wechseln (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "394"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Gangpferde Gangpferdeunterricht (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd putzen / Fellpflege (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "395"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Barock / Iberer / Spanische Reitkunst (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd waschen / Duschen (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "396"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Alte Reitkunst / Akademische (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd scheren / Schur (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "397"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Distanzreiten / Ausdauertraining (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd Mähne / Schweif pflegen (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "398"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Distanzreiten Betreuung am Wettkampf (je Tag)",
-   "einheit": "DAY",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd Mähne eindrehen / Zöpfe (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "399"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Voltigieren Pferd (je Monat)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd Turnierpflege / Vorbereitung (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "400"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Voltigieren Unterricht Gruppe (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd verladen / Hängerservice (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "401"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Voltigieren Einzelunterricht (Stunde)",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Longieren (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "402"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Voltigieren Turnier / Startgeld (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Führmaschine / Walker (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "403"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferdesport Fahrtraining Wasserarbeit / Gelassenheit (Stunde)",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Handpferd / Ausreiten (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "404"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferdesport Mounted Games / Spielreiten (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Beritt täglich (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "405"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferdesport Horseball / Reitsportspiele (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Bewegungsservice (je Monat)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "406"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferdesport Reitabzeichen / Reiterpass (Weiterberechnung)",
-   "einheit": "LS",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Freilauf / Koppelgang (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "407"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferdesport Reitabzeichen Lehrgang (je Person)",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reithalle Nutzung (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "408"
   },
   {
-   "kat": "350 Ausbildung, Anreiten und Training",
-   "text": "Ausbildung Pferdesport Reitabzeichen Prüfungsvorbereitung (Stunde)",
-   "einheit": "HUR",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatz Nutzung (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "409"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Misten Box (je Tag)",
-   "einheit": "DAY",
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatz Abziehen / Beregnen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatz Pflege Maschine (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatzbelag erneuern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatzbelag Sand / Vlies (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatzbelag Holzhäcksel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reitplatzbelag Drainage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reithallenboden pflegen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reithallenboden Wässern (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Pferd bewegen / Reithallenboden Auffräsen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Mähen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Nachsaat / Düngen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Schleppen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Giftpflanzen entfernen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Zaunbau / Zaunreparatur (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Elektrozaun (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Weidetor / Tor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Weideunterstand (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Heuraufe / Futterraufe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Tränke / Weidetränke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Weidepflege Wegebau / Paddockboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Reinigung / Desinfektion (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Ausmisten Grundreinigung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Stalltechnik / Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Mistlager / Mistplatte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Mistabholung / Entsorgung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "434"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Mistabholung / Dünger (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "375 Stallbetrieb, Hofarbeit und Anlagenpflege",
+   "text": "Stall Anlage Boxen Futterlager / Heuboden (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Pferdephysiotherapie (Erstbefund)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "451"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Misten Paddock (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Physiotherapie Behandlung (60 Min.)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "452"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Misten Offenstall / Auslauf (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Pferdemassage",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "453"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Misten Weide absammeln (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Osteopathie (Pferd)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "454"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Einstreu wechseln Box (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Chiropraktik (Pferd)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "455"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Einstreu Späne einbringen (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Akupunktur (Pferd)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "456"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Einstreu Stroh einbringen (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Lasertherapie",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "457"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Einstreu Pellets / Entmistung (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Magnetfeldtherapie",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "458"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Einstreu Matratze / Gummimatte (je m²)",
-   "einheit": "MTK",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Ultraschalltherapie",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "459"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Füttern täglich (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Elektrotherapie / Reizstrom",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "460"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Füttern Heu (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Kinesio-Taping (Pferd)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "461"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Füttern Kraftfutter (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Dehnübungen / Stretching",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "462"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Füttern Medikamentengabe (je Einsatz)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Aquatrainer / Wassertherapie",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "463"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Tränken / Wasser kontrollieren (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Führanlage-Training",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "464"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Weidegang / Aus- und Eintreiben (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Satteldruckmessung",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "465"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Weidegang / Paddockwechsel (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Sattelanpassung / Sattelcheck",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "466"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Weidegang / Eindecken / Abdecken (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Sattelberatung",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "467"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Weidegang / Fliegendecke (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Zahnkontrolle / Zahnbehandlung (Hinweis Tierarzt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "468"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd Eindecken / Decke wechseln (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Hufkontrolle (Hinweis)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "469"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd putzen / Fellpflege (je Tag)",
-   "einheit": "DAY",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Gangbildanalyse",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "470"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd waschen / Duschen (je Einsatz)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Trainingsplan / Therapieplan",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "471"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd scheren / Schur (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Reha nach Verletzung (Paket)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "472"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd Mähne / Schweif pflegen (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Seniorenpferd-Programm",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "473"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd Mähne eindrehen / Zöpfe (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Fütterungsberatung",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "474"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd Turnierpflege / Vorbereitung (je Pferd)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Wurmkur-Beratung (Hinweis Tierarzt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "475"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd verladen / Hängerservice (je Einsatz)",
-   "einheit": "C62",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Impfplan-Organisation (Hinweis Tierarzt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "476"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Longieren (Stunde)",
-   "einheit": "HUR",
+   "kat": "450 Pferdephysiotherapie und Gesundheit",
+   "text": "Hufbearbeitung (Rundum)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "477"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Führmaschine / Walker (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "478"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Handpferd / Ausreiten (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "479"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Beritt täglich (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "480"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Bewegungsservice (je Monat)",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Barhufbearbeitung (4 Hufe)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "481"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Freilauf / Koppelgang (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "482"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reithalle Nutzung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "483"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatz Nutzung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "484"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatz Abziehen / Beregnen (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "485"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatz Pflege Maschine (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "486"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatzbelag erneuern (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "487"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatzbelag Sand / Vlies (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "488"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatzbelag Holzhäcksel (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "489"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reitplatzbelag Drainage (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "490"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reithallenboden pflegen (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "491"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reithallenboden Wässern (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "492"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Pferd bewegen / Reithallenboden Auffräsen (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "493"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Mähen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "494"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Nachsaat / Düngen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "495"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Schleppen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "496"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Giftpflanzen entfernen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "497"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Zaunbau / Zaunreparatur (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "498"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Elektrozaun (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "499"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Weidetor / Tor (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "500"
-  },
-  {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Weideunterstand (Stück)",
-   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "501"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Heuraufe / Futterraufe (Stück)",
-   "einheit": "C62",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Barhufbearbeitung (2 Hufe)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "502"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Tränke / Weidetränke (Stück)",
-   "einheit": "C62",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufbeschlag Eisen (4 Hufe)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "503"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Weidepflege Wegebau / Paddockboden (je m²)",
-   "einheit": "MTK",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufbeschlag Eisen (2 Hufe)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "504"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Reinigung / Desinfektion (je Einsatz)",
-   "einheit": "C62",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufeisen Neubeschlag (je Huf)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "505"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Ausmisten Grundreinigung (je Einsatz)",
-   "einheit": "C62",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Aluminiumeisen (je Huf)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "506"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Stalltechnik / Reparatur (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Orthopädischer Beschlag",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "507"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Mistlager / Mistplatte (Hinweis)",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufschuhe anpassen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "508"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Mistabholung / Entsorgung (Weiterberechnung)",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufpolster / Einlagen",
    "einheit": "LS",
    "preis": 0,
-   "ust": 0,
+   "ust": 19,
    "nr": "509"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Mistabholung / Dünger (je Einsatz)",
-   "einheit": "C62",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Kunststoffbeschlag / Klebebeschlag",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "510"
   },
   {
-   "kat": "450 Stallbetrieb, Hofarbeit und Anlagenpflege",
-   "text": "Stall Anlage Boxen Futterlager / Heuboden (je Monat)",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufkorrektur / Hufrehe-Behandlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "511"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände (je Person)",
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufpflege / Hufschmiere",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Anfahrtspauschale Hufschmied",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufabszess behandeln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Hufrehe-Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Hufbearbeitung und Beschlag",
+   "text": "Beschlag Fohlen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Zahnkontrolle / Zahnbehandlung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "526"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Wurmkur / Kotprobe (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "527"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Impfung / Impfpass (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "528"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Ankaufsuntersuchung / AKU (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "529"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Röntgen / Ultraschall (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "530"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Blutuntersuchung / Labor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "531"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Tierarztbesuch Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Tierarztbesuch Anfahrt Weiterberechnung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "533"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Kolik Notdienst Betreuung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Kolik Nachtwache (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Kolik Medikamentengabe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Verbände Wundversorgung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Hufverband / Hufschuhe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Boxenruhe / Pflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Krankenpflege Pferd (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Aquatrainer / Laufband (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Schrittmaschine / Führanlage (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "542"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Solarium / Rotlicht (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Kältetherapie / Kühlung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Magnetfeldtherapie (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Lasertherapie (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Rehabilitation Stoßwellentherapie (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Massage Sportmassage Pferd (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "548"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Massage Lymphdrainage Pferd (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "549"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Massage Osteopathie Pferd (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "550"
+  },
+  {
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Massage Chiropraktik Pferd (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "551"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände 1 Stunde (je Person)",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Massage Akupunktur Pferd (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "552"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände 2 Stunden (je Person)",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Massage Equikinetic / Ganganalyse (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "553"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Halbtag (je Person)",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Sattelanpassung / Sattelcheck (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "554"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Tagesritt (je Person)",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Sattelanpassung / Sattelvermessung (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "555"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Wanderritt (je Tag)",
-   "einheit": "DAY",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Zahnpflege / Dentist (je Pferd)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "556"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Picknickritt (je Person)",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Zahnpflege / Raspeln (je Pferd)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "557"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Sonnenuntergang / Abendritt (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Futterberatung / Fütterungsplan (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "558"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Führzügelritt (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Futterberatung / Futteranalyse (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "559"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Kinderritt / Ponyreiten (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Futterberatung / Raufutteranalyse (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "560"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Ponyreiten / Kindergeburtstag (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Futterberatung / Mineralstoffberatung (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "561"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterferien / Ferienlager (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Pferd einschläfern / Euthanasie Begleitung (Hinweis, Tierarzt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "562"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterferien Woche (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Pferd Tierbestattung / Abholung (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "563"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterferien Wochenende (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Pferd Tierkörperbeseitigung (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "564"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Schnupperreiten (je Person)",
-   "einheit": "C62",
+   "kat": "525 Gesundheit, Pflege und Zusatzleistungen",
+   "text": "Gesundheit Pferd Tierbestattung / Einzelkremation (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "565"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Übernachtung (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "566"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Verpflegung (je Person)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "567"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Ferienwohnung (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "568"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Heuhotel (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "569"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Gästepferd / Mietpferd (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "570"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Pferd mieten (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "571"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Reitbeteiligung (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "572"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Ausritt Gelände Reiterhof Pflegebeteiligung (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "573"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Gruppe (je Person)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "574"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Hochzeitskutsche (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "575"
-  },
-  {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Hochzeitskutsche mit Fahrer (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Sattel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "576"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Hochzeit Vorfahrt / Dekoration (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Trense / Zaumzeug",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "577"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Ausflugsfahrt (je Person)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Gebiss",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "578"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Planwagenfahrt (je Person)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Sattelgurt",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "579"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Schlittenfahrt (je Person)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Steigbügel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "580"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Weihnachtsmarkt (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Steigbügelriemen",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "581"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Stadtrundfahrt (je Person)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Satteldecke / Schabracke",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "582"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Fahrer / Kutscher (Stunde)",
-   "einheit": "HUR",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Sattelpad",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "583"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Bereitstellung Kutsche (je Tag)",
-   "einheit": "DAY",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reithelm",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "584"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Kutschfahrt Beleuchtung / Fackeln (Pauschale)",
-   "einheit": "LS",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reitstiefel",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "585"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Heilpädagogisches Reiten (Stunde)",
-   "einheit": "HUR",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reithose",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "586"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Therapeutisches Reiten Einzel (Stunde)",
-   "einheit": "HUR",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reithandschuhe",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "587"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Therapeutisches Reiten Gruppe (Stunde)",
-   "einheit": "HUR",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reitjacke / Turnierjacke",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "588"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Hippotherapie (Hinweis, medizinisch, Steuerberater prüft)",
-   "einheit": "LS",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Gerte / Peitsche",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "589"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Pferdegestütztes Coaching (Stunde)",
-   "einheit": "HUR",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Sporen",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "590"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Reitpädagogik (Stunde)",
-   "einheit": "HUR",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Longe",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "591"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Schulprojekt / Pferd erleben (je Person)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Longiergurt",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "592"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Reittherapie Ferienprogramm Pferd (je Person)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Halfter / Strick",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "593"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Showprogramm (Pauschale)",
-   "einheit": "LS",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Führkette",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "594"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Reitervorführung (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Bandagen (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "595"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Schaureiten (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Gamaschen / Streichkappen",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "596"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Quadrille (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Hufglocken",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "597"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Hochzeit Reiter (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Fliegenmaske / Fliegendecke",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "598"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Film- und Fotopferd (je Tag)",
-   "einheit": "DAY",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Abschwitzdecke",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "599"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Stuntpferd (je Tag)",
-   "einheit": "DAY",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Regendecke",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "600"
   },
   {
-   "kat": "550 Tourismus, Reiterferien und Freizeit",
-   "text": "Freizeit Event Pferdesportveranstaltung / Fotoshooting mit Pferd (je Einsatz)",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Stalldecke",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "601"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier ausrichten (Pauschale)",
-   "einheit": "LS",
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Putzbox / Putzzeug",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Hufkratzer / Bürste",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Mähnenspray / Schweifspray",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Pflegeprodukte (Hufpflege)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reiterbekleidung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reitkappe / Cap",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Sattelschrank",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Sattelbock",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Reitplatzbegrenzung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Hindernis / Cavaletti",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Futtereimer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Heunetz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Trinkeimer / Tränke",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Weidezaun / Zaunmaterial",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "575 Reitsport-Bedarf",
+   "text": "Ersatzteile (Schnallen, Riemen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Heu (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Heulage (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Stroh (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Einstreu Späne (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "629"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Hafer (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "630"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Müsli / Kraftfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "631"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Mash / Pellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "632"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Lecksteine",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "633"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Mineralfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "634"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Futterergänzung (Dose)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "635"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Leckerli / Möhren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "636"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Raufutter (je kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "637"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Kraftfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "638"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Salzleckstein (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "639"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Einstreu Hanf / Leinstroh",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "640"
+  },
+  {
+   "kat": "625 Futter und Einstreu",
+   "text": "Wasseraufbereiter / Zusatz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "641"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "651"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turniermeldegebühr",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände 1 Stunde (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "652"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Boxengebühr",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände 2 Stunden (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "653"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Starterlaubnis (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Halbtag (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "654"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Parcoursbau",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Tagesritt (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "655"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Richter (Vermittlung)",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Wanderritt (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "656"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Sprecher / Moderation",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Picknickritt (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "657"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Sanitäter (Vermittlung)",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Sonnenuntergang / Abendritt (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "658"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Turnier Zeitnahme / Meldestelle",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Führzügelritt (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "659"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Reitturnier-Catering (Vermittlung)",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Kinderritt / Ponyreiten (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "660"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Pferdeshow / Vorführung",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Ponyreiten / Kindergeburtstag (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "661"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Hoffest / Tag der offenen Tür",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterferien / Ferienlager (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "662"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Reitertag / Familienreiten",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterferien Woche (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "663"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Kinderreitfest",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterferien Wochenende (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "664"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Pferde-Schnuppertag",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Schnupperreiten (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "665"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Fahrturnier",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Übernachtung (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "666"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Rennbahn-Veranstaltung (Hinweis)",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Verpflegung (je Person)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "667"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Trail-Parcours / Gelassenheitsprüfung",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Ferienwohnung (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "668"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Reiterball / Feier (Vermittlung)",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Heuhotel (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "669"
   },
   {
-   "kat": "650 Veranstaltungen und Turniere",
-   "text": "Sponsoring / Werbefläche",
-   "einheit": "LS",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Gästepferd / Mietpferd (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "670"
   },
   {
-   "kat": "700 Sonstiges",
-   "text": "Beratung",
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Pferd mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "671"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Reitbeteiligung (je Monat)",
    "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "672"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Ausritt Gelände Reiterhof Pflegebeteiligung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "673"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Gruppe (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "674"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Hochzeitskutsche (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "675"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Hochzeitskutsche mit Fahrer (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "676"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Hochzeit Vorfahrt / Dekoration (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "677"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Ausflugsfahrt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "678"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Planwagenfahrt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "679"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Schlittenfahrt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "680"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Weihnachtsmarkt (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "681"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Stadtrundfahrt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "682"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Fahrer / Kutscher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "683"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Bereitstellung Kutsche (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "684"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Kutschfahrt Beleuchtung / Fackeln (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "685"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Heilpädagogisches Reiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "686"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Therapeutisches Reiten Einzel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "687"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Therapeutisches Reiten Gruppe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "688"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Hippotherapie (Hinweis, medizinisch, Steuerberater prüft)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "689"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Pferdegestütztes Coaching (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "690"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Reitpädagogik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "691"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Schulprojekt / Pferd erleben (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "692"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Reittherapie Ferienprogramm Pferd (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "693"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Showprogramm (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "694"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Reitervorführung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "695"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Schaureiten (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "696"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Quadrille (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "697"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Hochzeit Reiter (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "698"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Film- und Fotopferd (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "699"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Stuntpferd (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "700"
+  },
+  {
+   "kat": "650 Tourismus, Reiterferien und Freizeit",
+   "text": "Freizeit Event Pferdesportveranstaltung / Fotoshooting mit Pferd (je Einsatz)",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "701"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier ausrichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "726"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turniermeldegebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "727"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Boxengebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "728"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Starterlaubnis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "729"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Parcoursbau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "730"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Richter (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "731"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Sprecher / Moderation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "732"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Sanitäter (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "733"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Turnier Zeitnahme / Meldestelle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "734"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Reitturnier-Catering (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "735"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Pferdeshow / Vorführung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "736"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Hoffest / Tag der offenen Tür",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "737"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Reitertag / Familienreiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "738"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Kinderreitfest",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "739"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Pferde-Schnuppertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "740"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Fahrturnier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "741"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Rennbahn-Veranstaltung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "742"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Trail-Parcours / Gelassenheitsprüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "743"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Reiterball / Feier (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "744"
+  },
+  {
+   "kat": "725 Veranstaltungen und Turniere",
+   "text": "Sponsoring / Werbefläche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "745"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Pferdeverkauf (Provision)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "751"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Pferdevermittlung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "752"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Kaufberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "753"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Ankaufsuntersuchung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "754"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Pferdetransport zum Käufer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "755"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Verkaufspferd Beritt / Vorstellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "756"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Pferdeinserat / Foto / Video",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "757"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Pferdepass / Papiere (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "758"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Fohlen aufziehen (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "759"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Zucht / Deckakt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "760"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Stutenbetreuung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "761"
+  },
+  {
+   "kat": "750 Verkauf und Vermittlung",
+   "text": "Hengstvorstellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "762"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Inland je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "776"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Inland Pauschale (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "777"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Ausland je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "778"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Ausland Pauschale (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "779"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Einzeltransport (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "780"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Sammeltransport (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "781"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Hänger Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "782"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Pferdetransporter / LKW Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "783"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Begleitperson / Reiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "784"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "785"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Übernachtung Pferd (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "786"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Zollabfertigung / Gesundheitszeugnis (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "787"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Veterinärzeugnis / Genehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "788"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Fährtransport / Flugtransport (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "789"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Transportversicherung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "790"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Notfalltransport / Klinik (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "791"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Turnierfahrt / Turniertransport (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "792"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Pferdetransport Hängerverladehilfe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "793"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Vermittlungsprovision (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "794"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Verkaufsberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "795"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Verkaufsfoto / Video (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "796"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Verkaufsanzeige / Inserat (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "797"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Probereiten organisieren (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "798"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Kaufberatung / Begleitung AKU (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "799"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Kaufvertrag / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "800"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Übergabe / Einweisung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Pferd Verkauf (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Pony Verkauf (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Fohlen Verkauf (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Deckhengst Verkauf (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "775 Transport, Verkauf und Vermittlung (erweitert)",
+   "text": "Verkauf Pferd Pferdezubehör Verkauf (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "806"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Ballen Rundballen (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "826"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Ballen Kleinballen (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "827"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Ballen Quaderballen (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "828"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Ballen Heulage / Silage (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "829"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Ballen Heu je kg (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "830"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Heu Bio / Wiesenheu (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "831"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Heu Luzerne (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "832"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Heu Heu Cobs / Heucobs (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "833"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Stroh Kleinballen (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "834"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Stroh Rundballen (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "835"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Stroh Häckselstroh (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "836"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Stroh Strohpellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "837"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Einstreu Späne Ballen (Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "838"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Einstreu Späne Sack (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "839"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Einstreu Holzpellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "840"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Einstreu Hanfeinstreu (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "841"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Einstreu Strohpellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "842"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Hafer (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "843"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Gerste / Mais (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "844"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Müsli (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "845"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Pellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "846"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Mash (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "847"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Sportpferdefutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "848"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Fohlenfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "849"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Seniorenfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "850"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Zuchtstutenfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "851"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Pony-Futter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "852"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Kraftfutter Gesundheitsfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "853"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Mineralfutter (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "854"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Leckstein / Salzstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "855"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Elektrolyte (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "856"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Öl / Leinöl (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "857"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Kräuter / Kräutermischung (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "858"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Biotin / Hufpflege (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "859"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Gelenkfutter (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "860"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Magen-Futter (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "861"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Zusatz Futterergänzung (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "862"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Lieferung / Anlieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "863"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Lieferung / Abladen / Einlagern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "864"
+  },
+  {
+   "kat": "825 Futter und Raufutter (erweitert)",
+   "text": "Futter Lieferung / Futterlager (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "865"
+  },
+  {
+   "kat": "875 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "876"
+  },
+  {
+   "kat": "875 Sonstiges",
    "text": "Besichtigung / Stallführung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "702"
+   "nr": "877"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Kostenvoranschlag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "703"
+   "nr": "878"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "704"
+   "nr": "879"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "705"
+   "nr": "880"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "706"
+   "nr": "881"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "707"
+   "nr": "882"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Ausfall / Absage (Gebühr)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "708"
+   "nr": "883"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Mehraufwand nach Absprache",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "709"
+   "nr": "884"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Gutschein",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710"
+   "nr": "885"
   },
   {
-   "kat": "700 Sonstiges",
+   "kat": "875 Sonstiges",
    "text": "Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "711"
+   "nr": "886"
   }
  ]
 }
