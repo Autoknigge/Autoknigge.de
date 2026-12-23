@@ -13,7 +13,7 @@
   {
    "name": "Bau",
    "datei": "bau.json",
-   "beschreibung": "266 Positionen. Maurer, Rohbau und Trockenbau, Sonnenschutz, Markisen, Wintergärten: Mauerwerk, Beton, Putz, Fliesen, Trockenbau, Abbruch"
+   "beschreibung": "322 Positionen. Maurer, Trockenbau, Sonnenschutz, Wintergarten, Bauwerksabdichtung und Fugen"
   },
   {
    "name": "Bestatter",
@@ -53,7 +53,7 @@
   {
    "name": "Fliesenleger",
    "datei": "fliesenleger.json",
-   "beschreibung": "117 Positionen. Fliesenleger: Wand, Boden, Bad, Abdichtung, Reparatur"
+   "beschreibung": "137 Positionen. Fliesen, Abdichtung, Silikonfugen, Bad, Sanierung"
   },
   {
    "name": "Forstwirtschaft",
@@ -199,6 +199,11 @@
    "name": "Tattoo-Studio",
    "datei": "tattoo-studio.json",
    "beschreibung": "143 Positionen. Tattoo- und Piercingstudio: Tattoo je Größe und Technik, Piercing, Korrektur, Design, Pflege"
+  },
+  {
+   "name": "Tiefbau und Straßenbau",
+   "datei": "tiefbau-strassenbau.json",
+   "beschreibung": "274 Positionen. Erdarbeiten, Kanalisation, Asphalt, Pflaster, Fahrbahnmarkierung, Ampelanlagen"
   },
   {
    "name": "Tierarzt und Tierheilpraktiker",
