@@ -1,0 +1,2280 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Medicare",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Arbeitszeit Augenoptiker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Arbeitszeit Hörakustiker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Arbeitszeit Orthopädietechniker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Arbeitszeit Orthopädieschuhmacher",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Arbeitszeit Prothetiker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Arbeitszeit Sanitätshaus-Fachkraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Anpassung / Einstellung (nach Zeit)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Beratung / Versorgungsgespräch",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Hausbesuch / Heimversorgung (Zeit)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Zuschlag Express / Notversorgung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit und Anpassung",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Hausbesuchspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Kostenvoranschlag / Versorgungsplan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Genehmigung / Antrag Krankenkasse (Abwicklung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Rezept- / Verordnungsbearbeitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Zuzahlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Eigenanteil / Aufzahlung (Mehrkosten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Lieferung / Auslieferung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Altgerät-Entsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Leihgebühr / Leihgerät (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Wartungspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Bescheinigung / Attest",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Ausfallgebühr (nicht abgesagter Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Fernbrille komplett)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Lesebrille komplett)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Gleitsichtbrille komplett)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Bildschirmarbeitsplatzbrille)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Sonnenbrille mit Stärke)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Kinderbrille komplett)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brille (Sportbrille)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenfassung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenfassung (Kinder)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenglas Einstärken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenglas Gleitsicht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenglas Bifokal / Trifokal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenglas Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenglas Mineral (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Entspiegelung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Hartschicht / Kratzschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Blaulichtfilter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Tönung / Selbsttönende Gläser",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Polarisationsglas",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Verspiegelung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Hochbrechende Gläser",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Rahmen-/Gläser-Reparatur",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenreinigung / Pflege",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenputztuch / Reinigungsset",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenetui",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenkette / Brillenband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Optik – Brillen",
+   "text": "Brillenversicherung / Garantie",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen formstabil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen weich (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen weich Monatslinsen (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Tageslinsen (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Torische (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Multifokal (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen farbig",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Anpassung (Erstanpassung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Nachkontrolle",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Pflegemittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kontaktlinsen Aufbewahrung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Sehtest",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Sehtest erweitert (Refraktion)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Augeninnendruckmessung / Screening",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Netzhautfoto / Fundus-Screening",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Führerschein-Sehtest (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Sehschule / Sehtraining",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Kinder-Sehtest",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Beratung Sehhilfe / Brillenberatung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Brillenanpassung / Justierung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Brillenglas-Wechsel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Gläser einarbeiten / einschleifen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Lupe / Sehhilfe / Leselupe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Fernrohr / Fernglas (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Lichtschutz / Blendschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Optik – Kontaktlinsen und Service",
+   "text": "Vergrößernde Sehhilfen (Lupenbrille)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Hinter-dem-Ohr (HdO)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Im-Ohr (IdO)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Im-Gehörgang (CIC)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Receiver-in-Canal (RIC)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät digital Premium",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät digital Standard",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Basis (Kassenversorgung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Kinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Aufzahlung (Mehrkosten)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Batterie (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Akku / Ladestation",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Ohrpassstück / Otoplastik",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Schlauch / Schallschlauch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Hörgerätefilter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Trocknungsbox / Pflegeset",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Fernbedienung / Streamer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Bluetooth / App-Anbindung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät TV-Adapter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Mikrofon / Zubehör",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Reparatur",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Garantieverlängerung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Leihgerät (Testphase)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Hörakustik – Hörgeräte",
+   "text": "Hörgerät Versicherung / Wartungsvertrag",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörtest (Tonaudiometrie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Sprachaudiometrie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgeräteanpassung (Erstanpassung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgeräte-Feinanpassung / Nachanpassung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgeräte-Nachkontrolle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgerätereinigung / Service",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgeräte Wartung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Gehörschutz individuell (Stück / Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Gehörschutz Musiker",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Gehörschutz Schwimmen / Wasser",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Gehörschutz Schlafen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Otoplastik / Ohrabdruck",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Ohrenreinigung / Cerumenentfernung (Hinweis Arzt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Tinnitus-Beratung / Noiser",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörtraining / Hörtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Höranlage / FM-Anlage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Beratung Pflege / Hörsysteme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgerätebatterie Abo (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hausbesuch Anpassung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Hörgeräte-Sprachverarbeitung (Software-Update)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Telefon / Wecker für Schwerhörige",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "220 Hörakustik – Service und Gehörschutz",
+   "text": "Rauchmelder / Signalanlage Hörgeschädigte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen nach Maß (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen Weichbettung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen sensomotorisch (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen Sport (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen Kinder (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen Diabetiker (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuheinlagen Fußbettung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Fußbettung / Bettungseinlage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Fertigeinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Ballenrolle / Pelotte (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Fersensporn-Einlage (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Abrollhilfe (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuherhöhung / Schuhzurichtung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Orthopädischer Maßschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Orthopädischer Schuh Serienfertigung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Diabetiker-Schutzschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Verbandschuh / Therapieschuh",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Spezial-Komfortschuh",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuhreparatur (orthopädisch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schuhumbau / Zurichtung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Schaftanpassung / Weitung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Kompressionsstrümpfe (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Kompressionsstrümpfe Maßanfertigung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Anziehhilfe für Kompressionsstrümpfe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Fußpflege / Fußanalyse (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Ganganalyse / Fußdruckmessung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Orthopädie – Einlagen und Schuhe",
+   "text": "Barfuß-Vermessung / Fußscan",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "326"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Handgelenkbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "327"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Daumenorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "328"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Ellenbogenbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "329"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Epicondylitisbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "330"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Schulterbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "331"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Rucksackbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "332"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Rückenorthese (Stütze)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "333"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Lendenwirbelsäulen-Orthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "334"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Halswirbelsäulen-Stütze (Krawatte)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "335"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Halskrause (Cervicalstütze)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "336"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Knieorthese (Kniebandage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "337"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Knieorthese mit Gelenken",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "338"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Kniescheibenstabilisator",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "339"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Oberschenkelbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "340"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Sprunggelenkorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "341"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Sprunggelenkbandage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "342"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Fußheberorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "343"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Unterschenkelorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "344"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Fußorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "345"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Hüftorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "346"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Handorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "347"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Armorthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "348"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Bandage Rippenbruch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "349"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Schienen (Handgelenk / Finger)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "350"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Gipsersatz / Cast",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "351"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Lagerungsschiene",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "352"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Nachtlagerungsschiene",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "353"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Skoliose-Korsett",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "354"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Stützkorsett",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "355"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Orthesen Kinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "356"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Orthese nach Maß (Maßanfertigung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "357"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Orthese Reparatur / Anpassung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "358"
+  },
+  {
+   "kat": "320 Orthopädie – Orthesen und Bandagen",
+   "text": "Orthese Zubehör / Ersatzteile",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "359"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Beinprothese Unterschenkel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Beinprothese Oberschenkel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Beinprothese Kniegelenk",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Beinprothese Hüftexartikulation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Armprothese (Unterarm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Armprothese (Oberarm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Handprothese kosmetisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Handprothese myoelektrisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Fußprothese / Prothesenfuß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesenschaft (Maßanfertigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesenschaft (Nachanfertigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesen-Liner / Silikonliner",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesenstrumpf (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesenkosmetik / Verkleidung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesen-Wartung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesen-Reparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesen-Anpassung / Gangschulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Interimsprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Sportprothese (Lauf / Schwimm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "378"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Wasserfeste Prothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "379"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Mammaprothese / Brustprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "380"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Epithese (Gesicht / Ohr / Nase)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "381"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Epithesen-Pflege / Set",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "382"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Orthopädische Kinderprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "383"
+  },
+  {
+   "kat": "330 Prothetik",
+   "text": "Prothesen-Zubehör / Ersatzteile",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "384"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Gehstock",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "385"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Gehstock höhenverstellbar",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "386"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Unterarmgehstütze (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "387"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollator Standard",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "388"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollator leicht / Aluminium",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "389"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollator mit Sitz / Korb",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "390"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollator Outdoor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "391"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollator Indoor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "392"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Gehgestell / Gehbock",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "393"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Gehhilfe Zubehör (Korb, Tablett)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "394"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollstuhl Standard (Leih / Miete)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "395"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollstuhl Leichtgewicht",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "396"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollstuhl faltbar (Kauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "397"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Elektrorollstuhl (Miete / Kauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "398"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Elektromobil / Scooter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "399"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Aufstehhilfe / Sessel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3100"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Treppensteighilfe (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3101"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Kommunikationshilfen (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3102"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Sitzkissen / Dekubitus-Kissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3103"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollstuhl-Zubehör",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3104"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Gehstockhalter / Schutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3105"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollator-Reparatur",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3106"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Rollstuhl-Reparatur",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3107"
+  },
+  {
+   "kat": "340 Mobilität und Gehhilfen",
+   "text": "Mobilitätstraining / Einweisung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "3108"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Badewannenlifter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Duschhocker / Duschstuhl",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Toilettensitzerhöhung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Haltegriff / Stützgriff",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Pflegebett (Miete)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Pflegebett (Kauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Dekubitus-Matratze",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Lagerungshilfe / Lagerungskissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Blutdruckmessgerät",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Blutzuckermessgerät",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Inhalationsgerät",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Stützstrumpf / Thrombosestrumpf",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Kompressionsbinde",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Bruchband / Leibbinde",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Inkontinenzhilfe (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Pflegehilfsmittel (Handschuhe, Desinfektion)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Greifhilfe / Anziehhilfe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Strumpfanzieher",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Essen- / Trinkhilfe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Telefonhilfe / Notruf",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Bettschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Fieberthermometer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Hausnotruf (Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Sanitäts- und Pflegehilfsmittel",
+   "text": "Medikamentendispenser / Pillendose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "423"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Erstversorgung / Erstgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Maßnahme (Abdruck, Gipsabdruck, 3D-Scan)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Anprobe / Testversorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Versorgung mit Probebrille / Probeversorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Nachsorge / Kontrolle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Anpassung an veränderte Körperform",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Versorgung Kinder (Nachsorge)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Reparaturauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Wartungsvertrag (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Gutachten / Befundbericht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Dokumentation Versorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Rezept / Verordnung prüfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Versorgung vor Ort (Pflegeheim)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Einweisung / Schulung Umgang",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Wiedereinsatz / Wiederaufbereitung Hilfsmittel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Versorgungsleistungen",
+   "text": "Hilfsmittel-Rücknahme / Entsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Garantiearbeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
