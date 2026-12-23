@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Fahrdienste und Taxi",
+ "name": "Fahrdienste, Taxi und Kurier",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -1435,6 +1435,1590 @@
    "preis": 0,
    "ust": 19,
    "nr": "411"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Kurierfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Paketzusteller (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Lieferfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Fahrradkurier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Motorradkurier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Transporterfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "LKW-Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Beifahrer / Packer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Möbelträger / Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Disponent / Leitstelle (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Lagerarbeiter / Kommissionierer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Wartezeit (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Wartezeit (je Minute)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Zuschlag Sonn- und Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Zuschlag Express / Sofortkurier",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Kurier und Lieferung – Arbeitszeit",
+   "text": "Zuschlag Wochenende",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Tagespauschale Kurier (Fahrer + Fahrzeug)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Tagespauschale Transporter",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Tagespauschale Lastenrad / E-Bike",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Tagespauschale Motorradkurier",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Halbtagespauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Wochenpauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Monatspauschale (Dauerkurier)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Rahmenvertrag / Dauerauftrag",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Mindestumsatz / Mindestpauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "520 Kurier und Lieferung – Pauschalen",
+   "text": "Tourenpauschale (feste Tour)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Anfahrtspauschale / Abholpauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Kilometerpreis (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Fahrzeugpauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "529"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Maut / Fährgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "530"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Parkgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "531"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Kraftstoffzuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Innenstadt / Umweltzone",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "533"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Stau / Verkehrslage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Sperrgut / Übergröße",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Gefahrgut (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Temperaturkontrolle / Kühlware",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Wert / Versicherung (Wertversand)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Nachnahme (Inkasso)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Inselzustellung / Außenbereich",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zuschlag Zweitversuch / Wiederholzustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Rücksendung (je Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "542"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Standgeld / Lagerung (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Abholschein / Dokumentation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Lieferschein / Zustellnachweis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Verpackungsmaterial (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Verpackungspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Versandkarton / Palette (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "548"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Sendungsverfolgung / Tracking (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "549"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Bearbeitungsgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "550"
+  },
+  {
+   "kat": "530 Kurier und Lieferung – Nebenkosten",
+   "text": "Zahlungsgebühr (Karte / Barzahlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "551"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Expresskurier innerhalb der Stadt (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "552"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Expresskurier Stadt + Umland (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "553"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Sofortkurier / Direktfahrt (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "554"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Direktfahrt Stadt (Festpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "555"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Direktfahrt Region (Festpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "556"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Direktfahrt bundesweit (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "557"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Standard (3–4 Stunden)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "558"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Standard (Same-Day)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "559"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Overnight / Nachtkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "560"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Abendzustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "561"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Zeitfenster (2 Stunden)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "562"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Fahrradkurier (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "563"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Fahrradkurier Zone (je Zone)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "564"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Motorradkurier (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "565"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Dokumentenkurier / Aktenkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "566"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Medizinischer Kurier (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "567"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Laborkurier / Proben (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "568"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Apothekenkurier / Medikamente (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "569"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Blutkonserven / Organtransport (Hinweis, Fachbetrieb)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "570"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Gerichtskurier / Behördenkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "571"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Notariatskurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "572"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Ersatzteilkurier / Werkstattkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "573"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Blumen- / Geschenkkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "574"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Wertpakete (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "575"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Wertsachen / Schmuck (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "576"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Kunstwerke / Kunsttransport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "577"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Instrumente / Musikinstrumente",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "578"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Fahrzeugteile",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "579"
+  },
+  {
+   "kat": "540 Kurierdienste (Same-Day)",
+   "text": "Kurier Messegut",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "580"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket bis 2 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "581"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket bis 5 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "582"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket bis 10 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "583"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket bis 20 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "584"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket bis 31,5 kg (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "585"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Sperrgut (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "586"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Express (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "587"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Nachnahme (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "588"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Wertversand (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "589"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Samstagszustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "590"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Sonntags- / Feiertagszustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "591"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Abendzustellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "592"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Wunschtermin / Zeitfenster",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "593"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Abholung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "594"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Rücksendung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "595"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paket Selbstabholer / Paketshop (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "596"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paketzustellung Letzte Meile (je Stopp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "597"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paketzustellung (je Stopp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "598"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paketzustellung Mehrfachabholung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "599"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paketzustellung Retouren-Service",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5100"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Zustellung an Packstation (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5101"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Lieferung an Nachbarn / Ablage (Zustellnachweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5102"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Paketzustellung Auslandsversand (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5103"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Zollabwicklung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "5104"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Importumsatzsteuer (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "5105"
+  },
+  {
+   "kat": "550 Paketzustellung",
+   "text": "Versandversicherung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "5106"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung (je Bestellung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5107"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5108"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung Nachtzuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5109"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung Mindestbestellwert-Zuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5110"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Essenslieferung Fahrradkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5111"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Getränkelieferung (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5112"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Lebensmittel-Lieferung (Supermarkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5113"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Wochenmarkt-Lieferung / Abokiste",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5114"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Apothekenlieferung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5115"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Blumenlieferung (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5116"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Geschenklieferung / Paketshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5117"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Einkaufsservice / Besorgungsfahrt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5118"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Besorgungsfahrt (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5119"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Einkaufsservice Senioren (je Einkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5120"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Botengang (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5121"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Botengang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5122"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Zeitung / Zeitschriften zustellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5123"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Brötchen- / Frühstücksservice (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5124"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Büro-Lieferung / Catering-Lieferung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5125"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Möbellieferung (Haus, je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5126"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Möbellieferung mit Aufbau (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5127"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Elektrogeräte-Lieferung (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5128"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Elektrogeräte-Lieferung mit Anschluss",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5129"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Getränkemarkt-Lieferung (je Kiste)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5130"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Baustoff-Lieferung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5131"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Brennstofflieferung / Pellets (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5132"
+  },
+  {
+   "kat": "560 Lieferdienst (Essen und Waren)",
+   "text": "Waschmaschine / Kühlschrank liefern und anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5133"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Transporter 3,5 t (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5134"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Transporter 3,5 t (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5135"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Transporter 3,5 t (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5136"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Kleintransporter (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5137"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Sprinter / Kastenwagen (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5138"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "LKW 7,5 t (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5139"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "LKW bis 12 t (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5140"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Anhänger (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5141"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Möbeltransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5142"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Umzugstransport (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5143"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Sperrmülltransport / Entsorgungsfahrt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5144"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Palettenversand (je Palette)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5145"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Stückgut / Teilladung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5146"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Komplettladung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5147"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Kühltransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5148"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Schwertransport / Sondertransport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5149"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Pkw-Überführung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5150"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Fahrzeugtransport / Autotransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5151"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Maschinentransport (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5152"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Kran / Ladekran / Hubwagen (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5153"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Ladehilfe / Be- und Entladung (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5154"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Verpackung / Verladung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5155"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Transportversicherung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "5156"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Lieferung Ausland (EU, je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5157"
+  },
+  {
+   "kat": "570 Transport und Spedition (klein)",
+   "text": "Grenzüberschreitender Transport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5158"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Lagerung (je Palettenplatz / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5159"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Lagerung (je Quadratmeter / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5160"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Kommissionierung (je Auftrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5161"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Verpacken / Konfektionieren (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5162"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Etikettierung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5163"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Retourenabwicklung (je Retoure)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5164"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Fulfillment (je Bestellung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5165"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Wareneingang / Inventur (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5166"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Lagerverwaltung (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5167"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Zwischenlager / Hub (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5168"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Versandabwicklung / Frankierung (je Sendung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5169"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Retourenlager / Aufarbeitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5170"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Lieferdienst-App / Software (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5171"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Routenplanung (je Tour)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5172"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Tourenplanung / Disposition (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5173"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Zustell- und Abholservice für Firmen (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5174"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Postservice / Hauspost (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5175"
+  },
+  {
+   "kat": "580 Logistik und Lager",
+   "text": "Postlauf / interne Zustellung (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5176"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Medikamenten- / Arzneimitteltransport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5177"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Probentransport Labor (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5178"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Transport Kühlware Pharma (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5179"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Wertgutbegleitung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5180"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Geldtransport (Hinweis, nur zugelassen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5181"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Dokumententransport vertraulich (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5182"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Akten- und Datenträgervernichtung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5183"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Archivtransport / Aktenlager (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5184"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Kunst- / Gemäldetransport mit Verpackung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5185"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Klaviertransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5186"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Tiertransport (Hinweis, Genehmigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5187"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Blumen- und Pflanzentransport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5188"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Messe- und Eventtransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5189"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Bühnen- und Technik-Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5190"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Ausstellungsstücke / Exponate",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5191"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Baustellenbelieferung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5192"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Ersatzteil-Notdienst (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5193"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Schlüsselübergabe / Schlüsselkurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5194"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Sperrmüll / Hausrat abholen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5195"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Rücknahme Altgeräte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5196"
+  },
+  {
+   "kat": "590 Spezielle Kurier- und Transportdienste",
+   "text": "Fahrdienst für Pakete / Mitarbeiter-Kurier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5197"
   },
   {
    "kat": "910 Sonstiges",
