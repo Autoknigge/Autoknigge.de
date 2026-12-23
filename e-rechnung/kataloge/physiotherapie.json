@@ -5,2148 +5,2148 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Behandlungszeit (nach Zeit)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Erstbefund / Erstuntersuchung",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Befundaufnahme / Anamnese",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Verlaufskontrolle / Folgebefund",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Beratung / Therapieplanung",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Bewegungsanalyse / Ganganalyse",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Haltungsanalyse",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01007"
+   "nr": "007"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Hausbesuch (Zeit)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01008"
+   "nr": "008"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Fahrtzeit",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01009"
+   "nr": "009"
   },
   {
-   "kat": "010 Zeit und Befund",
+   "kat": "000 Zeit und Befund",
    "text": "Schriftlicher Befundbericht",
    "einheit": "HUR",
    "preis": 0,
    "ust": 0,
-   "nr": "01010"
+   "nr": "010"
   },
   {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik Einzel (20 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11001"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik Einzel (30 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11002"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik Einzel (45 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11003"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik Einzel (60 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11004"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik Gruppe (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11005"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik am Gerät (KG-Gerät)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11006"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik ZNS (Bobath)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11007"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik ZNS (Vojta)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11008"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik ZNS (PNF)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11009"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Atemtherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11010"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik bei Mukoviszidose",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11011"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik Kinder",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11012"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Säuglingsgymnastik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11013"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Rückenschule (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11014"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Beckenbodentraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11015"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Schwangerschaftsgymnastik / Rückbildungsgymnastik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11016"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Osteoporose-Gymnastik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11017"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Herz-Kreislauf-Training",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11018"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Wirbelsäulengymnastik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11019"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Medizinische Trainingstherapie (MTT)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11020"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Krankengymnastik im Bewegungsbad",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11021"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Gangschulung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11022"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Sturzprophylaxe / Gleichgewichtstraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11023"
-  },
-  {
-   "kat": "110 Krankengymnastik",
-   "text": "Haltungs- und Bewegungsschulung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11024"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Manuelle Therapie (Einzel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12001"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Klassische Massage (20 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12002"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Klassische Massage (30 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12003"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Teilmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12004"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Ganzkörpermassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12005"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Bindegewebsmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12006"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Segmentmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12007"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Colonmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12008"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Fußreflexzonenmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12009"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Reflexzonentherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12010"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Triggerpunktbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12011"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Faszientherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12012"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Myofasziale Release",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12013"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Kiefergelenksbehandlung (CMD)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12014"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Lymphdrainage (30 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12015"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Lymphdrainage (45 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12016"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Lymphdrainage (60 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12017"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Kompressionsbandage anlegen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12018"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Kinesio-Taping",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12019"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Craniosacrale Therapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12020"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Osteopathie (Hinweis Qualifikation)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12021"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Chirotherapie (Hinweis Qualifikation)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12022"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Dorn- / Breuss-Methode",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12023"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Narbenbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12024"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Sportmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12025"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Hot-Stone-Massage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12026"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Wirbelsäulenbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12027"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Schulter-Nacken-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12028"
-  },
-  {
-   "kat": "120 Manuelle Therapie und Massage",
-   "text": "Tiefenmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "12029"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Wärmetherapie (Heißluft / Rotlicht)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13001"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Fango / Packung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13002"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Heiße Rolle",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13003"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Kältetherapie / Eisanwendung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13004"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Kryotherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13005"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Elektrotherapie (Reizstrom)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13006"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Ultraschalltherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13007"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Iontophorese",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13008"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "TENS",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13009"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Interferenzstrom",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13010"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Magnetfeldtherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13011"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Lasertherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13012"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Stoßwellentherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13013"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Hydrotherapie / Güsse",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13014"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Kneipp-Anwendungen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13015"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Bäder (Teilbad / Vollbad)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13016"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Unterwassermassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13017"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Extension / Traktion",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13018"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Inhalation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13019"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Saugwellentherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13020"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Schlingentisch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13021"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Elektrostimulation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13022"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Vibrationstraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13023"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Bewegungsbad (Aqua-Gymnastik)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13024"
-  },
-  {
-   "kat": "130 Physikalische Therapie",
-   "text": "Aqua-Fitness (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "13025"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Ergotherapie Einzel",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21001"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Ergotherapie Gruppe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21002"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Ergotherapie Kinder",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21003"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Motorisch-funktionelle Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21004"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Sensorische Integration",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21005"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Hirnleistungstraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21006"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Handtherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21007"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Hilfsmittelberatung / Wohnraumanpassung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21008"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Logopädie Einzel",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21009"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Logopädie Gruppe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21010"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Stimmtherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21011"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Sprachtherapie Kinder",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21012"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Schlucktherapie (Dysphagie)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21013"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Podologie / medizinische Fußpflege (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21014"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Neurologische Therapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21015"
-  },
-  {
-   "kat": "210 Ergotherapie und Logopädie",
-   "text": "Rehabilitation nach Schlaganfall",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21016"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Rückenfit-Kurs (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22001"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Pilates (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22002"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Yoga-Kurs (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22003"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Funktionelles Training",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22004"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Faszientraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22005"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Gesundheitssport-Kurs",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22006"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Präventionskurs (§ 20 SGB V, Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22007"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Seniorengymnastik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22008"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Betriebliche Gesundheitsförderung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22009"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Gesundheitsvortrag / Workshop",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22010"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Personal Training / Therapeutisches Training",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22011"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Entspannungskurs",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22012"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Wellnessmassage (Selbstzahler)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22013"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Aromaölmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22014"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Wellness-Paket",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22015"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Schnuppertermin / Probebehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22016"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "10er-Karte Selbstzahler",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22017"
-  },
-  {
-   "kat": "220 Prävention und Wellness (Selbstzahler)",
-   "text": "Gutschein",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22018"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Einzelstunde (60 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23001"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Einzelstunde (90 Min.)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23002"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Gruppenstunde (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23003"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Kurs (8 Wochen, je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23004"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Kurs (10er-Karte)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23005"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Monatsabo",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23006"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Hatha-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23007"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Vinyasa-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23008"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yin-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23009"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Kundalini-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23010"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Ashtanga-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23011"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Power-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23012"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Hot-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23013"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Faszien-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23014"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Rücken-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23015"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga für Schwangere (Pränatal)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23016"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga nach der Geburt (Rückbildung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23017"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga für Kinder",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23018"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga für Senioren / Stuhl-Yoga",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23019"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga für Anfänger",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23020"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga am Arbeitsplatz / Betrieb",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23021"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Online-Kurs / Livestream",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23022"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Retreat (Wochenende, je Person)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23023"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Retreat (Woche, je Person)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23024"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Workshop (halbtägig)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23025"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga Workshop (ganztägig)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23026"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Yoga-Lehrerausbildung (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23027"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Atemübungen / Pranayama",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23028"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Meditation (Einzelstunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23029"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Meditationskurs (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23030"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Achtsamkeitstraining MBSR (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23031"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Progressive Muskelentspannung (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23032"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Autogenes Training (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23033"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Fantasiereisen / Entspannungsreise",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23034"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Klangschalen-Entspannung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23035"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Klangmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23036"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Tiefenentspannung / Yoga Nidra",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23037"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Mentaltraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23038"
-  },
-  {
-   "kat": "230 Yoga und Achtsamkeit",
-   "text": "Stressbewältigung / Burnout-Prävention",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23039"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Pilates Einzelstunde",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24001"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Pilates Gruppe (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24002"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Pilates Matte / Gerät",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24003"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Rückenfit (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24004"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Faszientraining (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24005"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Qi Gong (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24006"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Tai Chi (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24007"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Feldenkrais (Einzel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24008"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Feldenkrais (Gruppe, je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24009"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Alexander-Technik (Einzel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24010"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Franklin-Methode",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24011"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Spiraldynamik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24012"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Beckenbodentraining (Gruppe)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24013"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Beckenboden Einzel",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24014"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Wirbelsäulengymnastik (Gruppe)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24015"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Osteoporose-Gruppe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24016"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Gleichgewichtstraining Senioren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24017"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Sturzprophylaxe Gruppe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24018"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Aqua-Gymnastik (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24019"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Nordic Walking (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24020"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Lauftraining / Laufschule",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24021"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Functional Training",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24022"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Zirkeltraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24023"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Seniorenfitness",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24024"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Kinderturnen / Kinderfitness",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24025"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Krebs-Nachsorge-Sport (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24026"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Reha-Sport (Hinweis, Verordnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24027"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Herzsport (Hinweis, Verordnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24028"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Diabetessport (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24029"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Trainingsplan erstellen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24030"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Personal Training (Gesundheit)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24031"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Haltungstraining / Haltungsschule",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24032"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Büro-Gymnastik / Ergonomie-Beratung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24033"
-  },
-  {
-   "kat": "240 Bewegung und Gesundheitssport",
-   "text": "Betriebliches Gesundheitsmanagement (Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24034"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungsberatung Erstgespräch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25001"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungsberatung Folgetermin",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25002"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungsplan erstellen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25003"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Gewichtsmanagement-Programm",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25004"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungsberatung bei Unverträglichkeit",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25005"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungsberatung Diabetes",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25006"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungsberatung Sport",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25007"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Ernährungskurs (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25008"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Kochkurs gesund (je Teilnehmer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25009"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Gesundheitscoaching (Einzel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25010"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Gesundheitscoaching (Gruppe)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25011"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Lifestyle- / Präventionsberatung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25012"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Rauchentwöhnung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25013"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Schlafberatung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25014"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Stressberatung / Entspannungsberatung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25015"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Raucherentwöhnung (Gruppe)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25016"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Gesundheits-Check (Vitalwerte, Blutdruck, Körperanalyse)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25017"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Körperanalyse / Bioimpedanz",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25018"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Trainings- und Bewegungsberatung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25019"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Online-Gesundheitsberatung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25020"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Telefonberatung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25021"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Vortrag / Seminar Gesundheit",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25022"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Gesundheitstag (Betrieb)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25023"
-  },
-  {
-   "kat": "250 Ernährung und Gesundheitsberatung",
-   "text": "Gesundheitspass / Dokumentation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25024"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Ambulante Reha / Anschlussbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31001"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Postoperative Nachbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31002"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Sporttherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31003"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Trainingstherapie Reha",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31004"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Schulterreha",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31005"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Kniereha / Endoprothese",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31006"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Hüftreha / Endoprothese",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31007"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Rückenreha",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31008"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Neurologische Reha",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31009"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Herzgruppe / Lungensport (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31010"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Prothesen- / Orthesentraining",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31011"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Kinesiologisches Taping",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31012"
-  },
-  {
-   "kat": "310 Rehabilitation",
-   "text": "Rehapaket (Serie)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31013"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Theraband / Gymnastikband",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41001"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Gymnastikball",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41002"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Faszienrolle",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41003"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Kinesio-Tape (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41004"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Wärmekissen / Kirschkernkissen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41005"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Kältepack / Coolpack",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41006"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Massageöl / Massagecreme",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41007"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Einmalauflage / Liegenpapier",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41008"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Lagerungshilfe / Kissen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41009"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Gleichgewichtskissen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41010"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Rückenstütze / Lordosekissen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41011"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Bandage / Orthese",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41012"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Gehstützen / Hilfsmittel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41013"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Hanteln / Kleingerät",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41014"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Fußeinlagen / Einlagenberatung",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41015"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Pflegeprodukte (Salbe / Gel)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41016"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Fitnessmatte",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41017"
-  },
-  {
-   "kat": "410 Hilfsmittel und Material",
-   "text": "Heimtrainingsprogramm (Material)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41018"
-  },
-  {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Hausbesuchspauschale / Wegepauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90001"
+   "nr": "011"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Fahrtkosten je km",
    "einheit": "KMT",
    "preis": 0,
    "ust": 0,
-   "nr": "90002"
+   "nr": "012"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Ausfallhonorar (nicht abgesagter Termin)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90003"
+   "nr": "013"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Rezeptbearbeitung / Verwaltungspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90004"
+   "nr": "014"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Zuzahlung (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90005"
+   "nr": "015"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Bescheinigung / Attest",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90006"
+   "nr": "016"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Therapiebericht an Arzt",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90007"
+   "nr": "017"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Rechnungsduplikat",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90008"
+   "nr": "018"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Zuschlag Sonn- und Feiertag",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90009"
+   "nr": "019"
   },
   {
-   "kat": "900 Nebenkosten und Pauschalen",
+   "kat": "011 Nebenkosten und Pauschalen",
    "text": "Zuschlag Abend / Samstag",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90010"
+   "nr": "020"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (20 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (30 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (45 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (60 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik Gruppe (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik am Gerät (KG-Gerät)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik ZNS (Bobath)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik ZNS (Vojta)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik ZNS (PNF)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Atemtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik bei Mukoviszidose",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Säuglingsgymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Rückenschule (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Beckenbodentraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Schwangerschaftsgymnastik / Rückbildungsgymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Osteoporose-Gymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Herz-Kreislauf-Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Wirbelsäulengymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Medizinische Trainingstherapie (MTT)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Krankengymnastik im Bewegungsbad",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Gangschulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Sturzprophylaxe / Gleichgewichtstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Krankengymnastik",
+   "text": "Haltungs- und Bewegungsschulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "124"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Manuelle Therapie (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "125"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Klassische Massage (20 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "126"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Klassische Massage (30 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "127"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Teilmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "128"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Ganzkörpermassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "129"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Bindegewebsmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "130"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Segmentmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "131"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Colonmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "132"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Fußreflexzonenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "133"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Reflexzonentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "134"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Triggerpunktbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "135"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Faszientherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "136"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Myofasziale Release",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "137"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Kiefergelenksbehandlung (CMD)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "138"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Lymphdrainage (30 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "139"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Lymphdrainage (45 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "140"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Lymphdrainage (60 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "141"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Kompressionsbandage anlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "142"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Kinesio-Taping",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "143"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Craniosacrale Therapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "144"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Osteopathie (Hinweis Qualifikation)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "145"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Chirotherapie (Hinweis Qualifikation)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "146"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Dorn- / Breuss-Methode",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "147"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Narbenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "148"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Sportmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "149"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Hot-Stone-Massage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "150"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Wirbelsäulenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Schulter-Nacken-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "125 Manuelle Therapie und Massage",
+   "text": "Tiefenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Wärmetherapie (Heißluft / Rotlicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Fango / Packung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Heiße Rolle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Kältetherapie / Eisanwendung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Kryotherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Elektrotherapie (Reizstrom)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Ultraschalltherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Iontophorese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "TENS",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Interferenzstrom",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Magnetfeldtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Lasertherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Stoßwellentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Hydrotherapie / Güsse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Kneipp-Anwendungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Bäder (Teilbad / Vollbad)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "169"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Unterwassermassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Extension / Traktion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "171"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Inhalation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "172"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Saugwellentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "173"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Schlingentisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "174"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Elektrostimulation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "175"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Vibrationstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "176"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Bewegungsbad (Aqua-Gymnastik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "177"
+  },
+  {
+   "kat": "154 Physikalische Therapie",
+   "text": "Aqua-Fitness (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "178"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Ergotherapie Einzel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Ergotherapie Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Ergotherapie Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Motorisch-funktionelle Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Sensorische Integration",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Hirnleistungstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Handtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Hilfsmittelberatung / Wohnraumanpassung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Logopädie Einzel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Logopädie Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Stimmtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Sprachtherapie Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Schlucktherapie (Dysphagie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Podologie / medizinische Fußpflege (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Neurologische Therapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Ergotherapie und Logopädie",
+   "text": "Rehabilitation nach Schlaganfall",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "216"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Rückenfit-Kurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Pilates (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Yoga-Kurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Funktionelles Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Faszientraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Gesundheitssport-Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Präventionskurs (§ 20 SGB V, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Seniorengymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Betriebliche Gesundheitsförderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Gesundheitsvortrag / Workshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Personal Training / Therapeutisches Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Entspannungskurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Wellnessmassage (Selbstzahler)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Aromaölmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Wellness-Paket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Schnuppertermin / Probebehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "10er-Karte Selbstzahler",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "217 Prävention und Wellness (Selbstzahler)",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Einzelstunde (60 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Einzelstunde (90 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Gruppenstunde (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Kurs (8 Wochen, je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Kurs (10er-Karte)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Monatsabo",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Hatha-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Vinyasa-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yin-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Kundalini-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Ashtanga-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Power-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Hot-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Faszien-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Rücken-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga für Schwangere (Pränatal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga nach der Geburt (Rückbildung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga für Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga für Senioren / Stuhl-Yoga",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga für Anfänger",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga am Arbeitsplatz / Betrieb",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Online-Kurs / Livestream",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Retreat (Wochenende, je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Retreat (Woche, je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Workshop (halbtägig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga Workshop (ganztägig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Yoga-Lehrerausbildung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Atemübungen / Pranayama",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Meditation (Einzelstunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Meditationskurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Achtsamkeitstraining MBSR (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Progressive Muskelentspannung (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Autogenes Training (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Fantasiereisen / Entspannungsreise",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Klangschalen-Entspannung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Klangmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Tiefenentspannung / Yoga Nidra",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Mentaltraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "235 Yoga und Achtsamkeit",
+   "text": "Stressbewältigung / Burnout-Prävention",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Pilates Einzelstunde",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Pilates Gruppe (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Pilates Matte / Gerät",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Rückenfit (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Faszientraining (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Qi Gong (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Tai Chi (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Feldenkrais (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Feldenkrais (Gruppe, je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Alexander-Technik (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Franklin-Methode",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Spiraldynamik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Beckenbodentraining (Gruppe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Beckenboden Einzel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Wirbelsäulengymnastik (Gruppe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Osteoporose-Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Gleichgewichtstraining Senioren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Sturzprophylaxe Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Aqua-Gymnastik (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Nordic Walking (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Lauftraining / Laufschule",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Functional Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Zirkeltraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Seniorenfitness",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Kinderturnen / Kinderfitness",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Krebs-Nachsorge-Sport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Reha-Sport (Hinweis, Verordnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Herzsport (Hinweis, Verordnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Diabetessport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Trainingsplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Personal Training (Gesundheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Haltungstraining / Haltungsschule",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Büro-Gymnastik / Ergonomie-Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "274 Bewegung und Gesundheitssport",
+   "text": "Betriebliches Gesundheitsmanagement (Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungsberatung Erstgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungsberatung Folgetermin",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungsplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Gewichtsmanagement-Programm",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungsberatung bei Unverträglichkeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungsberatung Diabetes",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungsberatung Sport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Ernährungskurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Kochkurs gesund (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Gesundheitscoaching (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Gesundheitscoaching (Gruppe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Lifestyle- / Präventionsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Rauchentwöhnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Schlafberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Stressberatung / Entspannungsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Raucherentwöhnung (Gruppe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Gesundheits-Check (Vitalwerte, Blutdruck, Körperanalyse)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Körperanalyse / Bioimpedanz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Trainings- und Bewegungsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Online-Gesundheitsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Telefonberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Vortrag / Seminar Gesundheit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Gesundheitstag (Betrieb)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "308 Ernährung und Gesundheitsberatung",
+   "text": "Gesundheitspass / Dokumentation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Ambulante Reha / Anschlussbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Postoperative Nachbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Sporttherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Trainingstherapie Reha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Schulterreha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Kniereha / Endoprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Hüftreha / Endoprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Rückenreha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Neurologische Reha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Herzgruppe / Lungensport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Prothesen- / Orthesentraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Kinesiologisches Taping",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Rehabilitation",
+   "text": "Rehapaket (Serie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "413"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Theraband / Gymnastikband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Gymnastikball",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Faszienrolle",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Kinesio-Tape (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Wärmekissen / Kirschkernkissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Kältepack / Coolpack",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Massageöl / Massagecreme",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Einmalauflage / Liegenpapier",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Lagerungshilfe / Kissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Gleichgewichtskissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Rückenstütze / Lordosekissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Bandage / Orthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Gehstützen / Hilfsmittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Hanteln / Kleingerät",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Fußeinlagen / Einlagenberatung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Pflegeprodukte (Salbe / Gel)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Fitnessmatte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Hilfsmittel und Material",
+   "text": "Heimtrainingsprogramm (Material)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "600 Sonstiges",
    "text": "Kostenvoranschlag",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91001"
+   "nr": "601"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91002"
+   "nr": "602"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91003"
+   "nr": "603"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91004"
+   "nr": "604"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Gutschein",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91005"
+   "nr": "605"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91006"
+   "nr": "606"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Mehraufwand nach Absprache",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91007"
+   "nr": "607"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "600 Sonstiges",
    "text": "Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91008"
+   "nr": "608"
   }
  ]
 }

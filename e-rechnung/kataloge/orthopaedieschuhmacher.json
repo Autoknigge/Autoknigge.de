@@ -5,1836 +5,1836 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Orthopädieschuhmachermeister",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Orthopädieschuhmacher / Geselle",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Orthopädietechniker (Hinweis)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Schuhfertiger / Schäftemacher",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Schuhmacher / Reparatur",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fußpflege / Podologe (Hinweis, Kooperation)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Beratung / Anamnese / Fußanalyse",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01007"
+   "nr": "007"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fahrtzeit / Hausbesuch",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01008"
+   "nr": "008"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Eilauftrag / Express",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01009"
+   "nr": "009"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Nacht / Wochenende / Feiertag",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01010"
+   "nr": "010"
   },
   {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Fußdruckmessung / Pedografie (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11001"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Fußabdruck / Trittspur (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11002"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Blauabdruck / Schaumabdruck (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11003"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse 3D-Fußscan (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11004"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Gangbildanalyse / Laufanalyse (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11005"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Ganganalyse Video (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11006"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Fehlstellung / Beurteilung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11007"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Maßnahme / Gutachten (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11008"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Beinlängenmessung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11009"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Beratung / Befundaufnahme (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11010"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Kontrolltermin / Nachkontrolle (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11011"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Dokumentation / Foto (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11012"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Sportler / Läufer (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11013"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Kinder / Kinderfuß (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11014"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Diabetiker / Risikofuß (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11015"
-  },
-  {
-   "kat": "110 Fußanalyse und Messung",
-   "text": "Fußanalyse Beratung Schuhauswahl (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11016"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Sensomotorische Einlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12001"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Propriozeptive Einlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12002"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Bettungseinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12003"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Kork-Leder-Einlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12004"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schaumstoffeinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12005"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Weichbettungseinlagen / Diabetes (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12006"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Diabetes adaptierte Fußbettung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12007"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Sporteinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12008"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Kindereinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12009"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Kindereinlagen Knick-Senk-Fuß (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12010"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Senkfußeinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12011"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Spreizfußeinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12012"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Hohlfußeinlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12013"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Fersensporneinlage (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12014"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Hallux-Einlagen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12015"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Business / Dünn (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12016"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Damenschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12017"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Sandalen / Offen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12018"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Winterstiefel (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12019"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Arbeitsschuhe (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12020"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Fußball / Teamsport (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12021"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Ski / Snowboard (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12022"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Reitstiefel (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12023"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Wanderschuhe (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12024"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Laufschuhe (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12025"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Schuheinlagen Diabetes (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12026"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlage anpassen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12027"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlage nacharbeiten (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12028"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlage reparieren (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12029"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlage Bezug erneuern (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12030"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlagenabdeckung / Topcover (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12031"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlage aufbauen / Korrektur (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12032"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Einlage Zweitpaar / Ersatz (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12033"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Schaumstoffbettung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12034"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Lederbezug (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12035"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Vollkorkbettung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12036"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Kunststoff / Carbon (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12037"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Fersenpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12038"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Ballenpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12039"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Pelotte / Spreizfußpelotte (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12040"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Zehensteg / Zehenpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12041"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Absatzkeil (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12042"
-  },
-  {
-   "kat": "120 Einlagen und Fußbettungen",
-   "text": "Einlagen Zurichtung Schaftpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12043"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Herrenschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21001"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Damenschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21002"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Kinderschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21003"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Stiefel (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21004"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Halbschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21005"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Sandale (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21006"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Hausschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21007"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Sportschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21008"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Arbeitsschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21009"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Sicherheitsschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21010"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Verbandschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21011"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Innenschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21012"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Schaftversorgung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21013"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Leisten anfertigen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21014"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Leisten nacharbeiten (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21015"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Gipsabdruck (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21016"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Probeschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21017"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Anprobe (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21018"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Nacharbeit (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21019"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Maßschuhe orthopädisch Zweitpaar (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21020"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Diabetikerschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21021"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Diabetiker-Schutzschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21022"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Therapieschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21023"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Verbandschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21024"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Entlastungsschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21025"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Fersenentlastungsschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21026"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Vorfußentlastungsschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21027"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Walker / Unterschenkelschuh (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21028"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Gehstiefel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21029"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Komfortschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21030"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Weitenschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21031"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Fußbettschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21032"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Wechselfußbett (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21033"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Kinderschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21034"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Kinderschuh Lauflernschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21035"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Hausschuh Diabetes (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21036"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Hallux-Schuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21037"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Hallux-Nachtschiene (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21038"
-  },
-  {
-   "kat": "210 Orthopädische Maßschuhe und Serienschuhe",
-   "text": "Orthopädische Serienschuhe Schuhzurichtung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21039"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Abrollhilfe / Abrollsohle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22001"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Abrollsohle Rolle / Mittelfuß (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22002"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Abrollsohle Ballenrolle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22003"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Abrollsohle Schaukelsohle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22004"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Abrollsohle Fersenabrundung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22005"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Absatzerhöhung / Absatzverbreiterung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22006"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Absatzerhöhung / Keilabsatz (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22007"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Absatzerhöhung / Thomasabsatz (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22008"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Absatzerhöhung / Schaftabsenkung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22009"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Absatzerhöhung / Pufferabsatz (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22010"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Außenranderhöhung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22011"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Innenranderhöhung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22012"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenversteifung / Sohlenversteifung Carbon (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22013"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenversteifung / Federsohle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22014"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich 1 cm (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22015"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich 2 cm (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22016"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich 3 cm (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22017"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich bis 5 cm (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22018"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich über 5 cm (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22019"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherhöhung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22020"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Weitung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22021"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Ballenweitung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22022"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Schaftweitung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22023"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Zehenweitung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22024"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Hallux-Ausformung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22025"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Hammerzehe (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22026"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Fersenkappenanpassung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22027"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Innenschuh (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22028"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuherweiterung / Lederweitung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22029"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuhschaftpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22030"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Knöchelpolster / Fersenpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22031"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Pelotte / Polster / Ausgleich (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22032"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuhverkürzung / Kürzung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22033"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuhe wasserdicht / Imprägnierung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22034"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuhe umarbeiten (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22035"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Reparatur Absatz / Sohle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22036"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Reparatur Schaft / Naht (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22037"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Reparatur Verschluss / Reißverschluss (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22038"
-  },
-  {
-   "kat": "220 Schuhzurichtungen und Schuhumbau",
-   "text": "Zurichtung Schuhe schnüren / Schnellverschluss (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22039"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Fußorthese / Fußheberorthese (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31001"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Unterschenkelorthese (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31002"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Knöchelorthese (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31003"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Knöchelbandage (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31004"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Hallux-Bandage (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31005"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Hallux-Spreizer (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31006"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Hammerzehenorthese (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31007"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Zehenkorrektur-Schiene (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31008"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Fersenschutz / Fersenkissen (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31009"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Fersensporn-Schale (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31010"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Silikonpolster / Zehenpolster (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31011"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Kompressionsstrümpfe (Hinweis, Sanitätshaus)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31012"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Anziehhilfe / Strumpfanzieher (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31013"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Schuhanzieher / Langer Schuhlöffel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31014"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Gehstock / Krücke (Hinweis, Sanitätshaus)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31015"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Rollator (Hinweis, Sanitätshaus)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31016"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Fußstütze / Fußlagerung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31017"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Rückenstütze / Wirbelsäule (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31018"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Kinderorthese / Nachtschiene (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31019"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Klumpfuß / Vorfußorthese (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31020"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Spitzfuß / Nachtschiene (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31021"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Lagerungsschiene (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31022"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Orthese nach Maß (Hinweis, Einzelangebot)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31023"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Orthese anpassen / nacharbeiten (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31024"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Orthese reparieren (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31025"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Prothese Vorfuß / Teilfußprothese (Hinweis, Einzelangebot)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31026"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Prothese Schuhanpassung (Hinweis, Einzelangebot)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31027"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Schuhzubehör / Pflegeset (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31028"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Schuhzubehör / Schuhspanner (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31029"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Schuhzubehör / Gleitsocken (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31030"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Schuhzubehör / Schnürsenkel (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31031"
-  },
-  {
-   "kat": "310 Orthesen, Bandagen und Hilfsmittel",
-   "text": "Hilfsmittel Schuhzubehör / Gummischnürsenkel (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "31032"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Einlagenrohling EVA (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41001"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Einlagenrohling Kork (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41002"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Einlagenrohling Leder (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41003"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Einlagenrohling Kunststoff (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41004"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Einlagenrohling Carbon (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41005"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schaumstoff weich (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41006"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schaumstoff fest (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41007"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Weichpolster / Plastazote (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41008"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Weichpolster / Poron (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41009"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Weichpolster / Gel (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41010"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kork (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41011"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Leder Futterleder (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41012"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Leder Oberleder (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41013"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Leder Sohlenleder (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41014"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Gummisohle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41015"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Absatzmaterial (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41016"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Abrollsohle (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41017"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kleber / Schuhkleber (Kartusche)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41018"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Klebstoff Kontaktkleber (Kartusche)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41019"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Garn / Schuhmachergarn (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41020"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Nieten / Ösen / Haken (Packung)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41021"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Klettband / Klettverschluss (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41022"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Reißverschluss (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41023"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schnürsenkel (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41024"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schuhcreme / Pflegemittel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41025"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schaumstoffumbau Kleinteile (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41026"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Verbrauchsmaterial Werkstatt (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41027"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Verschnitt / Kleinteile (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41028"
-  },
-  {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Anfahrt / Hausbesuch (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90001"
+   "nr": "011"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Anfahrt je km (je km)",
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "90002"
+   "nr": "012"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Abholung / Lieferung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90003"
+   "nr": "013"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Versand / Porto (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90004"
+   "nr": "014"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Verpackung / Schuhkarton (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90005"
+   "nr": "015"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Verbrauchsmaterial / Kleinteile (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90006"
+   "nr": "016"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Kostenvoranschlag Krankenkasse (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90007"
+   "nr": "017"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Verordnung / Rezept prüfen (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90008"
+   "nr": "018"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Abrechnung Krankenkasse / Zuzahlung (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90009"
+   "nr": "019"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "011 Anfahrt und Nebenkosten",
    "text": "Zuschlag Kleinauftrag / Mindestauftrag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90010"
+   "nr": "020"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Fußdruckmessung / Pedografie (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Fußabdruck / Trittspur (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Blauabdruck / Schaumabdruck (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse 3D-Fußscan (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Gangbildanalyse / Laufanalyse (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Ganganalyse Video (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Fehlstellung / Beurteilung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Maßnahme / Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Beinlängenmessung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Beratung / Befundaufnahme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Kontrolltermin / Nachkontrolle (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Dokumentation / Foto (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Sportler / Läufer (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Kinder / Kinderfuß (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Diabetiker / Risikofuß (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Fußanalyse und Messung",
+   "text": "Fußanalyse Beratung Schuhauswahl (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Sensomotorische Einlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Propriozeptive Einlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Bettungseinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Kork-Leder-Einlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schaumstoffeinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Weichbettungseinlagen / Diabetes (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Diabetes adaptierte Fußbettung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Sporteinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Kindereinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Kindereinlagen Knick-Senk-Fuß (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Senkfußeinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Spreizfußeinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Hohlfußeinlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Fersensporneinlage (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Hallux-Einlagen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Business / Dünn (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Damenschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Sandalen / Offen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Winterstiefel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Arbeitsschuhe (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Fußball / Teamsport (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Ski / Snowboard (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Reitstiefel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Wanderschuhe (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Laufschuhe (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Schuheinlagen Diabetes (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlage anpassen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlage nacharbeiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlage reparieren (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlage Bezug erneuern (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlagenabdeckung / Topcover (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlage aufbauen / Korrektur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Einlage Zweitpaar / Ersatz (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Schaumstoffbettung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Lederbezug (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Vollkorkbettung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Kunststoff / Carbon (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Fersenpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Ballenpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Pelotte / Spreizfußpelotte (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Zehensteg / Zehenpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Absatzkeil (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "117 Einlagen und Fußbettungen",
+   "text": "Einlagen Zurichtung Schaftpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Herrenschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Damenschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Kinderschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Stiefel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Halbschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Sandale (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Hausschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Sportschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Arbeitsschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Sicherheitsschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Verbandschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Innenschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Schaftversorgung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Leisten anfertigen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Leisten nacharbeiten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Gipsabdruck (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Probeschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Anprobe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Nacharbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Maßschuhe orthopädisch Zweitpaar (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Diabetikerschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Diabetiker-Schutzschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Therapieschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Verbandschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Entlastungsschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Fersenentlastungsschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Vorfußentlastungsschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Walker / Unterschenkelschuh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Gehstiefel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Komfortschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Weitenschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Fußbettschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Wechselfußbett (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Kinderschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Kinderschuh Lauflernschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Hausschuh Diabetes (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Hallux-Schuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Hallux-Nachtschiene (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Orthopädische Maßschuhe und Serienschuhe",
+   "text": "Orthopädische Serienschuhe Schuhzurichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Abrollhilfe / Abrollsohle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Abrollsohle Rolle / Mittelfuß (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Abrollsohle Ballenrolle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Abrollsohle Schaukelsohle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Abrollsohle Fersenabrundung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Absatzerhöhung / Absatzverbreiterung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Absatzerhöhung / Keilabsatz (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Absatzerhöhung / Thomasabsatz (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Absatzerhöhung / Schaftabsenkung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Absatzerhöhung / Pufferabsatz (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Außenranderhöhung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Innenranderhöhung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenversteifung / Sohlenversteifung Carbon (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenversteifung / Federsohle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich 1 cm (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich 2 cm (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich 3 cm (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich bis 5 cm (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Sohlenerhöhung / Beinlängenausgleich über 5 cm (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherhöhung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Weitung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Ballenweitung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Schaftweitung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Zehenweitung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Hallux-Ausformung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Hammerzehe (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Fersenkappenanpassung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Innenschuh (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuherweiterung / Lederweitung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuhschaftpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Knöchelpolster / Fersenpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Pelotte / Polster / Ausgleich (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuhverkürzung / Kürzung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuhe wasserdicht / Imprägnierung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuhe umarbeiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Reparatur Absatz / Sohle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Reparatur Schaft / Naht (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Reparatur Verschluss / Reißverschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "240 Schuhzurichtungen und Schuhumbau",
+   "text": "Zurichtung Schuhe schnüren / Schnellverschluss (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Fußorthese / Fußheberorthese (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Unterschenkelorthese (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Knöchelorthese (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Knöchelbandage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Hallux-Bandage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Hallux-Spreizer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Hammerzehenorthese (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Zehenkorrektur-Schiene (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Fersenschutz / Fersenkissen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Fersensporn-Schale (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Silikonpolster / Zehenpolster (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Kompressionsstrümpfe (Hinweis, Sanitätshaus)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Anziehhilfe / Strumpfanzieher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Schuhanzieher / Langer Schuhlöffel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Gehstock / Krücke (Hinweis, Sanitätshaus)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Rollator (Hinweis, Sanitätshaus)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Fußstütze / Fußlagerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Rückenstütze / Wirbelsäule (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Kinderorthese / Nachtschiene (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Klumpfuß / Vorfußorthese (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Spitzfuß / Nachtschiene (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Lagerungsschiene (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Orthese nach Maß (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Orthese anpassen / nacharbeiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Orthese reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "325"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Prothese Vorfuß / Teilfußprothese (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "326"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Prothese Schuhanpassung (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "327"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Schuhzubehör / Pflegeset (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "328"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Schuhzubehör / Schuhspanner (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "329"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Schuhzubehör / Gleitsocken (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "330"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Schuhzubehör / Schnürsenkel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "331"
+  },
+  {
+   "kat": "300 Orthesen, Bandagen und Hilfsmittel",
+   "text": "Hilfsmittel Schuhzubehör / Gummischnürsenkel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "332"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Einlagenrohling EVA (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Einlagenrohling Kork (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Einlagenrohling Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Einlagenrohling Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Einlagenrohling Carbon (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Schaumstoff weich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Schaumstoff fest (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Weichpolster / Plastazote (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Weichpolster / Poron (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Weichpolster / Gel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Kork (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Leder Futterleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Leder Oberleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Leder Sohlenleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Gummisohle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Absatzmaterial (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Abrollsohle (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Kleber / Schuhkleber (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Klebstoff Kontaktkleber (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Garn / Schuhmachergarn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Nieten / Ösen / Haken (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Klettband / Klettverschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Reißverschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Schnürsenkel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Schuhcreme / Pflegemittel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Schaumstoffumbau Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Verbrauchsmaterial Werkstatt (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "400 Material",
+   "text": "Verschnitt / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "500 Sonstiges",
    "text": "Kostenvoranschlag / Angebot",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91001"
+   "nr": "501"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Beratung (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "91002"
+   "nr": "502"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Kassenabrechnung / Zuzahlung (Hinweis, Verordnung / Hilfsmittel ggf. 0 %, Steuerberater prüft)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "91003"
+   "nr": "503"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Privatrechnung / Selbstzahler",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91004"
+   "nr": "504"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91005"
+   "nr": "505"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91006"
+   "nr": "506"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91007"
+   "nr": "507"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91008"
+   "nr": "508"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91009"
+   "nr": "509"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Mehraufwand nach Absprache",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91010"
+   "nr": "510"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Stornierung / Ausfallgebühr",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91011"
+   "nr": "511"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "500 Sonstiges",
    "text": "Gewährleistung / Nacharbeit (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91012"
+   "nr": "512"
   }
  ]
 }

@@ -5,1572 +5,1572 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Arbeitszeit Elektromeister",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Arbeitszeit Elektroinstallateur (Geselle)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Arbeitszeit Helfer / Auszubildender",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fehlersuche / Störungsbeseitigung",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Beratung / Planung",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Prüfzeit / Messung",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fahrtzeit",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01007"
+   "nr": "007"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Notdienst / Wochenende",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01008"
+   "nr": "008"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Nachtarbeit",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01009"
+   "nr": "009"
   },
   {
-   "kat": "110 Installation",
-   "text": "Steckdose (Schuko)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11001"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Steckdose Doppel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11002"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Steckdose USB",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11003"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Schalter (Wechsel / Aus)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11004"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Serienschalter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11005"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Kreuzschalter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11006"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Dimmer",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11007"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Taster",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11008"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Bewegungsmelder",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11009"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Herdanschlussdose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11010"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Kraftstromsteckdose (CEE)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11011"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Außensteckdose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11012"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Netzwerkdose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11013"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Antennendose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11014"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Leerrohr / Installationsrohr",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11015"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Installationsleitung NYM-J (Meter)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11016"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Erdkabel NYY (Meter)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11017"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Kabelkanal (Meter)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11018"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Abzweigdose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11019"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Unterputzdose / Geräteeinbaudose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11020"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Schalterprogramm Rahmen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11021"
-  },
-  {
-   "kat": "110 Installation",
-   "text": "Wanddurchbruch / Schlitz stemmen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11022"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Steckdose installieren (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12001"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Lichtschalter installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12002"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Leitung verlegen unter Putz",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12003"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Leitung verlegen aufputz",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12004"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Herd anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12005"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Backofen / Kochfeld anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12006"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Durchlauferhitzer anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12007"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Waschmaschine / Trockner anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12008"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Raum neu elektrifizieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12009"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Küche elektrisch ausstatten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12010"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Badinstallation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12011"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Außenanlage / Garten Elektrik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12012"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Kellerinstallation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12013"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Altbausanierung Elektrik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12014"
-  },
-  {
-   "kat": "120 Installationsarbeiten",
-   "text": "Elektroanlage erneuern",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12015"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Zählerschrank",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21001"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Unterverteilung",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21002"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Sicherungsautomat B16",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21003"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Sicherungsautomat C16",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21004"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Sicherungsautomat B10",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21005"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Sicherungsautomat 3-polig",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21006"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "FI-Schalter (RCD) 30 mA",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21007"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "FI/LS-Kombi",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21008"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Überspannungsschutz",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21009"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Hauptschalter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21010"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Reiheneinbaugerät allgemein",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21011"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Schütz",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21012"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Zeitschaltuhr",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21013"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Stromstoßschalter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21014"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Bewegungsmelder-Relais",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21015"
-  },
-  {
-   "kat": "210 Verteiler und Sicherungen",
-   "text": "Verteiler beschriften",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21016"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Zählerschrank erneuern",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22001"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Verteiler erweitern",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22002"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Verteiler umbauen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22003"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "FI-Schalter nachrüsten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22004"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Sicherungen austauschen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22005"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Überspannungsschutz einbauen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22006"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Zählerwechsel vorbereiten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22007"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Netzanmeldung / Anmeldung beim Netzbetreiber",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22008"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Potenzialausgleich herstellen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22009"
-  },
-  {
-   "kat": "220 Verteilerarbeiten",
-   "text": "Erdung / Blitzschutz prüfen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22010"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Deckenleuchte",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31001"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Wandleuchte",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31002"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Pendelleuchte",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31003"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Einbaustrahler",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31004"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "LED-Spot",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31005"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "LED-Panel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31006"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "LED-Leuchtmittel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31007"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "LED-Band / Lichtleiste",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31008"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Feuchtraumleuchte",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31009"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Außenleuchte",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31010"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Bewegungsmelder Außen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31011"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Strahler / Flutlicht",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31012"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Notbeleuchtung / Fluchtweg",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31013"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Treiber / Trafo",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31014"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Leuchtstoffröhre",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31015"
-  },
-  {
-   "kat": "310 Beleuchtung",
-   "text": "Leuchte montieren",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31016"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Leuchte montieren (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32001"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Leuchten anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32002"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Lichtplanung / Beratung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32003"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Gartenbeleuchtung installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32004"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Straßen- / Parkplatzbeleuchtung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32005"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Beleuchtung auf LED umrüsten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32006"
-  },
-  {
-   "kat": "320 Lichtarbeiten",
-   "text": "Lichtsteuerung einrichten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "32007"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Klingel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41001"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Türsprechanlage Audio",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41002"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Videosprechanlage",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41003"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Türöffner",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41004"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Rauchmelder",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41005"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Rauchmelder vernetzt",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41006"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Kohlenmonoxid-Melder",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41007"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Wassermelder",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41008"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Funk-Schalter / Smart-Home-Aktor",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41009"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Smart-Home-Zentrale",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41010"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Rollladenmotor",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41011"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Rollladenschalter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41012"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Zeitschaltuhr Rollladen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41013"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Heizungsregler / Thermostat",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41014"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Fußbodenheizung Regler",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41015"
-  },
-  {
-   "kat": "410 Haustechnik",
-   "text": "Bewegungsmelder Innen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41016"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Klingelanlage installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42001"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Sprechanlage installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42002"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Rauchmelder montieren und prüfen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42003"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Smart Home einrichten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42004"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Rollladen anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42005"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Gebäudeautomation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42006"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Alarmanlage installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42007"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Videoüberwachung installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42008"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Zutrittskontrolle",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42009"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Heizungsanlage elektrisch anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42010"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Wärmepumpe elektrisch anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42011"
-  },
-  {
-   "kat": "420 Haustechnik-Arbeiten",
-   "text": "Klimaanlage elektrisch anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "42012"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Netzwerkkabel Cat 7 (Rolle / Meter)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51001"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Netzwerkdose (RJ45)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51002"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Patchpanel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51003"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Netzwerkschrank",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51004"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Switch",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51005"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "WLAN-Access-Point",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51006"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Antennenkabel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51007"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "SAT-Anlage",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51008"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Multischalter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51009"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Telefondose",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51010"
-  },
-  {
-   "kat": "510 Netzwerk und Kommunikation",
-   "text": "Glasfaser-Anschluss vorbereiten",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51011"
-  },
-  {
-   "kat": "520 Netzwerkarbeiten",
-   "text": "Netzwerk verkabeln",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "52001"
-  },
-  {
-   "kat": "520 Netzwerkarbeiten",
-   "text": "Netzwerkdose installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "52002"
-  },
-  {
-   "kat": "520 Netzwerkarbeiten",
-   "text": "Antenne / SAT-Anlage ausrichten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "52003"
-  },
-  {
-   "kat": "520 Netzwerkarbeiten",
-   "text": "Telefonanlage installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "52004"
-  },
-  {
-   "kat": "520 Netzwerkarbeiten",
-   "text": "WLAN-Ausleuchtung / Einrichtung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "52005"
-  },
-  {
-   "kat": "520 Netzwerkarbeiten",
-   "text": "Netzwerkschrank einbauen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "52006"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Wallbox installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61001"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Wallbox anmelden",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61002"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Zuleitung Wallbox",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61003"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Lastmanagement einrichten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61004"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Photovoltaikanlage installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61005"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Wechselrichter anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61006"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Stromspeicher installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61007"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "PV-Anlage warten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61008"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Zähler- / Netzanschlussarbeiten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61009"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Notstromversorgung installieren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61010"
-  },
-  {
-   "kat": "610 Photovoltaik und E-Mobilität",
-   "text": "Balkonkraftwerk anschließen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61011"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Wallbox 11 kW",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62001"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Wallbox 22 kW",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62002"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Ladekabel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62003"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Wechselrichter",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62004"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Solarmodul",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62005"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Stromspeicher",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62006"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Montagesystem",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62007"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Solarkabel",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62008"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "DC-Trenner",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62009"
-  },
-  {
-   "kat": "620 Material E-Mobilität / PV",
-   "text": "Smart-Meter / Energiezähler",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "62010"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "E-Check Privathaushalt",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71001"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Prüfung ortsfester Anlagen (DGUV V3)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71002"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Prüfung ortsveränderlicher Geräte (je Gerät)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71003"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Isolationsmessung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71004"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Schleifenimpedanzmessung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71005"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "RCD-Prüfung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71006"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Prüfprotokoll erstellen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71007"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Abnahmeprüfung nach VDE 0100",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71008"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Thermografie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71009"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Blitzschutzprüfung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71010"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Messprotokoll Wiederholungsprüfung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71011"
-  },
-  {
-   "kat": "710 Prüfungen und Messungen",
-   "text": "Prüfplakette",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71012"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Notdienst Einsatzpauschale",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81001"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Stromausfall beseitigen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81002"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Kurzschluss suchen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81003"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Sicherung fliegt raus – Fehlersuche",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81004"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Defekten Fehlerstromschutzschalter tauschen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81005"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Kabelbrand / Schmorschaden beseitigen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81006"
-  },
-  {
-   "kat": "810 Störung und Notdienst",
-   "text": "Sofortmaßnahme / Absicherung der Anlage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81007"
-  },
-  {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90001"
+   "nr": "010"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Fahrtkosten je km",
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "90002"
+   "nr": "011"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Lieferung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90003"
+   "nr": "012"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Gerüst / Hebebühne",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90004"
+   "nr": "013"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Entsorgung Altmaterial",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90005"
+   "nr": "014"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Baustelleneinrichtung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90006"
+   "nr": "015"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "010 Anfahrt und Nebenkosten",
    "text": "Wegepauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90007"
+   "nr": "016"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "100 Installation",
+   "text": "Steckdose (Schuko)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Steckdose Doppel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Steckdose USB",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Schalter (Wechsel / Aus)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Serienschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Kreuzschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Dimmer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Taster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Bewegungsmelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Herdanschlussdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Kraftstromsteckdose (CEE)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Außensteckdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Netzwerkdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Antennendose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Leerrohr / Installationsrohr",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Installationsleitung NYM-J (Meter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Erdkabel NYY (Meter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Kabelkanal (Meter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Abzweigdose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Unterputzdose / Geräteeinbaudose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Schalterprogramm Rahmen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Installation",
+   "text": "Wanddurchbruch / Schlitz stemmen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Steckdose installieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Lichtschalter installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Leitung verlegen unter Putz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Leitung verlegen aufputz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Herd anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Backofen / Kochfeld anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Durchlauferhitzer anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Waschmaschine / Trockner anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Raum neu elektrifizieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Küche elektrisch ausstatten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Badinstallation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Außenanlage / Garten Elektrik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Kellerinstallation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Altbausanierung Elektrik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "123 Installationsarbeiten",
+   "text": "Elektroanlage erneuern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Zählerschrank",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Unterverteilung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Sicherungsautomat B16",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Sicherungsautomat C16",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Sicherungsautomat B10",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Sicherungsautomat 3-polig",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "FI-Schalter (RCD) 30 mA",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "FI/LS-Kombi",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Überspannungsschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Hauptschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Reiheneinbaugerät allgemein",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Schütz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Zeitschaltuhr",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Stromstoßschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Bewegungsmelder-Relais",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Verteiler und Sicherungen",
+   "text": "Verteiler beschriften",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Zählerschrank erneuern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Verteiler erweitern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Verteiler umbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "FI-Schalter nachrüsten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Sicherungen austauschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Überspannungsschutz einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Zählerwechsel vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Netzanmeldung / Anmeldung beim Netzbetreiber",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Potenzialausgleich herstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "217 Verteilerarbeiten",
+   "text": "Erdung / Blitzschutz prüfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Deckenleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Wandleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Pendelleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Einbaustrahler",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "LED-Spot",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "LED-Panel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "LED-Leuchtmittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "LED-Band / Lichtleiste",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Feuchtraumleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Außenleuchte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Bewegungsmelder Außen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Strahler / Flutlicht",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Notbeleuchtung / Fluchtweg",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Treiber / Trafo",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Leuchtstoffröhre",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Beleuchtung",
+   "text": "Leuchte montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Leuchte montieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Leuchten anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Lichtplanung / Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Gartenbeleuchtung installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Straßen- / Parkplatzbeleuchtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Beleuchtung auf LED umrüsten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "317 Lichtarbeiten",
+   "text": "Lichtsteuerung einrichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Klingel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Türsprechanlage Audio",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Videosprechanlage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Türöffner",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Rauchmelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Rauchmelder vernetzt",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Kohlenmonoxid-Melder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Wassermelder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Funk-Schalter / Smart-Home-Aktor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Smart-Home-Zentrale",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Rollladenmotor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Rollladenschalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Zeitschaltuhr Rollladen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Heizungsregler / Thermostat",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Fußbodenheizung Regler",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Haustechnik",
+   "text": "Bewegungsmelder Innen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Klingelanlage installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Sprechanlage installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Rauchmelder montieren und prüfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Smart Home einrichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Rollladen anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Gebäudeautomation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Alarmanlage installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Videoüberwachung installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Zutrittskontrolle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Heizungsanlage elektrisch anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Wärmepumpe elektrisch anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "417 Haustechnik-Arbeiten",
+   "text": "Klimaanlage elektrisch anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Netzwerkkabel Cat 7 (Rolle / Meter)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Netzwerkdose (RJ45)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Patchpanel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Netzwerkschrank",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Switch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "WLAN-Access-Point",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Antennenkabel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "SAT-Anlage",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Multischalter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Telefondose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Netzwerk und Kommunikation",
+   "text": "Glasfaser-Anschluss vorbereiten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "512 Netzwerkarbeiten",
+   "text": "Netzwerk verkabeln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "512 Netzwerkarbeiten",
+   "text": "Netzwerkdose installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "512 Netzwerkarbeiten",
+   "text": "Antenne / SAT-Anlage ausrichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "512 Netzwerkarbeiten",
+   "text": "Telefonanlage installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "512 Netzwerkarbeiten",
+   "text": "WLAN-Ausleuchtung / Einrichtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "512 Netzwerkarbeiten",
+   "text": "Netzwerkschrank einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Wallbox installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Wallbox anmelden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Zuleitung Wallbox",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Lastmanagement einrichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Photovoltaikanlage installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Wechselrichter anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Stromspeicher installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "PV-Anlage warten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Zähler- / Netzanschlussarbeiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Notstromversorgung installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "600 Photovoltaik und E-Mobilität",
+   "text": "Balkonkraftwerk anschließen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Wallbox 11 kW",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Wallbox 22 kW",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Ladekabel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Wechselrichter",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Solarmodul",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Stromspeicher",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Montagesystem",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Solarkabel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "DC-Trenner",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "612 Material E-Mobilität / PV",
+   "text": "Smart-Meter / Energiezähler",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "E-Check Privathaushalt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Prüfung ortsfester Anlagen (DGUV V3)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Prüfung ortsveränderlicher Geräte (je Gerät)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Isolationsmessung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Schleifenimpedanzmessung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "RCD-Prüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Prüfprotokoll erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Abnahmeprüfung nach VDE 0100",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Thermografie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Blitzschutzprüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Messprotokoll Wiederholungsprüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "711"
+  },
+  {
+   "kat": "700 Prüfungen und Messungen",
+   "text": "Prüfplakette",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "712"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Notdienst Einsatzpauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Stromausfall beseitigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Kurzschluss suchen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Sicherung fliegt raus – Fehlersuche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Defekten Fehlerstromschutzschalter tauschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Kabelbrand / Schmorschaden beseitigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "806"
+  },
+  {
+   "kat": "800 Störung und Notdienst",
+   "text": "Sofortmaßnahme / Absicherung der Anlage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "807"
+  },
+  {
+   "kat": "900 Sonstiges",
    "text": "Kostenvoranschlag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91001"
+   "nr": "901"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Gutachten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91002"
+   "nr": "902"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91003"
+   "nr": "903"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91004"
+   "nr": "904"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91005"
+   "nr": "905"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91006"
+   "nr": "906"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Kleinteile Pauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91007"
+   "nr": "907"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Material nach Aufwand",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91008"
+   "nr": "908"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Dokumentation / Planunterlagen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91009"
+   "nr": "909"
   }
  ]
 }

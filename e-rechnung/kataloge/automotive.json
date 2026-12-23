@@ -5,3500 +5,3500 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Diagnosezeit / Fehlersuche",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Unfallgutachten Kostenvoranschlag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Kostenvoranschlag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Fehlerspeicher auslesen (Diagnose)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Fehlerspeicher löschen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Elektrikfehler suchen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Hochvolt-Batterie Diagnose",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01007"
+   "nr": "007"
   },
   {
-   "kat": "010 Diagnostik",
+   "kat": "000 Diagnostik",
    "text": "Batterie-Gesundheitstest (SoH)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "01008"
+   "nr": "008"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Kfz-Mechatroniker",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02001"
+   "nr": "009"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Meister",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02002"
+   "nr": "010"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Hilfskraft / Auszubildender",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02003"
+   "nr": "011"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Karosserie",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02004"
+   "nr": "012"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Lackierer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02005"
+   "nr": "013"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Elektrik / Elektronik",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02006"
+   "nr": "014"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitszeit Klimaanlage",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02007"
+   "nr": "015"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Probefahrt",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "02008"
+   "nr": "016"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitswert (AW, 1 AW = 5 Minuten)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "02009"
+   "nr": "017"
   },
   {
-   "kat": "020 Arbeitszeit",
+   "kat": "009 Arbeitszeit",
    "text": "Arbeitswert Zuschlag Eilauftrag",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "02010"
+   "nr": "018"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Hauptuntersuchung (HU) inkl. Gebühren",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03001"
+   "nr": "019"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Abgasuntersuchung (AU)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03002"
+   "nr": "020"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Hauptuntersuchung mit Abgasuntersuchung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03003"
+   "nr": "021"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Nachprüfung HU",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03004"
+   "nr": "022"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Vorführung beim Prüfdienst",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03005"
+   "nr": "023"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Gasprüfung (GSP)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03006"
+   "nr": "024"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Sicherheitsprüfung (SP)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03007"
+   "nr": "025"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Änderungsabnahme § 19 StVZO",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03008"
+   "nr": "026"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Einzelabnahme",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03009"
+   "nr": "027"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Oldtimer-Gutachten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03010"
+   "nr": "028"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Kaufberatung / Gebrauchtwagen-Check",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03011"
+   "nr": "029"
   },
   {
-   "kat": "030 HU, AU & Prüfungen",
+   "kat": "019 HU, AU & Prüfungen",
    "text": "Fahrzeugbewertung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "03012"
+   "nr": "030"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Inspektion klein",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11001"
+   "nr": "040"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Inspektion groß",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11002"
+   "nr": "041"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Inspektion nach Herstellervorgabe",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11003"
+   "nr": "042"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Ölwechsel-Service",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11004"
+   "nr": "043"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Sicht- und Funktionsprüfung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11005"
+   "nr": "044"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Jahrescheck / Urlaubscheck",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11006"
+   "nr": "045"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Wintercheck",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11007"
+   "nr": "046"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Sommercheck",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11008"
+   "nr": "047"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Inspektion Anhänger",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11009"
+   "nr": "048"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Inspektion Wohnmobil",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11010"
+   "nr": "049"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Wartung Zahnriemen / Steuerkette (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11011"
+   "nr": "050"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Kühlflüssigkeit wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11012"
+   "nr": "051"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Getriebeölwechsel",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11013"
+   "nr": "052"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Differenzialölwechsel",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11014"
+   "nr": "053"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Servolenkung Öl wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11015"
+   "nr": "054"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Dieselpartikelfilter reinigen / regenerieren",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11016"
+   "nr": "055"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Tankreinigung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11017"
+   "nr": "056"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Motorwäsche",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11018"
+   "nr": "057"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Fahrzeug-Innenreinigung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11019"
+   "nr": "058"
   },
   {
-   "kat": "110 Inspektion & Wartung",
+   "kat": "040 Inspektion & Wartung",
    "text": "Fahrzeug-Aufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "11020"
+   "nr": "059"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl 0W-20",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12001"
+   "nr": "060"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl 0W-30",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12002"
+   "nr": "061"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl 5W-30",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12003"
+   "nr": "062"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl 5W-40",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12004"
+   "nr": "063"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl 10W-40",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12005"
+   "nr": "064"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl Longlife",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12006"
+   "nr": "065"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl nach Herstellerfreigabe",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12007"
+   "nr": "066"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Getriebeöl",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12008"
+   "nr": "067"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Automatikgetriebeöl (ATF)",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12009"
+   "nr": "068"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Differenzialöl",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12010"
+   "nr": "069"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Hydrauliköl / Servoöl",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12011"
+   "nr": "070"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Kühlerfrostschutz / Kühlmittel",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12012"
+   "nr": "071"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Scheibenwaschanlage Frostschutz",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12013"
+   "nr": "072"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "AdBlue",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12014"
+   "nr": "073"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Destilliertes Wasser",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12015"
+   "nr": "074"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Kraftstoff-Zusatz / Reiniger",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "12016"
+   "nr": "075"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Motoröl (Kleinmenge / Nachfüllen)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12017"
+   "nr": "076"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Kleinmaterial / Betriebsstoffe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12018"
+   "nr": "077"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Entsorgung Altöl",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12019"
+   "nr": "078"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Ölfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12020"
+   "nr": "079"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Luftfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12021"
+   "nr": "080"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Innenraumfilter / Pollenfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12022"
+   "nr": "081"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Aktivkohle-Innenraumfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12023"
+   "nr": "082"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Kraftstofffilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12024"
+   "nr": "083"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Dieselfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12025"
+   "nr": "084"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Getriebeölfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12026"
+   "nr": "085"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Hydraulikfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12027"
+   "nr": "086"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Partikelfilter (DPF)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12028"
+   "nr": "087"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Kraftstoffvorfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12029"
+   "nr": "088"
   },
   {
-   "kat": "120 Ölservice & Filter",
+   "kat": "060 Ölservice & Filter",
    "text": "Wasserabscheider",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "12030"
+   "nr": "089"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zündkerze",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13001"
+   "nr": "090"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zündkerzensatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13002"
+   "nr": "091"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zündspule",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13003"
+   "nr": "092"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zündkabel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13004"
+   "nr": "093"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Glühkerze",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13005"
+   "nr": "094"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Glühkerzensatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13006"
+   "nr": "095"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Steuergerät Glühzeit",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13007"
+   "nr": "096"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zahnriemen",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13008"
+   "nr": "097"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zahnriemensatz inkl. Wasserpumpe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13009"
+   "nr": "098"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Steuerkette",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13010"
+   "nr": "099"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Steuerkettensatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13011"
+   "nr": "100"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Keilrippenriemen",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13012"
+   "nr": "101"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Spannrolle",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13013"
+   "nr": "102"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Umlenkrolle",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13014"
+   "nr": "103"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Wasserpumpe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13015"
+   "nr": "104"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Thermostat",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13016"
+   "nr": "105"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Ventildeckeldichtung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13017"
+   "nr": "106"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Zylinderkopfdichtung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13018"
+   "nr": "107"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Ölwanne / Ölwannendichtung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13019"
+   "nr": "108"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Ölpumpe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13020"
+   "nr": "109"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Turbolader",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13021"
+   "nr": "110"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Ladedruckschlauch",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13022"
+   "nr": "111"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Motorlager",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13023"
+   "nr": "112"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Getriebelager",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13024"
+   "nr": "113"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Nockenwellensensor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13025"
+   "nr": "114"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Kurbelwellensensor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13026"
+   "nr": "115"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Luftmassenmesser",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13027"
+   "nr": "116"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Drosselklappe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13028"
+   "nr": "117"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Einspritzdüse",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13029"
+   "nr": "118"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Kraftstoffpumpe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13030"
+   "nr": "119"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Kühler",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13031"
+   "nr": "120"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Kühlerschlauch",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13032"
+   "nr": "121"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Ausgleichsbehälter / Deckel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13033"
+   "nr": "122"
   },
   {
-   "kat": "130 Motorinstandsetzung",
+   "kat": "090 Motorinstandsetzung",
    "text": "Lüftermotor / Lüfter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "13034"
+   "nr": "123"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "AGR-Ventil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14001"
+   "nr": "124"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Lambdasonde",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14002"
+   "nr": "125"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Katalysator",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14003"
+   "nr": "126"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Partikelfilter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14004"
+   "nr": "127"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Auspuff-Endschalldämpfer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14005"
+   "nr": "128"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Auspuff-Mittelschalldämpfer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14006"
+   "nr": "129"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Auspuffhalter / Dichtung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14007"
+   "nr": "130"
   },
   {
-   "kat": "140 Abgasanlage",
+   "kat": "124 Abgasanlage",
    "text": "Abgaskrümmer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "14008"
+   "nr": "131"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsbeläge vorne (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21001"
+   "nr": "140"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsbeläge hinten (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21002"
+   "nr": "141"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsscheiben vorne (Paar)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21003"
+   "nr": "142"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsscheiben hinten (Paar)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21004"
+   "nr": "143"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremssattel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21005"
+   "nr": "144"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremssattel-Reparatursatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21006"
+   "nr": "145"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsschlauch",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21007"
+   "nr": "146"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsleitung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21008"
+   "nr": "147"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremstrommel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21009"
+   "nr": "148"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremskraftverstärker",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21010"
+   "nr": "149"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Handbremsseil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21011"
+   "nr": "150"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Verschleißanzeiger / Warnkontakt",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21012"
+   "nr": "151"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsen-Reiniger / Montagepaste",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "21013"
+   "nr": "152"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsen prüfen und Funktionstest",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "21014"
+   "nr": "153"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsbeläge vorne wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "21015"
+   "nr": "154"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsbeläge hinten wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "21016"
+   "nr": "155"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsscheiben und -beläge vorne wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "21017"
+   "nr": "156"
   },
   {
-   "kat": "210 Bremsscheiben & -beläge",
+   "kat": "140 Bremsscheiben & -beläge",
    "text": "Bremsscheiben und -beläge hinten wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "21018"
+   "nr": "157"
   },
   {
-   "kat": "220 Bremsflüssigkeit & Leitungen",
+   "kat": "158 Bremsflüssigkeit & Leitungen",
    "text": "Bremsflüssigkeit wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "22001"
+   "nr": "158"
   },
   {
-   "kat": "220 Bremsflüssigkeit & Leitungen",
+   "kat": "158 Bremsflüssigkeit & Leitungen",
    "text": "Bremsflüssigkeit DOT 4",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "22002"
+   "nr": "159"
   },
   {
-   "kat": "220 Bremsflüssigkeit & Leitungen",
+   "kat": "158 Bremsflüssigkeit & Leitungen",
    "text": "Hauptbremszylinder",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "22003"
+   "nr": "160"
   },
   {
-   "kat": "220 Bremsflüssigkeit & Leitungen",
+   "kat": "158 Bremsflüssigkeit & Leitungen",
    "text": "ABS-Sensor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "22004"
+   "nr": "161"
   },
   {
-   "kat": "220 Bremsflüssigkeit & Leitungen",
+   "kat": "158 Bremsflüssigkeit & Leitungen",
    "text": "Bremsen entlüften",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "22005"
+   "nr": "162"
   },
   {
-   "kat": "220 Bremsflüssigkeit & Leitungen",
+   "kat": "158 Bremsflüssigkeit & Leitungen",
    "text": "Bremsflüssigkeit E-Auto wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "22006"
+   "nr": "163"
   },
   {
-   "kat": "230 Bremssättel & Handbremse",
+   "kat": "164 Bremssättel & Handbremse",
    "text": "Bremsbacken (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "23001"
+   "nr": "164"
   },
   {
-   "kat": "230 Bremssättel & Handbremse",
+   "kat": "164 Bremssättel & Handbremse",
    "text": "Radbremszylinder",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "23002"
+   "nr": "165"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen Sommer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31001"
+   "nr": "170"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen Winter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31002"
+   "nr": "171"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen Ganzjahr",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31003"
+   "nr": "172"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen (Stück, Typ siehe Beschreibung)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31004"
+   "nr": "173"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Stahlfelge",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31005"
+   "nr": "174"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Alufelge",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31006"
+   "nr": "175"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Radmutter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31007"
+   "nr": "176"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Radbolzen",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31008"
+   "nr": "177"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifenventil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31009"
+   "nr": "178"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Ventilkappen (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31010"
+   "nr": "179"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "RDKS-Sensor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31011"
+   "nr": "180"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "RDKS-Sensor Service-Satz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31012"
+   "nr": "181"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifendichtmittel / Pannenset",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31013"
+   "nr": "182"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifenreparaturset",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "31014"
+   "nr": "183"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Räderwechsel (4 Räder)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31015"
+   "nr": "184"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifenwechsel inkl. Montage und Wuchten (4 Reifen)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31016"
+   "nr": "185"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifenmontage (je Reifen)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31017"
+   "nr": "186"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen wuchten (je Rad)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31018"
+   "nr": "187"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifenreparatur / Plombe",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31019"
+   "nr": "188"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen einlagern (saisonal)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31020"
+   "nr": "189"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifen einlagern (pro Satz)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31021"
+   "nr": "190"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifenentsorgung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31022"
+   "nr": "191"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifendruck prüfen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31023"
+   "nr": "192"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Reifendruck-Kontrollsystem anlernen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31024"
+   "nr": "193"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Rad-Wuchtgewichte",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31025"
+   "nr": "194"
   },
   {
-   "kat": "310 Reifenmontage, Wuchten & Verkauf",
+   "kat": "170 Reifenmontage, Wuchten & Verkauf",
    "text": "Räder reinigen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "31026"
+   "nr": "195"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Stoßdämpfer vorne",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32001"
+   "nr": "196"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Stoßdämpfer hinten",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32002"
+   "nr": "197"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Federbein vorne",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32003"
+   "nr": "198"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Fahrwerksfeder",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32004"
+   "nr": "199"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Domlager",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32005"
+   "nr": "200"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Koppelstange",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32006"
+   "nr": "201"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Stabilisatorgummi",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32007"
+   "nr": "202"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Gummimetalllager",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "32008"
+   "nr": "203"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Fahrwerk prüfen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "32009"
+   "nr": "204"
   },
   {
-   "kat": "320 Stoßdämpfer & Federn",
+   "kat": "196 Stoßdämpfer & Federn",
    "text": "Stoßdämpfer wechseln (Paar)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "32010"
+   "nr": "205"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Querlenker",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33001"
+   "nr": "206"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Spurstange",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33002"
+   "nr": "207"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Spurstangenkopf",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33003"
+   "nr": "208"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Traggelenk",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33004"
+   "nr": "209"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Achsmanschette",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33005"
+   "nr": "210"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Antriebswelle",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33006"
+   "nr": "211"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Radlager",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33007"
+   "nr": "212"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Radlagersatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33008"
+   "nr": "213"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Radnabe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33009"
+   "nr": "214"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Servolenkungspumpe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33010"
+   "nr": "215"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Lenkgetriebe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "33011"
+   "nr": "216"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Achsvermessung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "33012"
+   "nr": "217"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Achsvermessung inkl. Einstellung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "33013"
+   "nr": "218"
   },
   {
-   "kat": "330 Lenkung & Achsvermessung",
+   "kat": "206 Lenkung & Achsvermessung",
    "text": "Spur einstellen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "33014"
+   "nr": "219"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Batterie (Starterbatterie)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41001"
+   "nr": "220"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Batterie AGM",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41002"
+   "nr": "221"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Batterie EFB",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41003"
+   "nr": "222"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Batterieklemme",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41004"
+   "nr": "223"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Lichtmaschine",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41005"
+   "nr": "224"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Anlasser",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41006"
+   "nr": "225"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Funkschlüssel Batterie",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "41007"
+   "nr": "226"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Batterie wechseln inkl. Anmelden",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "41008"
+   "nr": "227"
   },
   {
-   "kat": "410 Batterie & Starter",
+   "kat": "220 Batterie & Starter",
    "text": "Batterietest",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "41009"
+   "nr": "228"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Glühbirne H1",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42001"
+   "nr": "229"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Glühbirne H4",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42002"
+   "nr": "230"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Glühbirne H7",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42003"
+   "nr": "231"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Glühbirne H11",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42004"
+   "nr": "232"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Xenon-Brenner",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42005"
+   "nr": "233"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "LED-Leuchtmittel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42006"
+   "nr": "234"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Standlicht / Blinker Leuchtmittel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42007"
+   "nr": "235"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Rückleuchte",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42008"
+   "nr": "236"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Scheinwerfer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42009"
+   "nr": "237"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Nebelscheinwerfer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "42010"
+   "nr": "238"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Lichteinstellung / Scheinwerfer einstellen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "42011"
+   "nr": "239"
   },
   {
-   "kat": "420 Beleuchtung & Leuchtmittel",
+   "kat": "229 Beleuchtung & Leuchtmittel",
    "text": "Lichttest / Lichttest-Plakette",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "42012"
+   "nr": "240"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Kältemittel R134a",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "43001"
+   "nr": "241"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Kältemittel R1234yf",
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "43002"
+   "nr": "242"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimaservice",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43003"
+   "nr": "243"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimaservice inkl. Desinfektion",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43004"
+   "nr": "244"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimaanlage Dichtigkeitsprüfung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43005"
+   "nr": "245"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimaanlage befüllen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43006"
+   "nr": "246"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimakompressor wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43007"
+   "nr": "247"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimakondensator wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43008"
+   "nr": "248"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimaanlage Innenraumreinigung / Geruchsbeseitigung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43009"
+   "nr": "249"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Heizung Funktionsprüfung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "43010"
+   "nr": "250"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimakompressor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43011"
+   "nr": "251"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimakondensator",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43012"
+   "nr": "252"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Verdampfer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43013"
+   "nr": "253"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Expansionsventil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43014"
+   "nr": "254"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Trockner / Filtertrockner",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43015"
+   "nr": "255"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Heizungskühler / Wärmetauscher",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43016"
+   "nr": "256"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Gebläsemotor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43017"
+   "nr": "257"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Klimabedienteil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43018"
+   "nr": "258"
   },
   {
-   "kat": "430 Klimaanlagenservice",
+   "kat": "241 Klimaanlagenservice",
    "text": "Standheizung Wartung / Teil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "43019"
+   "nr": "259"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Sicherung / Relais",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44001"
+   "nr": "260"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Kabel / Kabelsatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44002"
+   "nr": "261"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Zündschloss",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44003"
+   "nr": "262"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Kombischalter / Blinkerschalter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44004"
+   "nr": "263"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Fensterheber Motor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44005"
+   "nr": "264"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Zentralverriegelung Stellmotor",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44006"
+   "nr": "265"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Autoschlüssel inkl. Programmierung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44007"
+   "nr": "266"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Steuergerät",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44008"
+   "nr": "267"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Sensor allgemein",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "44009"
+   "nr": "268"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Software-Update / Codierung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "44010"
+   "nr": "269"
   },
   {
-   "kat": "440 Diagnose & Elektronik",
+   "kat": "260 Diagnose & Elektronik",
    "text": "Steuergerät programmieren",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "44011"
+   "nr": "270"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Wischerblätter vorne (Paar)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45001"
+   "nr": "271"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Wischerblatt hinten",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45002"
+   "nr": "272"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Scheibenwaschdüse",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45003"
+   "nr": "273"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Scheibenwaschpumpe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45004"
+   "nr": "274"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Windschutzscheibe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45005"
+   "nr": "275"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Seitenscheibe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45006"
+   "nr": "276"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Heckscheibe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45007"
+   "nr": "277"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Außenspiegelglas",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45008"
+   "nr": "278"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Außenspiegel komplett",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45009"
+   "nr": "279"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Scheibenreiniger",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "45010"
+   "nr": "280"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Steinschlag reparieren",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "45011"
+   "nr": "281"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Windschutzscheibe wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "45012"
+   "nr": "282"
   },
   {
-   "kat": "450 Scheiben & Wischer",
+   "kat": "271 Scheiben & Wischer",
    "text": "Kamera / Sensor nach Scheibentausch kalibrieren",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "45013"
+   "nr": "283"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Karosserie-Instandsetzung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51001"
+   "nr": "290"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Dellen ausbeulen (ohne Lackieren)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51002"
+   "nr": "291"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Teillackierung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51003"
+   "nr": "292"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Komplettlackierung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51004"
+   "nr": "293"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Lackpolitur",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51005"
+   "nr": "294"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Kratzer ausbessern",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51006"
+   "nr": "295"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Lackschutz / Versiegelung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51007"
+   "nr": "296"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Stoßfänger lackieren",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51008"
+   "nr": "297"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Stoßfänger ersetzen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51009"
+   "nr": "298"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Kotflügel ersetzen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51010"
+   "nr": "299"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Tür ersetzen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51011"
+   "nr": "300"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Motorhaube ersetzen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51012"
+   "nr": "301"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Unfallinstandsetzung Pauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51013"
+   "nr": "302"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Rahmenrichten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51014"
+   "nr": "303"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Rostschutz / Hohlraumversiegelung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51015"
+   "nr": "304"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Unterbodenschutz",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51016"
+   "nr": "305"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Steinschlagschutzfolie",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51017"
+   "nr": "306"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Lackiererarbeiten (nach Aufwand)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "51018"
+   "nr": "307"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Lackmaterial",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51019"
+   "nr": "308"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Lack Kleinmenge / Lackstift",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51020"
+   "nr": "309"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Spachtelmasse / Kleinteile",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51021"
+   "nr": "310"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Stoßfänger",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51022"
+   "nr": "311"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Kotflügel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51023"
+   "nr": "312"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Motorhaube",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51024"
+   "nr": "313"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Tür",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51025"
+   "nr": "314"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Außenspiegel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51026"
+   "nr": "315"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Zierleiste / Stoßleiste",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51027"
+   "nr": "316"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Kühlergrill",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51028"
+   "nr": "317"
   },
   {
-   "kat": "510 Karosserie & Lack",
+   "kat": "290 Karosserie & Lack",
    "text": "Scheibenwischerarm",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "51029"
+   "nr": "318"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Handwäsche außen (Kleinwagen)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52001"
+   "nr": "319"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Handwäsche außen (Mittelklasse)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52002"
+   "nr": "320"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Handwäsche außen (SUV / Van / Transporter)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52003"
+   "nr": "321"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Außenwäsche mit Felgenreinigung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52004"
+   "nr": "322"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Trockenreinigung / Waterless-Wäsche",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52005"
+   "nr": "323"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Unterbodenwäsche",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52006"
+   "nr": "324"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Motorraumreinigung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52007"
+   "nr": "325"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Innenreinigung (Basis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52008"
+   "nr": "326"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Innenreinigung (intensiv)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52009"
+   "nr": "327"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Innenraum-Komplettaufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52010"
+   "nr": "328"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Polster- / Sitzreinigung (Stoff)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52011"
+   "nr": "329"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lederreinigung und Lederpflege",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52012"
+   "nr": "330"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lederversiegelung / Lederimprägnierung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52013"
+   "nr": "331"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Teppich- / Fußmattenreinigung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52014"
+   "nr": "332"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Dachhimmel reinigen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52015"
+   "nr": "333"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Kunststoffe pflegen / aufbereiten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52016"
+   "nr": "334"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Cockpit-Pflege",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52017"
+   "nr": "335"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Gummidichtungen pflegen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52018"
+   "nr": "336"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Tierhaarentfernung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52019"
+   "nr": "337"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Geruchsbeseitigung (Ozonbehandlung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52020"
+   "nr": "338"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Geruchsbeseitigung (Nikotin / Gerüche)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52021"
+   "nr": "339"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Klimaanlage Innenraum desinfizieren (Aufbereitung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52022"
+   "nr": "340"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Scheiben innen reinigen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52023"
+   "nr": "341"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Scheiben außen reinigen / versiegeln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52024"
+   "nr": "342"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackreinigung (Knetgummi / Reinigungsknete)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52025"
+   "nr": "343"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackpolitur einstufig",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52026"
+   "nr": "344"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackpolitur mehrstufig (Hochglanzpolitur)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52027"
+   "nr": "345"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackaufbereitung Premium (Schleifen und Polieren)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52028"
+   "nr": "346"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Kratzer entfernen (leichte Kratzer, je Teil)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52029"
+   "nr": "347"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackdickenmessung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52030"
+   "nr": "348"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Wachsversiegelung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52031"
+   "nr": "349"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackversiegelung (Polymer)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52032"
+   "nr": "350"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Keramikversiegelung (Nano) – Kleinwagen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52033"
+   "nr": "351"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Keramikversiegelung (Nano) – Mittelklasse",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52034"
+   "nr": "352"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Keramikversiegelung (Nano) – SUV / Van",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52035"
+   "nr": "353"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Keramikversiegelung Felgen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52036"
+   "nr": "354"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Felgenaufbereitung / Felgenpolitur",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52037"
+   "nr": "355"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Felgen reinigen und versiegeln (4 Felgen)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52038"
+   "nr": "356"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Scheinwerfer aufbereiten (Paar)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52039"
+   "nr": "357"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Rückleuchten aufbereiten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52040"
+   "nr": "358"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Chrom polieren / aufbereiten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52041"
+   "nr": "359"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackschutzfolie (PPF) – Teilbereich",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52042"
+   "nr": "360"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackschutzfolie (PPF) – Frontpaket",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52043"
+   "nr": "361"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackschutzfolie (PPF) – Komplettfahrzeug",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52044"
+   "nr": "362"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Scheibentönung (Folie)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52045"
+   "nr": "363"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Teilfolierung / Dachfolierung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52046"
+   "nr": "364"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Vollfolierung (Car Wrapping)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52047"
+   "nr": "365"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Dellen entfernen (Smart Repair)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52048"
+   "nr": "366"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Smart Repair (Kleinreparatur Lack, Stoßstange)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52049"
+   "nr": "367"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Steinschlag-Ausbesserung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52050"
+   "nr": "368"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Felgenreparatur (Bordsteinschaden)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52051"
+   "nr": "369"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Verkaufsaufbereitung (Gebrauchtwagen)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52052"
+   "nr": "370"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Leasingrückgabe-Aufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52053"
+   "nr": "371"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Wohnmobil-Aufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52054"
+   "nr": "372"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Oldtimer-Aufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52055"
+   "nr": "373"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Motorrad-Aufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52056"
+   "nr": "374"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Bootsaufbereitung / Fahrzeug-Sonderaufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52057"
+   "nr": "375"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Anhänger / Caravan reinigen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52058"
+   "nr": "376"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Aufbereitung nach Aufwand",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "52059"
+   "nr": "377"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Zuschlag starke Verschmutzung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52060"
+   "nr": "378"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Zuschlag Tierhaare / Sand",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52061"
+   "nr": "379"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Zuschlag SUV / Van / Transporter",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52062"
+   "nr": "380"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Hol- und Bringservice Aufbereitung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52063"
+   "nr": "381"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Fahrzeug-Pflegeset (Politur, Wachs, Tücher)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52064"
+   "nr": "382"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Politur / Polierpaste (Produkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52065"
+   "nr": "383"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lackversiegelung (Produkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52066"
+   "nr": "384"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Autoshampoo / Reiniger (Produkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52067"
+   "nr": "385"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Mikrofasertücher (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52068"
+   "nr": "386"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Lederpflegeset (Produkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52069"
+   "nr": "387"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Duftbaum / Lufterfrischer",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "52070"
+   "nr": "388"
   },
   {
-   "kat": "520 Autoaufbereitung und Pflege",
+   "kat": "319 Autoaufbereitung und Pflege",
    "text": "Verbrauchsmaterial Aufbereitung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "52071"
+   "nr": "389"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Kupplungssatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61001"
+   "nr": "390"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Kupplungsscheibe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61002"
+   "nr": "391"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Kupplungsdruckplatte",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61003"
+   "nr": "392"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Ausrücklager",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61004"
+   "nr": "393"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Zweimassenschwungrad",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61005"
+   "nr": "394"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Kupplungsnehmerzylinder",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61006"
+   "nr": "395"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Kupplungsgeberzylinder",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61007"
+   "nr": "396"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Getriebeöl Dichtung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61008"
+   "nr": "397"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Schaltseil / Schaltgestänge",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61009"
+   "nr": "398"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Gelenkwelle",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61010"
+   "nr": "399"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Differenzial",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "61011"
+   "nr": "400"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Kupplung wechseln",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "61012"
+   "nr": "401"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Getriebe aus- und einbauen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "61013"
+   "nr": "402"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Getriebespülung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "61014"
+   "nr": "403"
   },
   {
-   "kat": "610 Kupplung & Getriebe",
+   "kat": "390 Kupplung & Getriebe",
    "text": "Getriebeservice (Automatik)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "61015"
+   "nr": "404"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Anhängerkupplung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71001"
+   "nr": "410"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Anhängerkupplung Elektrosatz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71002"
+   "nr": "411"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Dachträger / Grundträger",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71003"
+   "nr": "412"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Fahrradträger",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71004"
+   "nr": "413"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Fußmatten (Satz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71005"
+   "nr": "414"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Schneeketten",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71006"
+   "nr": "415"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Kindersitz",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71007"
+   "nr": "416"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Warndreieck",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71008"
+   "nr": "417"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Verbandskasten",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71009"
+   "nr": "418"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Warnweste",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71010"
+   "nr": "419"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Autoradio / Navigation",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71011"
+   "nr": "420"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Dashcam",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71012"
+   "nr": "421"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Einparkhilfe",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71013"
+   "nr": "422"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Standheizung",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71014"
+   "nr": "423"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Sitzbezüge",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71015"
+   "nr": "424"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Kfz-Pflegemittel",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71016"
+   "nr": "425"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Duftbaum / Kleinteile",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "71017"
+   "nr": "426"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Anhängerkupplung nachrüsten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71018"
+   "nr": "427"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Radio / Navigation einbauen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71019"
+   "nr": "428"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Einparkhilfe einbauen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71020"
+   "nr": "429"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Zubehör einbauen (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71021"
+   "nr": "430"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Tuning / Anbauteile Montage",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71022"
+   "nr": "431"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Sitzheizung nachrüsten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71023"
+   "nr": "432"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Standheizung einbauen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71024"
+   "nr": "433"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Telefonfreisprechanlage einbauen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71025"
+   "nr": "434"
   },
   {
-   "kat": "710 Zubehör & Anbauteile",
+   "kat": "410 Zubehör & Anbauteile",
    "text": "Kindersitz Isofix einbauen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "71026"
+   "nr": "435"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Hochvoltsystem prüfen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "81001"
+   "nr": "440"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Ladeanschluss prüfen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "81002"
+   "nr": "441"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Software-Update Fahrzeug",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "81003"
+   "nr": "442"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Wallbox Installation (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "81004"
+   "nr": "443"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Fahrzeug nach Hochvolt-Arbeiten prüfen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "81005"
+   "nr": "444"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Ladekabel Typ 2",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "81006"
+   "nr": "445"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Wallbox",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "81007"
+   "nr": "446"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Lade-Adapter",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "81008"
+   "nr": "447"
   },
   {
-   "kat": "810 E-Mobilität & Hybrid",
+   "kat": "440 E-Mobilität & Hybrid",
    "text": "Kühlmittel Batterie",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "81009"
+   "nr": "448"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Abschleppen / Abholung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91001"
+   "nr": "450"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Überführungsfahrt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91002"
+   "nr": "451"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Hol- und Bringservice",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91003"
+   "nr": "452"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Pannenhilfe vor Ort",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91004"
+   "nr": "453"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Standgebühr",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91005"
+   "nr": "454"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Anmeldung / Zulassungsservice",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91006"
+   "nr": "455"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Ummeldung / Abmeldung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91007"
+   "nr": "456"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Kennzeichen / Kennzeichenhalter",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91008"
+   "nr": "457"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Verbringungskosten",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91009"
+   "nr": "458"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Kleinteilepauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91010"
+   "nr": "459"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Umweltpauschale / Entsorgung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91011"
+   "nr": "460"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Fahrzeugwäsche außen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91012"
+   "nr": "461"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Ersatzwagen / Leihwagen (pro Tag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91013"
+   "nr": "462"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Winterreifen-Einlagerung (Saison)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91014"
+   "nr": "463"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Gewährleistung / Kulanz Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91015"
+   "nr": "464"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91016"
+   "nr": "465"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91017"
+   "nr": "466"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Kilometergeld / Fahrtkosten",
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "91018"
+   "nr": "467"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Kilometer Überführung",
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "91019"
+   "nr": "468"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Altteilpfand / Pfand",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "91020"
+   "nr": "469"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Entsorgungskosten Altteile",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "91021"
+   "nr": "470"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Versandkosten",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "91022"
+   "nr": "471"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Verpackungspauschale",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "91023"
+   "nr": "472"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Verbrauchsmaterial",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "91024"
+   "nr": "473"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "450 Sonstiges",
    "text": "Sonstiges Ersatzteil",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "91025"
+   "nr": "474"
   }
  ]
 }

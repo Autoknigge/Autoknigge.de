@@ -5,2196 +5,2196 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Bauleiter / Polier",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Tiefbaufacharbeiter / Kolonnenführer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Bauhelfer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Baggerfahrer / Maschinist",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "LKW-Fahrer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Straßenbauer / Pflasterer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Markierer / Beschilderer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01007"
+   "nr": "007"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Rohrleger / Kanalbauer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01008"
+   "nr": "008"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Elektriker / Ampelmonteur",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01009"
+   "nr": "009"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Vermesser / Absteckung",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01010"
+   "nr": "010"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Verkehrssicherung (Personal, Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01011"
+   "nr": "011"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Nacht / Wochenende / Feiertag",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01012"
+   "nr": "012"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fahrtzeit",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01013"
+   "nr": "013"
   },
   {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Baugrube / Graben ausheben (m³)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11001"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Oberboden abtragen (m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11002"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Aushub Bagger (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11003"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Aushub Handschachtung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11004"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Bodenaushub (m³, Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11005"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Grabenverbau / Verbau (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11006"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Verbau Trägerbohlverbau (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11007"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Wasserhaltung (Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11008"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Wasserhaltung Pumpen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11009"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Verfüllen / Verdichten (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11010"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Bodenverbesserung / Kalkung",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11011"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Planum herstellen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11012"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Planum verdichten (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11013"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Frostschutzschicht liefern und einbauen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11014"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Schottertragschicht (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11015"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Kiestragschicht (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11016"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Geotextil / Trennvlies (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11017"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Bodenaustausch (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11018"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Bodenabtransport LKW (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11019"
-  },
-  {
-   "kat": "110 Erdarbeiten und Aushub",
-   "text": "Bodenlagerung / Zwischenlagerung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11020"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalrohr verlegen PVC / PP DN 150 (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12001"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalrohr verlegen PVC / PP DN 200 (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12002"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalrohr verlegen DN 250 / 300 (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12003"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalrohr verlegen Steinzeug / Beton (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12004"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalrohr verlegen Großprofil DN ab 400 (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12005"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Schmutzwasserkanal verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12006"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Regenwasserkanal verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12007"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Mischwasserkanal verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12008"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Hausanschluss Kanal herstellen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12009"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Hausanschluss Kanal Revisionsschacht",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12010"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Revisionsschacht / Kontrollschacht (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12011"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Schachtbauwerk Fertigteil DN 1000 (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12012"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Schachtabdeckung / Gussdeckel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12013"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Straßeneinlauf / Gully (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12014"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Regenwasserversickerung / Rigole (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12015"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Mulde / Sickerschacht (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12016"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Rückstauklappe / Pumpenschacht (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12017"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Fettabscheider / Abscheider einbauen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12018"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalsanierung Inliner (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12019"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalsanierung Kurzliner / Teilsanierung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12020"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanalreinigung / Spülung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12021"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kanal-TV / Inspektion (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12022"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Dichtheitsprüfung Kanal (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12023"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Dichtheitsprüfung Schacht (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12024"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Wasserleitung verlegen PE (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12025"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Hauswasseranschluss herstellen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12026"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Gasleitung verlegen (je lfm, Hinweis Fachfirma)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12027"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Fernwärmeleitung verlegen (je lfm, Hinweis)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12028"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Leerrohr / Kabelschutzrohr verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12029"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Kabelgraben / Kabel einziehen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12030"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Glasfaser / Breitband Verlegung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12031"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Mikrotrenching / Fräsverfahren (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12032"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Spülbohrverfahren / Horizontalbohrung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12033"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Pressung / Rohrvortrieb (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12034"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Anschluss an Bestandsleitung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12035"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Rohrumhüllung Sand / Beton (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12036"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Trassenwarnband / Trassenmarkierung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12037"
-  },
-  {
-   "kat": "120 Kanalisation und Leitungsbau",
-   "text": "Bestandsplan / Revisionsunterlagen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12038"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphaltdeckschicht einbauen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21001"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphaltdeckschicht 4 cm (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21002"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphaltbinderschicht (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21003"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphalttragschicht (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21004"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphalt Handeinbau (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21005"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphalt Maschineneinbau (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21006"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphaltfräsen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21007"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphalt aufbrechen / schneiden (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21008"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphalt aufbrechen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21009"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Asphaltreparatur / Schlaglochreparatur",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21010"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Schlaglochsanierung Kaltasphalt (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21011"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Haarrissverguss / Fugenverguss (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21012"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Gussasphalt (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21013"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Oberflächenbehandlung / Verschleißschicht",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21014"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Splittabstreuung / Reparaturabstreuung (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21015"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Bordstein setzen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21016"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Bordstein / Randeinfassung Beton (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21017"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Rinne / Pflasterrinne (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21018"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Hochbord / Tiefbord / Rundbord (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21019"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Verkehrsflächen Neubau (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21020"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Straßenaufbruch / Wiederherstellung (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21021"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Fahrbahn schneiden (Sägeschnitt, je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21022"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Bauteilrückbau Fahrbahn (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21023"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Parkplatz herstellen (je Stellplatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21024"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Parkplatz Markierung (je Stellplatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21025"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Bushaltestelle / Haltestellenausbau",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21026"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Radweg herstellen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21027"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Gehweg herstellen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21028"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Feldweg / Forstweg / Wirtschaftsweg (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21029"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Hofbefestigung Asphalt (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21030"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Zuschlag Kleinflächen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21031"
-  },
-  {
-   "kat": "210 Asphalt und Straßenbau",
-   "text": "Walzen / Verdichten (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21032"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Beton (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22001"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Naturstein (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22002"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Klinker (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22003"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Großformat (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22004"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Rasengitter / Ökopflaster (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22005"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen im Splitt-Bett (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22006"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen im Mörtel-Bett (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22007"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Fahrbahn / schwer belastet (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22008"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Zufahrt / Einfahrt (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22009"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Gehweg (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22010"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster verlegen Terrasse (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22011"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Mosaikpflaster / Kleinpflaster (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22012"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Plattenbelag verlegen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22013"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster aufnehmen / neu verlegen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22014"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster ausbessern (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22015"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster neu verfugen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22016"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster reinigen / imprägnieren (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22017"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Randsteine / Einfassung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22018"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Stufen / Treppen (je Stufe)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22019"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Entwässerungsrinne (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22020"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Schnitte / Passstücke (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22021"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Setzungsbehebung (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22022"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Unterbau herstellen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22023"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Zuschlag Muster / Verband",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22024"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster Zuschlag Kleinflächen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22025"
-  },
-  {
-   "kat": "220 Pflasterarbeiten",
-   "text": "Pflaster entsorgen (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "22026"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Leitlinie (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23001"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Randlinie (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23002"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Sperrfläche / Fläche (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23003"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Fußgängerüberweg (Zebrastreifen, Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23004"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Haltelinie / Wartelinie (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23005"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Pfeile / Symbole (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23006"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Piktogramm Radfahrer (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23007"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Schriftzug (je Zeichen)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23008"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Parkplatz / Stellplatz (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23009"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Behindertenparkplatz (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23010"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Farbe / Kaltplastik (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23011"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Thermoplast (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23012"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Heißspritz (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23013"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Markierungsfolie (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23014"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Reflexion / Nachtsicht (Aufpreis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23015"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Rutschhemmung (Aufpreis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23016"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Entfernen / Fräsen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23017"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Entfernen Wasserstrahlen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23018"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Vorzeichnung / Aufmaß",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23019"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Zuschlag Nacht / Wochenende",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23020"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung temporär (Baustelle, je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23021"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Fahrrad-Schutzstreifen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23022"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Gelb-Markierung Baustelle (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23023"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Bodenmarkierung Halle / Lager (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23024"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Bodenmarkierung Sport / Schulhof (je Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23025"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Verkehrsschild aufstellen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23026"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Verkehrsschild Mast / Fundament (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23027"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Verkehrsspiegel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23028"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Absperrschranke / Poller / Bake (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23029"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Leitpfosten / Leitplanke (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23030"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Schutzplanke / Leitplanke einbauen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23031"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Baustellenabsicherung (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23032"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Baustellenampel mieten (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23033"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Verkehrsführungsplan / Beschilderungsplan",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23034"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Fahrbahnmarkierung Markierungsmaschine (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23035"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Markierungsmaterial (Farbe, kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23036"
-  },
-  {
-   "kat": "230 Fahrbahnmarkierung und Beschilderung",
-   "text": "Glasperlen / Reflexperlen (kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23037"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Lichtsignalanlage (LSA) liefern und aufbauen (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24001"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Lichtsignalanlage Fußgänger-Furt (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24002"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Lichtsignalanlage Kreuzung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24003"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Lichtsignalanlage Baustelle (mobil, je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24004"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Lichtsignalanlage Baustelle (mobil, je Woche)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24005"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelmast / Signalmast setzen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24006"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelmast Fundament (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24007"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Signalgeber LED (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24008"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Signalgeber Fußgänger (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24009"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Signalgeber Radfahrer (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24010"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Anforderungstaster / Taster (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24011"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Blindensignal / akustisches Signal (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24012"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Steuergerät Ampel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24013"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Steuergerät programmieren / Inbetriebnahme",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24014"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Induktionsschleifen / Detektor (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24015"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Videodetektion / Radar (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24016"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Kabel verlegen Ampel (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24017"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Kabelschacht / Kabelkanal (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24018"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelanlage Abnahme / Dokumentation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24019"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelanlage Wartung / Prüfung (je Anlage)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24020"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelanlage Störungsdienst (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24021"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelanlage Störungsdienst Pauschale",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24022"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelanlage Rückbau / Demontage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24023"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Ampelanlage Zuschlag Nacht / Wochenende",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24024"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Verkehrstechnik Zählschleife / Zähleinrichtung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24025"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Verkehrsrechner / Kommunikation",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24026"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Beleuchtung / Straßenbeleuchtung Mast (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24027"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Beleuchtung / Leuchte LED (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24028"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Geschwindigkeitsanzeige / Dialogdisplay (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24029"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Verkehrsüberwachung / Messanlage (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24030"
-  },
-  {
-   "kat": "240 Ampelanlagen und Verkehrstechnik",
-   "text": "Wechselverkehrszeichen / Verkehrsleittechnik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24031"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Minibagger (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31001"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Mobilbagger (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31002"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Kettenbagger (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31003"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Radlader / Lader (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31004"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Walze / Verdichter (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31005"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Rüttelplatte (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31006"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Fertiger / Asphaltfertiger (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31007"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Fräse / Asphaltfräse (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31008"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Kehrmaschine (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31009"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "LKW mit Kran (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31010"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Kipper / LKW (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31011"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Container / Mulde (Stück)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31012"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Hubwagen / Arbeitsbühne (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31013"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Trennschleifer / Betonsäge (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31014"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Stromaggregat / Pumpen (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31015"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Verkehrssicherungsfahrzeug (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31016"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Anhänger / Transporter (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31017"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Markierungsfahrzeug (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31018"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Pflasterverlegegerät / Vakuumheber (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31019"
-  },
-  {
-   "kat": "310 Gerätemiete",
-   "text": "Pflastersteinsäge / Nasssäge (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31020"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schotter / Splitt (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41001"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kies / Sand (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41002"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Frostschutzmaterial (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41003"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Mineralgemisch / Recycling (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41004"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Asphalt Mischgut (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41005"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kaltasphalt (Sack)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41006"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Bitumen / Haftkleber (Liter)",
-   "einheit": "LTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41007"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Pflasterstein Beton (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41008"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Pflasterstein Naturstein (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41009"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Pflasterplatten (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41010"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Bordstein (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41011"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Randstein (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41012"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Rinnenstein (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41013"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Pflasterfugenmaterial (Sack)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41014"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Fugensand / Fugenmörtel (Sack)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41015"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Beton C20/25 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41016"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Magerbeton / Unterbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41017"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kanalrohr PVC (Stange)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41018"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kanalformstück / Bogen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41019"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Schacht Fertigteil (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41020"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Gussdeckel / Abdeckung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41021"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Verkehrsschild (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41022"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Leitbake / Warnbake (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41023"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Markierungsfarbe (Eimer)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41024"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Markierungsfolie (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41025"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Warnband / Trassenband (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41026"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Geotextil (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41027"
-  },
-  {
-   "kat": "410 Material",
-   "text": "Kabel / Leerrohr (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41028"
-  },
-  {
-   "kat": "810 Notdienst",
-   "text": "Notdienst Straßenschaden / Absperrung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81001"
-  },
-  {
-   "kat": "810 Notdienst",
-   "text": "Notdienst Wasserrohrbruch / Kanalbruch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81002"
-  },
-  {
-   "kat": "810 Notdienst",
-   "text": "Notdienst Ampelausfall (Bereitschaft)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81003"
-  },
-  {
-   "kat": "810 Notdienst",
-   "text": "Notdienst Schlagloch / Unfallbeseitigung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81004"
-  },
-  {
-   "kat": "810 Notdienst",
-   "text": "Winterdienst Verkehrsflächen (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81005"
-  },
-  {
-   "kat": "810 Notdienst",
-   "text": "Sofortsicherung Unfallstelle",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "81006"
-  },
-  {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Anfahrt / An- und Abfahrt Baustelle",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90001"
+   "nr": "014"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Baustelleneinrichtung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90002"
+   "nr": "015"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Baustellenräumung / Rückbau Einrichtung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90003"
+   "nr": "016"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Fahrzeug-Pauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90004"
+   "nr": "017"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Baggerlöffel / Zusatzgeräte (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90005"
+   "nr": "018"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Deponiegebühren (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90006"
+   "nr": "019"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Entsorgung Aushub / Bauschutt (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90007"
+   "nr": "020"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Verkehrsrechtliche Anordnung / Genehmigung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90008"
+   "nr": "021"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Aufgrabeschein / Aufbruchgenehmigung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90009"
+   "nr": "022"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Vermessung / Einmessung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90010"
+   "nr": "023"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Bodengutachten (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90011"
+   "nr": "024"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Dokumentation / Aufmaß",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90012"
+   "nr": "025"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "014 Anfahrt und Nebenkosten",
    "text": "Zuschlag Kleinstmengen",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90013"
+   "nr": "026"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Baugrube / Graben ausheben (m³)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Oberboden abtragen (m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Aushub Bagger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Aushub Handschachtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Bodenaushub (m³, Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Grabenverbau / Verbau (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Verbau Trägerbohlverbau (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Wasserhaltung (Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Wasserhaltung Pumpen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Verfüllen / Verdichten (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Bodenverbesserung / Kalkung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Planum herstellen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Planum verdichten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Frostschutzschicht liefern und einbauen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Schottertragschicht (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Kiestragschicht (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Geotextil / Trennvlies (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Bodenaustausch (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Bodenabtransport LKW (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Erdarbeiten und Aushub",
+   "text": "Bodenlagerung / Zwischenlagerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalrohr verlegen PVC / PP DN 150 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalrohr verlegen PVC / PP DN 200 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalrohr verlegen DN 250 / 300 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalrohr verlegen Steinzeug / Beton (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalrohr verlegen Großprofil DN ab 400 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Schmutzwasserkanal verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Regenwasserkanal verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Mischwasserkanal verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Hausanschluss Kanal herstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Hausanschluss Kanal Revisionsschacht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Revisionsschacht / Kontrollschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Schachtbauwerk Fertigteil DN 1000 (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Schachtabdeckung / Gussdeckel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Straßeneinlauf / Gully (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Regenwasserversickerung / Rigole (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Mulde / Sickerschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Rückstauklappe / Pumpenschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Fettabscheider / Abscheider einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalsanierung Inliner (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalsanierung Kurzliner / Teilsanierung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanalreinigung / Spülung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kanal-TV / Inspektion (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Dichtheitsprüfung Kanal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Dichtheitsprüfung Schacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Wasserleitung verlegen PE (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Hauswasseranschluss herstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Gasleitung verlegen (je lfm, Hinweis Fachfirma)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Fernwärmeleitung verlegen (je lfm, Hinweis)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Leerrohr / Kabelschutzrohr verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Kabelgraben / Kabel einziehen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Glasfaser / Breitband Verlegung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Mikrotrenching / Fräsverfahren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Spülbohrverfahren / Horizontalbohrung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Pressung / Rohrvortrieb (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Anschluss an Bestandsleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Rohrumhüllung Sand / Beton (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Trassenwarnband / Trassenmarkierung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "121 Kanalisation und Leitungsbau",
+   "text": "Bestandsplan / Revisionsunterlagen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphaltdeckschicht einbauen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphaltdeckschicht 4 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphaltbinderschicht (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphalttragschicht (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphalt Handeinbau (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphalt Maschineneinbau (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphaltfräsen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphalt aufbrechen / schneiden (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphalt aufbrechen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Asphaltreparatur / Schlaglochreparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Schlaglochsanierung Kaltasphalt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Haarrissverguss / Fugenverguss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Gussasphalt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Oberflächenbehandlung / Verschleißschicht",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Splittabstreuung / Reparaturabstreuung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Bordstein setzen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Bordstein / Randeinfassung Beton (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Rinne / Pflasterrinne (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Hochbord / Tiefbord / Rundbord (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Verkehrsflächen Neubau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Straßenaufbruch / Wiederherstellung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Fahrbahn schneiden (Sägeschnitt, je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Bauteilrückbau Fahrbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Parkplatz herstellen (je Stellplatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Parkplatz Markierung (je Stellplatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Bushaltestelle / Haltestellenausbau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Radweg herstellen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Gehweg herstellen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Feldweg / Forstweg / Wirtschaftsweg (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Hofbefestigung Asphalt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Zuschlag Kleinflächen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Asphalt und Straßenbau",
+   "text": "Walzen / Verdichten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Beton (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Klinker (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Großformat (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Rasengitter / Ökopflaster (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen im Splitt-Bett (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen im Mörtel-Bett (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Fahrbahn / schwer belastet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Zufahrt / Einfahrt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Gehweg (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster verlegen Terrasse (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Mosaikpflaster / Kleinpflaster (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Plattenbelag verlegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster aufnehmen / neu verlegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster ausbessern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster neu verfugen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster reinigen / imprägnieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Randsteine / Einfassung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Stufen / Treppen (je Stufe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Entwässerungsrinne (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Schnitte / Passstücke (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Setzungsbehebung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Unterbau herstellen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Zuschlag Muster / Verband",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster Zuschlag Kleinflächen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "233 Pflasterarbeiten",
+   "text": "Pflaster entsorgen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Leitlinie (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Randlinie (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Sperrfläche / Fläche (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Fußgängerüberweg (Zebrastreifen, Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Haltelinie / Wartelinie (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Pfeile / Symbole (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Piktogramm Radfahrer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Schriftzug (je Zeichen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Parkplatz / Stellplatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Behindertenparkplatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Farbe / Kaltplastik (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Thermoplast (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Heißspritz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Markierungsfolie (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Reflexion / Nachtsicht (Aufpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Rutschhemmung (Aufpreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Entfernen / Fräsen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Entfernen Wasserstrahlen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Vorzeichnung / Aufmaß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Zuschlag Nacht / Wochenende",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung temporär (Baustelle, je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Fahrrad-Schutzstreifen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Gelb-Markierung Baustelle (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Bodenmarkierung Halle / Lager (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Bodenmarkierung Sport / Schulhof (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Verkehrsschild aufstellen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Verkehrsschild Mast / Fundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Verkehrsspiegel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Absperrschranke / Poller / Bake (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Leitpfosten / Leitplanke (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Schutzplanke / Leitplanke einbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Baustellenabsicherung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Baustellenampel mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Verkehrsführungsplan / Beschilderungsplan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Fahrbahnmarkierung Markierungsmaschine (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Markierungsmaterial (Farbe, kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "259 Fahrbahnmarkierung und Beschilderung",
+   "text": "Glasperlen / Reflexperlen (kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Lichtsignalanlage (LSA) liefern und aufbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Lichtsignalanlage Fußgänger-Furt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Lichtsignalanlage Kreuzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Lichtsignalanlage Baustelle (mobil, je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Lichtsignalanlage Baustelle (mobil, je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelmast / Signalmast setzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelmast Fundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Signalgeber LED (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Signalgeber Fußgänger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Signalgeber Radfahrer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Anforderungstaster / Taster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Blindensignal / akustisches Signal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Steuergerät Ampel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Steuergerät programmieren / Inbetriebnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Induktionsschleifen / Detektor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Videodetektion / Radar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Kabel verlegen Ampel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Kabelschacht / Kabelkanal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelanlage Abnahme / Dokumentation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelanlage Wartung / Prüfung (je Anlage)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelanlage Störungsdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelanlage Störungsdienst Pauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelanlage Rückbau / Demontage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Ampelanlage Zuschlag Nacht / Wochenende",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Verkehrstechnik Zählschleife / Zähleinrichtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Verkehrsrechner / Kommunikation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Beleuchtung / Straßenbeleuchtung Mast (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Beleuchtung / Leuchte LED (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Geschwindigkeitsanzeige / Dialogdisplay (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Verkehrsüberwachung / Messanlage (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "296 Ampelanlagen und Verkehrstechnik",
+   "text": "Wechselverkehrszeichen / Verkehrsleittechnik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Minibagger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Mobilbagger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Kettenbagger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Radlader / Lader (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Walze / Verdichter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Rüttelplatte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Fertiger / Asphaltfertiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Fräse / Asphaltfräse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Kehrmaschine (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "LKW mit Kran (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Kipper / LKW (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Container / Mulde (Stück)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Hubwagen / Arbeitsbühne (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Trennschleifer / Betonsäge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Stromaggregat / Pumpen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Verkehrssicherungsfahrzeug (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Anhänger / Transporter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Markierungsfahrzeug (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Pflasterverlegegerät / Vakuumheber (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "400 Gerätemiete",
+   "text": "Pflastersteinsäge / Nasssäge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Schotter / Splitt (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Kies / Sand (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Frostschutzmaterial (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Mineralgemisch / Recycling (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Asphalt Mischgut (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Kaltasphalt (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Bitumen / Haftkleber (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Pflasterstein Beton (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Pflasterstein Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Pflasterplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Bordstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Randstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Rinnenstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Pflasterfugenmaterial (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Fugensand / Fugenmörtel (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Beton C20/25 (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Magerbeton / Unterbeton (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Kanalrohr PVC (Stange)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Kanalformstück / Bogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Schacht Fertigteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Gussdeckel / Abdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Verkehrsschild (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Leitbake / Warnbake (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Markierungsfarbe (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Markierungsfolie (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Warnband / Trassenband (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Geotextil (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "500 Material",
+   "text": "Kabel / Leerrohr (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "600 Notdienst",
+   "text": "Notdienst Straßenschaden / Absperrung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Notdienst",
+   "text": "Notdienst Wasserrohrbruch / Kanalbruch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Notdienst",
+   "text": "Notdienst Ampelausfall (Bereitschaft)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Notdienst",
+   "text": "Notdienst Schlagloch / Unfallbeseitigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Notdienst",
+   "text": "Winterdienst Verkehrsflächen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Notdienst",
+   "text": "Sofortsicherung Unfallstelle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "700 Sonstiges",
    "text": "Kostenvoranschlag / Angebot",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91001"
+   "nr": "701"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Beratung / Planung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91002"
+   "nr": "702"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Gutachten / Dokumentation",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91003"
+   "nr": "703"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91004"
+   "nr": "704"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91005"
+   "nr": "705"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91006"
+   "nr": "706"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91007"
+   "nr": "707"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91008"
+   "nr": "708"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Mehraufwand nach Absprache",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91009"
+   "nr": "709"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Stornierung / Ausfallgebühr",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91010"
+   "nr": "710"
   }
  ]
 }

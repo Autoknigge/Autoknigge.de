@@ -5,1676 +5,1676 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Behandlungszeit Kosmetikerin",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Behandlungszeit Nageldesignerin",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Behandlungszeit nach Aufwand",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Beratung / Hautanalyse",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Hausbesuch (Zeit)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fahrtzeit",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Gesichtsreinigung (Basis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11001"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Gesichtsreinigung (intensiv)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11002"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Tiefenreinigung mit Dampf",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11003"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Klassische Gesichtsbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11004"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Anti-Aging-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11005"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Feuchtigkeitsbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11006"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Akne-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11007"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Unreine Haut Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11008"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Sensitive Haut Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11009"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Peeling (Fruchtsäure)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11010"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Peeling (enzymatisch)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11011"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Microneedling",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11012"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Mikrodermabrasion",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11013"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Ultraschallbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11014"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Hydrafacial / Wasserstrahl-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11015"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Maske (Algen / Kollagen / Vitamin)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11016"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Augenpflege / Augenbehandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11017"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Lippenpflege",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11018"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Gesichtsmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11019"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Intensivpflege-Ampulle",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11020"
-  },
-  {
-   "kat": "110 Gesichtsbehandlung",
-   "text": "Hautanalyse",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11021"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Augenbrauen zupfen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12001"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Augenbrauen formen (Wax)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12002"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Augenbrauen färben",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12003"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Augenbrauen Lifting / Lamination",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12004"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Brow Henna",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12005"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpern färben",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12006"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpernlifting / Lashlift",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12007"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpernverlängerung (Neuanlage, Einzelwimper)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12008"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpernverlängerung (Auffüllen)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12009"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpernverlängerung 2D / 3D / Volumen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12010"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpern entfernen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12011"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Wimpernserum / Pflege",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12012"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Powder Brows (Permanent Make-up) – Hinweis nur mit Ausbildung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12013"
-  },
-  {
-   "kat": "120 Augen und Brauen",
-   "text": "Microblading – Hinweis nur mit Ausbildung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "12014"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Oberlippe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13001"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Kinn",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13002"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Achseln",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13003"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Beine komplett",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13004"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Unterschenkel",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13005"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Bikinizone",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13006"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Wachsenthaarung Rücken / Brust (Herren)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13007"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Sugaring Gesicht",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13008"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Sugaring Beine",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13009"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Sugaring Intimzone",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13010"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Fadenentfernung / Threading",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13011"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Haarentfernung mit Laser / IPL (Hinweis – nur mit Berechtigung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13012"
-  },
-  {
-   "kat": "130 Haarentfernung",
-   "text": "Dauerhafte Haarentfernung (Nadelepilation) – Hinweis nur mit Ausbildung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "13013"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Körperpeeling",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14001"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Körpermassage (Entspannung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14002"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Rückenmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14003"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Hot-Stone-Massage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14004"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Bürstenmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14005"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Schlankheits- / Straffungsbehandlung (Anwendung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14006"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Cellulite-Behandlung (Anwendung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14007"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Entgiftende Körperpackung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14008"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Körperwickel",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14009"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Bräunung (Spraytanning)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14010"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Hände- und Armpflege",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14011"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Fußpflege (kosmetisch)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14012"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Dekolleté-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14013"
-  },
-  {
-   "kat": "140 Körperbehandlung",
-   "text": "Wellness-Paket",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "14014"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Tages-Make-up",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15001"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Abend-Make-up",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15002"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Braut-Make-up",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15003"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Braut-Make-up mit Probe",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15004"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Braut-Styling komplett (Make-up und Frisur)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15005"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Make-up-Beratung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15006"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Make-up-Kurs / Schminkkurs",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15007"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Fotoshooting-Make-up",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15008"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Gruppen-Make-up (je Person)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15009"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Make-up auswärts",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15010"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Maskenbild / Spezial-Make-up",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15011"
-  },
-  {
-   "kat": "150 Make-up und Styling",
-   "text": "Make-up auf Hausbesuch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "15012"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Maniküre klassisch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21001"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Maniküre mit Lack",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21002"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Maniküre mit Gel-Lack (Shellac)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21003"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Maniküre Herren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21004"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "SPA-Maniküre",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21005"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Paraffinbad",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21006"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Handmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21007"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Nagelhautpflege",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21008"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Nagelpflege / Nagelkur",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21009"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Gel-Lack entfernen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21010"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Lack entfernen / Pflege",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21011"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Nagelreparatur (einzelner Nagel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21012"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Naturnagelverstärkung (Gel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21013"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Naturnagelverstärkung (Acryl)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21014"
-  },
-  {
-   "kat": "210 Hände und Nägel (Maniküre)",
-   "text": "Nagelverstärkung (Rubber Base)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21015"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage (Gel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22001"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage (Acryl)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22002"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage (Polygel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22003"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage (Dip / Pulver)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22004"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage mit Tips",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22005"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage Schablone",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22006"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Neumodellage lange / spezielle Form (Zuschlag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22007"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Auffüllen (Gel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22008"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Auffüllen (Acryl)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22009"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Auffüllen (Polygel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22010"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Gel-Auffüllung (alle Nägel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22011"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Farbwechsel beim Auffüllen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22012"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "French / Babyboomer",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22013"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Nailart / Design (je Nagel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22014"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Nailart / Design (komplett)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22015"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Strasssteine / Glitter (je Nagel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22016"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Chrome / Spiegel-Effekt",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22017"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Cat-Eye / Spezialeffekt",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22018"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Ombré-Nägel",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22019"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Stamping",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22020"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Nagelschmuck (Piercing)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22021"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Reparatur Modellage (je Nagel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22022"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Modellage entfernen / Ablösen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22023"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Nagelverlängerung (je Nagel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22024"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Naturnagel Aufbau",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22025"
-  },
-  {
-   "kat": "220 Nageldesign und Modellage",
-   "text": "Nagelumformung / Korrektur",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22026"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Pediküre klassisch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23001"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Pediküre mit Lack",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23002"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Pediküre mit Gel-Lack",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23003"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "SPA-Pediküre",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23004"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Pediküre Herren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23005"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußmassage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23006"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußpflege (Hornhaut entfernen)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23007"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Hornhautentfernung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23008"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußpeeling",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23009"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Paraffinbad Füße",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23010"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Eingewachsener Nagel (Behandlung) – Hinweis nur mit Berechtigung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23011"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußnägel Modellage",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23012"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußnägel Gel-Lack",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23013"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußnägel schneiden / Pflege",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23014"
-  },
-  {
-   "kat": "230 Füße und Pediküre",
-   "text": "Fußpflege auf Hausbesuch",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23015"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Lymphdrainage (Hinweis nur mit Ausbildung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31001"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Aromatherapie",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31002"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Ayurveda-Anwendung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31003"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Maskenpflege Hals und Dekolleté",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31004"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Light-Therapie / LED-Maske",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31005"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Radiofrequenz",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31006"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Kryotherapie (Anwendung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31007"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Kollagen-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31008"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Mesotherapie (Hinweis nur mit Berechtigung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31009"
-  },
-  {
-   "kat": "310 Spezialbehandlungen",
-   "text": "Wellness-Gesichtsbehandlung (Paket)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31010"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Wellness-Paket Gesicht und Körper",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41001"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Brautpaket Kosmetik",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41002"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Paket Maniküre und Pediküre",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41003"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Paket Wimpern und Brauen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41004"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Paket Beauty-Day",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41005"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Gutschein (Wert)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41006"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Gutschein Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41007"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Kennenlern-Paket (Neukunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41008"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Jahreskarte / Abo (je Monat)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41009"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "10er-Karte",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41010"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Geschenkpaket",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41011"
-  },
-  {
-   "kat": "410 Pakete und Gutscheine",
-   "text": "Pärchen-Behandlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41012"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Gesichtscreme",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51001"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Gesichtsserum",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51002"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Augencreme",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51003"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Reinigungsgel / Reinigungsmilch",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51004"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Tonic / Gesichtswasser",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51005"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Peeling zum Mitnehmen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51006"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Maske zum Mitnehmen",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51007"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Sonnenschutz",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51008"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Handcreme",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51009"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Nagelöl",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51010"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Nagellack",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51011"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Gel-Lack (Produkt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51012"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Nagelpflegeset",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51013"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Nagelfeile / Zubehör",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51014"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Pinsel / Werkzeug",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51015"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Lippenpflege (Produkt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51016"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Wimpernserum (Produkt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51017"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Wimpernkleber / Zubehör",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51018"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Make-up (Produkt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51019"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Parfüm / Duft",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51020"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Duftkerze / Wellnessprodukt",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51021"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Fußcreme",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51022"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Körperlotion / Körperöl",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51023"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Kosmetik-Set",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51024"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Einwegmaterial (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51025"
-  },
-  {
-   "kat": "510 Produkte und Verbrauch",
-   "text": "Hygieneartikel (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51026"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Schminkkurs (Einzel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61001"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Schminkkurs (Gruppe, je Person)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61002"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Nagelkurs (Einzel)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61003"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Nagelkurs (Gruppe)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61004"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Basis-Kosmetikkurs",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61005"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Wimpern-Workshop",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61006"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Hautpflege-Beratung (Workshop)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61007"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Workshop Wellness",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61008"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Fortbildung Mitarbeiter",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61009"
-  },
-  {
-   "kat": "610 Schulung und Kurse",
-   "text": "Webinar / Online-Kurs",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61010"
-  },
-  {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "007 Anfahrt und Nebenkosten",
    "text": "Anfahrtspauschale für Hausbesuch",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90001"
+   "nr": "007"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "007 Anfahrt und Nebenkosten",
    "text": "Fahrtkosten je km",
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "90002"
+   "nr": "008"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "007 Anfahrt und Nebenkosten",
    "text": "Terminausfall (Ausfallgebühr)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90003"
+   "nr": "009"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "007 Anfahrt und Nebenkosten",
    "text": "Zuschlag Wochenende / Feiertag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90004"
+   "nr": "010"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "007 Anfahrt und Nebenkosten",
    "text": "Zuschlag Abend",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90005"
+   "nr": "011"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "007 Anfahrt und Nebenkosten",
    "text": "Zuschlag Express-Termin",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90006"
+   "nr": "012"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Gesichtsreinigung (Basis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Gesichtsreinigung (intensiv)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Tiefenreinigung mit Dampf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Klassische Gesichtsbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Anti-Aging-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Feuchtigkeitsbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Akne-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Unreine Haut Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Sensitive Haut Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Peeling (Fruchtsäure)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Peeling (enzymatisch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Microneedling",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Mikrodermabrasion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Ultraschallbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Hydrafacial / Wasserstrahl-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Maske (Algen / Kollagen / Vitamin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Augenpflege / Augenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Lippenpflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Gesichtsmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Intensivpflege-Ampulle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Gesichtsbehandlung",
+   "text": "Hautanalyse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Augenbrauen zupfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Augenbrauen formen (Wax)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Augenbrauen färben",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Augenbrauen Lifting / Lamination",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Brow Henna",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpern färben",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpernlifting / Lashlift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpernverlängerung (Neuanlage, Einzelwimper)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpernverlängerung (Auffüllen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpernverlängerung 2D / 3D / Volumen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpern entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Wimpernserum / Pflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Powder Brows (Permanent Make-up) – Hinweis nur mit Ausbildung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "122 Augen und Brauen",
+   "text": "Microblading – Hinweis nur mit Ausbildung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Oberlippe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Kinn",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Achseln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Beine komplett",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Unterschenkel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Bikinizone",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Wachsenthaarung Rücken / Brust (Herren)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Sugaring Gesicht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Sugaring Beine",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Sugaring Intimzone",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Fadenentfernung / Threading",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Haarentfernung mit Laser / IPL (Hinweis – nur mit Berechtigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "136 Haarentfernung",
+   "text": "Dauerhafte Haarentfernung (Nadelepilation) – Hinweis nur mit Ausbildung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Körperpeeling",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Körpermassage (Entspannung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Rückenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Hot-Stone-Massage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Bürstenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Schlankheits- / Straffungsbehandlung (Anwendung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Cellulite-Behandlung (Anwendung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Entgiftende Körperpackung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Körperwickel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Bräunung (Spraytanning)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Hände- und Armpflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Fußpflege (kosmetisch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Dekolleté-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "149 Körperbehandlung",
+   "text": "Wellness-Paket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Tages-Make-up",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Abend-Make-up",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Braut-Make-up",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Braut-Make-up mit Probe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Braut-Styling komplett (Make-up und Frisur)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Make-up-Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Make-up-Kurs / Schminkkurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Fotoshooting-Make-up",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Gruppen-Make-up (je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Make-up auswärts",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Maskenbild / Spezial-Make-up",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "163 Make-up und Styling",
+   "text": "Make-up auf Hausbesuch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Maniküre klassisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Maniküre mit Lack",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Maniküre mit Gel-Lack (Shellac)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Maniküre Herren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "SPA-Maniküre",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Paraffinbad",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Handmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Nagelhautpflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Nagelpflege / Nagelkur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Gel-Lack entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Lack entfernen / Pflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Nagelreparatur (einzelner Nagel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Naturnagelverstärkung (Gel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Naturnagelverstärkung (Acryl)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Hände und Nägel (Maniküre)",
+   "text": "Nagelverstärkung (Rubber Base)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage (Gel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage (Acryl)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage (Polygel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage (Dip / Pulver)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage mit Tips",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage Schablone",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Neumodellage lange / spezielle Form (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Auffüllen (Gel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Auffüllen (Acryl)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Auffüllen (Polygel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Gel-Auffüllung (alle Nägel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Farbwechsel beim Auffüllen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "French / Babyboomer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Nailart / Design (je Nagel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Nailart / Design (komplett)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Strasssteine / Glitter (je Nagel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Chrome / Spiegel-Effekt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Cat-Eye / Spezialeffekt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Ombré-Nägel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Stamping",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Nagelschmuck (Piercing)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Reparatur Modellage (je Nagel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Modellage entfernen / Ablösen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Nagelverlängerung (je Nagel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Naturnagel Aufbau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "216 Nageldesign und Modellage",
+   "text": "Nagelumformung / Korrektur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Pediküre klassisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Pediküre mit Lack",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Pediküre mit Gel-Lack",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "SPA-Pediküre",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Pediküre Herren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußpflege (Hornhaut entfernen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Hornhautentfernung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußpeeling",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Paraffinbad Füße",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Eingewachsener Nagel (Behandlung) – Hinweis nur mit Berechtigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußnägel Modellage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußnägel Gel-Lack",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußnägel schneiden / Pflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "242 Füße und Pediküre",
+   "text": "Fußpflege auf Hausbesuch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Lymphdrainage (Hinweis nur mit Ausbildung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Aromatherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Ayurveda-Anwendung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Maskenpflege Hals und Dekolleté",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Light-Therapie / LED-Maske",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Radiofrequenz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Kryotherapie (Anwendung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Kollagen-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Mesotherapie (Hinweis nur mit Berechtigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Spezialbehandlungen",
+   "text": "Wellness-Gesichtsbehandlung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Wellness-Paket Gesicht und Körper",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Brautpaket Kosmetik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Paket Maniküre und Pediküre",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Paket Wimpern und Brauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Paket Beauty-Day",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Gutschein (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Gutschein Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Kennenlern-Paket (Neukunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Jahreskarte / Abo (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "10er-Karte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Geschenkpaket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Pärchen-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Gesichtscreme",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Gesichtsserum",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Augencreme",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Reinigungsgel / Reinigungsmilch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Tonic / Gesichtswasser",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Peeling zum Mitnehmen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Maske zum Mitnehmen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Sonnenschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Handcreme",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Nagelöl",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Nagellack",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Gel-Lack (Produkt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Nagelpflegeset",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Nagelfeile / Zubehör",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Pinsel / Werkzeug",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Lippenpflege (Produkt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Wimpernserum (Produkt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Wimpernkleber / Zubehör",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Make-up (Produkt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Parfüm / Duft",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Duftkerze / Wellnessprodukt",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Fußcreme",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Körperlotion / Körperöl",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Kosmetik-Set",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Einwegmaterial (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "500 Produkte und Verbrauch",
+   "text": "Hygieneartikel (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Schminkkurs (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Schminkkurs (Gruppe, je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Nagelkurs (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Nagelkurs (Gruppe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Basis-Kosmetikkurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Wimpern-Workshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Hautpflege-Beratung (Workshop)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Workshop Wellness",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Fortbildung Mitarbeiter",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "600 Schulung und Kurse",
+   "text": "Webinar / Online-Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "700 Sonstiges",
    "text": "Beratung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91001"
+   "nr": "701"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Kostenvoranschlag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91002"
+   "nr": "702"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91003"
+   "nr": "703"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Stammkundenbonus",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91004"
+   "nr": "704"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91005"
+   "nr": "705"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91006"
+   "nr": "706"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Terminverschiebung (Gebühr)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91007"
+   "nr": "707"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91008"
+   "nr": "708"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "700 Sonstiges",
    "text": "Trinkgeld (nur Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91009"
+   "nr": "709"
   }
  ]
 }

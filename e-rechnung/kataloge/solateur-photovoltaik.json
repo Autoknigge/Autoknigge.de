@@ -5,2876 +5,2876 @@
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Solateur / Photovoltaik-Monteur",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01001"
+   "nr": "001"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Elektrofachkraft / Elektriker",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01002"
+   "nr": "002"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Dachdecker / Dachmonteur",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01003"
+   "nr": "003"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Helfer / Hilfskraft",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01004"
+   "nr": "004"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Projektleiter / Planer",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01005"
+   "nr": "005"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Energieberater",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01006"
+   "nr": "006"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Vermesser / Aufmaß",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01007"
+   "nr": "007"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Inbetriebnahme-Techniker",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01008"
+   "nr": "008"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Servicetechniker",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01009"
+   "nr": "009"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Fahrtzeit",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01010"
+   "nr": "010"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Arbeiten in Höhe",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01011"
+   "nr": "011"
   },
   {
-   "kat": "010 Arbeitszeit",
+   "kat": "000 Arbeitszeit",
    "text": "Zuschlag Nacht / Wochenende / Feiertag",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "01012"
+   "nr": "012"
   },
   {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Vor-Ort-Termin / Beratung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11001"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Vor-Ort-Termin / Beratung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11002"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Dachaufmaß / Dachvermessung (je Dach)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11003"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Dachaufmaß mit Drohne (je Dach)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11004"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Dachvermessung Laserscan (je Dach)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11005"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Verschattungsanalyse (je Dach)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11006"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Ertragsprognose / Simulation (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11007"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Anlagenplanung / Auslegung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11008"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Modulbelegungsplan (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11009"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Strangplan / Stringplan (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11010"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Elektroplanung / Schaltplan (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11011"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Statik Dach / Dachlastnachweis (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11012"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Statik Flachdach / Aufständerung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11013"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Gutachten Dachzustand (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "11014"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Brandschutzkonzept PV (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11015"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Wirtschaftlichkeitsberechnung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11016"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Förderberatung (BAFA / KfW / Kommune, Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11017"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Fördermittelantrag begleiten (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11018"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Netzanschlussantrag stellen (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11019"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Anmeldung Netzbetreiber (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11020"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Anmeldung Marktstammdatenregister (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11021"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Anmeldung Bauordnungsamt / Brandschutz (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11022"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Baugenehmigung / Bauvoranfrage (Hinweis, bei Denkmalschutz)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11023"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Denkmalschutz-Prüfung (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11024"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Energiekonzept / Gesamtkonzept (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11025"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Eigenverbrauchsberechnung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11026"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Speicherauslegung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11027"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Wallbox-/E-Auto-Lastprofil (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11028"
-  },
-  {
-   "kat": "110 Planung und Aufmaß",
-   "text": "Smart-Home-Integration Konzept (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "11029"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Fassadengerüst für Dachmontage (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21001"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Dachfanggerüst (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21002"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Gerüst Auf- und Abbau (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21003"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Gerüstmiete (je Woche)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21004"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Absturzsicherung Dachrand (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21005"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Absturzsicherung Flachdach (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21006"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Seitenschutz / Geländer (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21007"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Auffangnetz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21008"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Sicherheitsdachhaken (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21009"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Seilsicherung Anschlagpunkte (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21010"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Anschlagpunkte Dach (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21011"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Persönliche Schutzausrüstung PSAgA (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21012"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Schutzdach / Fußgängerschutz (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21013"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Absperrung / Halteverbot (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "21014"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Hubarbeitsbühne mieten (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21015"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Teleskoplader / Kran mieten (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21016"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Schrägaufzug / Materialaufzug (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21017"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Materialtransport aufs Dach (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21018"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Zugang Dach sichern (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21019"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Sicherheitsprüfung Dachzugang (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21020"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Unterweisung / Gefährdungsbeurteilung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21021"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Arbeitssicherheit Dokumentation (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21022"
-  },
-  {
-   "kat": "210 Gerüst und Absicherung",
-   "text": "Zuschlag Hanglage / schwieriger Zugang",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "21023"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Module montieren Schrägdach (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22001"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Module montieren Schrägdach (je Modul)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22002"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Unterkonstruktion Ziegeldach (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22003"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Unterkonstruktion Betondachstein (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22004"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Unterkonstruktion Schieferdach (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22005"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Unterkonstruktion Trapezblech / Wellfaserzement (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22006"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Unterkonstruktion Stehfalz (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22007"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Unterkonstruktion Bitumen / Flachdach (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22008"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachhaken montieren (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22009"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachhaken Ziegeldach / Sparrenanker (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22010"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Montageschienen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22011"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Schienenverbinder / Klemmen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22012"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Mittelklemme / Endklemme (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22013"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Ziegel entfernen / ersetzen (je Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22014"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachziegel Lüfter / Durchführung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22015"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachdurchführung Leitung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22016"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Kabeldurchführung Dach / Fassade (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22017"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dacheindeckung öffnen / schließen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22018"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachabdichtung / Nachdichten (je Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22019"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Indachanlage (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22020"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Indachsystem Ziegeloptik (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22021"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Solardachziegel (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22022"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Aufständerung Flachdach Süd (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22023"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Aufständerung Flachdach Ost-West (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22024"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Aufständerung Flachdach Ballast (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22025"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Aufständerung Flachdach durchdringungsfrei (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22026"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Aufständerung Flachdach verschraubt (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22027"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Ballaststeine / Betonplatten (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22028"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachwanne / Wanne (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22029"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Windsog-Sicherung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22030"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Flachdach Abdichtung nach Montage (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22031"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Modul tauschen (je Modul)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22032"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Modul demontieren / wieder montieren (je Modul)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22033"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Anlage demontieren / Dachsanierung (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22034"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Anlage remontieren nach Dachsanierung (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22035"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Trittschutz / Laufweg (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22036"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Schneefang (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22037"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Blitzschutz Dach (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22038"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Blitzschutz Erdung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22039"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Potenzialausgleich (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22040"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Überspannungsschutz AC / DC (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22041"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachboden Leitungsführung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22042"
-  },
-  {
-   "kat": "220 Montage Dach (Aufdach)",
-   "text": "PV-Dachrinnenhalter / Leitungskanal Dach (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "22043"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Fassadenmontage (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23001"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Fassadenmodule (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23002"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Balkonkraftwerk / Steckersolar montieren (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23003"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Balkonkraftwerk Halterung Geländer (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23004"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Balkonkraftwerk Wandhalterung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23005"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Balkonkraftwerk Anmeldung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23006"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Balkonkraftwerk Anschluss / Schuko (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23007"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Balkonkraftwerk mit Speicher (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23008"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Carport / Solarcarport (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23009"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Carport Unterkonstruktion (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23010"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Terrassendach / Solarterrasse (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23011"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Gartenhaus / Solarpavillon (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23012"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Freiflächenanlage (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23013"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Freiflächenanlage Rammprofile (je Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23014"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Freiflächenanlage Fundamente (je Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23015"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Freiflächenanlage Zaun / Sicherung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23016"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Freiflächenanlage Kabelgraben (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23017"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Freiflächenanlage Trafostation (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23018"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Nachführung / Tracker (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23019"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Agrar-PV / Agri-PV (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23020"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Schwimmende PV (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23021"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Inselanlage / Gartenlaube (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23022"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Inselanlage / Wohnmobil / Boot (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23023"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Wasserpumpe / Solarpumpe (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23024"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Solarleuchte / Solarlampe (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23025"
-  },
-  {
-   "kat": "230 Montage Fassade, Carport und Freifläche",
-   "text": "PV-Solarzaun / Ladestation (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "23026"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wechselrichter montieren (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24001"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wechselrichter String-WR (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24002"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wechselrichter Hybrid-WR (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24003"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wechselrichter Mikro-WR (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24004"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wechselrichter tauschen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24005"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wechselrichter Inbetriebnahme (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24006"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Optimierer montieren (je Modul)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24007"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Gleichstromkabel DC verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24008"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Gleichstromkabel Solarkabel 4 mm² / 6 mm² (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24009"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Gleichstromstecker konfektionieren (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24010"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "DC-Freischalter / DC-Trenner (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24011"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "DC-Überspannungsschutz (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24012"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "AC-Kabel verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24013"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "AC-Anschluss / Wechselrichter (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24014"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "AC-Leitungsschutz / FI (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24015"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Generatoranschlusskasten / GAK (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24016"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerschrank erweitern (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24017"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerschrank neu (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24018"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerschrank Umbau 3-Punkt (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24019"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerplatz Einspeisezähler (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24020"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerplatz Bezugszähler (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24021"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerplatz Zweirichtungszähler (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24022"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Zählerwechsel Netzbetreiber (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24023"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Smart Meter / intelligentes Messsystem (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24024"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Rundsteuerempfänger / Steuerbox (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24025"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Netz- und Anlagenschutz NA-Schutz (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24026"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Netzanschluss / Hausanschlusskasten (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24027"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Hausanschluss verstärken (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24028"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Leitungsverlegung innen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24029"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Leitungsverlegung Kellertrasse / Technikraum (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24030"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Kabelkanal / Leerrohr (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24031"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Kabelschutzrohr / Mauerdurchführung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24032"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Brandschutzdurchführung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24033"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Erdkabel verlegen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24034"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Erdarbeiten Kabelgraben (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24035"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Erdung / Potentialausgleich (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24036"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Ertragszähler / Messeinrichtung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24037"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Smartmeter-Gateway (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24038"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Monitoring / Kommunikationsmodul (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24039"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Monitoring Einrichten / Portal (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24040"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Energiemanagement System EMS (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24041"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Energiemanagement Einrichtung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24042"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Rundsteuerung / Fernsteuerung 70% (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24043"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Einspeisemanagement / Leistungsbegrenzung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24044"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Wärmepumpenanbindung / SG-Ready (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24045"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Anbindung Heizstab / Warmwasser (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24046"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Anbindung Ladestation / Wallbox (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24047"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Notstromumschaltung / Ersatzstrom (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24048"
-  },
-  {
-   "kat": "240 Elektro, Anschluss und Netz",
-   "text": "Netzumschaltung Inselbetrieb (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "24049"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher montieren (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25001"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Hochvolt (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25002"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Niedervolt (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25003"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Wandmontage (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25004"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Standmontage (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25005"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Erweiterung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25006"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Inbetriebnahme (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25007"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Batteriespeicher Brandschutz / Aufstellung (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25008"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Speicher Backup / Notstrom (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25009"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox montieren (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25010"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox 11 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25011"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox 22 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25012"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox PV-Überschussladen (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25013"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox Lastmanagement (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25014"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox Zuleitung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25015"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox FI / Absicherung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25016"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wallbox Anmeldung Netzbetreiber (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25017"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Ladesäule Gewerbe (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25018"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Wärmepumpen-Kopplung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25019"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Heizstab / Warmwasserbereiter PV (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25020"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Smart-Home-Anbindung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25021"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Smart-Home-Gateway / Home Manager (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25022"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "App-Einrichtung / Einweisung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25023"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Kundeneinweisung Anlage (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25024"
-  },
-  {
-   "kat": "250 Speicher, Wallbox und Zubehör",
-   "text": "Kundeneinweisung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "25025"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Kollektoren Aufdach (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31001"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Flachkollektor (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31002"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Röhrenkollektor (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31003"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Speicher (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31004"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Solarstation / Pumpengruppe (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31005"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Solarleitung (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31006"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Solarflüssigkeit (Liter)",
-   "einheit": "LTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31007"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Regelung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31008"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Ausdehnungsgefäß (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31009"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Inbetriebnahme (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31010"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Wartung (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31011"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Entlüftung / Spülung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31012"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Reparatur (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31013"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Schwimmbadabsorber (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31014"
-  },
-  {
-   "kat": "310 Solarthermie",
-   "text": "Solarthermie Freibadheizung (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "31015"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Inbetriebnahme PV-Anlage (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41001"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Inbetriebnahmeprotokoll (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41002"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Prüfung nach VDE 0100-712 / DGUV V3 (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41003"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Isolationsmessung / Strangmessung (je Strang)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41004"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Kennlinienmessung / IV-Kurve (je Strang)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41005"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Thermografie Module (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41006"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Thermografie Drohne (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41007"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Leistungsmessung / Ertragsmessung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41008"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Anlagendokumentation / Übergabeakte (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41009"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Fertigmeldung Netzbetreiber (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41010"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Inbetriebsetzungsprotokoll Netzbetreiber (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41011"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Abnahme Netzbetreiber (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41012"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Abnahme Sachverständiger (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "41013"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Anlagenzertifikat / Konformität (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "41014"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Einspeisevergütung Beratung / Anmeldung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41015"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Steuerliche Beratung 0% Umsatzsteuer PV (Hinweis, Steuerberater)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "41016"
-  },
-  {
-   "kat": "410 Inbetriebnahme und Abnahme",
-   "text": "Versicherung PV-Anlage Beratung (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "41017"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Wartung PV-Anlage (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51001"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Wartung PV-Anlage (je kWp)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51002"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Wartungsvertrag PV (Jahr)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51003"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Sichtprüfung PV-Anlage (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51004"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Modulreinigung / Solarreinigung (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51005"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Modulreinigung mit Osmosewasser (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51006"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Modulreinigung mit Drohne (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51007"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Modulreinigung Hubarbeitsbühne (je Tag)",
-   "einheit": "DAY",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51008"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Vogelschutz / Taubenabwehr PV (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51009"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Marderschutz / Marderschaden (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51010"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Marderschutz Kabel / Dachboden (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51011"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Fehlersuche PV-Anlage (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51012"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Fehlerbehebung Wechselrichter (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51013"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Fehlerbehebung DC-Seite (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51014"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Fehlersuche Isolationsfehler (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51015"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Wechselrichterwartung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51016"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Austausch Wechselrichter (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51017"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Austausch Optimierer (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51018"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Austausch Modul (je Modul)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51019"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Austausch Kabel / Stecker (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51020"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Austausch Überspannungsschutz (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51021"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Ersatzteile / Lieferung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51022"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Monitoring-Auswertung / Jahresbericht (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51023"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Ertragskontrolle (je Anlage)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51024"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Notdienst PV-Anlage (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51025"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Notdienst Brand / Rauch (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51026"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Notdienst Abschaltung / Freischaltung (je Einsatz)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51027"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Feuerwehrschalter / Notabschaltung nachrüsten (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51028"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "Brandschutzschalter / AFCI (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51029"
-  },
-  {
-   "kat": "510 Wartung und Service",
-   "text": "DC-Abschaltung / Modul-Abschaltung (je Modul)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "51030"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul 400 Wp (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61001"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul 430 Wp (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61002"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul 450 Wp (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61003"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul 500 Wp (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61004"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul Glas-Glas (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61005"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul Black / Full Black (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61006"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul bifazial (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61007"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul Indach (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61008"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul flexibel (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61009"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul Balkonkraftwerk 2 Stück (Satz)",
-   "einheit": "SET",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61010"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "PV-Modul Palette (je Palette)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61011"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Wechselrichter 3 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61012"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Wechselrichter 5 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61013"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Wechselrichter 8 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61014"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Wechselrichter 10 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61015"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Wechselrichter 15 kW (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61016"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Wechselrichter Mikro-WR (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61017"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Hybrid-Wechselrichter (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61018"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Leistungsoptimierer (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61019"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Batteriespeicher 5 kWh (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61020"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Batteriespeicher 10 kWh (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61021"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Batteriespeicher 15 kWh (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61022"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Batteriespeicher 20 kWh (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61023"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Batteriespeicher Erweiterungsmodul (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 0,
-   "nr": "61024"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Notstromsteckdose / Backup-Box (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61025"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Montageschiene Alu (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61026"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Dachhaken Edelstahl (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61027"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Dachhaken Alu (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61028"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Flachdach-Gestell (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61029"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Ballaststein (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61030"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Klemmen / Endklemmen (Satz)",
-   "einheit": "SET",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61031"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Schienenverbinder (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61032"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Solarkabel 4 mm² (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61033"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Solarkabel 6 mm² (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61034"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "MC4-Stecker (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61035"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "MC4-Kupplung (Paar)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61036"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Zählerschrank (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61037"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Smart Meter / Messkonzept (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61038"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Überspannungsschutz Typ 2 DC (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61039"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Überspannungsschutz Typ 2 AC (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61040"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Fehlerstrom / FI Typ B (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61041"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Leitungsschutzschalter (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61042"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Sicherungsautomat Hauptleitung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61043"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Kleinverteiler / Verteilerkasten (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61044"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Kabelkanal / Leerrohr (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61045"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Kabelbinder / Befestigung (Packung)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61046"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Dachdurchführung / Kabeldurchführung (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61047"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Dichtband / Dichtmasse (Rolle)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61048"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Silikon / Dichtstoff (Kartusche)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61049"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Ziegel / Lüfterziegel PV (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61050"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Befestigungsmaterial Kleinteile (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61051"
-  },
-  {
-   "kat": "610 Material PV-Komponenten",
-   "text": "Kleinteile nach Verbrauch (Pauschale)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "61052"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Energieberatung vor Ort (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71001"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Energieberatung PV und Speicher (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71002"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Wirtschaftlichkeitsrechnung / Rentabilität (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71003"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Fördermittelberatung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71004"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Förderantrag / BAFA / KfW (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71005"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Netzanschlussantrag (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71006"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Marktstammdatenregister-Anmeldung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71007"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Anmeldung Finanzamt / Gewerbeanmeldung PV (Hinweis, Steuerberater)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "71008"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Anmeldung Versicherung (Hinweis)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71009"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Dokumentation / Übergabeakte (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71010"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Kundeneinweisung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71011"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Gutachten / Sachverständiger (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "71012"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Streitfall / Schadenabwicklung (Stunde)",
-   "einheit": "HUR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71013"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Rabatt",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71014"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Abschlagszahlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71015"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Schlussrechnung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71016"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Gutschrift",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71017"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Wartezeit",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71018"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Mehraufwand nach Absprache",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71019"
-  },
-  {
-   "kat": "710 Beratung, Förderung und Verwaltung",
-   "text": "Stornierung / Ausfallgebühr",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "71020"
-  },
-  {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Anfahrt / An- und Abfahrt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90001"
+   "nr": "013"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Baustelleneinrichtung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90002"
+   "nr": "014"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Transport / Lieferung Module (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90003"
+   "nr": "015"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Kran / Hubarbeitsbühne (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90004"
+   "nr": "016"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Container / Entsorgung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90005"
+   "nr": "017"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Netzbetreiber-Gebühren (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90006"
+   "nr": "018"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Anmeldegebühr Marktstammdatenregister (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90007"
+   "nr": "019"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Zählersetzgebühr (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 0,
-   "nr": "90008"
+   "nr": "020"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Dokumentation / Anlagenakte",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90009"
+   "nr": "021"
   },
   {
-   "kat": "900 Anfahrt und Nebenkosten",
+   "kat": "013 Anfahrt und Nebenkosten",
    "text": "Zuschlag Kleinanlage / Mindestauftrag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "90010"
+   "nr": "022"
   },
   {
-   "kat": "910 Sonstiges",
-   "text": "Kostenvoranschlag / Angebot",
+   "kat": "100 Planung und Aufmaß",
+   "text": "Vor-Ort-Termin / Beratung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91001"
+   "nr": "101"
   },
   {
-   "kat": "910 Sonstiges",
-   "text": "Beratung / Erstgespräch",
+   "kat": "100 Planung und Aufmaß",
+   "text": "Vor-Ort-Termin / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Dachaufmaß / Dachvermessung (je Dach)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Dachaufmaß mit Drohne (je Dach)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Dachvermessung Laserscan (je Dach)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Verschattungsanalyse (je Dach)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Ertragsprognose / Simulation (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91002"
+   "nr": "107"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "100 Planung und Aufmaß",
+   "text": "Anlagenplanung / Auslegung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Modulbelegungsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Strangplan / Stringplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Elektroplanung / Schaltplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Statik Dach / Dachlastnachweis (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Statik Flachdach / Aufständerung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Gutachten Dachzustand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Brandschutzkonzept PV (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Wirtschaftlichkeitsberechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Förderberatung (BAFA / KfW / Kommune, Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Fördermittelantrag begleiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Netzanschlussantrag stellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Anmeldung Netzbetreiber (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Anmeldung Marktstammdatenregister (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Anmeldung Bauordnungsamt / Brandschutz (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Baugenehmigung / Bauvoranfrage (Hinweis, bei Denkmalschutz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Denkmalschutz-Prüfung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Energiekonzept / Gesamtkonzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Eigenverbrauchsberechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Speicherauslegung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Wallbox-/E-Auto-Lastprofil (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Planung und Aufmaß",
+   "text": "Smart-Home-Integration Konzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Fassadengerüst für Dachmontage (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Dachfanggerüst (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Gerüst Auf- und Abbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Gerüstmiete (je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Absturzsicherung Dachrand (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Absturzsicherung Flachdach (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Seitenschutz / Geländer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Auffangnetz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Sicherheitsdachhaken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Seilsicherung Anschlagpunkte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Anschlagpunkte Dach (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Persönliche Schutzausrüstung PSAgA (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Schutzdach / Fußgängerschutz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Absperrung / Halteverbot (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Hubarbeitsbühne mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Teleskoplader / Kran mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Schrägaufzug / Materialaufzug (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Materialtransport aufs Dach (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Zugang Dach sichern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Sicherheitsprüfung Dachzugang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Unterweisung / Gefährdungsbeurteilung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Arbeitssicherheit Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Gerüst und Absicherung",
+   "text": "Zuschlag Hanglage / schwieriger Zugang",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Module montieren Schrägdach (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Module montieren Schrägdach (je Modul)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Unterkonstruktion Ziegeldach (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Unterkonstruktion Betondachstein (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Unterkonstruktion Schieferdach (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Unterkonstruktion Trapezblech / Wellfaserzement (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Unterkonstruktion Stehfalz (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Unterkonstruktion Bitumen / Flachdach (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachhaken montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachhaken Ziegeldach / Sparrenanker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Montageschienen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Schienenverbinder / Klemmen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Mittelklemme / Endklemme (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Ziegel entfernen / ersetzen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachziegel Lüfter / Durchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachdurchführung Leitung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Kabeldurchführung Dach / Fassade (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dacheindeckung öffnen / schließen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachabdichtung / Nachdichten (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Indachanlage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Indachsystem Ziegeloptik (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Solardachziegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Aufständerung Flachdach Süd (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Aufständerung Flachdach Ost-West (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Aufständerung Flachdach Ballast (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Aufständerung Flachdach durchdringungsfrei (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Aufständerung Flachdach verschraubt (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Ballaststeine / Betonplatten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachwanne / Wanne (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Windsog-Sicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Flachdach Abdichtung nach Montage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Modul tauschen (je Modul)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Modul demontieren / wieder montieren (je Modul)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Anlage demontieren / Dachsanierung (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Anlage remontieren nach Dachsanierung (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Trittschutz / Laufweg (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Schneefang (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Blitzschutz Dach (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Blitzschutz Erdung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Potenzialausgleich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Überspannungsschutz AC / DC (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachboden Leitungsführung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "224 Montage Dach (Aufdach)",
+   "text": "PV-Dachrinnenhalter / Leitungskanal Dach (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Fassadenmontage (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Fassadenmodule (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Balkonkraftwerk / Steckersolar montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Balkonkraftwerk Halterung Geländer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Balkonkraftwerk Wandhalterung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Balkonkraftwerk Anmeldung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Balkonkraftwerk Anschluss / Schuko (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Balkonkraftwerk mit Speicher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Carport / Solarcarport (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Carport Unterkonstruktion (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Terrassendach / Solarterrasse (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Gartenhaus / Solarpavillon (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Freiflächenanlage (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Freiflächenanlage Rammprofile (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Freiflächenanlage Fundamente (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Freiflächenanlage Zaun / Sicherung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Freiflächenanlage Kabelgraben (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Freiflächenanlage Trafostation (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Nachführung / Tracker (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Agrar-PV / Agri-PV (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Schwimmende PV (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Inselanlage / Gartenlaube (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Inselanlage / Wohnmobil / Boot (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Wasserpumpe / Solarpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Solarleuchte / Solarlampe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "267 Montage Fassade, Carport und Freifläche",
+   "text": "PV-Solarzaun / Ladestation (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wechselrichter montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wechselrichter String-WR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wechselrichter Hybrid-WR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wechselrichter Mikro-WR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wechselrichter tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wechselrichter Inbetriebnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Optimierer montieren (je Modul)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Gleichstromkabel DC verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Gleichstromkabel Solarkabel 4 mm² / 6 mm² (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Gleichstromstecker konfektionieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "DC-Freischalter / DC-Trenner (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "DC-Überspannungsschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "AC-Kabel verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "AC-Anschluss / Wechselrichter (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "AC-Leitungsschutz / FI (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Generatoranschlusskasten / GAK (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerschrank erweitern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerschrank neu (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerschrank Umbau 3-Punkt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerplatz Einspeisezähler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerplatz Bezugszähler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerplatz Zweirichtungszähler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Zählerwechsel Netzbetreiber (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Smart Meter / intelligentes Messsystem (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Rundsteuerempfänger / Steuerbox (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Netz- und Anlagenschutz NA-Schutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Netzanschluss / Hausanschlusskasten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Hausanschluss verstärken (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Leitungsverlegung innen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Leitungsverlegung Kellertrasse / Technikraum (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Kabelkanal / Leerrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Kabelschutzrohr / Mauerdurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Brandschutzdurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Erdkabel verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Erdarbeiten Kabelgraben (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Erdung / Potentialausgleich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Ertragszähler / Messeinrichtung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Smartmeter-Gateway (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Monitoring / Kommunikationsmodul (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Monitoring Einrichten / Portal (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Energiemanagement System EMS (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Energiemanagement Einrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Rundsteuerung / Fernsteuerung 70% (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Einspeisemanagement / Leistungsbegrenzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Wärmepumpenanbindung / SG-Ready (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Anbindung Heizstab / Warmwasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Anbindung Ladestation / Wallbox (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Notstromumschaltung / Ersatzstrom (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "293 Elektro, Anschluss und Netz",
+   "text": "Netzumschaltung Inselbetrieb (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Hochvolt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Niedervolt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Wandmontage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Standmontage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Erweiterung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Inbetriebnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Batteriespeicher Brandschutz / Aufstellung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Speicher Backup / Notstrom (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox 11 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox 22 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox PV-Überschussladen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox Lastmanagement (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox Zuleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox FI / Absicherung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wallbox Anmeldung Netzbetreiber (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Ladesäule Gewerbe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Wärmepumpen-Kopplung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Heizstab / Warmwasserbereiter PV (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Smart-Home-Anbindung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Smart-Home-Gateway / Home Manager (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "App-Einrichtung / Einweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Kundeneinweisung Anlage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "342 Speicher, Wallbox und Zubehör",
+   "text": "Kundeneinweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Kollektoren Aufdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Flachkollektor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Röhrenkollektor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Speicher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Solarstation / Pumpengruppe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Solarleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Solarflüssigkeit (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Regelung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Ausdehnungsgefäß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Inbetriebnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Wartung (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Entlüftung / Spülung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Schwimmbadabsorber (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Solarthermie",
+   "text": "Solarthermie Freibadheizung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Inbetriebnahme PV-Anlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Inbetriebnahmeprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Prüfung nach VDE 0100-712 / DGUV V3 (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Isolationsmessung / Strangmessung (je Strang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Kennlinienmessung / IV-Kurve (je Strang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Thermografie Module (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Thermografie Drohne (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Leistungsmessung / Ertragsmessung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Anlagendokumentation / Übergabeakte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Fertigmeldung Netzbetreiber (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Inbetriebsetzungsprotokoll Netzbetreiber (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Abnahme Netzbetreiber (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Abnahme Sachverständiger (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Anlagenzertifikat / Konformität (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Einspeisevergütung Beratung / Anmeldung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Steuerliche Beratung 0% Umsatzsteuer PV (Hinweis, Steuerberater)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Inbetriebnahme und Abnahme",
+   "text": "Versicherung PV-Anlage Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Wartung PV-Anlage (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Wartung PV-Anlage (je kWp)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Wartungsvertrag PV (Jahr)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Sichtprüfung PV-Anlage (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Modulreinigung / Solarreinigung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Modulreinigung mit Osmosewasser (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Modulreinigung mit Drohne (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Modulreinigung Hubarbeitsbühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Vogelschutz / Taubenabwehr PV (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Marderschutz / Marderschaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Marderschutz Kabel / Dachboden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Fehlersuche PV-Anlage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Fehlerbehebung Wechselrichter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Fehlerbehebung DC-Seite (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Fehlersuche Isolationsfehler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Wechselrichterwartung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Austausch Wechselrichter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Austausch Optimierer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Austausch Modul (je Modul)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Austausch Kabel / Stecker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Austausch Überspannungsschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Ersatzteile / Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Monitoring-Auswertung / Jahresbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Ertragskontrolle (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "624"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Notdienst PV-Anlage (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "625"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Notdienst Brand / Rauch (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Notdienst Abschaltung / Freischaltung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Feuerwehrschalter / Notabschaltung nachrüsten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "Brandschutzschalter / AFCI (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "629"
+  },
+  {
+   "kat": "600 Wartung und Service",
+   "text": "DC-Abschaltung / Modul-Abschaltung (je Modul)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "630"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul 400 Wp (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "701"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul 430 Wp (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "702"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul 450 Wp (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "703"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul 500 Wp (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "704"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul Glas-Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "705"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul Black / Full Black (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "706"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul bifazial (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "707"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul Indach (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "708"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul flexibel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "709"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul Balkonkraftwerk 2 Stück (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 0,
+   "nr": "710"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "PV-Modul Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "711"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Wechselrichter 3 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "712"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Wechselrichter 5 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "713"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Wechselrichter 8 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "714"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Wechselrichter 10 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "715"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Wechselrichter 15 kW (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "716"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Wechselrichter Mikro-WR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "717"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Hybrid-Wechselrichter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "718"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Leistungsoptimierer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "719"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Batteriespeicher 5 kWh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "720"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Batteriespeicher 10 kWh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "721"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Batteriespeicher 15 kWh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "722"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Batteriespeicher 20 kWh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "723"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Batteriespeicher Erweiterungsmodul (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "724"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Notstromsteckdose / Backup-Box (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "725"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Montageschiene Alu (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "726"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Dachhaken Edelstahl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "727"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Dachhaken Alu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "728"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Flachdach-Gestell (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "729"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Ballaststein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "730"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Klemmen / Endklemmen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "731"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Schienenverbinder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "732"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Solarkabel 4 mm² (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "733"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Solarkabel 6 mm² (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "734"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "MC4-Stecker (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "735"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "MC4-Kupplung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "736"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Zählerschrank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "737"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Smart Meter / Messkonzept (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "738"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Überspannungsschutz Typ 2 DC (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "739"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Überspannungsschutz Typ 2 AC (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "740"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Fehlerstrom / FI Typ B (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "741"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Leitungsschutzschalter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "742"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Sicherungsautomat Hauptleitung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "743"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Kleinverteiler / Verteilerkasten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "744"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Kabelkanal / Leerrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "745"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Kabelbinder / Befestigung (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "746"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Dachdurchführung / Kabeldurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "747"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Dichtband / Dichtmasse (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "748"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Silikon / Dichtstoff (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "749"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Ziegel / Lüfterziegel PV (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "750"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Befestigungsmaterial Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "751"
+  },
+  {
+   "kat": "700 Material PV-Komponenten",
+   "text": "Kleinteile nach Verbrauch (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "752"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Energieberatung vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Energieberatung PV und Speicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Wirtschaftlichkeitsrechnung / Rentabilität (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Fördermittelberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Förderantrag / BAFA / KfW (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Netzanschlussantrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "806"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Marktstammdatenregister-Anmeldung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "807"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Anmeldung Finanzamt / Gewerbeanmeldung PV (Hinweis, Steuerberater)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "808"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Anmeldung Versicherung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "809"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Dokumentation / Übergabeakte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "810"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Kundeneinweisung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "811"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Gutachten / Sachverständiger (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "812"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Streitfall / Schadenabwicklung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "813"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91003"
+   "nr": "814"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "800 Beratung, Förderung und Verwaltung",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91004"
+   "nr": "815"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "800 Beratung, Förderung und Verwaltung",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91005"
+   "nr": "816"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "800 Beratung, Förderung und Verwaltung",
    "text": "Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91006"
+   "nr": "817"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "800 Beratung, Förderung und Verwaltung",
    "text": "Wartezeit",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91007"
+   "nr": "818"
   },
   {
-   "kat": "910 Sonstiges",
+   "kat": "800 Beratung, Förderung und Verwaltung",
    "text": "Mehraufwand nach Absprache",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "91008"
+   "nr": "819"
+  },
+  {
+   "kat": "800 Beratung, Förderung und Verwaltung",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "820"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Beratung / Erstgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
   }
  ]
 }
