@@ -1,0 +1,1792 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Polster- und Dekorationsnäher",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Polsterer / Raumausstatter (Meister)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Polsterer / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Dekorationsnäher / Näherin",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschneider / Zuschnitt",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Tapezierer / Raumausstatter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Aufmaß / Entwurf",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Montage vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / Abholung / Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Möbel abholen / zurückliefern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Aufmaß vor Ort (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Musterstoffe / Musterbuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altpolster / Altstoff (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kostenvoranschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Sofa 2-Sitzer neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Sofa 3-Sitzer neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Ecksofa / Wohnlandschaft neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Sessel neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Ohrensessel neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Stuhl Sitzfläche neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Stuhl komplett neu polstern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Esszimmerstuhl (Satz zu 4)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Hocker / Fußbank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Sitzbank / Eckbank (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Bettkopfteil / Kopfteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Boxspringbett (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Chesterfield / Capitonné (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Antikmöbel / Biedermeier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Barhocker / Gastronomie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Bürostuhl / Chefsessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Sitzkissen / Bankauflage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Zierkissen / Kissenhülle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Wandpolster / Wandpaneele (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Akustikpolster / Akustikpaneele (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Boot / Yacht / Wohnmobil (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Auto / Oldtimer (Hinweis, siehe Sattler)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Kirchenbank / Kniebank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Theatersessel / Kinosessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Federkern erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Federung / Gurtung erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Schaumstoff erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Polsterwatte / Vlies erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Rosshaar / Naturpolster (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Nähte reparieren (je Stelle)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Riss reparieren / Flicken (je Stelle)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Leder reparieren / Lederflicken (je Stelle)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Leder färben / Auffrischung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Reißverschluss ersetzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Kederband / Paspel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Zierleisten / Zierkordel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Polsternägel / Zierstifte (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Polsterfüße / Rollen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Holzgestell reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Holzgestell neu bauen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Reinigung / Aufbereitung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Imprägnierung / Fleckschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Polstern und Neubezug",
+   "text": "Polstern Hotel / Gastronomie / Objekt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen nähen / Fertiggardine (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen nähen nach Maß (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Faltenband / Kräuselband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Wellenvorhang / Schienensystem (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Gardinenstange / Montage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Gardinenschiene / Montage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhangschiene / Montage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Dekoschal (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Verdunkelung (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Thermovorhang (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Flächenvorhang (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Schiebevorhang (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Raffrollo (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Römische Raffrollo (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Plissee (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Doppelrollo (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Jalousie (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Raumteiler / Schiebevorhang (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Trennvorhang (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Bühnenvorhang / Theatervorhang (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Schlafzimmer / Verdunkelung (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Kinderzimmer (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Terrasse / Wintergarten (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Fensterdekoration / Schabracke (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Raffhalter / Haltebänder (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge nähen / Bleiband / Gewicht (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge kürzen / verlängern (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge kürzen / Saum (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge enger machen / Fülle ändern (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge Futter / Verdunkelung füttern (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge reinigen / Aufhängeservice (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge abnehmen / aufhängen (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Vorhänge reparieren / Nahtschaden (je Stelle)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Plissee nach Maß / Montage (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Rollo nach Maß / Montage (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Jalousie nach Maß / Montage (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Insektenschutz / Fliegengitter (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Sonnenschutz / Innenmarkise (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Sonnenschutz / Sonnensegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Gardinen, Vorhänge und Rollos",
+   "text": "Gardinen Sonnenschutz / Markisenbezug (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Tischdecke nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Tischläufer / Mitteldecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Tischwäsche Gastronomie (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Stuhlhussen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Stuhlhussen Hochzeit / Event (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Stuhlschleifen / Schleifen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Stehtisch-Hussen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Bankett-Dekoration (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Hochzeitsdekoration / Raumdekoration (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Hochzeitsdekoration / Baldachin (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Hochzeitsdekoration / Deckendraperie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Hochzeitsdekoration / Wanddraperie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Hochzeitsdekoration / Stoffbahnen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Bettwäsche nähen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Bettwäsche nach Maß (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Bettüberwurf / Tagesdecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Plaids / Decken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Kissenbezug nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1100"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Kissenfüllung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Betthimmel / Himmelbett (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Bettvorhang (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Schlafsack / Babydecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Fensterkissen / Sitzkissen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1105"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Sitzpolster Gartenmöbel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1106"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Auflagen Gartenmöbel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1107"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Hussen Gartenmöbel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1108"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Abdeckplane / Schutzhülle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1109"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Schutzhülle nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1110"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Markise / Sonnenschirm Bezug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Sonnensegel nähen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1112"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Sonnenschirm-Bezug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Fahnen / Banner nähen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1114"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Banner / Transparente (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1115"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Zeltplane / Zeltbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1116"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Zeltplane / Festzelt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1117"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Theater / Bühnendekor (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1118"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Fasching / Karneval / Kostümnähen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1119"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Taschen / Beutel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1120"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Taschen / Stofftaschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1121"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Handarbeit / Patchwork (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1122"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Stickerei / Monogramm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1123"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Stickerei / Logo (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1124"
+  },
+  {
+   "kat": "130 Dekoration und Heimtextilien",
+   "text": "Dekoration Dekorationsnäherei Sonderanfertigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1125"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Stoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Akustikstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Leder / Kunstleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Filz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Rahmenbespannung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Paneele (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Wandbespannung Stoffbespannung abnehmen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Tapezierarbeiten Raufaser (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Tapezierarbeiten Vliestapete (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Tapezierarbeiten Mustertapete (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Tapezierarbeiten Fototapete (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Tapezierarbeiten Untergrund vorbereiten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Tapezierarbeiten Altbelag entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Bodenbelag Teppichboden verlegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Bodenbelag Teppichboden Treppe (je Stufe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Bodenbelag Laminat / Vinyl (Hinweis, siehe Bodenleger)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Bodenbelag Fußleisten / Sockelleisten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Stuckleisten / Zierleisten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Lichtgestaltung / Lampenschirm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Lampenschirm nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Lampenschirm neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Trennwand / Paravent (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Paravent beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Wandbilder / Textilbild (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Raumgestaltung / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Raumgestaltung / Konzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Farbberatung / Stoffberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Tapezieren, Wandbespannung und Bodenbeläge",
+   "text": "Raumausstattung Musterfenster / Dekobeispiel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Möbelstoff Meterware (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Gardinenstoff Meterware (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Dekostoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Verdunkelungsstoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Voile / Store (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Samt / Velours (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Leinen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Baumwolle (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Chenille (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Outdoor / Acryl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Futterstoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Kunstleder (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Leder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Filz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Stoff Wattierung / Vlies (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schaumstoff weich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schaumstoff fest (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schaumstoff Polsterplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Polsterwatte (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Federkern / Federn (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Gurtband / Gurte (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Kederband / Paspel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vorhangband / Faltenband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vorhangband / Kräuselband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Haken / Gleiter / Ringe (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Gardinenstange (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Gardinenschiene (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Klettband / Klettverschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Knöpfe / Druckknöpfe / Haken (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Reißverschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Nähgarn / Garn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Nieten / Ösen (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Polsternägel / Zierstifte (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Polsterfüße / Rollen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Kleber / Sprühkleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Klammern / Tacker (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Verschnitt / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Verbrauchsmaterial Polsterei (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Anprobe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Musterstück / Prototyp (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}

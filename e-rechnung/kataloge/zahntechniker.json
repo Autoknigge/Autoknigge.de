@@ -1,0 +1,1912 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Zahntechniker",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechnikermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker Keramiker / Verblender",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker Prothetik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker CAD/CAM / Fräser",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker Modellguss / Metall",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker Kieferorthopädie",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zahntechniker Implantatprothetik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Gipser / Modellerstellung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit / Abholung Praxis",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Abstimmung mit Zahnarzt",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Abholung / Lieferung Praxis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kurierfahrt / Botendienst (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Versand / Porto (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Transportbox (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Desinfektion / Hygiene (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Edelmetall / Legierungen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Edelmetall-Tagespreis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Edelmetallabfall / Rückgabe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Vollkeramik (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Zirkon (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Zirkon monolithisch (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Keramikverblendet / VMK (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Metallkeramik / Verblendkrone (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Goldkrone / Edelmetall (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Vollgusskrone / NEM (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Provisorium / Kunststoff (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Frontzahn / Einzelzahn (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Seitenzahn / Molar (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Teleskopkrone (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Konuskrone (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Hülsenkrone / Doppelkrone (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Implantatkrone (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Implantatkrone verschraubt (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Implantatkrone zementiert (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Aufbau / Stiftaufbau (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Aufbau gegossen / Stumpfaufbau (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Aufbau Glasfaserstift (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Veneer / Verblendschale (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Veneer Keramik (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Inlay / Onlay Keramik (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Inlay / Onlay Gold (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Inlay / Onlay Komposit (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Teilkrone / Overlay (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Krone Kauflächen-Veneer / Table Top (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke dreigliedrig Zirkon (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Metallkeramik / VMK (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Brückenglied / Zwischenglied (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Zirkon Brückenglied (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Marylandbrücke / Klebebrücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Adhäsivbrücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Freiendbrücke / Extension (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Implantat-Brücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Implantat-Brücke verschraubt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Teleskopbrücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Langzeitprovisorium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Provisorium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Vollkeramik / Lithiumdisilikat (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Vollkeramik / Zirkon (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Gerüst Kobalt-Chrom (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Gerüst Titan (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Verblendung / Schichtkeramik (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Individuelle Charakterisierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Farbbestimmung / Farbanalyse (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Zahnfarbe / Fotodokumentation (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Mock-up / Wax-up (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Mock-up / Wax-up diagnostisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Kronen, Brücken und festsitzender Zahnersatz",
+   "text": "Brücke Mock-up / Wax-up Schablone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Totalprothese Oberkiefer (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Totalprothese Unterkiefer (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Totalprothese Komplett (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 7,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Totalprothese Duplikat / Kopie (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Modellguss (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Klammerprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Geschiebeprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Teleskopprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Kunststoff / Interimsprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Interimsprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Sofortprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Übergangsprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Flexible Prothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Valplast (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Kombinationsprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Zahnersatz Erweiterung (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Teilprothese Zahn aufstellen / ergänzen (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Unterfütterung / Unterfütterung hart (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Unterfütterung / Unterfütterung weich (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Unterfütterung / Prothesenbasis erneuern (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Bruch (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Zahn ersetzen (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Klammer erneuern (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Erweiterung (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Sprung kleben (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Politur (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reparatur / Express (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Reinigung / Aufbereitung (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Stegprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Locatorprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Kugelkopfprothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Teleskop auf Implantat (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Steg fräsen (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Matrizen / Patrizen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 7,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Abutment (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / individueller Aufbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Bohrschablone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Bohrschablone 3D (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Abformung / Übertragung (je Arbeit)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "187"
+  },
+  {
+   "kat": "120 Prothetik, Teilprothesen und Totalprothesen",
+   "text": "Prothese Implantatprothese / Scanbody (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "188"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Aufbissschiene / Knirscherschiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Aufbissschiene Hartschale (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Aufbissschiene Weichschale (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Aufbissschiene Michigan-Schiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Aufbissschiene Dual-Schiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Schnarchschiene / Unterkiefer-Protrusion (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Sportmundschutz (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Sportmundschutz individuell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange herausnehmbar (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Retainer (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Retainer festsitzend (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Platte (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Dehnplatte (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Aktivator (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Funktionsregler (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Bionator (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Twin-Block (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Gaumennahterweiterung (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Zahnspange Lingualretainer (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Alignerschienen / Zahnschiene (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 7,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Alignerschienen Setup (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Alignerschienen Planung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Alignerschienen Druck / Fertigung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 7,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Alignerschienen Attachment-Schablone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Bleaching-Schiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Bleaching-Schiene Satz (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 7,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Fluorid-Schiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Lochschablone / Chirurgische Schablone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Schablone Implantatplanung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Tiefziehschiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Tiefziehschiene Schutz (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Abdrucklöffel individuell (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Registrierschablone / Bissschablone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Bissnahme / Bissregistrat (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Gesichtsbogen / Transfer (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Artikulator-Einartikulation (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Modellanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Kieferorthopädie und Schienen",
+   "text": "Kieferorthopädie Modellanalyse 3D (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "237"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Intraoralscan / STL-Datei (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "300"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Intraoralscan Aufbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "301"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAD-Konstruktion Krone (je Zahn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "302"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAD-Konstruktion Brücke (je Glied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "303"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAD-Konstruktion Implantatabutment (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "304"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAD-Konstruktion Schiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "305"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAD-Konstruktion Prothese (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "306"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen Zirkon (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "307"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen Zirkon Block (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "308"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen Lithiumdisilikat (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "309"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen PMMA / Provisorium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "310"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen Titan (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "311"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen Kobalt-Chrom (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "312"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital CAM-Fräsen Wachs (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "313"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital 3D-Druck Modell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "314"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital 3D-Druck Bohrschablone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "315"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital 3D-Druck Schiene (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "316"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital 3D-Druck Provisorium (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "317"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital 3D-Druck Basis (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "318"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Sinterofen / Sintern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "319"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Glasieren / Charakterisieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "320"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Sintermetall / Laserschmelzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "321"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Dateiübertragung / Cloud (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "322"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Datenverwaltung / Archiv (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "323"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Remote-Abstimmung / Videokonferenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "324"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Designfreigabe / Zahnarzt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "325"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Scan von Modellen (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "326"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Smile Design (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "327"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Digitale Bissregistrierung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "328"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Digital Digitaler Gesichtsscan (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "329"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Meistermodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "330"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Sägemodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "331"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Zweitmodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "332"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Dublierung (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "333"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Planungsmodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "334"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Situationsmodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "335"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gipsmodell / Antagonistenmodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "336"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Kunststoffmodell / Kontrollmodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "337"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Modellmontage / Artikulator (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "338"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Sockeln / Zahnkranz (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "339"
+  },
+  {
+   "kat": "310 CAD/CAM, Digitale Zahntechnik und Modelle",
+   "text": "Modell Gegenbiss / Zahnkranzmodell (je Kiefer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "340"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Zirkonoxid (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Lithiumdisilikat (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Keramik / Verblendkeramik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / PMMA (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Prothesenkunststoff (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Zähne / Konfektionszähne (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Zahnsatz / Frontzähne (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Zahnsatz / Seitenzähne (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Schienenfolie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Tiefziehfolie (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Basiskunststoff (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kunststoff / Provisorienkunststoff (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Metall / Kobalt-Chrom (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Metall / Titan (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Metall / Edelmetall (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Gips (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Gips / Superhartgips (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Einbettmasse (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Wachs / Modellierwachs (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Silikon / Dublierung (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Silikon / Abdruckmaterial (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Zement / Befestigungszement (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Klebstoff / Kleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Politur / Polierpaste (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Fräser / Bohrer / Verschleiß (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Fräser / Schleifkörper (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Strahlmittel / Aluminiumoxid (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Einwegmaterial / Handschuhe (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Verpackung / Transportbox (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Verbrauchsmaterial Labor (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Material Kleinteile / Zubehör (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Heil- und Kostenplan-Zuarbeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung Zahnarzt / Patient (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Patientenberatung vor Ort / Farbbestimmung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Nacharbeit / Korrektur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Neuanfertigung nach Absprache (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Garantie / Gewährleistung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Dokumentation / Konformitätserklärung (Pauschale, MDR)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "911"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "912"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "913"
+  }
+ ]
+}
