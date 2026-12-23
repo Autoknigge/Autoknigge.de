@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Gärtner",
+ "name": "Gärtner und Landschaftsbau",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -93,12 +93,44 @@
    "nr": "010"
   },
   {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Landschaftsgärtner",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Baggerführer / Maschinist",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Planer / Gartenarchitekt",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Pflasterer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
    "kat": "020 Anfahrt und Nebenkosten",
    "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "011"
+   "nr": "015"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -106,7 +138,7 @@
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "012"
+   "nr": "016"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -114,7 +146,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "013"
+   "nr": "017"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -122,7 +154,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "014"
+   "nr": "018"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -130,7 +162,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "015"
+   "nr": "019"
   },
   {
    "kat": "110 Rasen",
@@ -597,6 +629,110 @@
    "nr": "214"
   },
   {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Gartenplanung / Entwurf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Gartenplanung 3D / Visualisierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Aufmaß / Bestandsaufnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Bepflanzungsplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Bewässerungsplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Beleuchtungsplan Garten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Kostenvoranschlag / Massenermittlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Ausschreibung / Bauleitung Garten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Baugenehmigung / Genehmigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Bodengutachten / Bodenanalyse (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Neuanlage Garten (Komplett, je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Umgestaltung Garten (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Landschaftsbau – Planung",
+   "text": "Gartenpflege-Konzept",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
    "kat": "310 Pflaster und Wege",
    "text": "Pflaster verlegen",
    "einheit": "MTK",
@@ -811,6 +947,550 @@
    "preis": 0,
    "ust": 19,
    "nr": "326"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Pflasterfläche Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Pflasterfläche Betonstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Pflasterfläche Klinker (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Terrasse Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Terrasse Betonplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Terrasse Holzdielen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Terrasse WPC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Kiesweg / Splittweg (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Randsteine / Einfassung (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Trockenmauer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Natursteinmauer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Gabionenwand (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Stützmauer / L-Steine (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Hangbefestigung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Treppe Außen Naturstein / Beton (je Stufe)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Stufen / Blockstufen (je Stück)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Rampe / barrierefreier Zugang (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Entwässerung / Drainage (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Rinne / Pflasterrinne (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Einfahrt / Stellplatz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Pflasterfugen verfüllen / versiegeln (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Sitzplatz / Feuerstelle anlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Sichtschutz / Palisaden (je m)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Pergola / Rankhilfe",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "330 Landschaftsbau – Wege, Terrassen und Mauern",
+   "text": "Carport-Fundament / Bodenplatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Gartenteich anlegen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Schwimmteich / Naturpool (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Teichfolie / Teichbau (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Teichtechnik (Pumpe / Filter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Bachlauf / Wasserlauf (je m)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Springbrunnen / Wasserspiel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Regenwasserzisterne einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Bewässerungsanlage einbauen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Bewässerungsanlage Wartung / Winterfest",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Rasensprenger / Tropfbewässerung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Gartenbeleuchtung installieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Gartenbeleuchtung planen / Wartung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Zaunanlage Elektro (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Pool / Whirlpool-Fundament (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "340 Landschaftsbau – Teich, Wasser und Technik",
+   "text": "Mähroboter Begrenzungsdraht verlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Erdaushub (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Erdanlieferung / Mutterboden (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Bodenverbesserung / Kompost (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Bodenaustausch (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Planum herstellen / Feinplanie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Geländemodellierung / Hügelbau (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Geländer / Handlauf (je m)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Dachbegrünung (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Dachbegrünung Pflege / Wartung (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Fassadenbegrünung (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Kiesgarten / Steingarten anlegen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Staudenbeet / Naturgarten anlegen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "378"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Obstgarten / Streuobstwiese anlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "379"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Kräutergarten / Nutzgarten (Hochbeet)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "380"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Hochbeet bauen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "381"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Bienenweide / Blühwiese anlegen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "382"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Spielplatz / Spielgerät montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "383"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Sandkasten / Fallschutz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "384"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Gartenhaus / Fundament",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "385"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Sportrasen / Kunstrasen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "386"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Baumpflanzung / Großbaum (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "387"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Heckenpflanzung (je m)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "388"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Strauchpflanzung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "389"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Rasenansaat / Rollrasen (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "390"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Fertigstellungspflege (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "391"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Entwicklungspflege (je Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "392"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Rodung / Stubben fräsen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "393"
+  },
+  {
+   "kat": "350 Landschaftsbau – Erdbau und Sonderflächen",
+   "text": "Baumfällung (Hinweis Genehmigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "394"
   },
   {
    "kat": "410 Gartenpflege",
