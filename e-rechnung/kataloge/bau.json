@@ -133,24 +133,24 @@
    "nr": "015"
   },
   {
-   "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Anfahrtspauschale",
-   "einheit": "LS",
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Markisenmonteur",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "016"
   },
   {
-   "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Fahrtkosten je km",
-   "einheit": "KMT",
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Wintergartenbauer / Glaser",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "017"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Lieferung / Transport",
+   "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -158,15 +158,15 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Entsorgung Altmaterial",
-   "einheit": "LS",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
    "preis": 0,
    "ust": 19,
    "nr": "019"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Baustelleneinrichtung",
+   "text": "Lieferung / Transport",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -174,7 +174,7 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Gerüst / Hebezeug",
+   "text": "Entsorgung Altmaterial",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -182,11 +182,27 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Parkgebühren",
+   "text": "Baustelleneinrichtung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gerüst / Hebezeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
   },
   {
    "kat": "110 Mauerwerk",
@@ -693,6 +709,582 @@
    "nr": "241"
   },
   {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Gelenkarmmarkise montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Kassettenmarkise montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise mit Motor (elektrisch) montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise mit Kurbel montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise mit Funksteuerung / Sonnensensor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise Wind- und Sonnenwächter nachrüsten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise Tuch wechseln",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise reparieren / einstellen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Markise reinigen / imprägnieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Senkrechtmarkise / Fallarmmarkise",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Wintergartenmarkise (Auf- / Unterglas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Pergola-Markise / Beschattung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Terrassenüberdachung mit Beschattung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnensegel montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschirm Ständer / Fußplatte montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschirm Ampelschirm (Kauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschirm Mittelmast (Kauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschirm Großschirm (Kauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschirm Wartung / Bezug wechseln",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Schirmständer / Bodenhülse einbauen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Außenjalousie / Raffstore montieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Raffstore Motor / Steuerung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Rollladen montieren (Neu)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Rollladen Motor / Gurtwickler tauschen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Rollladen Behang tauschen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Rollladen Kasten / Panzer reparieren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Rollladen Steuerung / Zeitschaltuhr",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Insektenschutz Fenster (Spannrahmen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Insektenschutz Tür (Drehrahmen / Plissee)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Insektenschutz Lichtschacht / Dachfenster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Fensterfolie / Sonnenschutzfolie",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Verdunklung / Plissee / Innenjalousie",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschutz Kleinmaterial / Zubehör",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "230 Sonnenschutz und Markisen",
+   "text": "Sonnenschutz Aufmaß / Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Planung / Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Aufmaß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Kaltwintergarten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Warmwintergarten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Anbau (Holz / Alu / Kunststoff)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Fundament / Bodenplatte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Unterbau / Sockelmauerwerk",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Glasdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Dachverglasung (Isolierglas)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Wandverglasung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Schiebetüren / Falttüren",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Verglasung nachrüsten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Heizung / Fußbodenheizung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Lüftung / Dachfenster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Beschattung (Markise / Rollo)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Boden (Fliesen / Stein)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Elektro / Beleuchtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Abnahme / Baugenehmigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Reparatur / Dichtung erneuern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Wintergarten Reinigung (Glas / Rahmen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenüberdachung Alu (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenüberdachung Holz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenüberdachung Glas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenüberdachung Stegplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenüberdachung mit Seitenwänden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2100"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenüberdachung Carport-Kombination",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2101"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Pergola Alu / Holz (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2102"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Lamellendach / Bioklimatische Pergola",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2103"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Glasschiebewände (Terrasse)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2104"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenfenster / Faltwand",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2105"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Balkonverglasung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2106"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Balkonverglasung Schiebesystem",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2107"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Windschutz / Seitenwand Terrasse",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2108"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Überdachung Eingang / Vordach",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2109"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenboden Holz / WPC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2110"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Terrassenbelag Fliesen / Platten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2111"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Entwässerung Terrasse / Dachrinne",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2112"
+  },
+  {
+   "kat": "240 Wintergarten und Terrassenüberdachung",
+   "text": "Fundament Terrasse / Punktfundamente",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2113"
+  },
+  {
    "kat": "310 Fliesen und Platten",
    "text": "Wandfliesen verlegen",
    "einheit": "MTK",
@@ -1197,12 +1789,132 @@
    "nr": "716"
   },
   {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Markisentuch (m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "717"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Markisengestell",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "718"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Markisenmotor / Antrieb",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "719"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Funksteuerung / Handsender",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "720"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Sonnensensor / Windsensor",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "721"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Wandhalter / Konsolen (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "722"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Isolierglas (m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "723"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Sicherheitsglas / VSG (m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "724"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Dachprofile / Sparren (m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "725"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Dichtungen / Glasleisten (m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "726"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Stegplatten (m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "727"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Aluprofil (m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "728"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Beschläge / Befestigung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "729"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Silikon / Dichtstoff / Dichtband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "730"
+  },
+  {
+   "kat": "720 Material Sonnenschutz und Wintergarten",
+   "text": "Kleinmaterial Sonnenschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "731"
+  },
+  {
    "kat": "720 Material Trockenbau",
    "text": "Gipskartonplatte (m²)",
    "einheit": "MTK",
    "preis": 0,
    "ust": 19,
-   "nr": "717"
+   "nr": "732"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1210,7 +1922,7 @@
    "einheit": "MTK",
    "preis": 0,
    "ust": 19,
-   "nr": "718"
+   "nr": "733"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1218,7 +1930,7 @@
    "einheit": "MTK",
    "preis": 0,
    "ust": 19,
-   "nr": "719"
+   "nr": "734"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1226,7 +1938,7 @@
    "einheit": "MTK",
    "preis": 0,
    "ust": 19,
-   "nr": "720"
+   "nr": "735"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1234,7 +1946,7 @@
    "einheit": "MTK",
    "preis": 0,
    "ust": 19,
-   "nr": "721"
+   "nr": "736"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1242,7 +1954,7 @@
    "einheit": "MTR",
    "preis": 0,
    "ust": 19,
-   "nr": "722"
+   "nr": "737"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1250,7 +1962,7 @@
    "einheit": "MTR",
    "preis": 0,
    "ust": 19,
-   "nr": "723"
+   "nr": "738"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1258,7 +1970,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "724"
+   "nr": "739"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1266,7 +1978,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "725"
+   "nr": "740"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1274,7 +1986,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "726"
+   "nr": "741"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1282,7 +1994,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "727"
+   "nr": "742"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1290,7 +2002,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "728"
+   "nr": "743"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1298,7 +2010,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "729"
+   "nr": "744"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1306,7 +2018,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "730"
+   "nr": "745"
   },
   {
    "kat": "720 Material Trockenbau",
@@ -1314,7 +2026,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "731"
+   "nr": "746"
   },
   {
    "kat": "810 Notdienst",
