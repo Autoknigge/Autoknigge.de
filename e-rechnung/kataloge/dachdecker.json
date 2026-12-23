@@ -1,0 +1,920 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Dachdecker",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Dachdeckermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Dachdecker (Geselle)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Spengler",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Helfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Zimmerer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Notdienst / Nacht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Lieferung / Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altmaterial",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gerüst / Hebezeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dach neu eindecken (Ziegel)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dach neu eindecken (Beton)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dach neu eindecken (Schiefer)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dach neu eindecken (Blech)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dachziegel ersetzen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dachpfannen reparieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "First neu verfugen",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dachlatten erneuern",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Konterlattung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Unterspannbahn erneuern",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dachflächenfenster einbauen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Gaube einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Ortgang / Traufe herstellen",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Dach reinigen und beschichten",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Dacheindeckung",
+   "text": "Moos entfernen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Flachdach abdichten (Bitumen)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Flachdach abdichten (Folie)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Flachdach sanieren",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Dachbegrünung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Lichtkuppel einbauen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Dachrandabschluss / Attika",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Kiesschüttung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Flachdachentwässerung / Gully",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "120 Flachdach",
+   "text": "Dämmung Flachdach",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Zwischensparrendämmung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Aufsparrendämmung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Obergeschossdecke dämmen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Dampfbremse einbauen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Dachbodendämmung begehbar",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Dämmung Dachschräge",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Dämmung",
+   "text": "Dach neu dämmen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Dachrinne montieren",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Dachrinne tauschen",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Fallrohr montieren",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Rinnenhaken / Zubehör",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Kehle / Verwahrung",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Kamineinfassung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Fensterbank Blech",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Mauerabdeckung Blech",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Schneefang",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Dachrinne reinigen (pauschal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Spenglerarbeiten",
+   "text": "Fallrohr-Standrohr",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Dachreparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Leckage suchen und beseitigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Sturmschaden sichern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Notabdeckung / Plane",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Hagelschaden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Wasserschaden Dach",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Dachfenster abdichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Schornsteinkopf sanieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Dachstuhl reparieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Holzbalken ersetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Dachstuhl neu errichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Sparren ersetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Gaube bauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Carport bauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Balkon / Vordach (Holz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Dachausbau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Holzschutz Dachstuhl",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Dachstuhl und Holzbau",
+   "text": "Schädlingsbekämpfung Holz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Photovoltaik auf Dach montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Solarthermie auf Dach montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Dachhaken / Befestigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Blitzschutz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Antenne / SAT demontieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Schneefanggitter",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Dachleiter / Trittschutz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Solar und Zubehör",
+   "text": "Dachsicherung (Seilsicherung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dachziegel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "700"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dachpfanne",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Schieferplatte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dachlatte (Meter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Unterspannbahn",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dampfbremse",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dämmung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dachrinne",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Fallrohr",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Kleinmaterial / Nägel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Bitumenbahn",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dachfolie",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "711"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Dachfenster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "712"
+  },
+  {
+   "kat": "710 Material",
+   "text": "Lichtkuppel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "713"
+  },
+  {
+   "kat": "810 Gerüst und Absicherung",
+   "text": "Gerüst stellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "800"
+  },
+  {
+   "kat": "810 Gerüst und Absicherung",
+   "text": "Gerüst vorhalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "810 Gerüst und Absicherung",
+   "text": "Schutzgerüst / Fanggerüst",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "810 Gerüst und Absicherung",
+   "text": "Kran / Aufzug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "810 Gerüst und Absicherung",
+   "text": "Container / Entsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "810 Gerüst und Absicherung",
+   "text": "Absperrung / Sicherung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kleinteile Pauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Material nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stundenlohnarbeiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  }
+ ]
+}

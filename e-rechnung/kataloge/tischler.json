@@ -1,0 +1,1432 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Tischler",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Tischlermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Helfer / Auszubildender",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Monteur",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zeichnung / CAD-Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit nach Aufwand",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Wochenend- / Feiertagszuschlag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Lieferung / Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gerüst / Hebezeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altmaterial",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verpackung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Einbauschrank nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Kleiderschrank nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Schiebetürenschrank",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Garderobe nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Regal nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Bücherregal",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Sideboard / Kommode",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Tisch nach Maß (Esstisch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Couchtisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Schreibtisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Bett / Bettgestell",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Nachttisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Spiegelschrank / Badmöbel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Waschtischunterschrank",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Küchenmöbel nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Küchenarbeitsplatte einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Dachschrägenschrank",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Nischenlösung / Wandschrank",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Ladeneinrichtung / Theke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Möbel nach Maß",
+   "text": "Büromöbel nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Scharnier",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Topfband / Möbelscharnier",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Schubkastenführung (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Auszug / Vollauszug",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Möbelgriff / Knauf",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Türdämpfer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Kleiderstange",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Hosenhalter / Auszugsbügel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Einlegeboden",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Fachbodenträger (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Schloss / Zylinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Fußhöhenverstellung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Beleuchtung LED für Möbel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Möbel Zubehör",
+   "text": "Steckdose / Elektrik im Möbel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Innentür (Standard)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Innentür Glas",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Schiebetür",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Zimmertür einbauen (Lohn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türblatt",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türzarge",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türdrücker-Garnitur",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türschloss",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türstopper",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Türschwelle / Bodendichtung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Innentüren",
+   "text": "Dichtung Zarge",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Haustür",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Haustür einbauen (Lohn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Wohnungseingangstür",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Holzfenster",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Fenster einbauen (Lohn)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Fenster abdichten / einstellen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Fensterbank innen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Fensterbank außen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Fensterbeschlag",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Rollladen / Fensterladen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Fliegengitter / Insektenschutz",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Haustüren und Fenster",
+   "text": "Einbruchschutz nachrüsten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Parkett verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Dielenboden verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Laminat verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Vinylboden verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Parkett schleifen und versiegeln",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Parkett ölen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Sockelleisten montieren",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Sockelleiste (Material)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Unterboden / Trittschalldämmung verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Böden",
+   "text": "Altboden entfernen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Holztreppe nach Maß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Treppe renovieren / schleifen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Treppenstufe ersetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Treppengeländer / Handlauf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Treppe verkleiden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Dachbodentreppe einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Deckenverkleidung Holz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Akustikdecke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Wandverkleidung / Paneele",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "320 Treppen und Decken",
+   "text": "Vertäfelung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Massivholz (Eiche)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Massivholz (Buche)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Massivholz (Kiefer / Fichte)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Massivholz (Lärche)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Massivholz (Esche)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Massivholz (Nussbaum)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Leimholzplatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Mehrschichtplatte / Multiplex",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Spanplatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "MDF-Platte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Tischlerplatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Sperrholz",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Furnier",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "HPL / Schichtstoffplatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "Arbeitsplatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Holz und Plattenmaterial",
+   "text": "OSB-Platte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Holzleim",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Schrauben (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Dübel (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Nägel / Klammern",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Schleifpapier",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Dichtstoff / Silikon",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Montageschaum",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Winkel / Verbinder",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Kantenumleimer",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Kleinteile Pauschale",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Holzschutzmittel",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Lack / Lasur (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "420 Verbrauchsmaterial",
+   "text": "Öl / Wachs (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Schleifen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Lackieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Beizen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Ölen / Wachsen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Lasieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Grundieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Restaurieren / Aufarbeiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Abbeizen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Spritzlackierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Oberflächen",
+   "text": "Weißlack / Deckanstrich",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Möbelreparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Stuhl reparieren / verleimen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Tisch reparieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Tür klemmt – einstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Tür kürzen / anpassen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Schubladen reparieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Scharniere tauschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Fenster instandsetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Holzbauteil ersetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Antike Möbel restaurieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Wasserschaden Holz beseitigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Schloss einbauen / tauschen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "610 Reparatur und Restaurierung",
+   "text": "Schimmel / Schädling Holz behandeln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Möbel aufbauen (Standard)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "700"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Küche montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Küche demontieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Schrank montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Möbel demontieren und entsorgen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Regale montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Wandmontage Fernseher / Halterung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Vorhangschiene / Gardinenstange montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Geländer montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "710 Montage und Demontage",
+   "text": "Einbauteile montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Terrasse aus Holz bauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "800"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Terrasse Dielen (Quadratmeter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Carport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Gartenhaus aufbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Zaun / Sichtschutz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Pergola",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Balkonbelag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "806"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Holzfassade",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "807"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Gartenmöbel bauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "808"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Hochbeet / Kompostkasten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "809"
+  },
+  {
+   "kat": "810 Außenbereich",
+   "text": "Holz im Außenbereich streichen / schützen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "810"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutachten / Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Angebotserstellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stundenlohnarbeiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  }
+ ]
+}

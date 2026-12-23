@@ -1,9 +1,49 @@
 {
  "kataloge": [
   {
-   "name": "Autowerkstatt",
-   "datei": "autowerkstatt.json",
-   "beschreibung": "366 Positionen in Artikelgruppen 000–900, ohne Preise"
+   "name": "Automotive",
+   "datei": "automotive.json",
+   "beschreibung": "366 Positionen. Autowerkstatt: Diagnose, Inspektion, Bremsen, Reifen, Elektrik, Karosserie"
+  },
+  {
+   "name": "Dachdecker",
+   "datei": "dachdecker.json",
+   "beschreibung": "114 Positionen. Dachdecker und Spengler: Eindeckung, Flachdach, Dämmung, Reparatur"
+  },
+  {
+   "name": "Elektriker",
+   "datei": "elektriker.json",
+   "beschreibung": "196 Positionen. Elektroinstallation, Verteiler, Beleuchtung, Haustechnik, Prüfungen"
+  },
+  {
+   "name": "Maler",
+   "datei": "maler.json",
+   "beschreibung": "106 Positionen. Maler und Lackierer: Innen, Fassade, Lack, Boden, Sanierung"
+  },
+  {
+   "name": "Maurer",
+   "datei": "maurer.json",
+   "beschreibung": "129 Positionen. Maurer und Rohbau: Mauerwerk, Beton, Putz, Fliesen, Abbruch"
+  },
+  {
+   "name": "Reinigung",
+   "datei": "reinigung.json",
+   "beschreibung": "125 Positionen. Gebäude- und Unterhaltsreinigung, Glas, Grundreinigung, Winterdienst"
+  },
+  {
+   "name": "Sanitär und Heizung",
+   "datei": "sanitaer-heizung.json",
+   "beschreibung": "118 Positionen. Sanitär, Heizung, Klima: Installation, Wartung, Notdienst"
+  },
+  {
+   "name": "Schlosser",
+   "datei": "schlosser.json",
+   "beschreibung": "114 Positionen. Schlosserei und Metallbau: Geländer, Tore, Schweißen, Montage"
+  },
+  {
+   "name": "Tischler",
+   "datei": "tischler.json",
+   "beschreibung": "178 Positionen. Tischlerei und Schreinerei: Möbel, Türen, Böden, Montage, Reparatur"
   }
  ]
 }
