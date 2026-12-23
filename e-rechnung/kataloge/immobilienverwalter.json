@@ -1,0 +1,1088 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Immobilienverwalter",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Verwalter / Geschäftsführer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Sachbearbeiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Buchhaltung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit technischer Mitarbeiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Assistenz",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Besichtigung / Begehung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung (Eigentümer / Mieter)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Abend / Wochenende",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Sonderleistung nach Aufwand",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Porto / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kopien / Druckkosten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Telefon / Auslagen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kontoführungsgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Auslagenersatz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "017"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Verwaltergebühr WEG (je Einheit / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Verwaltergebühr WEG (je Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Eigentümerversammlung (jährlich)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Eigentümerversammlung (außerordentlich)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Online-Eigentümerversammlung / Hybrid",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Protokoll Eigentümerversammlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Einladung und Tagesordnung erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Wirtschaftsplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Jahresabrechnung WEG erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Vermögensbericht erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Rücklagenverwaltung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Hausgeldabrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Hausgeld-Mahnwesen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Beschluss-Sammlung führen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Beirat betreuen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Instandhaltungsplanung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 WEG-Verwaltung (Wohnungseigentum)",
+   "text": "Sonderumlage verwalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mietverwaltung (je Einheit / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mietverwaltung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mietvertrag erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mieterwechsel organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Wohnungsübergabe / Abnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Wohnungsabnahmeprotokoll",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Kautionsverwaltung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mieterhöhung berechnen und versenden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mietanpassung (Indexmiete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Staffelmiete verwalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mahnwesen Miete",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Kündigungsbearbeitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Nebenkostenabrechnung erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Betriebskostenabrechnung (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Heizkostenabrechnung (Abstimmung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mieterkommunikation / Beschwerden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Besichtigungstermine Nachmieter",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Mietverwaltung",
+   "text": "Mietübernahme / Wohnungsgeberbestätigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Sondereigentumsverwaltung (je Einheit / Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Mieteinzug / Zahlungsverkehr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Vermietung organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Mietvertrag verwalten (Einzeleinheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Mietzahlungen überwachen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Instandhaltung Sondereigentum koordinieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Wohnungsübergabe (Sondereigentum)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "130 Sondereigentumsverwaltung",
+   "text": "Jahresbericht für Eigentümer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Objektbegehung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Technische Objektbetreuung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Handwerker beauftragen und koordinieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Wartungsverträge verwalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Aufzugprüfung organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Heizungswartung organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Legionellenprüfung organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Rauchmelderwartung organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Schornsteinfeger / Prüfungen organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Gebäudeversicherung / Schaden melden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Schadensabwicklung (Versicherung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Mängelmanagement",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Sanierungsbegleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Bauüberwachung / Projektleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Notdienst-Organisation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Technische Betreuung",
+   "text": "Energieausweis organisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Buchhaltung (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Buchhaltung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Rechnungsprüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Zahlungsverkehr / Überweisungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Bankkonto einrichten (WEG-Konto)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Mahnwesen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Inkasso-Vorbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Wirtschaftsplan prüfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Rücklagen anlegen / verwalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Steuerunterlagen vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Betriebskosten verteilen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Verwalterkonto abrechnen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Einnahmen- und Ausgabenübersicht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Buchhaltung und Finanzen",
+   "text": "Prüfung durch Beirat vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Vermietung (Courtage / Vermittlungsgebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Exposé erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Fotos / Besichtigungsunterlagen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Inserieren / Online-Vermarktung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Interessentenbetreuung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Bonitätsprüfung Mieter (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Besichtigungstermine (je Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Mietvertragsabschluss begleiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Übergabeprotokoll erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Wohnungsgeberbestätigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Leerstandsverwaltung / Leerstandsbetreuung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Vermietung und Vermarktung",
+   "text": "Preisermittlung / Marktwertermittlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Rechtliche Beratung (Hinweis: keine Rechtsberatung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Abmahnung / Ermahnung vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Kündigungsschreiben vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Räumungsklage vorbereiten (Zuarbeit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Beschlussfassung vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Hausordnung erstellen / aktualisieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Teilungserklärung prüfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Grundbuchauszug beschaffen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Akteneinsicht / Unterlagenübergabe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Verwalterwechsel / Übergabe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Archivierung / Akten führen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Rechtliches und Verwaltung",
+   "text": "Datenschutz / Vertraulichkeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Verwaltungspaket Basis (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Verwaltungspaket Komfort (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Verwaltungspaket Premium (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Jahrespauschale Verwaltung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Hausverwaltung kleine Objekte (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Hausverwaltung große Objekte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Verwaltergebühr (Prozent der Mieteinnahmen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Sonderleistungen laut Verwaltervertrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Einrichtungsgebühr (Neuvertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Übernahmegebühr Verwaltung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Pauschalen und Pakete",
+   "text": "Kündigungsgebühr / Abschlussbericht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Weitergeleitete Fremdleistung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Auslagen (Erstattung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "908"
+  }
+ ]
+}
