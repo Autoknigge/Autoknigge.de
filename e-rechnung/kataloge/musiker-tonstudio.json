@@ -1,0 +1,2256 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Musiker und Tonstudio",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Musiker / Instrumentalist (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Sänger / Sängerin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Studiomusiker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Musiklehrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Komponist / Arrangeur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Tontechniker / Toningenieur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Mastering-Ingenieur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Produzent (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Mixing (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Editor / Schnitt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Sounddesigner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Veranstaltungstechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Bühnenhelfer / Roadie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Booking / Management (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Sprecher / Voice-over (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Express",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagesgage Musiker (Solo)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagesgage Band",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagesgage Studiomusiker",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagessatz Tonstudio (ganztägig)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Halbtagessatz Tonstudio (4 Stunden)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagessatz Produzent",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagessatz Tontechniker",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagessatz Live-Techniker",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tagessatz Komponist / Arrangeur",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Wochenpauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Mindestgage",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "029"
+  },
+  {
+   "kat": "020 Tagessätze und Gagen",
+   "text": "Tourpauschale (Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "030"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "031"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "032"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Reisekosten / Übernachtung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "033"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "034"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Transport Equipment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "035"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Backline / Instrumentenmiete (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "036"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Versicherung Instrumente (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "037"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Verpflegung / Catering (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "038"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "GEMA-Anmeldung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "039"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "GEMA-Gebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "040"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Künstlersozialabgabe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "041"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Genehmigung / Veranstaltungsgebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "042"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Speichermedien / Datentransfer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "043"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Ersatzmusiker / Vertretung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "044"
+  },
+  {
+   "kat": "030 Nebenkosten",
+   "text": "Zuschlag Kurzfristig / Notfall",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "045"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Solokünstler (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Solokünstler (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Duo (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Trio / Band (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Big Band / Orchester (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Chor (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Hochzeit (Trauung / Feier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Hochzeit Zeremonie-Musik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Geburtstag / private Feier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Firmenfeier / Betriebsfeier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Weihnachtsfeier / Jahresabschluss",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Gala / Preisverleihung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Messe / Ausstellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Hintergrundmusik / Empfang",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Konzert (Eigenveranstaltung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Gastspiel / Tournee (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Straßenmusik / Festival (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Stadtfest / Open Air",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Kirche / Kirchenmusik (Gottesdienst)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Trauerfeier / Beerdigung (Musik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Taufe / Kommunion / Konfirmation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Vernissage / Eröffnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Tanzabend / Live-Band-Karaoke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Silvesterparty / Neujahrskonzert",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Auftritt Dauer (Stunden-Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Zusatzset / Zugabe (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Soundcheck / Aufbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Aufbau / Abbau Technik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Bühne / Licht (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Moderation / Ansage (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "DJ-Auftritt (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "DJ Hochzeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "DJ Firmenfeier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "DJ Club (je Abend)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Musikalische Untermalung Zeremonie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Livestream-Konzert (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Live-Auftritte und Events",
+   "text": "Online-Konzert / Hauskonzert",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gesangsunterricht (Einzel, 30 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gesangsunterricht (Einzel, 45 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gesangsunterricht (Einzel, 60 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Klavierunterricht (Einzel, 30 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Klavierunterricht (Einzel, 45 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Klavierunterricht (Einzel, 60 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gitarrenunterricht (Einzel, 30 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gitarrenunterricht (Einzel, 45 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gitarrenunterricht (Einzel, 60 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "E-Gitarre / Bass (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Schlagzeugunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Geigenunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Cellounterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Blockflötenunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Querflötenunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Saxophonunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Klarinettenunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Trompetenunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Posaunenunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Akkordeonunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Keyboard / Orgelunterricht (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Ukulele / Mandoline (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Songwriting / Komposition (Unterricht)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Musiktheorie / Gehörbildung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Musikproduktion / DAW-Unterricht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Mixing / Mastering lernen (Unterricht)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "DJ-Kurs (Einzel)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Band-Coaching / Bandtraining",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Chor- / Chorleitung (Probe)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Orchester-/Ensembleleitung (Probe)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Gruppenunterricht (je Teilnehmer)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Kinderunterricht / Musikalische Früherziehung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Instrumentalschnupperstunde",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Probestunde",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Vorbereitung Aufnahmeprüfung / Prüfung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Online-Unterricht (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Workshop (halbtägig)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Workshop (ganztägig)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Meisterkurs / Masterclass (je Teilnehmer)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Unterricht",
+   "text": "Musikalische Betreuung Veranstaltung (Pauschale)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Studio-Miete (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Studio-Miete (Tagessatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Studio-Miete (Wochenpauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Studio inkl. Toningenieur (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Gesang (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Instrument (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Band (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Orchester / Chor (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Sprecher / Voice-over (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Podcast (je Folge)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Hörbuch (je Stunde fertig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Hörspiel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Werbe-Jingle / Spot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Telefonansage / Warteschleife",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Demo-Tape (je Song)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme EP (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Aufnahme Album (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Livemitschnitt / Konzertaufnahme (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Mobile Aufnahme / Location-Recording (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Overdubs / Nachaufnahme (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Pre-Production / Vorproduktion (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Produktion Song (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Songwriting / Komposition (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Arrangement / Orchestrierung (je Song)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Beat-Produktion (je Beat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Filmmusik / Soundtrack (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Jingle / Werbemusik komponieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Library Music / Auftragskomposition",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Notensatz / Transkription (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Songtext / Texterstellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Gesangsaufnahme Gast / Feature (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Tonstudio und Aufnahme",
+   "text": "Remix (je Song)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Mixing Song (je Song)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Mixing Album (je Album)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Mixing (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Mastering Song (je Song)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Mastering Album (je Album)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Mastering Stems / Stem-Mastering",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Editing / Schnitt (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Pitch-Korrektur / Timing-Korrektur (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Restaurierung / Audio-Reparatur (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Digitalisierung Tonträger (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Digitalisierung Schallplatten / Kassetten (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Podcast-Schnitt (je Folge)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Podcast-Produktion (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Hörbuch-Schnitt / Nachbearbeitung (je Stunde fertig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Sounddesign (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Foley / Geräusche (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Surround-Mix / Dolby Atmos (je Song)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Videovertonung / Audio-Post (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Synchronisation / Sprecher-Synchron (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Untertitelton / Voice-over Fremdsprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Revisionen / Änderungswunsch (je Runde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Zusätzliche Mixversion (Instrumental, A-cappella, TV-Mix)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Formatexport (WAV / MP3 / DDP)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Cloud-Lieferung / Download",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Speichermedium / USB / CD-Rohling (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "CD-Produktion (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Vinyl-Produktion (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "ISRC / Barcode (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "259"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Distribution / Veröffentlichung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "220 Mix, Mastering und Post",
+   "text": "Streaming-Upload / Release (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "PA-Anlage (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "PA-Anlage inkl. Techniker (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Lichtanlage (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Bühne / Podest (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Mikrofon-Set (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Mischpult (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Backline Schlagzeug (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Backline Gitarre / Bass-Verstärker (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Keyboard / Piano / E-Piano (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Flügel / Klavier (Miete je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Instrument Miete (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Instrument Stimmen (Klavier, je Stimmung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Instrument Wartung / Reparatur (Stundensatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Instrument Anpassung / Setup",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Saiten / Zubehör (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Notenständer / Zubehör (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Kabel / Stative (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Transport Equipment (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Studioausstattung Verleih / Aufnahme-Rack",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "In-Ear-Monitoring (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Funkstrecken (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Beschallung Veranstaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Veranstaltungstechnik (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Licht- und Tontechniker (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Lichttechnik Show (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Nebelmaschine / Effekte (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "230 Technik, Equipment und Verleih",
+   "text": "Videoprojektion / LED-Wand (Miete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Nutzungsrechte Musik (einfach)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Nutzungsrechte Musik (ausschließlich)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Nutzungsrechte Werbung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Nutzungsrechte Film / Video (je Produktion)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Nutzungsrechte Online / Streaming",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Nutzungsrechte Kino / TV",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Buy-out Komposition (Rechteübertragung komplett)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Lizenzvergabe Library-Musik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Sync-Lizenz (Film / Werbung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Master-Rechte (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "GEMA-Anmeldung / Werkanmeldung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "GVL / Leistungsschutzrechte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Aufnahmerechte / Tonträgerhersteller (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Namensnennung / Credit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Zweitverwertung / Wiederverwertung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Coverversion / Mechanische Rechte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Remix-Rechte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Tantiemen / Beteiligung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Vorschuss (Advance)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Künstlervertrag / Bandvertrag (Beratung, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Produzentenvertrag / Beteiligung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Rechte, Lizenzen und Verwertung",
+   "text": "Musikverlag / Verlagsvertrag (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Künstlermanagement (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Booking-Provision (je Auftritt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Booking-Pauschale (je Veranstaltung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Tourplanung / Tourmanagement (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Presse- / Medienarbeit (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Pressemitteilung / Pressetext",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Pressefoto / EPK erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Website / Social-Media-Betreuung (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Social-Media-Content (je Beitrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Videoclip / Musikvideo (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Cover-Design / Artwork (je Cover)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Logo / Bandlogo (je Logo)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Merchandising-Design / -Produktion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Release-Kampagne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Playlist-Pitching / Promo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Newsletter-Aufbau / Fanbase (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Crowdfunding-Betreuung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Förderantrag Musik (Unterstützung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Veranstaltungsorganisation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Eintrittskarten / Ticketing (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Künstlersozialkasse-Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Management und Vermarktung",
+   "text": "Steuer- und Rechtsberatung für Künstler (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Werbung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Imagefilm (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher E-Learning (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Hörbuch (je Stunde fertig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Telefonansage (je Ansage)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Podcast / Intro (je Folge)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Erklärvideo",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Nachrichten / Magazin (je Beitrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Radio-Spot (je Spot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Synchron (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Casting / Probesprechen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Mehrsprachig (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Sprecher Nutzungsrechte (je Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Voice-over Fremdsprache (je Minute)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Sprecher und Audio-Dienste",
+   "text": "Hörspiel-Sprecher (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Erstgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
