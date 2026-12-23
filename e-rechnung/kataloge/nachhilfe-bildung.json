@@ -1,0 +1,1656 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Nachhilfe und Bildung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Unterricht / Nachhilfe (60 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Unterricht / Nachhilfe (45 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Unterricht / Nachhilfe (90 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Unterricht / Nachhilfe (120 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Einzelunterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Gruppenunterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Hausbesuch Unterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Online-Unterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Vorbereitung / Materialerstellung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Elterngespräch / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Lernberatung / Lernstandsanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Diagnostik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Betreuung Hausaufgaben (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Begleitung Schule / Unterrichtsbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Express / Kurzfristig",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Abend",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Materialpauschale (Kopien, Arbeitsblätter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Lernmaterial / Lehrbuch (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Kopiergebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Raumnutzung / Raumpauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Lernplattform / Software (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Prüfungsgebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Testverfahren / Diagnostik (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Fahrdienst zur Nachhilfe (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Ausfallgebühr (nicht abgesagter Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Anmeldegebühr / Einschreibung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "029"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Bearbeitungsgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "030"
+  },
+  {
+   "kat": "020 Nebenkosten",
+   "text": "Gutschein / Geschenkkarte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "031"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Mathematik Grundschule",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Mathematik Sekundarstufe I",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Mathematik Sekundarstufe II / Oberstufe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Deutsch Grundschule (Lesen / Schreiben)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Deutsch Sekundarstufe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Deutsch Oberstufe / Erörterung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Englisch Grundschule",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Englisch Sekundarstufe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Englisch Oberstufe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Französisch",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Spanisch",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Latein",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Italienisch",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Russisch",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Physik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Chemie",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Biologie",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Geschichte",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Erdkunde / Geografie",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Politik / Sozialkunde",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Wirtschaft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Informatik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Musik / Instrumentalunterricht (Hinweis)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Kunst",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Religion / Ethik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Naturwissenschaften (Sachunterricht)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Sachunterricht Grundschule",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Hausaufgabenbetreuung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Klassenarbeit-Vorbereitung (je Fach)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Abitur-Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Mittlerer-Schulabschluss-Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Hauptschulabschluss-Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Quereinstieg / Wiederholer-Förderung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Übertritt Gymnasium / Realschule (Vorbereitung)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Aufnahmeprüfung Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Zentrale Abschlussprüfung Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Fachabitur-Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Berufsschule / Ausbildung (Nachhilfe)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Nachhilfe Schulfächer",
+   "text": "Meisterprüfung / Fortbildung (Nachhilfe)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Lerntherapie (60 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Dyskalkulie-Therapie / Rechenschwäche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Legasthenie-Therapie / LRS",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "ADHS-Lernbegleitung / Konzentrationstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Lerncoaching (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Lerncoaching (Gruppe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Lernstrategien / Lerntechniken",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Konzentrationstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Gedächtnistraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Schulangst / Prüfungsangst Begleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Motivationstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Förderdiagnostik / Förderplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Förderplanung / Förderplan abstimmen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Frühförderung (Vorschule)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Vorschulförderung / Schulreife",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Förderschule: Begleitung / Assistenz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Inklusionsassistenz / Schulbegleitung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Integrationshelfer (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Förderunterricht kleine Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Förderung Deutsch als Zweitsprache (DaZ)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Sprachförderung Migrantenkinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Sprachlernklasse Begleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Förderunterricht Hochbegabung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Begabtenförderung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Wahrnehmungstraining / Motorik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Feinmotorik-Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Leseförderung / Lesetraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Schreibförderung / Handschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Rechenförderung / Zahlenraum",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Sozialkompetenztraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Elterntraining / Elternberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Sonderpädagogische Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Förderung und Lerntherapie",
+   "text": "Berufsorientierung / Berufswahlberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Mathematik Uni",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Statistik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Physik Uni",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Chemie Uni",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Informatik / Programmieren",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Wirtschaft / BWL / VWL",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Jura",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Medizin / Naturwissenschaft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Ingenieurwissenschaft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Nachhilfe Sprachwissenschaft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Klausurvorbereitung (Studium)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Hausarbeit betreuen / Feedback",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Abschlussarbeit betreuen (Coaching)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Exposé / Forschungsproposal betreuen",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Wissenschaftliches Schreiben (Beratung)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Literaturrecherche / Zitation (Beratung)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Präsentation / Vortrag üben",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Prüfungsvorbereitung mündlich",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Bewerbung Studium / Stipendium",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Auslandsstudium Beratung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Studium und Hochschule",
+   "text": "Studienberatung / Studienwahl",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Deutsch als Fremdsprache (DaF)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Deutsch als Zweitsprache (DaZ)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Integrationskurs-Begleitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Alphabetisierung (Erwachsene)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Englisch Konversation",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Business-Englisch",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Sprachprüfung Vorbereitung (TOEFL, IELTS, Goethe, TELC)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Abitur Fremdsprache",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Spanisch / Französisch Konversation",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Arabisch / Türkisch / Russisch (Muttersprache)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Muttersprachlicher Unterricht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Gebärdensprache (Kurs)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Leichte Sprache / Textvereinfachung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Einbürgerungstest / Orientierungskurs Vorbereitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Fachsprache Medizin / Pflege (Sprache)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "220 Sprachen und Integration",
+   "text": "Aussprachetraining",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Ferienkurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Intensivkurs Prüfungsvorbereitung (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Lerncamp / Ferienlager (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Lerngruppe (Monat, je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Kleingruppe 2–3 Schüler (je Schüler)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Kleingruppe 4–6 Schüler (je Schüler)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Schulwegtraining / Mobilitätstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Computerkurs / Medienkompetenz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Programmierkurs für Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Robotik / MINT-Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Leseclub / Schreibwerkstatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Mathe-Olympiade-Vorbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Zeitmanagement-Workshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Prüfungsangst-Workshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Elternabend / Elternworkshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Lernwochenende / Lernretreat",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Schülerhilfe-Paket (10er-Karte)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Schülerhilfe-Paket (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Nachhilfe-Abo (Quartal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Probestunde / Schnupperstunde",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Familienrabatt / Geschwisterrabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Kurse und Gruppen",
+   "text": "Online-Kurs / Lernvideo-Paket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Arbeitsblätter (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Lernkarten / Karteikarten",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Lernheft / Übungsheft",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Schulbuch / Lehrbuch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Übungsbuch / Trainingsbuch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Lernspiel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Lernsoftware (Lizenz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Online-Zugang Lernplattform",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Taschenrechner",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Geodreieck / Zirkel (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Schreibzeug / Schulbedarf",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Lupe / Lesehilfe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Konzentrationsspiel / Fidget",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Tablet-Leihgabe (Lernhilfe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Prüfungsunterlagen / Probeklausuren (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Materialien und Zubehör",
+   "text": "Zeugnis-/Leistungsmappe",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Erstgespräch (kostenlos / berechnet)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Beratung Schulwahl",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Beratung Schulwechsel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Beratung Förderbedarf / Antrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Beratung Teilhabe / Eingliederungshilfe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Antrag Bildungs- und Teilhabepaket (Unterstützung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Antrag Schulbegleitung (Unterstützung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Gutachten / Lernstandsbericht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Zeugnisberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Bescheinigung Teilnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Fördernachweis / Dokumentation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Zwischenbericht an Eltern / Schule",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Abschlussbericht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Kontakt Schule / Lehrkräfte (je Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Hospitation / Unterrichtsbesuch (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Beratung Hochbegabung / Test",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Beratung und Verwaltung",
+   "text": "Elternsprechtag-Begleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Probestunde",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
