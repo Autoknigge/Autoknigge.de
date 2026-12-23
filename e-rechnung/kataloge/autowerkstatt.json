@@ -10,7 +10,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "010-001"
+   "nr": "000"
   },
   {
    "kat": "010 Diagnostik",
@@ -18,7 +18,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-002"
+   "nr": "001"
   },
   {
    "kat": "010 Diagnostik",
@@ -26,7 +26,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-003"
+   "nr": "002"
   },
   {
    "kat": "010 Diagnostik",
@@ -34,7 +34,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-004"
+   "nr": "003"
   },
   {
    "kat": "010 Diagnostik",
@@ -42,7 +42,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-005"
+   "nr": "004"
   },
   {
    "kat": "010 Diagnostik",
@@ -50,7 +50,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-006"
+   "nr": "005"
   },
   {
    "kat": "010 Diagnostik",
@@ -58,7 +58,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-007"
+   "nr": "006"
   },
   {
    "kat": "010 Diagnostik",
@@ -66,7 +66,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010-008"
+   "nr": "007"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -74,7 +74,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-001"
+   "nr": "008"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -82,7 +82,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-002"
+   "nr": "009"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -90,7 +90,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-003"
+   "nr": "010"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -98,7 +98,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-004"
+   "nr": "011"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -106,7 +106,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-005"
+   "nr": "012"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -114,7 +114,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-006"
+   "nr": "013"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -122,7 +122,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-007"
+   "nr": "014"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -130,7 +130,7 @@
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "020-008"
+   "nr": "015"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -138,7 +138,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "020-009"
+   "nr": "016"
   },
   {
    "kat": "020 Arbeitszeit",
@@ -146,7 +146,103 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "020-010"
+   "nr": "017"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Hauptuntersuchung (HU) inkl. Gebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Abgasuntersuchung (AU)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Hauptuntersuchung mit Abgasuntersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Nachprüfung HU",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Vorführung beim Prüfdienst",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Gasprüfung (GSP)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Sicherheitsprüfung (SP)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Änderungsabnahme § 19 StVZO",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Einzelabnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Oldtimer-Gutachten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Kaufberatung / Gebrauchtwagen-Check",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
+  },
+  {
+   "kat": "030 HU, AU & Prüfungen",
+   "text": "Fahrzeugbewertung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "029"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -154,7 +250,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-001"
+   "nr": "100"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -162,7 +258,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-002"
+   "nr": "101"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -170,7 +266,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-003"
+   "nr": "102"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -178,7 +274,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-004"
+   "nr": "103"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -186,7 +282,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-005"
+   "nr": "104"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -194,7 +290,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-006"
+   "nr": "105"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -202,7 +298,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-007"
+   "nr": "106"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -210,7 +306,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-008"
+   "nr": "107"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -218,7 +314,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-009"
+   "nr": "108"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -226,7 +322,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-010"
+   "nr": "109"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -234,7 +330,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-011"
+   "nr": "110"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -242,7 +338,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-012"
+   "nr": "111"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -250,7 +346,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-013"
+   "nr": "112"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -258,7 +354,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-014"
+   "nr": "113"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -266,7 +362,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-015"
+   "nr": "114"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -274,7 +370,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-016"
+   "nr": "115"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -282,7 +378,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-017"
+   "nr": "116"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -290,7 +386,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-018"
+   "nr": "117"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -298,7 +394,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-019"
+   "nr": "118"
   },
   {
    "kat": "110 Inspektion & Wartung",
@@ -306,7 +402,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "110-020"
+   "nr": "119"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -314,7 +410,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-001"
+   "nr": "120"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -322,7 +418,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-002"
+   "nr": "121"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -330,7 +426,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-003"
+   "nr": "122"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -338,7 +434,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-004"
+   "nr": "123"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -346,7 +442,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-005"
+   "nr": "124"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -354,7 +450,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-006"
+   "nr": "125"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -362,7 +458,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-007"
+   "nr": "126"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -370,7 +466,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-008"
+   "nr": "127"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -378,7 +474,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-009"
+   "nr": "128"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -386,7 +482,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-010"
+   "nr": "129"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -394,7 +490,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-011"
+   "nr": "130"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -402,7 +498,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-012"
+   "nr": "131"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -410,7 +506,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-013"
+   "nr": "132"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -418,7 +514,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-014"
+   "nr": "133"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -426,7 +522,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-015"
+   "nr": "134"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -434,7 +530,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "120-016"
+   "nr": "135"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -442,7 +538,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-017"
+   "nr": "136"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -450,7 +546,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-018"
+   "nr": "137"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -458,7 +554,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-019"
+   "nr": "138"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -466,7 +562,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-020"
+   "nr": "139"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -474,7 +570,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-021"
+   "nr": "140"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -482,7 +578,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-022"
+   "nr": "141"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -490,7 +586,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-023"
+   "nr": "142"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -498,7 +594,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-024"
+   "nr": "143"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -506,7 +602,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-025"
+   "nr": "144"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -514,7 +610,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-026"
+   "nr": "145"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -522,7 +618,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-027"
+   "nr": "146"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -530,7 +626,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-028"
+   "nr": "147"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -538,7 +634,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-029"
+   "nr": "148"
   },
   {
    "kat": "120 Ölservice & Filter",
@@ -546,7 +642,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120-030"
+   "nr": "149"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -554,7 +650,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-001"
+   "nr": "150"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -562,7 +658,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-002"
+   "nr": "151"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -570,7 +666,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-003"
+   "nr": "152"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -578,7 +674,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-004"
+   "nr": "153"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -586,7 +682,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-005"
+   "nr": "154"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -594,7 +690,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-006"
+   "nr": "155"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -602,7 +698,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-007"
+   "nr": "156"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -610,7 +706,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-008"
+   "nr": "157"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -618,7 +714,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-009"
+   "nr": "158"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -626,7 +722,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-010"
+   "nr": "159"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -634,7 +730,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-011"
+   "nr": "160"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -642,7 +738,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-012"
+   "nr": "161"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -650,7 +746,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-013"
+   "nr": "162"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -658,7 +754,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-014"
+   "nr": "163"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -666,7 +762,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-015"
+   "nr": "164"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -674,7 +770,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-016"
+   "nr": "165"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -682,7 +778,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-017"
+   "nr": "166"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -690,7 +786,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-018"
+   "nr": "167"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -698,7 +794,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-019"
+   "nr": "168"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -706,7 +802,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-020"
+   "nr": "169"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -714,7 +810,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-021"
+   "nr": "170"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -722,7 +818,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-022"
+   "nr": "171"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -730,7 +826,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-023"
+   "nr": "172"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -738,7 +834,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-024"
+   "nr": "173"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -746,7 +842,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-025"
+   "nr": "174"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -754,7 +850,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-026"
+   "nr": "175"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -762,7 +858,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-027"
+   "nr": "176"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -770,7 +866,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-028"
+   "nr": "177"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -778,7 +874,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-029"
+   "nr": "178"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -786,7 +882,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-030"
+   "nr": "179"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -794,7 +890,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-031"
+   "nr": "180"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -802,7 +898,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-032"
+   "nr": "181"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -810,7 +906,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-033"
+   "nr": "182"
   },
   {
    "kat": "130 Motorinstandsetzung",
@@ -818,7 +914,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130-034"
+   "nr": "183"
   },
   {
    "kat": "140 Abgasanlage",
@@ -826,7 +922,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-001"
+   "nr": "184"
   },
   {
    "kat": "140 Abgasanlage",
@@ -834,7 +930,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-002"
+   "nr": "185"
   },
   {
    "kat": "140 Abgasanlage",
@@ -842,7 +938,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-003"
+   "nr": "186"
   },
   {
    "kat": "140 Abgasanlage",
@@ -850,7 +946,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-004"
+   "nr": "187"
   },
   {
    "kat": "140 Abgasanlage",
@@ -858,7 +954,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-005"
+   "nr": "188"
   },
   {
    "kat": "140 Abgasanlage",
@@ -866,7 +962,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-006"
+   "nr": "189"
   },
   {
    "kat": "140 Abgasanlage",
@@ -874,7 +970,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-007"
+   "nr": "190"
   },
   {
    "kat": "140 Abgasanlage",
@@ -882,103 +978,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "140-008"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Hauptuntersuchung (HU) inkl. Gebühren",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-001"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Abgasuntersuchung (AU)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-002"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Hauptuntersuchung mit Abgasuntersuchung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-003"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Nachprüfung HU",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-004"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Vorführung beim Prüfdienst",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-005"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Gasprüfung (GSP)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-006"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Sicherheitsprüfung (SP)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-007"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Änderungsabnahme § 19 StVZO",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-008"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Einzelabnahme",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-009"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Oldtimer-Gutachten",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-010"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Kaufberatung / Gebrauchtwagen-Check",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-011"
-  },
-  {
-   "kat": "150 HU, AU & Prüfungen",
-   "text": "Fahrzeugbewertung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150-012"
+   "nr": "191"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -986,7 +986,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-001"
+   "nr": "200"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -994,7 +994,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-002"
+   "nr": "201"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1002,7 +1002,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-003"
+   "nr": "202"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1010,7 +1010,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-004"
+   "nr": "203"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1018,7 +1018,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-005"
+   "nr": "204"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1026,7 +1026,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-006"
+   "nr": "205"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1034,7 +1034,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-007"
+   "nr": "206"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1042,7 +1042,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-008"
+   "nr": "207"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1050,7 +1050,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-009"
+   "nr": "208"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1058,7 +1058,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-010"
+   "nr": "209"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1066,7 +1066,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-011"
+   "nr": "210"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1074,7 +1074,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-012"
+   "nr": "211"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1082,7 +1082,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "210-013"
+   "nr": "212"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1090,7 +1090,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "210-014"
+   "nr": "213"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1098,7 +1098,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "210-015"
+   "nr": "214"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1106,7 +1106,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "210-016"
+   "nr": "215"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1114,7 +1114,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "210-017"
+   "nr": "216"
   },
   {
    "kat": "210 Bremsscheiben & -beläge",
@@ -1122,7 +1122,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "210-018"
+   "nr": "217"
   },
   {
    "kat": "220 Bremsflüssigkeit & Leitungen",
@@ -1130,7 +1130,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "220-001"
+   "nr": "218"
   },
   {
    "kat": "220 Bremsflüssigkeit & Leitungen",
@@ -1138,7 +1138,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "220-002"
+   "nr": "219"
   },
   {
    "kat": "220 Bremsflüssigkeit & Leitungen",
@@ -1146,7 +1146,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "220-003"
+   "nr": "220"
   },
   {
    "kat": "220 Bremsflüssigkeit & Leitungen",
@@ -1154,7 +1154,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "220-004"
+   "nr": "221"
   },
   {
    "kat": "220 Bremsflüssigkeit & Leitungen",
@@ -1162,7 +1162,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "220-005"
+   "nr": "222"
   },
   {
    "kat": "220 Bremsflüssigkeit & Leitungen",
@@ -1170,7 +1170,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "220-006"
+   "nr": "223"
   },
   {
    "kat": "230 Bremssättel & Handbremse",
@@ -1178,7 +1178,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "230-001"
+   "nr": "224"
   },
   {
    "kat": "230 Bremssättel & Handbremse",
@@ -1186,7 +1186,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "230-002"
+   "nr": "225"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1194,7 +1194,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-001"
+   "nr": "300"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1202,7 +1202,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-002"
+   "nr": "301"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1210,7 +1210,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-003"
+   "nr": "302"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1218,7 +1218,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-004"
+   "nr": "303"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1226,7 +1226,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-005"
+   "nr": "304"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1234,7 +1234,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-006"
+   "nr": "305"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1242,7 +1242,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-007"
+   "nr": "306"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1250,7 +1250,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-008"
+   "nr": "307"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1258,7 +1258,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-009"
+   "nr": "308"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1266,7 +1266,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-010"
+   "nr": "309"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1274,7 +1274,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-011"
+   "nr": "310"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1282,7 +1282,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-012"
+   "nr": "311"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1290,7 +1290,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-013"
+   "nr": "312"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1298,7 +1298,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "310-014"
+   "nr": "313"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1306,7 +1306,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-015"
+   "nr": "314"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1314,7 +1314,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-016"
+   "nr": "315"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1322,7 +1322,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-017"
+   "nr": "316"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1330,7 +1330,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-018"
+   "nr": "317"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1338,7 +1338,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-019"
+   "nr": "318"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1346,7 +1346,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-020"
+   "nr": "319"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1354,7 +1354,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-021"
+   "nr": "320"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1362,7 +1362,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-022"
+   "nr": "321"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1370,7 +1370,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-023"
+   "nr": "322"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1378,7 +1378,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-024"
+   "nr": "323"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1386,7 +1386,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-025"
+   "nr": "324"
   },
   {
    "kat": "310 Reifenmontage, Wuchten & Verkauf",
@@ -1394,7 +1394,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "310-026"
+   "nr": "325"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1402,7 +1402,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-001"
+   "nr": "326"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1410,7 +1410,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-002"
+   "nr": "327"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1418,7 +1418,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-003"
+   "nr": "328"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1426,7 +1426,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-004"
+   "nr": "329"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1434,7 +1434,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-005"
+   "nr": "330"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1442,7 +1442,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-006"
+   "nr": "331"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1450,7 +1450,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-007"
+   "nr": "332"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1458,7 +1458,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320-008"
+   "nr": "333"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1466,7 +1466,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "320-009"
+   "nr": "334"
   },
   {
    "kat": "320 Stoßdämpfer & Federn",
@@ -1474,7 +1474,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "320-010"
+   "nr": "335"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1482,7 +1482,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-001"
+   "nr": "336"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1490,7 +1490,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-002"
+   "nr": "337"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1498,7 +1498,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-003"
+   "nr": "338"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1506,7 +1506,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-004"
+   "nr": "339"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1514,7 +1514,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-005"
+   "nr": "340"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1522,7 +1522,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-006"
+   "nr": "341"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1530,7 +1530,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-007"
+   "nr": "342"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1538,7 +1538,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-008"
+   "nr": "343"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1546,7 +1546,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-009"
+   "nr": "344"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1554,7 +1554,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-010"
+   "nr": "345"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1562,7 +1562,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330-011"
+   "nr": "346"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1570,7 +1570,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "330-012"
+   "nr": "347"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1578,7 +1578,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "330-013"
+   "nr": "348"
   },
   {
    "kat": "330 Lenkung & Achsvermessung",
@@ -1586,7 +1586,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "330-014"
+   "nr": "349"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1594,7 +1594,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-001"
+   "nr": "400"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1602,7 +1602,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-002"
+   "nr": "401"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1610,7 +1610,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-003"
+   "nr": "402"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1618,7 +1618,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-004"
+   "nr": "403"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1626,7 +1626,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-005"
+   "nr": "404"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1634,7 +1634,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-006"
+   "nr": "405"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1642,7 +1642,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "410-007"
+   "nr": "406"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1650,7 +1650,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "410-008"
+   "nr": "407"
   },
   {
    "kat": "410 Batterie & Starter",
@@ -1658,7 +1658,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "410-009"
+   "nr": "408"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1666,7 +1666,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-001"
+   "nr": "409"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1674,7 +1674,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-002"
+   "nr": "410"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1682,7 +1682,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-003"
+   "nr": "411"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1690,7 +1690,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-004"
+   "nr": "412"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1698,7 +1698,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-005"
+   "nr": "413"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1706,7 +1706,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-006"
+   "nr": "414"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1714,7 +1714,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-007"
+   "nr": "415"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1722,7 +1722,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-008"
+   "nr": "416"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1730,7 +1730,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-009"
+   "nr": "417"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1738,7 +1738,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "420-010"
+   "nr": "418"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1746,7 +1746,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "420-011"
+   "nr": "419"
   },
   {
    "kat": "420 Beleuchtung & Leuchtmittel",
@@ -1754,7 +1754,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "420-012"
+   "nr": "420"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1762,7 +1762,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "430-001"
+   "nr": "421"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1770,7 +1770,7 @@
    "einheit": "LTR",
    "preis": 0,
    "ust": 19,
-   "nr": "430-002"
+   "nr": "422"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1778,7 +1778,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-003"
+   "nr": "423"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1786,7 +1786,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-004"
+   "nr": "424"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1794,7 +1794,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-005"
+   "nr": "425"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1802,7 +1802,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-006"
+   "nr": "426"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1810,7 +1810,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-007"
+   "nr": "427"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1818,7 +1818,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-008"
+   "nr": "428"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1826,7 +1826,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-009"
+   "nr": "429"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1834,7 +1834,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "430-010"
+   "nr": "430"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1842,7 +1842,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-011"
+   "nr": "431"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1850,7 +1850,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-012"
+   "nr": "432"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1858,7 +1858,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-013"
+   "nr": "433"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1866,7 +1866,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-014"
+   "nr": "434"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1874,7 +1874,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-015"
+   "nr": "435"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1882,7 +1882,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-016"
+   "nr": "436"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1890,7 +1890,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-017"
+   "nr": "437"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1898,7 +1898,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-018"
+   "nr": "438"
   },
   {
    "kat": "430 Klimaanlagenservice",
@@ -1906,7 +1906,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "430-019"
+   "nr": "439"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1914,7 +1914,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-001"
+   "nr": "440"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1922,7 +1922,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-002"
+   "nr": "441"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1930,7 +1930,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-003"
+   "nr": "442"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1938,7 +1938,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-004"
+   "nr": "443"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1946,7 +1946,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-005"
+   "nr": "444"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1954,7 +1954,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-006"
+   "nr": "445"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1962,7 +1962,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-007"
+   "nr": "446"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1970,7 +1970,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-008"
+   "nr": "447"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1978,7 +1978,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "440-009"
+   "nr": "448"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1986,7 +1986,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "440-010"
+   "nr": "449"
   },
   {
    "kat": "440 Diagnose & Elektronik",
@@ -1994,7 +1994,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "440-011"
+   "nr": "450"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2002,7 +2002,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-001"
+   "nr": "451"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2010,7 +2010,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-002"
+   "nr": "452"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2018,7 +2018,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-003"
+   "nr": "453"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2026,7 +2026,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-004"
+   "nr": "454"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2034,7 +2034,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-005"
+   "nr": "455"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2042,7 +2042,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-006"
+   "nr": "456"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2050,7 +2050,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-007"
+   "nr": "457"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2058,7 +2058,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-008"
+   "nr": "458"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2066,7 +2066,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-009"
+   "nr": "459"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2074,7 +2074,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "450-010"
+   "nr": "460"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2082,7 +2082,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "450-011"
+   "nr": "461"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2090,7 +2090,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "450-012"
+   "nr": "462"
   },
   {
    "kat": "450 Scheiben & Wischer",
@@ -2098,7 +2098,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "450-013"
+   "nr": "463"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2106,7 +2106,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-001"
+   "nr": "500"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2114,7 +2114,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-002"
+   "nr": "501"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2122,7 +2122,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-003"
+   "nr": "502"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2130,7 +2130,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-004"
+   "nr": "503"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2138,7 +2138,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-005"
+   "nr": "504"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2146,7 +2146,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-006"
+   "nr": "505"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2154,7 +2154,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-007"
+   "nr": "506"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2162,7 +2162,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-008"
+   "nr": "507"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2170,7 +2170,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-009"
+   "nr": "508"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2178,7 +2178,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-010"
+   "nr": "509"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2186,7 +2186,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-011"
+   "nr": "510"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2194,7 +2194,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-012"
+   "nr": "511"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2202,7 +2202,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-013"
+   "nr": "512"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2210,7 +2210,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-014"
+   "nr": "513"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2218,7 +2218,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-015"
+   "nr": "514"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2226,7 +2226,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-016"
+   "nr": "515"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2234,7 +2234,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-017"
+   "nr": "516"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2242,7 +2242,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "510-018"
+   "nr": "517"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2250,7 +2250,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-019"
+   "nr": "518"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2258,7 +2258,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-020"
+   "nr": "519"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2266,7 +2266,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-021"
+   "nr": "520"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2274,7 +2274,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-022"
+   "nr": "521"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2282,7 +2282,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-023"
+   "nr": "522"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2290,7 +2290,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-024"
+   "nr": "523"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2298,7 +2298,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-025"
+   "nr": "524"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2306,7 +2306,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-026"
+   "nr": "525"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2314,7 +2314,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-027"
+   "nr": "526"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2322,7 +2322,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-028"
+   "nr": "527"
   },
   {
    "kat": "510 Karosserie & Lack",
@@ -2330,7 +2330,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "510-029"
+   "nr": "528"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2338,7 +2338,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-001"
+   "nr": "600"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2346,7 +2346,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-002"
+   "nr": "601"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2354,7 +2354,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-003"
+   "nr": "602"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2362,7 +2362,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-004"
+   "nr": "603"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2370,7 +2370,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-005"
+   "nr": "604"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2378,7 +2378,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-006"
+   "nr": "605"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2386,7 +2386,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-007"
+   "nr": "606"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2394,7 +2394,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-008"
+   "nr": "607"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2402,7 +2402,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-009"
+   "nr": "608"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2410,7 +2410,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-010"
+   "nr": "609"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2418,7 +2418,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "610-011"
+   "nr": "610"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2426,7 +2426,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "610-012"
+   "nr": "611"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2434,7 +2434,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "610-013"
+   "nr": "612"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2442,7 +2442,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "610-014"
+   "nr": "613"
   },
   {
    "kat": "610 Kupplung & Getriebe",
@@ -2450,7 +2450,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "610-015"
+   "nr": "614"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2458,7 +2458,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-001"
+   "nr": "700"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2466,7 +2466,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-002"
+   "nr": "701"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2474,7 +2474,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-003"
+   "nr": "702"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2482,7 +2482,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-004"
+   "nr": "703"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2490,7 +2490,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-005"
+   "nr": "704"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2498,7 +2498,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-006"
+   "nr": "705"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2506,7 +2506,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-007"
+   "nr": "706"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2514,7 +2514,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-008"
+   "nr": "707"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2522,7 +2522,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-009"
+   "nr": "708"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2530,7 +2530,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-010"
+   "nr": "709"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2538,7 +2538,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-011"
+   "nr": "710"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2546,7 +2546,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-012"
+   "nr": "711"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2554,7 +2554,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-013"
+   "nr": "712"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2562,7 +2562,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-014"
+   "nr": "713"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2570,7 +2570,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-015"
+   "nr": "714"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2578,7 +2578,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-016"
+   "nr": "715"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2586,7 +2586,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "710-017"
+   "nr": "716"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2594,7 +2594,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-018"
+   "nr": "717"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2602,7 +2602,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-019"
+   "nr": "718"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2610,7 +2610,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-020"
+   "nr": "719"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2618,7 +2618,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-021"
+   "nr": "720"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2626,7 +2626,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-022"
+   "nr": "721"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2634,7 +2634,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-023"
+   "nr": "722"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2642,7 +2642,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-024"
+   "nr": "723"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2650,7 +2650,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-025"
+   "nr": "724"
   },
   {
    "kat": "710 Zubehör & Anbauteile",
@@ -2658,7 +2658,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710-026"
+   "nr": "725"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2666,7 +2666,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "810-001"
+   "nr": "800"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2674,7 +2674,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "810-002"
+   "nr": "801"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2682,7 +2682,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "810-003"
+   "nr": "802"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2690,7 +2690,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "810-004"
+   "nr": "803"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2698,7 +2698,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "810-005"
+   "nr": "804"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2706,7 +2706,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "810-006"
+   "nr": "805"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2714,7 +2714,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "810-007"
+   "nr": "806"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2722,7 +2722,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "810-008"
+   "nr": "807"
   },
   {
    "kat": "810 E-Mobilität & Hybrid",
@@ -2730,7 +2730,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "810-009"
+   "nr": "808"
   },
   {
    "kat": "910 Sonstiges",
@@ -2738,7 +2738,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-001"
+   "nr": "900"
   },
   {
    "kat": "910 Sonstiges",
@@ -2746,7 +2746,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-002"
+   "nr": "901"
   },
   {
    "kat": "910 Sonstiges",
@@ -2754,7 +2754,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-003"
+   "nr": "902"
   },
   {
    "kat": "910 Sonstiges",
@@ -2762,7 +2762,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-004"
+   "nr": "903"
   },
   {
    "kat": "910 Sonstiges",
@@ -2770,7 +2770,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-005"
+   "nr": "904"
   },
   {
    "kat": "910 Sonstiges",
@@ -2778,7 +2778,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-006"
+   "nr": "905"
   },
   {
    "kat": "910 Sonstiges",
@@ -2786,7 +2786,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-007"
+   "nr": "906"
   },
   {
    "kat": "910 Sonstiges",
@@ -2794,7 +2794,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-008"
+   "nr": "907"
   },
   {
    "kat": "910 Sonstiges",
@@ -2802,7 +2802,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-009"
+   "nr": "908"
   },
   {
    "kat": "910 Sonstiges",
@@ -2810,7 +2810,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-010"
+   "nr": "909"
   },
   {
    "kat": "910 Sonstiges",
@@ -2818,7 +2818,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-011"
+   "nr": "910"
   },
   {
    "kat": "910 Sonstiges",
@@ -2826,7 +2826,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-012"
+   "nr": "911"
   },
   {
    "kat": "910 Sonstiges",
@@ -2834,7 +2834,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-013"
+   "nr": "912"
   },
   {
    "kat": "910 Sonstiges",
@@ -2842,7 +2842,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-014"
+   "nr": "913"
   },
   {
    "kat": "910 Sonstiges",
@@ -2850,7 +2850,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-015"
+   "nr": "914"
   },
   {
    "kat": "910 Sonstiges",
@@ -2858,7 +2858,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-016"
+   "nr": "915"
   },
   {
    "kat": "910 Sonstiges",
@@ -2866,7 +2866,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "910-017"
+   "nr": "916"
   },
   {
    "kat": "910 Sonstiges",
@@ -2874,7 +2874,7 @@
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "910-018"
+   "nr": "917"
   },
   {
    "kat": "910 Sonstiges",
@@ -2882,7 +2882,7 @@
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "910-019"
+   "nr": "918"
   },
   {
    "kat": "910 Sonstiges",
@@ -2890,7 +2890,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "910-020"
+   "nr": "919"
   },
   {
    "kat": "910 Sonstiges",
@@ -2898,7 +2898,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "910-021"
+   "nr": "920"
   },
   {
    "kat": "910 Sonstiges",
@@ -2906,7 +2906,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "910-022"
+   "nr": "921"
   },
   {
    "kat": "910 Sonstiges",
@@ -2914,7 +2914,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "910-023"
+   "nr": "922"
   },
   {
    "kat": "910 Sonstiges",
@@ -2922,7 +2922,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "910-024"
+   "nr": "923"
   },
   {
    "kat": "910 Sonstiges",
@@ -2930,7 +2930,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "910-025"
+   "nr": "924"
   }
  ]
 }
