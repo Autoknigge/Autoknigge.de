@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Autolackierer",
+ "name": "Autolackierer, Folierung und Aufbereitung",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -93,40 +93,40 @@
    "nr": "010"
   },
   {
-   "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Anfahrtspauschale",
-   "einheit": "LS",
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Folierer / Wrapper",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "011"
   },
   {
-   "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Fahrtkosten je km",
-   "einheit": "KMT",
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Aufbereiter / Detailer",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "012"
   },
   {
-   "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Hol- und Bringservice",
-   "einheit": "LS",
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Lackpolierer",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "013"
   },
   {
-   "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Abschleppen / Überführung",
-   "einheit": "LS",
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Designer / Plotter",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "014"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Entsorgung Altteile",
+   "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -134,15 +134,15 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Umweltpauschale / Entsorgung Lack",
-   "einheit": "LS",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
    "preis": 0,
    "ust": 19,
    "nr": "016"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Mietwagen / Ersatzfahrzeug (je Tag)",
+   "text": "Hol- und Bringservice",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -150,7 +150,7 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Stand- / Lagergebühr (je Tag)",
+   "text": "Abschleppen / Überführung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -158,7 +158,7 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Verbringungskosten",
+   "text": "Entsorgung Altteile",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -166,7 +166,7 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Kleinteilepauschale",
+   "text": "Umweltpauschale / Entsorgung Lack",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
@@ -174,11 +174,67 @@
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
-   "text": "Versicherungsabwicklung (Pauschale)",
+   "text": "Mietwagen / Ersatzfahrzeug (je Tag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Stand- / Lagergebühr (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verbringungskosten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kleinteilepauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Versicherungsabwicklung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Mobiler Service (Vor-Ort-Aufbereitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Mobile Aufbereitung Firmenflotte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Hol- und Bringservice Folierung / Lackierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
   },
   {
    "kat": "110 Lackierung Teilbereiche",
@@ -1021,100 +1077,1596 @@
    "nr": "410"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Vollfolierung (Car Wrapping)",
-   "einheit": "MTK",
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Handwäsche außen (Kleinwagen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Handwäsche außen (Mittelklasse)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Handwäsche außen (SUV / Van / Transporter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Außenwäsche mit Felgenreinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Unterbodenwäsche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Motorraumreinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Innenreinigung (Basis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Innenreinigung (intensiv)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Innenraum-Komplettaufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Polster- / Sitzreinigung (Stoff)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lederreinigung und Lederpflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lederversiegelung / Lederimprägnierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Teppich- / Fußmattenreinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Dachhimmel reinigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Kunststoffe pflegen / aufbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Cockpit-Pflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Gummidichtungen pflegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Tierhaarentfernung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Geruchsbeseitigung (Ozonbehandlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Geruchsbeseitigung (Nikotin / Gerüche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Klimaanlage Innenraum desinfizieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Scheiben innen reinigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Scheiben außen reinigen / versiegeln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackreinigung (Knetgummi / Reinigungsknete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackpolitur einstufig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackpolitur mehrstufig (Hochglanzpolitur)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackaufbereitung Premium (Schleifen und Polieren)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Kratzer entfernen (leichte Kratzer, je Teil)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackdickenmessung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Wachsversiegelung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackversiegelung (Polymer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Keramikversiegelung (Nano) – Kleinwagen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Keramikversiegelung (Nano) – Mittelklasse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Keramikversiegelung (Nano) – SUV / Van",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Keramikversiegelung Felgen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Keramikversiegelung Scheiben (Abperleffekt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "446"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Felgenaufbereitung / Felgenpolitur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "447"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Felgen reinigen und versiegeln (4 Felgen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "448"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Scheinwerfer aufbereiten (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "449"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Rückleuchten aufbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "450"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Chrom polieren / aufbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Cabrioverdeck reinigen / imprägnieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Verkaufsaufbereitung (Gebrauchtwagen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Leasingrückgabe-Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Neuwagenaufbereitung / Neuwagenvorbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Wohnmobil-Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Oldtimer-Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Motorrad-Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Boots- / Yachtaufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Anhänger / Caravan reinigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "LKW / Transporter-Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Flottenwäsche (je Fahrzeug)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Flottenaufbereitung (Monatsvertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Aufbereitung nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Zuschlag starke Verschmutzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Zuschlag Tierhaare / Sand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Zuschlag SUV / Van / Transporter",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Zuschlag Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Pflegeabo (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "469"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Hol- und Bringservice Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "470"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Fahrzeug-Pflegeset (Politur, Wachs, Tücher)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "471"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Politur / Polierpaste (Produkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "472"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lackversiegelung (Produkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "473"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Autoshampoo / Reiniger (Produkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "474"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Mikrofasertücher (Satz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "475"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Lederpflegeset (Produkt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "476"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Duftbaum / Lufterfrischer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "477"
+  },
+  {
+   "kat": "420 Autoaufbereitung – Innen und Außen",
+   "text": "Verbrauchsmaterial Aufbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "478"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Kleinwagen",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "500"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Teilfolierung",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Mittelklasse / Kombi",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "501"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Dachfolierung",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung SUV / Van",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "502"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Motorhaubenfolierung",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Transporter (Sprinter, Crafter u. a.)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "503"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Spiegelfolierung",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung LKW / Sattelzug (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "504"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Chrom-Delete (Folierung)",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Motorrad / Roller",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "505"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Scheibentönung",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Wohnmobil / Caravan (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "506"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Beschriftung / Fahrzeugbeschriftung",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung E-Scooter / Fahrrad",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "507"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Werbefolierung Firmenfahrzeug",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Boot / Yacht (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "508"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Streifen / Dekor kleben",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Oldtimer",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "509"
   },
   {
-   "kat": "510 Folierung und Beklebung",
-   "text": "Folie entfernen",
-   "einheit": "MTK",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Elektrofahrzeug",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "510"
   },
   {
-   "kat": "510 Folierung und Beklebung",
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Mattfolie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Glanzfolie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Satinfolie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Metallic / Perleffekt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Carbon-Optik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Chrom / Spiegelfolie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Color-Flip / Chamäleon",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Brushed Metal / Gebürstet",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Fahrzeug Türeinstiege / Innenfalz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Motorraum",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung Mehrfarbig / Zweifarb-Design",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Vollfolierung mit Designfolie (Camouflage, Gradient)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Wrap-Folie entfernen (Rückbau, je Fahrzeug)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "511 Folierung – Fahrzeugfolierung (Vollfolierung)",
+   "text": "Folierung Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Dachfolierung (Schwarz / Panorama-Optik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Motorhaubenfolierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Heckklappenfolierung / Kofferraum",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Kotflügel / Seitenteile folieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Spiegelkappen folieren (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "529"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Zierleisten folieren (Chrom-Delete)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "530"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Türgriffe folieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "531"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Kühlergrill folieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Stoßfänger folieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "533"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Felgenfolierung / Felgenrandaufkleber",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Rennstreifen / Zierstreifen (Satz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Lackschutz-Folie Einstiegsleisten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Ladekantenschutz (Folie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Türgriffmulden (Folie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Scheinwerfer tönen / folieren (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Rückleuchten tönen / folieren (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Heckscheibe / Seitenscheiben tönen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Sonnenschutz oberer Scheibenrand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "542"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Carbon-Folie Innenraum (je Teil)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Cockpitfolierung / Interieur-Folie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Dekorfolie Innenraum (Holz-, Carbon-Optik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Lenkradfolierung / Interieurteile",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "512 Folierung – Teilfolierung und Akzente",
+   "text": "Folierung Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeugbeschriftung Seiten (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "548"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeugbeschriftung Heck",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "549"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeugbeschriftung Motorhaube / Dach",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "550"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeugbeschriftung Teilfolierung Werbung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "551"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeugbeschriftung Vollfolierung Werbung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "552"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Firmenlogo / Schriftzug (Plott)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "553"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Firmenlogo digital gedruckt (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "554"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Kennzeichen- / Zulassungsaufkleber",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "555"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Magnetschilder (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "556"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Sponsoren- / Rennbeklebung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "557"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Telefonnummer / Kontaktdaten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "558"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Gestaltung / Layout (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "559"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Gestaltung / Layout (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "560"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Druck Folie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "561"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Schneidplotter / Plotterfolie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "562"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Laminierung / Schutzlaminat (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "563"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Beschriftung Flotte (je Fahrzeug)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "564"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Beschriftung Flotte Staffelpreis (ab 5 Fahrzeugen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "565"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Beschriftung Entfernung (je Fahrzeug)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "566"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Rückbau Werbefolierung (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "567"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Montage vor Ort (Kunde, je Fahrzeug)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "568"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Montage Werbefolierung Anhänger / Aufbau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "569"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeug-Wrap Montagetermin (Halbtag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "570"
+  },
+  {
+   "kat": "513 Folierung – Werbung und Beschriftung",
+   "text": "Fahrzeug-Wrap Montagetermin (ganztägig)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "571"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Vollfolierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "572"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Frontpaket (Haube, Stoßfänger, Kotflügel, Spiegel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "573"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Frontpaket Premium",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "574"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Teilbereich (Stoßfänger)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "575"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Ladekante / Türkanten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "576"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Dach",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "577"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF selbstheilend",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "578"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF matt / Satin-Finish",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "579"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Felgen / Radlauf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "580"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Motorrad / Tank",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "581"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Gewährleistung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "582"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Lackschutzfolie PPF Entfernung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "583"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Scheibentönung (je Scheibe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "584"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Scheibentönung Komplettfahrzeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "585"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Scheibentönung Frontscheibe (Sonnenband)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "586"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Scheibentönung Wärme- / UV-Schutz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "587"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Sicherheitsfolie Scheiben (Einbruchschutz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "588"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Steinschlagschutzfolie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "589"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Steinschlagschutz Frontscheibe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "590"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Sonnenschutzfolie Haus / Gebäude (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "591"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Fensterfolie / Gebäude (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "592"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Hausfolierung / Glasfolierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "593"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Möbelfolierung / Küchenfolierung (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "594"
+  },
+  {
+   "kat": "514 Folierung – Lackschutz, Tönung und Spezialfolien",
+   "text": "Spezialfolie / Sonderanfertigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "595"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Fahrzeug mit vielen Rundungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "596"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Spoiler / Anbauteile",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "597"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Heckflügel / Aerodynamik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "598"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Demontage Anbauteile",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "599"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Lackzustand (Vorarbeiten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5100"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Folierung Neufahrzeug",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5101"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Express / Kurztermin",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5102"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Reinigung / Fahrzeugvorbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5103"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Lackschäden ausbessern vor Folierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5104"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Kleinteile abbauen / anbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5105"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Mehrfachfolierung / Layer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5106"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Zuschlag Hohe Fahrzeuge / Aufbauten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5107"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Wrap-Folie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5108"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Wrap-Folie Premium Marke (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5109"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Wrap-Folie Spezialfarbe (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5110"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "PPF-Folie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5111"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Tönungsfolie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5112"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Dekorfolie (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5113"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Reinigungsmittel / Isopropanol (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5114"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Messer / Rakel / Verbrauchsmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5115"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Folien-Verschnitt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5116"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Folierung Pflegeset / Pflegeanleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5117"
+  },
+  {
+   "kat": "515 Folierung – Zuschläge und Folienmaterial",
+   "text": "Schutzlaminat Pflegeprodukt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5118"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Vollfolierung (Car Wrapping)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5119"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Teilfolierung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5120"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Dachfolierung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5121"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Motorhaubenfolierung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5122"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Spiegelfolierung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5123"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Chrom-Delete (Folierung)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5124"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Scheibentönung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5125"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Beschriftung / Fahrzeugbeschriftung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5126"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Werbefolierung Firmenfahrzeug",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5127"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Streifen / Dekor kleben",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5128"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
+   "text": "Folie entfernen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "5129"
+  },
+  {
+   "kat": "516 Folierung (Übersicht)",
    "text": "Lackschutzfolie (m²)",
    "einheit": "MTK",
    "preis": 0,
    "ust": 19,
-   "nr": "511"
+   "nr": "5130"
   },
   {
    "kat": "610 Gutachten und Versicherung",
