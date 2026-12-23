@@ -1,0 +1,2632 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Maskenbildner",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maskenbildnermeister / Chefmaskenbildner",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maskenbildner / Maskenbildnerin",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maskenbildner Assistenz / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maskenbildner Haarstylist / Perückenmacher",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maskenbildner Special-Effects / SFX",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maskenbildner Make-up-Artist",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Bodypainter / Bodypainting",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Perückenmacher / Haarwerk",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Vorbereitung / Recherche / Entwurf",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Besprechung / Konzept mit Regie",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Wartezeit am Set / Bereitschaft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Außendreh / Outdoor / Wetter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Kurzfristig",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Übernachtung / Spesen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verpflegung / Catering Maskenbildner (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Maskenwagen / Maskenmobil (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Maskenbildner Grundausstattung / Kit (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Maskenzelt / Maskenraum Aufbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Make-up-Spiegel / Beleuchtung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Hygiene / Desinfektion / Einwegmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Abfälle / Silikon (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kostenvoranschlag / Konzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Probetermin / Probe-Make-up (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Hauptdarsteller (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Nebendarsteller (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Ensemble / Chor (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Komparse (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Kinder (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Alterung / Altersmaske (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Tier / Fantasiefigur (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske historisch / Kostümfilm (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Oper / Musical (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Ballett / Tanz (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Schnellwechsel (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Abendvorstellung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Probe / Generalprobe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Nachschminken / Touch-up (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Abschminken (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Perücke aufsetzen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Theater Maske Perücke frisieren / pflegen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Tagesgage / Drehtag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Halbtag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Hauptdarsteller (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Nebendarsteller (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Komparse / Statist (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Continuity / Anschlüsse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Fotodokumentation / Look-Book (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Alterungsmaske (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Verletzung / Wunde (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Narben (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Blut / Schmutz / Dreck (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Schweiß / Glycerin (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Tattoo-Transfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Totenmaske / Leichenschminke (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Zombies / Horror (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Science-Fiction / Fantasy (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Kreatur / Monster (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Beauty / Glamour (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Mann / Herrenpflege (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Bart / Bartwerk (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Kinder (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "Film Maske Doubles / Stunt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Moderator / Nachrichten (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Talkshow / Gäste (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Live-Sendung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Show / Studio (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Werbespot / Imagefilm (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Musikvideo (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Fotoshooting / Fashion (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Fotoshooting / Beauty (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Fotoshooting / Editorial (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Fotoshooting Katalog / Lookbook (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Bühne / Konzert / Show (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "110 Theater, Film und TV",
+   "text": "TV Maske Karneval / Prunksitzung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Silikonmaske anfertigen (je Maske)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Latexmaske anfertigen (je Maske)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Schaumlatex / Foamlatex (je Maske)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Gesichtsabguss / Lifecast (je Abguss)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Körperabguss / Bodycast (je Abguss)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Handabguss / Handcast (je Abguss)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Gipsabguss / Negativ (je Abguss)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Positiv Modellieren / Skulptur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen / Prosthetics (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Nase / Kinn / Stirn (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Ohren (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Zähne / Gebiss (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Hände / Krallen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Narben / Verletzungen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen kleben / Anpassen (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Anbringung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Prothesen Entfernen / Abnehmen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Kontaktlinsen / Sclera (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Kontaktlinsen Anpassung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Zahnersatz Fantasy (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Haarersatz / Bartwerk (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Blut / Kunstblut (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Wunden / Wundenset (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Verbrennungen / Brandwunden (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Verletzungen Unfallopfer (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Alterungseffekte / Faltenaufbau (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Gesichtsveränderung / Transformation (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Fantasiefigur / Orc / Elf (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Fantasiefigur / Ganzkörpermaske (je Look)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Fantasiefigur / Gliedmaßen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Tiermaske / Tierkostüm (je Maske)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Maske nach Maß / Unikat (je Maske)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Maske Vervielfältigung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Maske Reparatur / Pflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Maske Lackieren / Bemalen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Maske Airbrush / Farbe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Maske Haare einknüpfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Entwurf / Konzeptzeichnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Entwurf / 3D-Modell (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Entwurf / Designskizzen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Atelierarbeit Modellbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Atelierarbeit Formenbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Atelierarbeit Gussformen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Atelierarbeit Silikon / Schaum Guss (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Atelierarbeit Maskenfinish / Lackierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "120 Special-Effects-Make-up und Prosthetics",
+   "text": "SFX Atelierarbeit Nachbearbeitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke anfertigen / Haarersatz nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Echthaar / Naturhaar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Kunsthaar / Synthetik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Lace-Front / Spitze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1100"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Bühnenperücke / Show (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Historische Perücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Historische Perücke Barock / Rokoko (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Zopf / Haarteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Toupet / Haarersatz Herren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1105"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Bart / Vollbart / Kinnbart (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1106"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Schnurrbart (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1107"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Koteletten (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1108"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Augenbrauen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1109"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Wimpern (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1110"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Wimpern Einzeln / Bühne (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Wimpern Streifen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1112"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haarverlängerung / Extensions (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haarteile einknüpfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1114"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haare knüpfen / Ventilieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1115"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haare färben / Tönen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1116"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haare schneiden / Stylen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1117"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haare locken / Wellen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1118"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Reparatur / Pflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1119"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Reinigung / Aufbereitung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1120"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Aufbewahrung / Perückenständer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1121"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Anpassung / Kopfabdruck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1122"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Fixierung / Kleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1123"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Maßnahme Kopfform / Abformung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1124"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Probe / Anprobe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1125"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Leihperücke (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1126"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Leihperücke Mietpauschale (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1127"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Perücke Haarersatz medizinisch / Chemotherapie (Hinweis, ggf. 0 % bei Krankenkasse, Steuerberater prüft)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1128"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Bühne / Show (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1129"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Historisch / Epoche (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1130"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Hochsteckfrisur / Festfrisur (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1131"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Brautfrisur (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1132"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Brautfrisur Probe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1133"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Flechtfrisur / Zopf (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1134"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Locken / Wellen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1135"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Glätten / Glättung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1136"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Haarschmuck / Accessoires (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1137"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Haarspray / Fixierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1138"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Haare färben temporär / Haarfarbe (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1139"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Haare färben Farbspray (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1140"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Haar-Extensions Clip-in (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1141"
+  },
+  {
+   "kat": "130 Perücken, Haarersatz und Frisuren",
+   "text": "Frisur Tuning Haarschnitt Set / Dreh (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1142"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Tages-Make-up / Natürlich (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Abend-Make-up / Glamour (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Braut-Make-up (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Braut-Make-up Probe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Braut-Make-up Brautjungfern (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Braut-Make-up Brautmutter / Gäste (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Hochzeitsgäste / Festmake-up (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Hochzeitsgäste / Gruppentermin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Hochzeit Begleitung / Touch-up (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Abiball / Tanzstunde (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Abiball / Gruppentermin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Kinder-Make-up / Kinderschminken (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Kinder-Make-up Geburtstag (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Kinder-Make-up Gesichtsbemalung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Fotoshooting Beauty (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Fotoshooting Portrait (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Fotoshooting Business / Bewerbung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Fotoshooting Mode / Fashion (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Fotoshooting Paar / Familie (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Fotoshooting Boudoir / Dessous (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Gala / Preisverleihung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Messe / Promotion (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Firmenfeier / Weihnachtsfeier (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Kosmetikparty / Workshop (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Junggesellenabschied (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Maskenball / Karneval / Halloween (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Fasching / Gesichtsbemalung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Cosplay / Convention (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Cosplay Perücke / Styling (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Cosplay Bodypaint (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Mittelalter / LARP (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Event Trachten / Oktoberfest (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Altersschminken Senioren (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Camouflage / Narben abdecken (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Camouflage / Tattoo abdecken (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Camouflage / Hautunreinheiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Camouflage medizinisch (Hinweis, ggf. 0 %, Steuerberater prüft)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Dauerhaft / Permanent-Make-up (Hinweis, siehe Kosmetik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Wimpernverlängerung (Hinweis, siehe Kosmetik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Wimpern färben / Augenbrauen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Augenbrauen zupfen / Formen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Augenbrauen Microblading (Hinweis, siehe Kosmetik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Hautpflege / Facial vor Make-up (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Beratung / Typberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Beratung / Farbberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Beratung / Einkaufsbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Kurs / Workshop (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Kurs / Einzelunterricht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Kurs / Gruppenkurs (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Make-up-Kurs / Online (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Bodypainting Einzelperson (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Bodypainting Gruppe / Show (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Bodypainting Event (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Bodypainting Airbrush (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Bodypainting Glitzer / Glitter (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Bodypainting UV / Schwarzlicht (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Henna / Temporäre Tattoos (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Temporäre Tattoos / Aufkleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "210 Beauty, Hochzeit und Events",
+   "text": "Make-up Strass / Gesichtsschmuck (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenkoffer Verleih (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenkoffer Set Film (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenkoffer Set Theater (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenkoffer Set Bühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Schminktisch / Spiegel Verleih (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenstuhl / Frisierstuhl (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Garderobe / Maskenraum (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Perückenständer / Köpfe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Perücken Verleih (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Bärte Verleih (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Kostüm Verleih (Hinweis, siehe Kostümverleih)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Masken Verleih Silikon / Latex (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Masken Verleih Tiermasken (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Masken Verleih Fantasy (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Masken Verleih Halloween (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenbildner-Leistung Kombination Kostüm (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Studioraum / Mietstudio (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Studioraum Make-up-Studio (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Studioraum Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Fotoservice / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Fotoservice Look-Book / Vorher-Nachher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Archivierung / Look-Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Nachbestellung / Kopie Look (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Aufbewahrung Silikonmasken (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Lagerung / Depot Masken (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Versand Masken / Perücken (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Transport Equipment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Maskenpflege / Reinigung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Reparatur Maske / Perücke (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Studio, Ausstattung und Verleih",
+   "text": "Maskenausstattung Kleinteile / Zubehör (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Foundation / Grundierung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Grundierung Airbrush (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Concealer / Abdeckstift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Puder / Fixierpuder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Rouge / Blush (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Lidschatten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Lidschatten Palette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Eyeliner / Kajal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Mascara / Wimperntusche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Lippenstift / Lipgloss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Augenbrauenstift / Puder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Highlighter / Contouring (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Make-up Fixierspray (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Pinsel / Schwämmchen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Pinsel Set professionell (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Beauty-Blender / Schwämme (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Wattepads / Wattestäbchen (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Abschminkmittel / Reinigung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Reinigungstücher / Feuchttücher (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Hautpflege / Creme (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Primer / Basis (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben / Aqua (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben / Fettschminke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Wasserfarben (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Alcohol-activated (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Neon / UV (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Glitzer / Glitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Metallic (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Airbrush-Farbe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schminkfarben Blut / Narbenwachs (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Hautkleber / Prosthetic-Kleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Hautkleber / Haarkleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Hautkleber Lösemittel / Remover (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Hautkleber Silikon / Haftmittel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Latex flüssig / Latexmilch (Liter)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Silikon Platin / Silikon 2K (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Gelatine / Kunsthaut (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Nasenwachs / Modellierwachs (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Schaumlatex / Schaum 4-Komponenten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Gips / Abformmaterial (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Alginat / Abformung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Epoxid / Polyurethan (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Crepe Hair / Bartmaterial (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Echthaar Rohmaterial (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Kunsthaar Rohmaterial (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Perückenkappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Perückenspitze Lace (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "446"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Haarnadeln / Pins (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "447"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Haargummis (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "448"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Haare / Haarspray / Stylingprodukte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "449"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Wegwerfumhänge / Einwegumhänge (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "450"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Einweghandschuhe (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Desinfektionsmittel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Einwegapplikatoren (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Ersatzmaterial / Verschleiß (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Make-up Verbrauchsmaterial / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Nutzungsrechte / Fotorechte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Versicherung / Haftung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}
