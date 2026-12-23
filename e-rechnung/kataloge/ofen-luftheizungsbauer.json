@@ -1,0 +1,2288 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Ofen- und Luftheizungsbauer",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Ofen- und Luftheizungsbauermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Ofen- und Luftheizungsbauer / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Kachelofenbauer / Hafner",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Ofensetzer / Helfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Heizungsbauer / Installateur",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Lüftungsmonteur / Luftheizung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Elektriker (Anschluss)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maurer / Schornsteinbauer (Hinweis, Fachbetrieb)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Planer / Berechnung / Heizlast",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Gutachter / Bescheinigung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß / Beratung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Notdienst / Störung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung / Schutz Boden / Möbel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Staubschutz / Folienabdeckung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Transport / Anlieferung Ofen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kran / Ofenhebezeug (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altofen / Bauschutt (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altmaterial / Rohre (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Asche / Ruß (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Bescheinigung Schornsteinfeger (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Bauabnahme Schornsteinfeger (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Genehmigung / Anzeige (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Dokumentation / Montagebericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "028"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Montage (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Anschluss an Schornstein (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Rauchrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Rauchrohr-Bogen / Formstück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Wanddurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Wandrosette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Rohr-Reinigungsöffnung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Zugregler / Drosselklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Nebenluftvorrichtung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Verbrennungsluft extern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Zuluftleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Funkenschutzplatte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Bodenplatte Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Bodenplatte Stahl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Bodenplatte Naturstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Wandschutz / Hitzeschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Hitzeschutzplatte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Abstand brennbare Bauteile (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Wandverkleidung Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Wandverkleidung Putz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Sockel / Podest (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Speichersteine (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Keramikverkleidung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Aufstellung / Specksteinverkleidung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Kassette (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Verkleidung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Kaminbausatz (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Putz / Verblendung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Sturz / Tragekonstruktion (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Dämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Lüftungsgitter (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Heißluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Heizkamin Wasserführend (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Einbau Kamineinsatz / Pufferspeicher-Anbindung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen Aufstellung (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen Rauchrohr / Anschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen Zuluft / Abluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen Befüllung / Behälter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen Inbetriebnahme (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen wasserführend (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pelletofen Ascheentleerung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Speicherofen / Grundofen Bau (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Schwedenofen / Specksteinofen (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Küchenherd / Holzherd (je Ofen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Küchenherd Anschluss (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Küchenherd Rohr / Rauchrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Gartenkamin / Außenkamin (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Grillkamin / Feuerstelle (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pizzaofen / Holzbackofen Bau (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Pizzaofen Montage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "110 Kaminöfen und Kamine",
+   "text": "Kaminofen Außenofen / Terrassenofen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Grundofen (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Warmluftofen (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Speicherofen (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelkamin (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelherd (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Ofenbank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Steigrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Heizeinsatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Feuerraum Schamotte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Rauchgaszüge (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Verkleidung Kacheln (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Verkleidung Putz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Verkleidung Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Kacheln liefern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Kacheln verfugen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Kacheln glasieren (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Ofentür / Ofentür Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Ofenrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Heiztüren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Aschekasten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Rost / Rostroste (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Isolierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Neubau Kachelofen Fundament / Tragkonstruktion (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Umbau / Modernisierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen neues Heizeinsatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Kacheln erneuern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Kacheln reparieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Fugen sanieren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Risse sanieren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Schamotte erneuern (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Rohre erneuern (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Rückbau / Demontage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Rückbau / Entsorgung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Verkleidung Nachrüstung Wasserführung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Restaurierung / Altbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Umbau Kachelofen Restaurierung / Denkmal (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Wartung Kachelofen Jahreswartung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Wartung Kachelofen Reinigung / Fegen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Wartung Kachelofen Schamotte prüfen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Wartung Kachelofen Dichtungen / Türdichtung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Wartung Kachelofen Glas / Sichtscheibe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "120 Kachelöfen und Grundöfen",
+   "text": "Kachelofen Wartung Kachelofen Fugen / Abdichtung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftofen Montage (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftofen Inbetriebnahme (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Gas (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Öl (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Holz / Pellets (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Elektro (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Wärmepumpe (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Hallenheizung (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Gewächshaus (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Werkstatt (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Gewerbe / Lager (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmlufterzeuger Kirche / Saal (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Rundrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Wickelfalzrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Flexrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Rechteckkanal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Isolierung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Formstücke / Bögen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Abzweig / T-Stück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Reduzierstück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Schalldämpfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Brandschutzklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Warmluftkanal Regulierklappe / Drosselklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Wandgitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Bodenauslass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Deckenauslass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Drallauslass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Lüftungsgitter / Rückluft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Sockelauslass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Fensterbank / Konvektor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Auslass Luftschleier (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Steuerung Thermostat / Raumregler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Steuerung Zeitschaltuhr (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Steuerung Zonenregelung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Steuerung Smart Home Anbindung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Abgas Schornsteinanschluss (je Anlage)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Abgas Abgasleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Abgas Kondensat / Neutralisation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Brennstofflager Öltank (Hinweis, siehe Heizungsbauer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Brennstofflager Pelletlager / Silo (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Brennstofflager Gasanschluss (Hinweis, Gasinstallateur)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Jahreswartung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Filterwechsel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Brennerreinigung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Wärmetauscher reinigen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Gebläse prüfen / Motor (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Sicherheitsprüfung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Abgasmessung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Kanalreinigung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Hygieneprüfung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Störungsbeseitigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Wartung Notdienst (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Dokumentation / Inbetriebnahmeprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Dokumentation / Berechnung Heizlast (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Dokumentation / Energieberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "210 Luftheizung und Warmluftanlagen",
+   "text": "Luftheizung Dokumentation / Hydraulischer Abgleich Luft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Montage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein doppelwandig (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Kamin Außenmontage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Wandkonsolen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Dachdurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Mündungsabdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Regenhaube (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Standrohr / Sockel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Kondensatabführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Reinigungstür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Revisionsöffnung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Edelstahlschornstein Brandschutz / Durchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Versottung (Hinweis, Fachbetrieb)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Einzug Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Einzug flexibel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Einzug Keramik (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Kopf neu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Reinigungsöffnung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Abdichtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Dämmung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Kaminkopf verkleiden (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Mauerwerk / Verputz (Hinweis, Maurer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Zementverfüllung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Kamerabefahrung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Dichtheitsprüfung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Zugmessung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Schornsteinfeger Abnahme (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Schornstein-Sanierung / Bescheinigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Ofenrohr emailliert (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Ofenrohr Stahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Ofenrohr Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Bogen 45° / 90° (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / T-Stück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Reinigungstür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Drosselklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Explosionsklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Wandfutter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Rosette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Zugbegrenzer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Rauchsauger / Abgasventilator (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchrohr / Kaminaufsatz / Rauchsauger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Zugprobleme beseitigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Zugverbesserung / Kaminkopf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchgasanalyse (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Rauchmelder / Kohlenmonoxidmelder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein CO-Melder Montage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Feuerlöscher / Brandschutzdecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "310 Schornstein, Abgasanlage und Anschluss",
+   "text": "Schornstein Ofenwand Brandschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kaminofen Stahl / Gussofen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kaminofen Speckstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kaminofen Keramik / Kachel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kaminofen wasserführend (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Pelletofen Luft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Pelletofen wasserführend (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kamineinsatz Standard (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kamineinsatz wasserführend (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kamineinsatz Heizkassette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Schamottsteine / Brennraum (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Schamottplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Schamottmörtel (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Ofenkleber / Feuerfestkleber (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Feuerfeste Dichtmasse / Ofenkitt (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Hitzebeständiger Lack (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Ofenrohr emailliert 130 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Ofenrohr emailliert 150 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Rauchrohr Edelstahl 130 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Rauchrohr Edelstahl 150 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Edelstahlschornstein doppelwandig 150 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Edelstahlschornstein doppelwandig 180 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Dachdurchführung Schornstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Schornsteinkopf / Aufsatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Ofentür / Sichtscheibe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Ofentür Dichtschnur (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Rost / Roststäbe (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Aschekasten / Aschelade (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Wärmespeichersteine / Speicherplatten (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kacheln / Ofenkacheln (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kachelkleber / Fugenmasse (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Mörtel / Putz feuerfest (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Dämmplatten Calciumsilikat (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Dämmplatten Brandschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Wandschutzplatte Stahl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Bodenplatte Funkenschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Anschlussleitung Gas (Hinweis, Fachbetrieb)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Pelletlager Sack / Silo (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Pellets / Holzpellets (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Brennholz / Scheitholz (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "438"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Anzünder / Kaminzubehör (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kaminbesteck / Kaminset (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kaminholzkorb / Holzkorb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Ofenhandschuhe / Brandschutz (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Verbindungsmaterial / Schrauben / Dübel (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Kleinteile / Dichtungen (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "410 Material und Zubehör",
+   "text": "Verbrauchsmaterial Ofenbau (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Brandschutzberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Machbarkeit / Vor-Ort-Prüfung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Förderantrag / BAFA-Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "911"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartungsvertrag (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "912"
+  }
+ ]
+}
