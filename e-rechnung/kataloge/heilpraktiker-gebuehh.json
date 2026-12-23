@@ -1,0 +1,1456 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Heilpraktiker Gebührenverzeichnis (GebüH)",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Behandlungszeit (nach Zeit)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Erstanamnese (ausführlich)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Folgegespräch / Verlaufskontrolle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Telefonberatung / Videosprechstunde",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Beratung zu Ernährung und Lebensführung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Schriftliche Therapieplanung / Befundbericht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Zuschlag Abend / Notfall",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Zeit und Nebenkosten",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Anfahrtspauschale (Hausbesuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Ausfallhonorar (nicht abgesagter Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Praxisgebühr / Verwaltungspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Porto / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Kopien / Befundkopien",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Attest / Bescheinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Ausstellung von Rechnungsduplikat",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Zahlungserinnerung / Mahngebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Auslagen: Arzneimittel / Ampullen (Gestehungspreis, mit Name und Preis ausweisen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Auslagen: Fremdlabor (Gestehungspreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Auslagen: Infusionsflaschen / Ampullen (Gestehungspreis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Auslagen: Verbandmaterial / Materialien (Gestehungspreis, z. B. zu Nr. 33)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Auslagen und Pauschalen",
+   "text": "Auslagen: Vergrößerungen / Farbaufnahmen (handelsüblicher Preis, Nr. 15.2)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "064"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 1 – Eingehende, das gewöhnliche Maß übersteigende Untersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 2 – Vollständiges Krankenexamen mit Repertorisation nach den Regeln der klassischen Homöopathie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 3 – Kurze Information (auch mittels Fernsprecher) oder Ausstellung einer Wiederholungsverordnung, als einzige Leistung pro Inanspruchnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 4 – Eingehende Beratung, die das gewöhnliche Maß übersteigt, von mindestens 10 Minuten Dauer, gegebenenfalls einschließlich einer Untersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 5 – Beratung, auch mittels Fernsprecher, gegebenenfalls einschließlich einer kurzen Untersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 6 – Leistungen wie Nr. 5, jedoch außerhalb der normalen Sprechstundenzeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 7 – Leistungen wie Nr. 5, jedoch bei Nacht (zwischen 20 und 7 Uhr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 8 – Leistungen wie Nr. 5, jedoch sonn- und feiertags",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 9.1 – Hausbesuch einschließlich Beratung – bei Tag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 9.2 – Hausbesuch einschließlich Beratung – in dringenden Fällen (Eilbesuch, sofort ausgeführt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 9.3 – Hausbesuch einschließlich Beratung – bei Nacht und an Sonn- und Feiertagen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.1 – Wegegeld bis 2 km – für jede angefangene Stunde bei Tag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.2 – Wegegeld bis 2 km – für jede angefangene Stunde bei Nacht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.3 – Wegegeld 2 bis 25 km – Erstattung der Auslagen für öffentliche Verkehrsmittel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.4 – Wegegeld 2 bis 25 km – besondere Vereinbarung (Transportmittel gestellt, Vergütung der Zeitversäumnis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.5 – Eigenes Fahrzeug – je zurückgelegtem Kilometer bei Tag",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.6 – Eigenes Fahrzeug – je zurückgelegtem Kilometer bei Nacht",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.7 – Fernbesuch über 25 km – Reisekosten je Kilometer",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH Nr. 10.8 – Krankenbesuch als Reise über 6 Stunden – Zeitaufwand je Stunde Reisezeit (zusätzlich tatsächliche Reisekosten)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH-Analogleistung – Analoge Leistung (nicht im GebüH enthalten, entsprechend einer ähnlichen Leistung; Ziffer mit „A“ kennzeichnen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 GebüH 1–10 Allgemeine Leistungen",
+   "text": "GebüH-fremde Leistung – Leistung ohne GebüH-Ziffer (mit Leistungsbeschreibung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "150 GebüH 11 Schriftliche Auslassungen und Bescheinigungen",
+   "text": "GebüH Nr. 11.1 – Kurze Krankheitsbescheinigung oder Brief im Interesse des Patienten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 GebüH 11 Schriftliche Auslassungen und Bescheinigungen",
+   "text": "GebüH Nr. 11.2 – Ausführlicher Krankheitsbericht oder Gutachten (DIN A4 engzeilig maschinengeschrieben)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 GebüH 11 Schriftliche Auslassungen und Bescheinigungen",
+   "text": "GebüH Nr. 11.3 – Individuell angefertigter schriftlicher Diätplan bei Ernährungs- und Stoffwechselstörungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.1 – Harnuntersuchung qualitativ mittels Mehrfachreagenzträger (Teststreifen) durch visuellen Farbvergleich",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.2 – Harnuntersuchung quantitativ (Stoff angeben, z. B. Zucker)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.4 – Harnuntersuchung, nur Sediment",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.5 – Carzinochrom-Reaktion (CCR)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.7 – Blutstatus (nicht neben Nr. 12.9, 12.10, 12.11)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.8 – Blutzuckerbestimmung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.9 – Hämoglobinbestimmung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.10 – Differenzierung des gefärbten Blutausstriches",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.11 – Zählung der Leuko- und Erythrozyten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.12 – Blutkörperchen-Senkungsgeschwindigkeit (BKS) einschließlich Blutentnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.13 – Einfache mikroskopische und/oder chemische Untersuchungen von Körperflüssigkeiten und Ausscheidungen, auch mit Färbeverfahren sowie Dunkelfeld, pro Untersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "211"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.14 – Aufwendige Chemogramme von Körperflüssigkeiten und Ausscheidungen je nach Umfang (Enzymdiagnostik, Nierenchemie, Blutserumchemie, Stuhlchemie, Elektrolyse, Elektrophorese, Fermentchemie), pro Einzeluntersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "212"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 12.15 – Photometrie, pro Einzeluntersuchung (Art der Untersuchung angeben)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "213"
+  },
+  {
+   "kat": "200 GebüH 12–13 Chemisch-physikalische und sonstige Untersuchungen",
+   "text": "GebüH Nr. 13.1 – Sonstige Untersuchungen unter Zuhilfenahme spezieller Apparaturen oder besonders schwieriger Färbeverfahren, z. B. pH-Messungen im strömenden Blut oder Untersuchungen nach v. Bremer, Enderlein (Art angeben)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "214"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.1 – Binokulare mikroskopische Untersuchung des Augenvordergrundes",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "251"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.2 – Binokulare Spiegelung des Augenhintergrundes",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "252"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.3 – Grundumsatzbestimmung nach Read",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "253"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.4 – Grundumsatzbestimmung mit Hilfe der Atemgasuntersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "254"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.5 – Prüfung der Lungenkapazität (Spirometrische Untersuchung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "255"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.6 – Elektrokardiogramm mit mindestens 9 Ableitungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "256"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.7 – Elektrokardiogramm mit Standardableitungen, Goldberger-, Nehb'schen und Brustwandableitungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.8 – Oszillogramm-Methoden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.9 – Spezielle Herz-Kreislauf-Untersuchungen (Schellong)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "259"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 14.10 – Ultraschall-Gefäßdoppler-Untersuchung zur peripheren Venendruck- und/oder Strömungsmessung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "260"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 15.1 – Photoaufnahmen zu diagnostischen Zwecken, Aufnahmen schwarz/weiß (pro Augenpaar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "261"
+  },
+  {
+   "kat": "250 GebüH 14–15 Spezielle Untersuchungen und Photoaufnahmen",
+   "text": "GebüH Nr. 15.2 – Vergrößerungen sowie Farbaufnahmen (handelsüblicher Preis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "262"
+  },
+  {
+   "kat": "300 GebüH 16–17 Bioenergetische Verfahren und Neurologie",
+   "text": "GebüH Nr. 16.1 – Elektro-Neural-Diagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "301"
+  },
+  {
+   "kat": "300 GebüH 16–17 Bioenergetische Verfahren und Neurologie",
+   "text": "GebüH Nr. 16.2 – Segmentdiagnostik, Maximaldiagnostik u. a.",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "302"
+  },
+  {
+   "kat": "300 GebüH 16–17 Bioenergetische Verfahren und Neurologie",
+   "text": "GebüH Nr. 16.3 – Bioelektrische Funktionsdiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "303"
+  },
+  {
+   "kat": "300 GebüH 16–17 Bioenergetische Verfahren und Neurologie",
+   "text": "GebüH Nr. 16.4 – Hautwiderstandsmessungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "304"
+  },
+  {
+   "kat": "300 GebüH 16–17 Bioenergetische Verfahren und Neurologie",
+   "text": "GebüH Nr. 17.1 – Neurologische Untersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "305"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 18.1 – Einfache heilmagnetische Spezialbehandlungen (nicht über das gewöhnliche Maß hinaus)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "351"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 18.2 – Heilmagnetische Spezialbehandlungen (zeitlich über das gewöhnliche Maß hinaus)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "352"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.1 – Psychotherapie von halbstündiger Dauer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "353"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.2 – Psychotherapie von 50–90 Minuten Dauer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "354"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.3 – Erstellung eines psychodiagnostischen Befundes",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "355"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.4 – Psychotherapeutisches Gutachten je zweizeiliger Schreibmaschinenseite",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.5 – Psychologische Exploration mit eingehender Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "357"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.6 – Anwendung und Auswertung von Testverfahren (TAT, TUA, Rorschach usw.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "358"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.7 – Behandlung von Störungen der Sprechorgane je Sitzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "359"
+  },
+  {
+   "kat": "350 GebüH 18–19 Heilmagnetische Behandlung und Psychotherapie",
+   "text": "GebüH Nr. 19.8 – Behandlung einer Einzelperson durch Hypnose",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "360"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.1 – Atemtherapeutische Behandlungsverfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "401"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.2 – Nervenpunktmassage nach Cornelius, Aurelius u. a. Spezialnervenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "402"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.3 – Bindegewebsmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "403"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.4 – Teilmassage (Massage einzelner Körperteile)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "404"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.5 – Großmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "405"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.6 – Sondermassagen (Unterwasserdruckstrahlmassage, Lymphdrainage, Schrägbettbehandlung u. a.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "406"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.7 – Behandlung mit physikalischen oder medico-mechanischen Apparaten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "407"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 20.8 – Einreibungen zu therapeutischen Zwecken in die Haut",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "408"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 21.1 – Akupunktur einschließlich Pulsdiagnose",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "409"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 21.2 – Moxibustionen, Elektroakupunktur, Injektionen und Quaddelungen in Akupunkturpunkte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "410"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 22.1 – Inhalationen mit den verschiedenen Apparaturen in der Sprechstunde",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "411"
+  },
+  {
+   "kat": "400 GebüH 20–23 Atemtherapie, Massagen, Akupunktur, Inhalation, Aerosole",
+   "text": "GebüH Nr. 23.1 – Anwendung von Aerosolen mit Kompressor, Preßluft- bzw. Sauerstoffapparaten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "412"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 24.1 – Eigenblutinjektion einschließlich Blutentnahme und Reinjektion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "451"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 24.2 – Eigenharninjektion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "452"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.1 – Injektion, subkutan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "453"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.2 – Injektion, intramuskulär",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "454"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.3 – Injektion, intravenös, intraarteriell",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "455"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.4 – Intrakutane Reiztherapie (Quaddelbehandlung), pro Sitzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "456"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.5 – Injektion, intraartikulär",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "457"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.6 – Neural- oder segmentgezielte Injektionen nach Hunecke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "458"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.7 – Infusion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "459"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.8 – Dauertropfinfusion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "460"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.9 – Gasgemischinjektionen (z. B. Ozon oder Sauerstoff), intramuskulär",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "461"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.10 – Gasgemischinjektionen, intraarteriell",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "462"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 25.11 – HOT-Behandlung (Hämatogene Oxidationstherapie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "463"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 26.1 – Blutentnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "464"
+  },
+  {
+   "kat": "450 GebüH 24–26 Eigenblut, Injektionen, Infusionen, Blutentnahmen",
+   "text": "GebüH Nr. 26.2 – Aderlaß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "465"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.1 – Setzen von Blutegeln, ggf. einschließlich Verband",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "501"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.2 – Skarifikation der Haut",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "502"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.3 – Setzen von Schröpfköpfen, unblutig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "503"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.4 – Setzen von Schröpfköpfen, blutig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "504"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.5 – Schröpfkopfmassage einschließlich Gleitmittel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "505"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.6 – Anwendung großer Saugapparate für ganze Extremitäten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "506"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.7 – Setzen von Fontanellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "507"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.8 – Setzen von Cantharidenblasen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "508"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.9 – Reinjektion des Blaseninhaltes (aus Nr. 27.8)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "509"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.10 – Anwendung von Pustulantien",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "510"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.11 – Baunscheidtieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "511"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 27.12 – Biersche Stauung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "512"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 28.1 – Paravertebrale Infiltration, einmalig bzw. medikamentöse Infiltrationsbehandlung im Bereich einer Körperregion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "513"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 28.2 – Paravertebrale Infiltration, mehrmalig bzw. medikamentöse Infiltrationsbehandlung im Bereich mehrerer Körperregionen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "514"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 29.1 – Roedersches Behandlungs- und Mandelabsaugverfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "515"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 30.1 – Spülung des Ohres",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "516"
+  },
+  {
+   "kat": "500 GebüH 27–30 Hautableitungsverfahren, Infiltrationen und Sonstiges",
+   "text": "GebüH Nr. 30.2 – Anwendung der Beutelbegasung für ganze Extremitäten mit Ozon oder Sauerstoff",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "517"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 31.1 – Eröffnung eines oberflächlichen Abszesses",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "551"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 31.2 – Entfernung von Aknepusteln pro Sitzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "552"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 32.1 – Versorgung einer frischen Wunde – kleine Wunde",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "553"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 32.2 – Versorgung einer frischen Wunde – größere und verunreinigte Wunde",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "554"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 33.1 – Verbände (außer zur Wundbehandlung), jedes Mal",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "555"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 33.2 – Elastische Stütz-, Tape- oder Pflasterverbände",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "556"
+  },
+  {
+   "kat": "550 GebüH 31–33 Wundversorgung und Verbände",
+   "text": "GebüH Nr. 33.3 – Kompressions- oder Zinkleimverband",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "557"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 34.1 – Chiropraktische Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "601"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 34.2 – Gezielter chiropraktischer Eingriff an der Wirbelsäule",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "602"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 35.1 – Osteopathische Behandlung des Unterkiefers",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "603"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 35.2 – Osteopathische Behandlung der Schultergelenke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "604"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 35.3 – Osteopathische Behandlung der Handgelenke, Oberschenkel, Unterschenkel, Vorderarme und Fußgelenke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "605"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 35.4 – Osteopathische Behandlung der Schlüsselbeine und Kniegelenke",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "606"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 35.5 – Osteopathische Behandlung der Daumen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "607"
+  },
+  {
+   "kat": "600 GebüH 34–35 Chirotherapie und Osteopathie",
+   "text": "GebüH Nr. 35.6 – Osteopathische Behandlung der Finger und Zehen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "608"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 36.1 – Leitung eines ansteigenden Vollbades",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "651"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 36.2 – Leitung eines ansteigenden Teilbades",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "652"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 36.3 – Spezialdarmbad (subaquales Darmbad)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "653"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 36.4 – Kneippsche Güsse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "654"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 37.1 – Teilheißluftbad, z. B. Kopf oder Arm",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "655"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 37.2 – Ganzheißluftbad, z. B. Rumpf oder Beine",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "656"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 37.3 – Heißluftbad im geschlossenen Kasten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "657"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 37.4 – Elektrisches Vierzellenbad",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "658"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 37.5 – Elektrisches Vollbad (Stangerbad)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "659"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 38.1 – Fangopackungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "660"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 38.2 – Paraffinpackungen, örtliche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "661"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 38.3 – Paraffinganzpackungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "662"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 38.4 – Kneippsche Wickel- und Ganzpackungen, Prießnitz- und Schlenzpackungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "663"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.1 – Einfache oder örtliche Lichtbestrahlungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "664"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.2 – Ganzbestrahlungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "665"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.4 – Faradisation, Galvanisation und verwandte Verfahren (Schwellstromgeräte)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "666"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.5 – Anwendung der Influenzmaschine",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "667"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.6 – Anwendung von Heizsonnen (Infrarot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "668"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.7 – Verschorfung mit heißer Luft und heißen Dämpfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "669"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.8 – Behandlung mit hochgespannten Strömen, Hochfrequenzströmen in Verbindung mit verschiedenen Apparaten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "670"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.9 – Langwellenbehandlung (Diathermie), Kurzwellen- und Mikrowellenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "671"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.10 – Magnetfeldtherapie mit besonderen Spezialapparaten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "672"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.11 – Elektromechanische und elektrothermische Behandlung (je nach Aufwand und Dauer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "673"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.12 – Niederfrequente Reizstromtherapie, z. B. Jono-Modulator",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "674"
+  },
+  {
+   "kat": "650 GebüH 36–39 Hydro-, Elektro- und Wärmetherapie, Packungen",
+   "text": "GebüH Nr. 39.13 – Ultraschall-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "675"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Kostenvoranschlag / Heil- und Kostenplan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "701"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Gutachten / Bericht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "702"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "703"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "704"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "705"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "706"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "707"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "708"
+  }
+ ]
+}
