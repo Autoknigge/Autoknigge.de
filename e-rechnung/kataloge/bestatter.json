@@ -69,12 +69,108 @@
    "nr": "007"
   },
   {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Thanatopraktiker / Hygieneversorgung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Bestattungshelfer / Aushilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Trauerfloristin / Dekoration (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Organist / Musiker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Sänger / Solist (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Fotograf / Videograf Trauerfeier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Rechtsberatung Nachlass (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Nachlassverwalter / Abwickler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Bereitschaftsdienst rund um die Uhr (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Zuschlag Nacht / Sonn- und Feiertag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Zuschlag Übergewicht / Schwertransport (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Zuschlag Infektionsgefahr / Schutzmaßnahmen (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
    "kat": "020 Anfahrt und Nebenkosten",
    "text": "Anfahrtspauschale",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "008"
+   "nr": "020"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -82,7 +178,7 @@
    "einheit": "KMT",
    "preis": 0,
    "ust": 19,
-   "nr": "009"
+   "nr": "021"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -90,7 +186,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "010"
+   "nr": "022"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -98,7 +194,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "011"
+   "nr": "023"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -106,7 +202,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "012"
+   "nr": "024"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -114,7 +210,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "013"
+   "nr": "025"
   },
   {
    "kat": "020 Anfahrt und Nebenkosten",
@@ -122,7 +218,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "014"
+   "nr": "026"
   },
   {
    "kat": "110 Erstversorgung und Überführung",
@@ -245,12 +341,436 @@
    "nr": "114"
   },
   {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung deutschlandweit (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung deutschlandweit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung in EU-Ausland (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung in EU-Ausland (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Drittland / Weltweit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung per Flugzeug / Luftfracht (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung per Bahn (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Zinksarg / Überführungssarg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Zinkeinsatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Luftfracht-Verpackung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Leichenpass / Konsulat (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "125"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Konsulat / Legalisation (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "126"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Übersetzung Urkunden (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "127"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Einbalsamierung / Hygienisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Zollabfertigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "129"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Genehmigungen / Behörden (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "130"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Begleitperson / Angehörige (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "131"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Ausland Empfang / Partner (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "132"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Rückführung aus dem Ausland (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Rückführung Urne aus dem Ausland (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Urne Inland (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Urne ins Ausland (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Urnenversand Post / Spedition (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "137"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Express / Eilzuschlag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "111 Überführung national und international",
+   "text": "Überführung Wartezeit Flughafen / Grenze (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung / Waschung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Ankleiden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Kosmetik / Herrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Einbettung / Sarg (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Embalming / Thanatopraxie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Unfall / Obduktion (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Infektiöse Verstorbene (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Fäulnis / späte Auffindung (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Hygienische Versorgung Beweissicherung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung im Hause (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung in Abschiedsraum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung offen / Abschiednahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Abschiedsraum je Tag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Kühlung je Tag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Kühlung Kühlzelle / Kühlraum (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Kühlaggregat / Sargkühlung zu Hause (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Kühlbett / Kühlplatte (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Sargdekoration (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Kerzen / Beleuchtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Besucherbetreuung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Bild / Gedenktafel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Verschluss des Sarges / Schließen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Totenwache / Nachtwache (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Aufbahrung Totenschein / Leichenschau (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Leichenschau / Arzt (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Leichenschau Amtsarzt (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Leichenschau zweite Leichenschau Feuerbestattung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "112 Hygiene, Versorgung und Aufbahrung",
+   "text": "Leichenschau Gebühr Krematorium (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
    "kat": "120 Särge und Urnen",
    "text": "Sarg (Kiefer / Fichte)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "115"
+   "nr": "168"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -258,7 +778,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "116"
+   "nr": "169"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -266,7 +786,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "117"
+   "nr": "170"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -274,7 +794,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "118"
+   "nr": "171"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -282,7 +802,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "119"
+   "nr": "172"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -290,7 +810,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "120"
+   "nr": "173"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -298,7 +818,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "121"
+   "nr": "174"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -306,7 +826,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "122"
+   "nr": "175"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -314,7 +834,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "123"
+   "nr": "176"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -322,7 +842,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "124"
+   "nr": "177"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -330,7 +850,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "125"
+   "nr": "178"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -338,7 +858,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "126"
+   "nr": "179"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -346,7 +866,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "127"
+   "nr": "180"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -354,7 +874,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "128"
+   "nr": "181"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -362,7 +882,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "129"
+   "nr": "182"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -370,7 +890,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "130"
+   "nr": "183"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -378,7 +898,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "131"
+   "nr": "184"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -386,7 +906,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "132"
+   "nr": "185"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -394,7 +914,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "133"
+   "nr": "186"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -402,7 +922,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "134"
+   "nr": "187"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -410,7 +930,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "135"
+   "nr": "188"
   },
   {
    "kat": "120 Särge und Urnen",
@@ -418,7 +938,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "136"
+   "nr": "189"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -426,7 +946,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "137"
+   "nr": "190"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -434,7 +954,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "138"
+   "nr": "191"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -442,7 +962,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "139"
+   "nr": "192"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -450,7 +970,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "140"
+   "nr": "193"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -458,7 +978,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "141"
+   "nr": "194"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -466,7 +986,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "142"
+   "nr": "195"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -474,7 +994,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "143"
+   "nr": "196"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -482,7 +1002,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "144"
+   "nr": "197"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -490,7 +1010,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "145"
+   "nr": "198"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -498,7 +1018,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "146"
+   "nr": "199"
   },
   {
    "kat": "130 Bestattungsarten (Pauschalen)",
@@ -506,7 +1026,319 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "147"
+   "nr": "1100"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Friedwald / Ruheforst Bestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Baumbestattung Gemeinschaftsbaum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Baumbestattung Familienbaum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Almwiesenbestattung / Almbestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Gebirgsbestattung / Alpenbestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1105"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Seebestattung Nordsee / Ostsee (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1106"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Seebestattung ab Hafen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1107"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Seebestattung mit Trauergästen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1108"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Luftbestattung / Ballon / Flug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1109"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Diamantbestattung / Erinnerungsdiamant (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1110"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Weltraumbestattung (Hinweis, Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Tuchbestattung / Bestattung im Leichentuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1112"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Muslimische Bestattung (Pauschale, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Jüdische Bestattung (Pauschale, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1114"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Orthodoxe Bestattung (Pauschale, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1115"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Buddhistische Bestattung (Pauschale, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1116"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Hinduistische Bestattung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1117"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Anatomiespende / Körperspende (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1118"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Anonyme Bestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1119"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Urnenwand / Kolumbarium (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1120"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Urnengemeinschaftsanlage (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1121"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Urnengrab Wiese / Rasengrab (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1122"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Rasenreihengrab / Reihengrab (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1123"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Wahlgrab / Familiengrab (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1124"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sarggrab Tiefgrab / Doppelgrab (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1125"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Grabeskirche / Kirchenbestattung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1126"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Bestattung Tierfreunde / Mensch und Tier (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1127"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sozialbestattung / Ordnungsamt / Behördenbestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1128"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sozialbestattung Beratung / Kostenübernahme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1129"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Bestattung ohne Angehörige / ordnungsbehördlich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1130"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Armenbestattung / Sozialamt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1131"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Totgeburt / Fehlgeburt Bestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1132"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sternenkinder Bestattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1133"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sternenkinder Sarg / Urne (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1134"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sternenkinder Trauerfeier / Zeremonie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1135"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Sternenkinder Gedenkfeier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1136"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Kinderbestattung Sarg / Urne klein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1137"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Kinderbestattung Trauerfeier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1138"
+  },
+  {
+   "kat": "131 Weitere Bestattungsformen und Alternativen",
+   "text": "Kinderbestattung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1139"
   },
   {
    "kat": "210 Trauerfeier und Zeremonie",
@@ -645,12 +1477,468 @@
    "nr": "216"
   },
   {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Orgel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Organist (je Veranstaltung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Gesang / Solist (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Trompete / Bläser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Geige / Streicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Harfe / Klavier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Livemusik (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Dudelsack / Alphorn (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik CD / Playlist (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Wunschlieder / Rechte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Lizenzgebühren GEMA (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "227"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Beschallung / Technik (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Beschallung Friedhof (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Musik Beschallung Open Air (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Redner freier Redner (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Redner kirchlich / Pfarrer (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "232"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Redner kirchlich / Kantor (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "233"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Redner Pfarrer Stolgebühr (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "234"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Trauerrede Erstgespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Trauerrede Redetext schreiben (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Trauerrede Lebenslauf / Würdigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Foto-Show / Videoprojektion (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Bildschirm / Leinwand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Livestream / Übertragung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Aufzeichnung / Video (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Fotografie / Fotos (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Kondolenzbuch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Kondolenzbuch Auslage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Erinnerungstisch / Gedenktisch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Beschriftung / Wegweiser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Sitzordnung / Programm drucken (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Ablaufprogramm / Liedblatt (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Liedblätter Satz zu 50 (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Liedblätter Satz zu 100 (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Taschentücher / Wasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Garderobe / Betreuung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Ordner / Einweiser (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Parkplatzeinweiser (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "211 Trauerfeier und Musik",
+   "text": "Trauerfeier Barrierefreiheit / Rollstuhl (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Gastronomie (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Pro Person (je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Raum (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "259"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Getränke (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "260"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Gestaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Servicepersonal (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Einladungen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Dekoration (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Trauerkaffee / Leichenschmaus Fotos / Bildschirme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier / Gedenkstunde (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Jahresgedenken (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Gedenkgottesdienst (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "268"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Seelenamt (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "269"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Gedenkmesse (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "270"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Trauerwanderung / Spaziergang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Trauergruppe / Treffen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "212 Trauerfeier Nachfeier und Trauerkaffee",
+   "text": "Gedenkfeier Gedenkbuch / Buch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
    "kat": "220 Blumen und Dekoration",
    "text": "Sargschmuck / Gesteck",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "217"
+   "nr": "274"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -658,7 +1946,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "218"
+   "nr": "275"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -666,7 +1954,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "219"
+   "nr": "276"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -674,7 +1962,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "220"
+   "nr": "277"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -682,7 +1970,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "221"
+   "nr": "278"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -690,7 +1978,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "222"
+   "nr": "279"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -698,7 +1986,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "223"
+   "nr": "280"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -706,7 +1994,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "224"
+   "nr": "281"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -714,7 +2002,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "225"
+   "nr": "282"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -722,7 +2010,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "226"
+   "nr": "283"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -730,7 +2018,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "227"
+   "nr": "284"
   },
   {
    "kat": "220 Blumen und Dekoration",
@@ -738,7 +2026,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "228"
+   "nr": "285"
   },
   {
    "kat": "310 Behördengänge und Formalitäten",
@@ -885,12 +2173,308 @@
    "nr": "317"
   },
   {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Testament eröffnen / Hinweis (Hinweis, Nachlassgericht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Erbschein beantragen / Beratung (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Rentenstelle / Rente abmelden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Rentenversicherung Sterbegeld (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Krankenversicherung abmelden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Pflegeversicherung abmelden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Lebensversicherung anzeigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Sterbegeldversicherung anzeigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Sterbegeldversicherung Abtretung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Beihilfe / Dienstherr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Berufsgenossenschaft Unfall (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Arbeitgeber benachrichtigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Banken benachrichtigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Konten sperren / Vollmacht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Verträge kündigen / Abos (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Telefon / Internet kündigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Strom / Gas / Wasser ummelden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Kfz abmelden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Mietwohnung kündigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Haushaltsauflösung (Vermittlung, siehe Entrümpelung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Wohnungsauflösung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Nachlassverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Dokumente zusammenstellen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Digitaler Nachlass / Konten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Social-Media abmelden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass E-Mail-Konten löschen / sichern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Rentenanträge Hinterbliebene (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Witwenrente beantragen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Waisenrente beantragen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Sozialamt / Kostenübernahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Beratung Erbrecht (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Steuern Erbschaftssteuer (Hinweis, Steuerberater)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Wohngeld / Beihilfe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Dokumentenübersetzung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "351"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Einbürgerungs- / Aufenthaltsunterlagen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Standesamt Auslandsbehörde (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "353"
+  },
+  {
+   "kat": "311 Nachlass, Behörden und Versicherung",
+   "text": "Nachlass Generalvollmacht / Vorsorgevollmacht Prüfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
    "kat": "320 Drucksachen und Todesanzeige",
    "text": "Trauerkarten gestalten und drucken",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "318"
+   "nr": "355"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -898,7 +2482,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "319"
+   "nr": "356"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -906,7 +2490,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "320"
+   "nr": "357"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -914,7 +2498,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "321"
+   "nr": "358"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -922,7 +2506,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "322"
+   "nr": "359"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -930,7 +2514,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "323"
+   "nr": "360"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -938,7 +2522,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "324"
+   "nr": "361"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -946,7 +2530,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "325"
+   "nr": "362"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -954,7 +2538,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "326"
+   "nr": "363"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -962,7 +2546,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "327"
+   "nr": "364"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -970,7 +2554,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "328"
+   "nr": "365"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -978,7 +2562,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "329"
+   "nr": "366"
   },
   {
    "kat": "320 Drucksachen und Todesanzeige",
@@ -986,7 +2570,7 @@
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "330"
+   "nr": "367"
   },
   {
    "kat": "410 Friedhof und Grab",
@@ -1149,6 +2733,406 @@
    "nr": "419"
   },
   {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Vermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Liefern und Setzen (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "422"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Fundament (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "423"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Inschrift (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "424"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Genehmigung Friedhof (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "425"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein / Grabmal Beschriftung nachträglich (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "426"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Urnenplatte / Urnengrabplatte (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "427"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Kissenstein / Liegestein (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "428"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Holzkreuz / Grabzeichen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Holzkreuz Beschriftung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Namensschild / Plakette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Grablaterne / Grablicht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Grabvase / Grabschale (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Grabeinfassung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "434"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabstein Abräumen / Entfernen (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "435"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege einmalig (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Frühjahr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Herbst (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Jahresvertrag (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Dauergrabpflege 10 Jahre (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Bepflanzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Neugestaltung / Grabbepflanzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Wechselbepflanzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Gießdienst (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Grabschmuck saisonal (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Allerheiligen / Totensonntag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "446"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Grabsteinreinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "447"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Laub / Unkraut (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "448"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabpflege Grabkerze / Licht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "449"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Treuhand Dauergrabpflege (Hinweis, Treuhandstelle)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "450"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Exhumierung / Umbettung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Exhumierung Genehmigung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "452"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Umbettung Urne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabverlängerung / Nutzungsverlängerung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "454"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabrückgabe / Grabauflösung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Grabrückgabe Abräumen Friedhof (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "456"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Friedhofsverwaltung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "457"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Krematorium (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "458"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Kremation Einäscherung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "459"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Kremation Zinksarg (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "460"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Kremation Rücksprache (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "461"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Urnenabholung / Urnenlieferung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "462"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Aschenkapsel / Urne Standard (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "463"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Beisetzung Urnenfeld (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "464"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Beisetzung Rasengrab (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "465"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Beisetzung Erdgrab (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "466"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Gedenkort / Namenstafel (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "467"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Friedhofsbus / Transport (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "468"
+  },
+  {
+   "kat": "411 Friedhof, Grabpflege und Grabstein",
+   "text": "Gebühren Friedhofsgärtner / Gärtner (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "469"
+  },
+  {
    "kat": "510 Trauerbegleitung und Vorsorge",
    "text": "Trauerbegleitung / Seelsorge (Vermittlung)",
    "einheit": "LS",
@@ -1253,6 +3237,294 @@
    "nr": "512"
   },
   {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsverfügung / Wünsche festhalten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsverfügung / Notartermin (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "514"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Sterbegeldversicherung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Treuhandkonto / Treuhand (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsvorsorge Vertragsabschluss (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsvorsorge Treuhand Gebühr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsvorsorge Aktualisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsvorsorge Kündigung / Übertragung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Vorsorgeordner / Bestattungsordner (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Patientenverfügung Hinweis (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Vorsorgevollmacht Hinweis (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Sterbebegleitung / Hospiz (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Palliativberatung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Hausbesuch Beratung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Hausbesuch Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Telefonische Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Videoberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "529"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Kostenübersicht / Kostenvoranschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "530"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Bestattungsvergleich (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "531"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Einzelgespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Gruppentreffen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "533"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Kindertrauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Telefon (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Online (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Trauercafé (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Trauerseminar (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Nachsorgegespräch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Trauerbegleitung Hinterbliebenenbetreuung (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Psychologische Beratung (Hinweis, Fachpsychologe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Seelsorge Pfarrer (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "542"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Seelsorge Notfallseelsorge (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Beratung Sozialamt / Behörde (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Rechtsberatung (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Nachlassberatung (Hinweis, Fachanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Steuerberatung Erbe (Hinweis, Steuerberater)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "511 Vorsorge, Beratung und Hilfen",
+   "text": "Vorsorge Haushaltsauflösung Vermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "548"
+  },
+  {
    "kat": "610 Fahrzeuge und Personal",
    "text": "Leichenwagen (Fahrt)",
    "einheit": "LS",
@@ -1349,6 +3621,294 @@
    "nr": "611"
   },
   {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Leichenwagen Mercedes / Limousine (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Leichenwagen Mercedes / Kombi (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Trauerlimousine / Folgewagen (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Trauerlimousine / Familienwagen (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Oldtimer / Nostalgie-Leichenwagen (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Pferdekutsche / Kutsche (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Pferdekutsche Gespann (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Motorrad / Trauerbegleitung (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Bus für Trauergäste (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Bus für Trauergäste (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Kleinbus / Taxi für Trauergäste (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Überführungsfahrzeug (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Transportfahrzeug / Sprinter (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "624"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "625"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Dekoration / Schmuck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Gestellung mit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Verkehrsführung / Straßensperrung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "628"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Fahrzeug Polizeibegleitung / Genehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "629"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Kühlzelle / Kühlraum Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "630"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Kühlzelle Wartung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "631"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Sargwagen / Aufbahrungswagen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "632"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Sargständer / Katafalk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "633"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Bahre / Trage / Rollwagen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "634"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Sargabsenkgerät / Absenkgerät (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "635"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Absenkvorrichtung Grab (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "636"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Grabmatten / Grabverkleidung (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "637"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Grabzelt / Wetterschutz (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "638"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Grabzelt Heizung / Winter (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "639"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Kerzen / Kandelaber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "640"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Leuchter / Aufbahrung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "641"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Beschallung / Lautsprecher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "642"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Mikrofon / Funkmikrofon (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "643"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Mobile Orgel / Keyboard (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "644"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Pavillon / Zelt Trauerfeier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "645"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Bestuhlung / Stühle (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "646"
+  },
+  {
+   "kat": "611 Fahrzeuge, Technik und Ausstattung",
+   "text": "Technik Beleuchtung / Kerzen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "647"
+  },
+  {
    "kat": "710 Erinnerung",
    "text": "Erinnerungsschmuck (Asche-Anhänger)",
    "einheit": "C62",
@@ -1419,6 +3979,486 @@
    "preis": 0,
    "ust": 19,
    "nr": "708"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkseite online / Gedenkportal (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkseite Jahr (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Foto-Gedenkbuch / Fotobuch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "711"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkvideo / Lebensfilm (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "712"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkvideo / Diashow (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "713"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Handabdruck / Fingerabdruck Schmuck (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "714"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Fingerabdruck-Anhänger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "715"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Schmuck aus Asche / Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "716"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Schmuck aus Asche / Keramik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "717"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Schmuck aus Asche / Metall (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "718"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Ascheglas / Aschekugel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "719"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Aschekapsel / Mini-Urne (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "720"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Mini-Urne / Schmuckurne (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "721"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkstein / Gedenkplatte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "722"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkbaum / Baumpflanzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "723"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkbank / Parkbank (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "724"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkstein Garten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "725"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkkerze / Trauerkerze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "726"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Trauerkerze Gestaltung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "727"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Wunschballon / Ballons (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "728"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Steinbeschriftung / Namensstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "729"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Karte zum Todestag (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "730"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Gedenkkreuz / Wegkreuz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "731"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Wegkreuz Unfallstelle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "732"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Pflanze / Pflanzschale (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "733"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Lebenslauf / Würdigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "734"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Zeitung / Kondolenzanzeige (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "735"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Zeitungsanzeige / Todesanzeige (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "736"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Zeitungsanzeige Gestaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "737"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Zeitungsanzeige Satz / Layout (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "738"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Zeitungsanzeige Fotos / Logo (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "739"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Danksagung Zeitung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "740"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Danksagung Gestaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "741"
+  },
+  {
+   "kat": "711 Erinnerung und Andenken",
+   "text": "Erinnerung Anzeige online / Portal (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "742"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Friedhofsgebühren (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "800"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Kirche / Pfarrer (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "801"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Blumen / Floristik (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "802"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Zeitungsanzeige (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "803"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Krematorium (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "804"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Standesamt / Urkunden (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "805"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Arzt / Leichenschau (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "806"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Musiker / Redner (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "807"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Grabstein / Steinmetz (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "808"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Trauerkaffee / Gastronomie (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "809"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Gärtnerei / Grabpflege (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "810"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Überführung Fremdfirma (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "811"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Konsulat / Auslandsbehörde (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "812"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Durchlaufender Posten Zoll / Genehmigung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "813"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Vorschuss / Auslagen im Namen des Kunden (Hinweis § 10 Abs. 1 UStG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "814"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Vorauszahlung / Anzahlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "815"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Abschlagszahlung Bestattung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "816"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Schlussrechnung Bestattung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "817"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Gutschrift Bestattung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "818"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Rabatt / Nachlass",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "819"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Ratenzahlung / Stundung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "820"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Mahngebühr / Zahlungserinnerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "821"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Rechnung an Sozialamt / Kostenträger (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "822"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Rechnung an Versicherung / Sterbegeld (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "823"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Rechnung an Erben / Erbengemeinschaft (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "824"
+  },
+  {
+   "kat": "811 Rechnungsstellung und Weiterleitung",
+   "text": "Rechnung an Nachlassgericht / Nachlasspfleger (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "825"
   },
   {
    "kat": "910 Sonstiges",
