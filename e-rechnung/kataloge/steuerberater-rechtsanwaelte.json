@@ -165,84 +165,92 @@
    "nr": "020"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Tagessatz Steuerberater",
-   "einheit": "DAY",
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "021"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Tagessatz Rechtsanwalt",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Tagessatz Steuerberater",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "022"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Tagessatz Sachbearbeiter",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Tagessatz Rechtsanwalt",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "023"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Halbtagessatz (4 Stunden)",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Tagessatz Sachbearbeiter",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "024"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Monatspauschale (laufende Beratung)",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Halbtagessatz (4 Stunden)",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "025"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Jahrespauschale",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Monatspauschale (laufende Beratung)",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "026"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Pauschalvergütung (Vereinbarung)",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Jahrespauschale",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "027"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Erfolgshonorar (Hinweis, nur nach Maßgabe der Gesetze)",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Pauschalvergütung (Vereinbarung)",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "028"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Rahmenvertrag / Dauermandat (Monat)",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Erfolgshonorar (Hinweis, nur nach Maßgabe der Gesetze)",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "029"
   },
   {
-   "kat": "021 Tagessätze und Pauschalen",
-   "text": "Beratungspaket (Stunden-Kontingent)",
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Rahmenvertrag / Dauermandat (Monat)",
    "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "030"
+  },
+  {
+   "kat": "022 Tagessätze und Pauschalen",
+   "text": "Beratungspaket (Stunden-Kontingent)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "031"
   },
   {
    "kat": "050 Auslagen und Nebenkosten",

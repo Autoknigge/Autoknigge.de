@@ -69,100 +69,116 @@
    "nr": "008"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Thanatopraktiker / Hygieneversorgung (Stunde)",
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "009"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Bestattungshelfer / Aushilfe (Stunde)",
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "010"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Trauerfloristin / Dekoration (Stunde)",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Thanatopraktiker / Hygieneversorgung (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "011"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Organist / Musiker (Stunde)",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Bestattungshelfer / Aushilfe (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "012"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Sänger / Solist (Stunde)",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Trauerfloristin / Dekoration (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "013"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Fotograf / Videograf Trauerfeier (Stunde)",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Organist / Musiker (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "014"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Rechtsberatung Nachlass (Hinweis, Fachanwalt)",
-   "einheit": "LS",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Sänger / Solist (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "015"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Nachlassverwalter / Abwickler (Stunde)",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Fotograf / Videograf Trauerfeier (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "016"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Bereitschaftsdienst rund um die Uhr (je Tag)",
-   "einheit": "DAY",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Rechtsberatung Nachlass (Hinweis, Fachanwalt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "017"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Zuschlag Nacht / Sonn- und Feiertag (Zuschlag)",
-   "einheit": "LS",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Nachlassverwalter / Abwickler (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "018"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Zuschlag Übergewicht / Schwertransport (Zuschlag)",
-   "einheit": "LS",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Bereitschaftsdienst rund um die Uhr (je Tag)",
+   "einheit": "DAY",
    "preis": 0,
    "ust": 19,
    "nr": "019"
   },
   {
-   "kat": "009 Arbeitszeit erweitert",
-   "text": "Zuschlag Infektionsgefahr / Schutzmaßnahmen (Zuschlag)",
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Zuschlag Nacht / Sonn- und Feiertag (Zuschlag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "020"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Zuschlag Übergewicht / Schwertransport (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "011 Arbeitszeit erweitert",
+   "text": "Zuschlag Infektionsgefahr / Schutzmaßnahmen (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
   },
   {
    "kat": "050 Anfahrt und Nebenkosten",

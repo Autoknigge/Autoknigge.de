@@ -85,108 +85,124 @@
    "nr": "010"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Pferdewirtschaftsmeister (Stunde)",
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "011"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Pferdewirt / Geselle (Stunde)",
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "012"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Bereiter / Berittführer (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Pferdewirtschaftsmeister (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "013"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Ausbilder / Trainer (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Pferdewirt / Geselle (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "014"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Reitlehrer (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Bereiter / Berittführer (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "015"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Stallbursche / Pferdepfleger (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Ausbilder / Trainer (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "016"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Hofhelfer / Stallhilfe (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Reitlehrer (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "017"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Fahrer / Kutscher (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Stallbursche / Pferdepfleger (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "018"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Transporteur / Pferdetransport (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Hofhelfer / Stallhilfe (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "019"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Zuchtleiter / Gestütswart (Stunde)",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Fahrer / Kutscher (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "020"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Arbeitszeit Bereitschaft Nacht / Fohlengeburt (je Tag)",
-   "einheit": "DAY",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Transporteur / Pferdetransport (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "021"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
-   "text": "Zuschlag Wochenende / Feiertag (Zuschlag)",
-   "einheit": "LS",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Zuchtleiter / Gestütswart (Stunde)",
+   "einheit": "HUR",
    "preis": 0,
    "ust": 19,
    "nr": "022"
   },
   {
-   "kat": "011 Arbeitszeit erweitert",
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Arbeitszeit Bereitschaft Nacht / Fohlengeburt (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "013 Arbeitszeit erweitert",
+   "text": "Zuschlag Wochenende / Feiertag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "013 Arbeitszeit erweitert",
    "text": "Zuschlag Turnier / Wettkampf (Zuschlag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "023"
+   "nr": "025"
   },
   {
    "kat": "050 Nebenkosten und Fahrten",
