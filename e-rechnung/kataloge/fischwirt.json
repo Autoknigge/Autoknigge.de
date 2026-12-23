@@ -1,0 +1,1736 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Fischwirt",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fischwirtschaftsmeister / Fischzüchter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fischwirt / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Teichwirt / Teichwart",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fischer / Netzfischer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fischräucherer / Verarbeitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Gewässerwart / Hegefischer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Hilfskraft / Aushilfe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Berater / Angelführer / Kursleiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Abfischen / Hochsaison",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Lebendtransport Fische / Besatz (je Ladung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Sauerstoff / Transportbecken (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kühlung / Eis / Transportbox (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Versand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Versand / Porto (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fischereischein / Genehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fischereiabgabe / Pacht (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Tierarzt / Fischgesundheit (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Fischabfälle (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Karpfen K1 (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Karpfen K2 (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Karpfen K3 (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Schleien (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Hechte (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Zander (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Barsche (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Forellen Regenbogenforelle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Forellen Bachforelle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Saibling (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Aal (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Wels (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Koi (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Goldfische / Zierfische (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Störe / Stör (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Brut / Setzlinge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Satzfische (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Besatzberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Besatzfische Besatz einbringen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teichanlage / Neubau (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich entschlammen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich entschlammen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Kalkung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Wasseranalyse (je Probe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Wasseranalyse (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Belüftung / Sauerstoff (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Filteranlage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Teichpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Teichpflege Pauschale (je Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Mönch / Ablass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Wasserwirtschaft / Zu- und Ablauf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Fütterung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Fütterung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Fischfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Abfischen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Abfischen Gruppe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Abfischen Teilabfischen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Sortieren / Hältern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Hälterung / Lagerung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Gewässerpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Schilfschnitt / Pflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Algenbekämpfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Gewässergutachten (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Reuse / Netzbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Netzreparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Vogelschutz / Netze (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Zaunbau / Kormoranschutz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Wasseranalyse Labor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Gesundheitsprüfung / Fischgesundheit (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "148"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Behandlung / Medikation (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "149"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Teichwirtschaft Teich Dokumentation / Fischereibuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Kreislaufanlage Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Kreislaufanlage Wartung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Rundstrombecken Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Aquaponik Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Aquaponik Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Laichen / Brut gewinnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Brutanlage / Erbrütung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "110 Fischzucht und Teichwirtschaft",
+   "text": "Fischzucht Aquakultur Wasserqualität messen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Karpfen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Forelle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Schleie (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Hecht (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Zander (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Aal (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Lebendfisch Wels (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Forelle küchenfertig (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Forelle filetiert (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Karpfen küchenfertig (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Karpfen filetiert (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Saibling / Lachsforelle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Zander / Hecht Filet (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Fischfilet (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Fischpaket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Fischplatte / Catering (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Fischbrötchen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Frischfisch Fischsuppe (Portion)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherforelle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherforelle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherlachs (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucheraal (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherkarpfen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherfilet (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherbuffet (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Räucherfischplatte (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Geschenkpaket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnräuchern (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnräuchern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Heißräuchern (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "188"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Kalträuchern (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "189"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Marinieren / Einlegen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "190"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Beizen / Gravlax (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "191"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Fischsalat / Aufstrich (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "192"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Fischkonserven / Dosen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "193"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Fischwurst / Fischfrikadellen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "194"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Kaviar / Rogen (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "195"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Verpackung Vakuum (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Kühlbox / Versand (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Schlachten (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Ausnehmen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Filetieren (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1100"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Entgräten (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Vakuumieren (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Einfrieren (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Räucherfisch Lohnverarbeitung Zerlegen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt ab Hof Verkauf (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "1105"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Wochenmarkt Standgebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "1106"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Wochenmarkt Verkauf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1107"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Fischimbiss / Fischbude (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1108"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Gastronomie Lieferung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "1109"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Gastronomie Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1110"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Lieferservice Kühlfahrzeug (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Abo / Fischkiste (je Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "1112"
+  },
+  {
+   "kat": "120 Fischverkauf, Räuchern und Verarbeitung",
+   "text": "Fischverkauf Direkt Gutschein / Fischgutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Tageskarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Halbtageskarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Wochenkarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Jahreskarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Kinderkarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Familienkarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Nachtangeln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Gruppenangeln / Event (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fanggebühr / je Fisch (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fanggebühr / Forelle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fanggebühr / Karpfen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Schlachtservice / Ausnehmen (je Fisch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Räucherservice (je Fisch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelgeräteverleih (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelgeräteverleih / Rute (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Köder / Futter (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Boot / Ruderboot (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Gastronomie / Imbiss (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelschein-Kurs (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelschein Prüfung vermitteln (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelführer / Guiding (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelführer / Guiding (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Angelcamp / Ferienangeln (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Kindergeburtstag / Angeln (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Betriebsausflug / Angeln (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Wettangeln / Preisangeln (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Gewässerpacht / Fischereirecht (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischereiaufsicht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Gewässerpflege / Hege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Besatzmaßnahme / Hegeplan (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Berufsfischer Netzfischerei (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Reusenfischerei (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Elektrofischerei / Bestandsaufnahme (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Bestandsaufnahme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Gutachten / Gewässerökologie (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Fischereibiologie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Fischlehrpfad / Führung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Fischereimuseum / Schaubetrieb (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Fischerfest / Veranstaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Fischerbrunch (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "210 Angelteich, Fischerei und Erlebnis",
+   "text": "Angelteich Angelkarte Fischerei Raumvermietung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Fischfutter Karpfenfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Fischfutter Forellenfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Fischfutter Alleinfutter / Pellets (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Fischfutter Starterfutter / Brutfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Fischfutter Weizen / Getreide (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Fischfutter Mais (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Branntkalk / Teichkalk (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Sauerstoffkonzentrator / Belüfter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Pumpen / Teichpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Filter / Teichfilter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Netze / Fangnetze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Netze / Hälter / Kescher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Reusen / Fischreusen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Transportbehälter / Fischtransportfass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Transportbehälter / Sauerstoffflasche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Wasseranalysesets / Tests (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Medikamente / Fischmedikamente (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Verpackung Fisch / Vakuumbeutel (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Räuchermehl / Räucherholz (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Räucherofen Ersatzteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Gewürze / Marinaden / Beize (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Eis / Kühlakkus (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Kühlboxen / Styroporbox (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Kartons / Versandkartons (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Verbrauchsmaterial Fischzucht (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material und Futter",
+   "text": "Verbrauchsmaterial Räucherei (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Fischpatenschaft / Teichpatenschaft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}
