@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Pet",
+ "name": "Pet und Kleintiere",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -1147,6 +1147,246 @@
    "preis": 0,
    "ust": 19,
    "nr": "1121"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenbetreuung im Haus des Kunden (je Besuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1122"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenbetreuung (je Tag, 2 Besuche)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1123"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenpension (je Nacht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1124"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Kaninchen / Meerschweinchen Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1125"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Kaninchen / Meerschweinchen Pension (je Nacht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1126"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Hamster / Maus / Ratte Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1127"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Vogelbetreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1128"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Ziervögel / Papageien Pension (je Nacht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1129"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Reptilien / Terrarium Betreuung (je Besuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1130"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Aquarium Betreuung / Fütterung (je Besuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1131"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Frettchen / Chinchilla Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1132"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Kleintiere Hausbesuch (je Besuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1133"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Käfig / Gehege reinigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1134"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Gehege komplett säubern (Grundreinigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1135"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Futterwechsel / Futtergabe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1136"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Pflege Fell / Krallen (Kleintier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1137"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Krallen schneiden (Katze / Kleintier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1138"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenfriseur / Fellpflege",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1139"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Medikamentengabe Kleintier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1140"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Pflege kranker Kleintiere (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1141"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Transport Kleintier (Tierarzt / Pension)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1142"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Beratung Haltung / Ernährung (Kleintier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1143"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Vergesellschaftung / Zusammenführung (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1144"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenverhaltensberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1145"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Wohnungskatzen-Beschäftigung (je Besuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1146"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Gartenbesuch / Freigänger-Kontrolle (je Besuch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1147"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenklo reinigen / Streu wechseln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1148"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Zuschlag Feiertag / Wochenende (Kleintier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1149"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Katzenstreu / Kleintierstreu",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1150"
+  },
+  {
+   "kat": "150 Kleintiere und Katzen",
+   "text": "Kleintierfutter / Heu",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1151"
   },
   {
    "kat": "210 Hundefriseur – Pflege",
