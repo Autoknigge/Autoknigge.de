@@ -1,0 +1,1912 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Steinmetz und Grabmal",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Steinmetzmeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Steinmetz (Geselle)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Steinbildhauer / Schriftgestalter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Kranfahrer / Kranführer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Aufmaß / Beratung vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Notfall",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Transport Grabmal (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kranwagen / Autokran (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Gerüst / Hebezeug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Genehmigung Friedhofsverwaltung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Friedhofsgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altgrabmal (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit grau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit schwarz / Nero Assoluto (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit rot / Rosa (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit blau / Labrador (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit grün (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit poliert (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit geflammt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Einzelgrab Granit geschliffen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Granit grau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Granit schwarz / Nero Assoluto (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Granit rot / Rosa (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Granit blau / Labrador (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Granit grün (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Granit poliert (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnengrab Granit grau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnengrab Granit schwarz / Nero Assoluto (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnengrab Granit rot / Rosa (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnengrab Granit blau / Labrador (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnengrab Granit grün (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnengrab Granit poliert (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Kinder-/Kindergrab (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Sternenkinder-Stein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Findling / Naturstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Stele (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Obelisk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Kreuz Stein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Kreuz Metall (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Kreuz Holz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Liegestein / Kissenstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Liegeplatte / Grabplatte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Abdeckplatte komplett (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabeinfassung Stein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabeinfassung Granit (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabeinfassung Beton / Naturstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grababdeckung Granit (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grababdeckung Stein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Doppelgrab Einfassung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Sockel / Fundamentplatte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Fundament Beton (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Fundament Streifenfundament (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Fundament Punktfundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Verdübelung / Befestigung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Sicherung nach Richtlinie (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Standsicherheit prüfen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Standsicherheit prüfen Friedhof (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "145"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Wiederherstellung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Gebrauchtgrabmal / Wiederverwendung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Gedenkstein Urnengemeinschaft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Gedenktafel Gemeinschaftsanlage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Namenstafel / Namensplakette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnenplatte Granit (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Urnenplatte Bronze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Namensplatte Baumbestattung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Gedenkplakette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Genehmigung / Antrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Genehmigung Friedhof (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Aufmaß / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Entwurf / Zeichnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Entwurf Visualisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Muster / Musterstein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "100 Steinmetz und Grabmal – Grabsteine und Grabmale",
+   "text": "Grabmal Grabstein Planung / Gestaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift eingehauen (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Handgravur (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Maschinengravur (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Sandstrahl (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Lasergravur (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift vertieft (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift erhaben (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Bronzebuchstaben (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Edelstahlbuchstaben (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift vergoldet (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift Blattgold (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift farbig ausgelegt (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Inschrift schwarz ausgemalt (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Nachträgliche Beschriftung (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Zusatzname / Nachinschrift (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Jahreszahlen / Daten (je Ziffer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Beschriftung Mindestpreis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Spruch / Sinnspruch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Spruch Gedicht / Text (je Wort)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Schriftart / Schriftwahl (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Schriftsatz / Layout (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Schriftsatz Vorlage / Proofs (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Entwurf Schriftzeichnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Kreuz (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Blumen / Rose (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Tauben / Engel (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Kerze / Licht (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Berufssymbol (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Wappen / Verein (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Landschaft (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Tier / Haustier (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Motiv Foto / Bildplatte (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Foto Porzellan / Keramik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Foto Emaille (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Foto Lasergravur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Foto Edelstahl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Ornamente / Verzierung (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Reliefarbeit (je Motiv)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Bildhauerarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Bildhauerarbeit Skulptur (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Sonderwunsch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Gravur Sonderwunsch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Steinmetzarbeit nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Entfernen alter Inschrift (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Entfernen alter Inschrift (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Ausbessern / Nachziehen (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Nachvergolden / Auffrischen (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Auffrischen Bleistrich / Bleischrift (je Buchstabe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "200 Steinmetz und Grabmal – Beschriftung und Gravur",
+   "text": "Beschriftung Schrifterneuerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen Friedhof (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen Transport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen Kran (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen Hebegerät (je Einsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen Hanglage (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen schwer zugänglich (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal aufstellen Winter / Frost (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / entfernen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / Rückbau Fundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / Abräumung Grab (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / Abräumung Friedhofsverwaltung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / Entsorgung Stein (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / Zwischenlagerung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal abbauen / Rücktransport Kunde (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Neuaufstellung nach Rückbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal umsetzen / versetzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal richten / nachrichten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal richten Absenkung ausgleichen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Verfugung / Nachfugen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Verklebung / Anklebung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Dübel / Verankerung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Standfestigkeit herstellen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Aufmaß Ort (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Fahrt / Anfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Fahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Kleingeräte / Werkzeug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Hilfskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Steinmetzmeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Steinmetzgeselle (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Montage Grabmal Bildhauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein reinigen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein reinigen Hochdruck (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein reinigen schonend (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Algen / Moos entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein imprägnieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Politur / Nachpolieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Flechten entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Jahrespflege (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Pflegevertrag (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Pflegeset (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Pflege Grabstein Steinöl / Pflegemittel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein restaurieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein restaurieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Risse füllen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Bruchstellen kleben (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Ergänzungen / Vierungen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Steinaustausch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein historisch / Denkmal (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Kostenvoranschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Fotodokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Kleinreparatur (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Verfugung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Entsalzung / Neutralisation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Sanierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Sanierung Sockel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "300 Steinmetz und Grabmal – Montage, Pflege und Restaurierung",
+   "text": "Restaurierung Grabstein Teilerneuerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Fensterbank Naturstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Treppenstufen Granit (je Stufe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Treppenstufen Naturstein (je Stufe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Treppenanlage Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Bodenbelag Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Bodenbelag Granit (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Bodenbelag Marmor (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Küchenarbeitsplatte Granit (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Küchenarbeitsplatte Quarzit (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Küchenarbeitsplatte Marmor (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Waschtisch / Waschbecken Stein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Badplatte / Duschwand Stein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Fassadenplatten Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Mauerabdeckung Stein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Brunnenanlage / Brunnen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Gartenfigur / Skulptur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Sitzbank / Gartenbank Stein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Tisch / Gartentisch Stein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Pflasterarbeiten Granit (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Pflasterarbeiten Naturstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Mauerwerk Naturstein / Trockenmauer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Kamineinfassung Naturstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Kaminverkleidung Naturstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Bildhauerarbeit nach Entwurf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Sonderanfertigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Restaurierung Denkmal (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Kirchen- / Denkmalarbeiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Anlieferung (Weiterleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "428"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Zuschnitt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Zuschnitt Wasserstrahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Kantenbearbeitung / Fräsen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Bohrungen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Aussparungen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Polieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Schleifen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Flammen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Stocken / Scharrieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Sandstrahlen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Stein Versiegeln / Imprägnieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Montage Naturstein (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Aufmaß / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "400 Steinmetz und Grabmal – Außenanlagen und Sonderarbeiten",
+   "text": "Steinmetz Entwurf / Planung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Rechnung Fremdleistungen (durchlaufende Posten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Barauslage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Auslagen (Erstattung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  }
+ ]
+}

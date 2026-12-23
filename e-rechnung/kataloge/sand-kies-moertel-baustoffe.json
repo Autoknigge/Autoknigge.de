@@ -1,0 +1,3760 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Sand, Kies, Mörtel und Baustoffe",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer LKW / Silozug",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer Radlader / Verlader",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Lagerist / Verlader",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Disponent / Beratung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit Baustelle (je angefangene 10 Min.)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mindermengenzuschlag (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mindermengenzuschlag unter 3 t",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entladung auf Baustelle erschwert (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinbaustelle / Zufahrt eng",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Sonntag / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Express / Kurzfristig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Standgebühr / Stillstand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Leerfahrt / Rückfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Big-Bag / Palette (Pfand, Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Restmenge (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Genehmigung Sperrung / Halteverbot (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "063"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Kalkzement (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Kalkputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Zementputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Gipsputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Leichtputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Sanierputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Wärmedämmputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Maschinenputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Handputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Oberputz / Edelputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Kratzputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Rieselputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Unterputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Innenputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Außenputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Silo (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Big Bag (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Putzmörtel Sack 25 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mauermörtel M5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mauermörtel M10 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mauermörtel M15 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mauermörtel Leichtmörtel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mauermörtel Dünnbettmörtel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mauermörtel Sack 25 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel CT-C25 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel CT-C30 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel Fließestrich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel Schnellestrich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel Fertigestrich / Silo (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel Zementestrich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel Anhydritestrich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Estrichmörtel Sack 25 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Fugenmörtel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Fugenmörtel Sack 25 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Vergussmörtel / Vergussbeton (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Vergussmörtel Sack (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Reparaturmörtel / Betonersatz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Reparaturmörtel Sack (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Haftmörtel / Haftbrücke (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Spachtelmasse / Feinspachtel (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Klebemörtel Fliesen (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Klebemörtel Naturstein (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Klebemörtel WDVS (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Armierungsmörtel (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Betonkosmetik / Ausbesserungsmörtel (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Trasszementmörtel / Sichtmauerwerk (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Zementschlämme / Dichtschlämme (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Silo-Anlieferung Mörtel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Silo-Miete Mörtel (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Silo-Miete Mörtel (je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mörtelmischer / Mischer-Miete (je Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "100 Mörtel und Putz",
+   "text": "Mörtelpumpe / Putzmaschine (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Sand 0/2 gewaschen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Sand 0/4 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Sand 0/4 gewaschen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Mauersand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Putzsand 0/1 / 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Estrichsand 0/4 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Pflastersand / Splittbett 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Spielsand / Sandkasten (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Quarzsand / Filtersand (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Reitplatzsand / Sport (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Sand Bett / Rohrbettung 0/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kies 2/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kies 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kies 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kies 32/63 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Rundkies / Zierkies 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Rundkies / Zierkies 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kiessand 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kiessand 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Betonkies 0/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Betonkies 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Edelsplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Edelsplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Edelsplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Edelsplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Edelsplitt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Splitt 0/5 / Brechsand (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Splitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Splitt 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Splitt 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schotter 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schotter 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schotter 0/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schotter 32/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schotter 40/80 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schotter 63/150 / Wasserbausteine (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Schottertragschicht 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Frostschutzkies 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Frostschutzschotter 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Recyclingschotter RC 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Recyclingschotter RC 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Recyclingschotter RC 0/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Recycling-Mineralgemisch (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Granulat / Brechsand (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Lavasand / Lavasplitt (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Basaltsplitt / Basaltschotter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Granitsplitt / Granitschotter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Kalksteinsplitt / Kalkschotter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Muschelkalk / Dolomitsplitt (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Mutterboden / Oberboden (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Füllsand / Verfüllsand (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Füllboden / Lehm (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Bruchsteine / Mauersteine (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Findlinge / Steine groß (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Drainkies 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Dränagekies / Filterkies (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Vlies / Trennvlies (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "200 Sand, Kies und Zuschläge",
+   "text": "Zuschlagstoffe nach Wunsch (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 0/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 22/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitsplitt 32/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitschotter 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitschotter 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitschotter 0/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitschotter 32/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitschotter 45/90 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Granitschotter 63/125 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 0/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltsplitt 22/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltschotter 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltschotter 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltschotter 32/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Basaltschotter 45/90 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinsplitt 0/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinsplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinsplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinsplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinsplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinsplitt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinschotter 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinschotter 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kalksteinschotter 32/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackesplitt 0/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackesplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackesplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackesplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackesplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackesplitt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackeschotter 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackeschotter 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Diabas-/Grauwackeschotter 32/56 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Quarzitsplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Quarzitsplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Quarzitsplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Quarzitsplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Porphyrsplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Porphyrsplitt 5/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Porphyrsplitt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Porphyrsplitt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Porphyrsplitt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Rheinkies 0/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Rheinkies 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Rheinkies 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Moränenkies / Gletscherkies 0/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Moränenkies / Gletscherkies 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Weiß / Marmor 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Weiß / Marmor 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Anthrazit / Basalt 8/11 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Anthrazit / Basalt 11/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Anthrazit / Basalt 16/22 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Rot / Porphyr 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Rot / Porphyr 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Grau / Granit 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Grau / Granit 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Gelb / Dolomit 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Gelb / Dolomit 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Grün / Serpentin 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Grün / Serpentin 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Beige / Kalkstein 8/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Ziersplitt Beige / Kalkstein 16/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Packlage / Steinschüttung 100/300 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Steinschlichtung / Wasserbausteine 200/500 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Wasserbaustein / Böschungssicherung LMB 5/40 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Wasserbaustein / Böschungssicherung LMB 10/60 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Wasserbaustein / Böschungssicherung CP 90/250 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "378"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Gleisschotter 31,5/63 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "379"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Gleisschotter Basalt (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "380"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Mineralbeton 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "381"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Mineralbeton 0/45 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "382"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Gabionenstein / Füllstein 40/80 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "383"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Gabionenstein / Füllstein 80/120 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "384"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Gabionenstein / Füllstein 120/200 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "385"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Pflasterbettung Splitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "386"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Pflasterbettung Splitt 1/3 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "387"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Pflasterbettung Brechsand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "388"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Pflasterbettung Granitbrechsand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "389"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Fugensplitt 1/3 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "390"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Fugensplitt 2/5 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "391"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Kabelsand / Rohrsand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "392"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Verfüllmaterial / Boden Z0 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "393"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter lose ab Lager (Selbstabholung, je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "394"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Anlieferung Kipper (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "395"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Anlieferung Sattelkipper / Schubboden (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "396"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Anlieferung Big Bag (je Big Bag)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "397"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Anlieferung Sack 25 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "398"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Anlieferung Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "399"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Einbau / Einplanieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Einbau / Verdichten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Schotter Einbau lagenweise / Planum (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Splitt Einbau / Verteilen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Splitt Aufschüttung / Ausfahrt (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Zuschlag Staffelung / Kleinmengen (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Zuschlag Lieferung Samstag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Wiegeschein / Wägekarte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Güteprüfung Körnung / Siebanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "300 Schotter, Splitt und Naturstein",
+   "text": "Prüfzeugnis Gesteinskörnung / CE (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichkies 0/8 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichkies 0/4 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichkies 0/16 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichsand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichsand 0/4 gewaschen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton trocken (Fertigmischung) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton CT-C20 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton CT-C25 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton CT-C30 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton Schnellestrich (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel Kalkzement (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel Zementputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel Maschinenputz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzsand 0/1 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzsand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzsand 0/3 gewaschen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand 0/2 gewaschen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand 0/1 (TÜV / DIN EN 1176, geprüft) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand Weiß / Quarz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand Sandkasten Sack 25 kg (nur Stück) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand 0/2 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand 0/4 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand / Verfüllsand ungewaschen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand Z0 (Hinweis Qualität) (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllkies 0/32 (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllboden / Lehm (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichkies liefern frei Baustelle (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichsand liefern frei Baustelle (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel liefern Silo (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "529"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand liefern Kipper (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "530"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand liefern Kipper (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "531"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen / einbringen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen 50 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "533"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen 65 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen 80 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen Verbund (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen auf Trennlage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrichbeton einbauen schwimmend (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich abziehen / glätten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich verdichten / Rüttelbohle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich glätten maschinell / Flügelglätter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich Randdämmstreifen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "542"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich Dehnungsfugen / Fugenprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich Bewehrung / Matte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich Nachbehandlung / Abdecken (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Estrich Oberfläche schleifen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel verarbeiten Handputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel verarbeiten Maschinenputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "548"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel verarbeiten Außenputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "549"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel verarbeiten Innenputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "550"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel verarbeiten Unterputz / Grundputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "551"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putzmörtel verarbeiten Oberputz / Reibeputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "552"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putz Armierung / Gewebe (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "553"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Putz Kantenschutz / Eckschiene (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "554"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand einbauen / verteilen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "555"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand einbauen Fallschutz 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "556"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand einbauen Sandkasten (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "557"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand Vlies / Trennlage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "558"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand Austausch / Auffrischung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "559"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Spielsand Entsorgung Altsand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "560"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand einbauen / verteilen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "561"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand einbauen lagenweise 30 cm (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "562"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand verdichten Rüttelplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "563"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand verdichten Walze (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "564"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand verdichten Stampfer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "565"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand Hohlräume verfüllen / Rohrgraben (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "566"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand Fundament / Mauer hinterfüllen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "567"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand Kellerverfüllung (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "568"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand Sandbett Pflaster / Platten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "569"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Füllsand Planum feinplanieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "570"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtungsprüfung / Plattendruckversuch (je Messpunkt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "571"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtungsprüfung Proctorversuch (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "572"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtungsprüfung Zuschlag Bodenart",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "573"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtung Rüttelplatte / Maschine (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "574"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtung Walze / Walzenzug (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "575"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtung Stampfer / Vibrationsstampfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "576"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Verdichtung Handverdichtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "577"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Kies / Sand einplanieren Bagger / Radlader (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "578"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Kies / Sand einplanieren Handarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "579"
+  },
+  {
+   "kat": "500 Einbau, Verdichtung und Estrichkies",
+   "text": "Kies / Sand einplanieren Kleingerät Minibagger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "580"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Sand: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Sand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Sand: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichsand: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichsand: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzsand: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzsand: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mauersand: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mauersand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mauersand: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Spielsand: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Spielsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Spielsand: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Füllsand: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Füllsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Füllsand: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kies: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kies: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kies: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichkies: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichkies: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichkies: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "624"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Betonkies: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "625"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Betonkies: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Betonkies: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Splitt: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Splitt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "629"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Splitt: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "630"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Schotter: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "631"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Schotter: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "632"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Schotter: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "633"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Granitsplitt: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "634"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Granitsplitt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "635"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Granitsplitt: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "636"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Basaltsplitt: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "637"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Basaltsplitt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "638"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Basaltsplitt: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "639"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Recyclingschotter: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "640"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Recyclingschotter: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "641"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Recyclingschotter: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "642"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Frostschutzmaterial: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "643"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Frostschutzmaterial: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "644"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Frostschutzmaterial: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "645"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mutterboden: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "646"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mutterboden: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "647"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mutterboden: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "648"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzmörtel: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "649"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzmörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "650"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzmörtel: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "651"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mauermörtel: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "652"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mauermörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "653"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mauermörtel: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "654"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichmörtel: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "655"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichmörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "656"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichmörtel: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "657"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Fugenmörtel: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "658"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Fugenmörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "659"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Fugenmörtel: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "660"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Trockenbeton: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "661"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Trockenbeton: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "662"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Trockenbeton: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "663"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Fertigbeton (Transportbeton): lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "664"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Fertigbeton (Transportbeton): Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "665"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Fertigbeton (Transportbeton): Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "666"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Gussasphalt: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "667"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Gussasphalt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "668"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Gussasphalt: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "669"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Asphalt Mischgut: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "670"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Asphalt Mischgut: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "671"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Asphalt Mischgut: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "672"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Zement: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "673"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Zement: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "674"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Zement: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "675"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kalk: lose Kipper bis 10 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "676"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kalk: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "677"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kalk: Selbstabholung ab Lager (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "678"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Sand: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "679"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Sand: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "680"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kies: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "681"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kies: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "682"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Splitt: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "683"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Splitt: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "684"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzmörtel: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "685"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Putzmörtel: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "686"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichmörtel: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "687"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Estrichmörtel: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "688"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Trockenbeton: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "689"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Trockenbeton: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "690"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Zement: Big Bag 1000 kg (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "691"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Zement: Sack 25 kg auf Palette (je Palette)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "692"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Silo Putzmörtel / Estrichmörtel (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "693"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Silozug Zement / Kalk (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "694"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Silo-Aufstellung / Rückholung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "695"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Silo-Standzeit (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "696"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Kran-LKW / Mitnahmestapler (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "697"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung per Förderband / Schleuderwagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "698"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Abladen von Hand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "699"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Abladen auf Baustelle erschwert (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "700"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung zu festem Termin / Zeitfenster (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Samstag / Sonntag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Express / Sofort (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Teilmengen / mehrere Abladestellen (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung mit Rückfracht / Abfuhr Aushub (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Wiegeschein / Lieferschein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Mindermengenzuschlag unter 5 t (je Lieferung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Frachtfreie Menge (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Wartezeit Entladung (je angefangene 10 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "600 Lieferung einzelner Baustoffe",
+   "text": "Lieferung Leerfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement CEM I 42,5 N (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement CEM I 52,5 R (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement CEM II / A-LL 32,5 (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement CEM II 42,5 N (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement CEM III (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement lose / Silozug (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "806"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement Big Bag (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "807"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Weißzement (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "808"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Schnellzement (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "809"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Tonerdeschmelzzement (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "810"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trasszement (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "811"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Kalkhydrat / Weißkalk (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "812"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Kalkhydrat lose (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "813"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Kalkputz / Sumpfkalk (Eimer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "814"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Branntkalk / Stückkalk (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "815"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Putzgips / Baugips (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "816"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Stuckgips / Modellgips (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "817"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Anhydrit / Binder (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "818"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Bitumen Voranstrich (Eimer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "819"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Bitumen Dickbeschichtung (Eimer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "820"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Betonzusatz / Dichtungsschlämme (Sack)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "821"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trockenbeton / Fertigbeton Sack (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "822"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trockenbeton / Fertigbeton Sack (Sack 40 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "823"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trockenbeton / Estrich Sack (Sack 40 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "824"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trockenbeton / Fundament Sack (Sack 40 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "825"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trockenbeton / Pfostenbeton schnell (Sack 25 kg)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "826"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Trockenbeton Big Bag (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "827"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Betonmischung Palette (je Palette)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "828"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Zement Palette 40 Sack (je Palette)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "829"
+  },
+  {
+   "kat": "800 Zement, Kalk und Bindemittel",
+   "text": "Mörtel Palette (je Palette)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "830"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Beratung / Mengenberechnung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Aufmaß / Massenermittlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Mengenrabatt / Staffelpreis",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Rückgabe Restmengen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "900 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr (kurzfristig abbestellt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}

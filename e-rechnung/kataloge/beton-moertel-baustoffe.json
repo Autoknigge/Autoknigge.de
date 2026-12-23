@@ -1,7 +1,7 @@
 {
  "format": "e-rechnung-katalog",
  "version": 1,
- "name": "Beton, Mörtel und Baustoffe",
+ "name": "Transportbeton und Betonpumpe",
  "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
  "positionen": [
   {
@@ -85,5276 +85,1764 @@
    "nr": "010"
   },
   {
-   "kat": "011 Anfahrt und Nebenkosten",
+   "kat": "050 Anfahrt und Nebenkosten",
    "text": "Anfahrt / Lieferung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "011"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Anfahrt Fahrmischer (je Fahrt)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "012"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Anfahrt Betonpumpe (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "013"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Fahrtkosten je km",
-   "einheit": "KMT",
-   "preis": 0,
-   "ust": 19,
-   "nr": "014"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Mindermengenzuschlag (je Lieferung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "015"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Mindermengenzuschlag unter 3 m³",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "016"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Wartezeit Fahrmischer (je angefangene 10 Min., über 30 Min. Entladezeit)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "017"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Standgebühr / Stillstand",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "018"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Leerfahrt / Rückfahrt (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "019"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Entladung auf Baustelle erschwert (Zuschlag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "020"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Zuschlag Kleinbaustelle / Zufahrt eng",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "021"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Zuschlag Sonntag / Feiertag",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "022"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Zuschlag Nacht",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "023"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Zuschlag Winterbau (Heizung, Zuschlag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "024"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Zuschlag Sommer / Kühlung",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "025"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Zuschlag Express / Kurzfristig",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "026"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Rückbau Restbeton / Entsorgung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "027"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Restmengenentsorgung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "028"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Waschwasser / Entsorgung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "029"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Betonpumpe Reinigung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "030"
-  },
-  {
-   "kat": "011 Anfahrt und Nebenkosten",
-   "text": "Genehmigung Sperrung / Halteverbot (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "031"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C8/10 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "040"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C12/15 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "041"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C16/20 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "042"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C20/25 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "043"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C25/30 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "044"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C30/37 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "045"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C35/45 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "046"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C40/50 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "047"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C45/55 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "048"
-  },
-  {
-   "kat": "040 Transportbeton Güteklassen",
-   "text": "Transportbeton C50/60 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "049"
-  },
-  {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XC1 (trocken, je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "050"
-  },
-  {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XC2 (nass, selten trocken, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "051"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XC3 (mäßige Feuchte, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Fahrmischer (je Fahrt)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "052"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XC4 (wechselnd nass und trocken, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Betonpumpe (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "053"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XD1 (Chlorid, je m³)",
-   "einheit": "LS",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
    "preis": 0,
    "ust": 19,
    "nr": "054"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XD2 (Chlorid, nass, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mindermengenzuschlag (je Lieferung)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "055"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XD3 (Chlorid, wechselnd, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mindermengenzuschlag unter 3 m³",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "056"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XS1 (Meeresluft, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Wartezeit Fahrmischer (je angefangene 10 Min., über 30 Min. Entladezeit)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "057"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XS2 (Meerwasser, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Standgebühr / Stillstand",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "058"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XS3 (Meerwasser, Spritzzone, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Leerfahrt / Rückfahrt (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "059"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XF1 (Frost, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entladung auf Baustelle erschwert (Zuschlag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "060"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XF2 (Frost, Taumittel, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinbaustelle / Zufahrt eng",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "061"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XF3 (Frost, hohe Wassersättigung, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Sonntag / Feiertag",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "062"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XF4 (Frost, Taumittel, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Nacht",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "063"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XA1 (chemischer Angriff, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Winterbau (Heizung, Zuschlag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "064"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XA2 (chemischer Angriff, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Sommer / Kühlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "065"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XA3 (chemischer Angriff, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Express / Kurzfristig",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "066"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XM1 (Verschleiß, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Rückbau Restbeton / Entsorgung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "067"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XM2 (Verschleiß, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Restmengenentsorgung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "068"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton XM3 (Verschleiß, je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Waschwasser / Entsorgung (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "069"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton WU / wasserundurchlässig (je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Betonpumpe Reinigung (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "070"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton WU Weiße Wanne (je m³)",
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Genehmigung Sperrung / Halteverbot (Weiterberechnung)",
    "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "071"
   },
   {
-   "kat": "050 Transportbeton Expositionsklassen",
-   "text": "Beton WA / Wasserbau (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "072"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Beton Konsistenz F1 (steif, je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "073"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Beton Konsistenz F2 (plastisch, je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "074"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Beton Konsistenz F3 (weich, je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "075"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Beton Konsistenz F4 (sehr weich, je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "076"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Beton Konsistenz F5 / F6 (fließfähig, je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "077"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Fließbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "078"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Selbstverdichtender Beton SVB (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "079"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Pumpbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "080"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Estrichbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "081"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Magerbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "082"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Unterbeton / Sauberkeitsschicht (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "083"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Sichtbeton SB1 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "084"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Sichtbeton SB2 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "085"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Sichtbeton SB3 / SB4 (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "086"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Leichtbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "087"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Schwerbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "088"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Faserbeton / Stahlfaserbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "089"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Kunststofffaserbeton / PP-Fasern (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "090"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Dünnbettbeton / Feinbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "091"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Spritzbeton / Torkretbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "092"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Unterwasserbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "093"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Rollbeton / Walzbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "094"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Betonwarenbeton / erdfeucht (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "095"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Straßenbeton / Verkehrsbeton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "096"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Hochfester Beton C55 und höher (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "097"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Ultrahochfester Beton UHPC (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "098"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Recyclingbeton / R-Beton (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "099"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Klimaschonender Beton / CO₂-reduziert (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "100"
-  },
-  {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Zementarmer Beton / Hüttensandbeton (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C8/10 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "101"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Farbiger Beton (Pigment, je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C12/15 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "102"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Weißer Beton / Weißzement (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C16/20 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "103"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Dämmbeton / Porenbeton-Mischung (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C20/25 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "104"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Strahlenschutzbeton (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C25/30 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "105"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Drainbeton / Filterbeton (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C30/37 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "106"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Betonhaftbrücke / Haftvermittler (Pauschale)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C35/45 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "107"
   },
   {
-   "kat": "073 Konsistenz und Sonderbetone",
-   "text": "Prüfbeton / Probekörper (Stück)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C40/50 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "108"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Betonverflüssiger BV (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C45/55 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "109"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Fließmittel FM (je m³)",
+   "kat": "100 Transportbeton Güteklassen",
+   "text": "Transportbeton C50/60 (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "110"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Verzögerer VZ (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XC1 (trocken, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "111"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Beschleuniger BE (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XC2 (nass, selten trocken, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "112"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Luftporenbildner LP (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XC3 (mäßige Feuchte, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "113"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Dichtungsmittel DM / wasserdicht (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XC4 (wechselnd nass und trocken, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "114"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Stabilisierer ST (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XD1 (Chlorid, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "115"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Schwindreduzierer (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XD2 (Chlorid, nass, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "116"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Rostschutz / Korrosionsinhibitor (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XD3 (Chlorid, wechselnd, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "117"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Frostschutzmittel Beton (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XS1 (Meeresluft, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "118"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Wintermittel / Frostschutz Frischbeton (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XS2 (Meerwasser, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "119"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Pumphilfe / Pumpmittel (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XS3 (Meerwasser, Spritzzone, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "120"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Faserzusatz (Stahlfasern, je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XF1 (Frost, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "121"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Faserzusatz (PP, je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XF2 (Frost, Taumittel, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "122"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Farbzusatz / Pigment (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XF3 (Frost, hohe Wassersättigung, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "123"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Flugasche (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XF4 (Frost, Taumittel, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "124"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Silikastaub / Microsilica (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XA1 (chemischer Angriff, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "125"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Hüttensandmehl (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XA2 (chemischer Angriff, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "126"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Trass (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XA3 (chemischer Angriff, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "127"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Kalksteinmehl (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XM1 (Verschleiß, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "128"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Abbindeverzögerer Sichtbeton (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XM2 (Verschleiß, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "129"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Entschalungsmittel (Liter)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton XM3 (Verschleiß, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "130"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Nachbehandlungsmittel / Curing (je m²)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton WU / wasserundurchlässig (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "131"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Betonkosmetik / Oberflächenhärter (je m²)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton WU Weiße Wanne (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "132"
   },
   {
-   "kat": "109 Zusatzmittel und Zusatzstoffe",
-   "text": "Zusatzmittel nach Wunsch (je m³)",
+   "kat": "111 Transportbeton Expositionsklassen",
+   "text": "Beton WA / Wasserbau (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "133"
   },
   {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 24 m (Stunde)",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Beton Konsistenz F1 (steif, je m³)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "140"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 32 m (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "141"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 36–42 m (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "142"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 52 m und mehr (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "143"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 24 m (Pauschale je Einsatz)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "144"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 32 m (Pauschale je Einsatz)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "145"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 36–42 m (Pauschale je Einsatz)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "146"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Auto 52 m und mehr (Pauschale je Einsatz)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "147"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Anfahrt / Abfahrt",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "148"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Mindestmietzeit (3 Std., Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "149"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Wartezeit (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "150"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Schlauchverlängerung / Endschlauch (je Meter)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "151"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Rohrleitung / Steigleitung (je Meter)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "152"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Rohrverlegung Gebäude (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "153"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Anschlussleitung (je Meter)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "154"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Reinigung / Ausspülen",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "155"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Pumpmenge (je m³ gepumpt)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "156"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe stationär / Elektropumpe (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "157"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Anhängerpumpe / Kleinpumpe (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "158"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Estrichpumpe (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "159"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Beton-Schlauchführung / Einweiser (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "160"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Pumpenzuschlag kleine Menge",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "161"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Zuschlag Nacht / Wochenende",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "162"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Straßensperrung (Weiterberechnung)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "163"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Aufstellfläche Sicherung (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "164"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonpumpe Stützplatten / Unterlegplatten (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "165"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonkübel / Kran (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "166"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonkübel Krankübel (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "167"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonrutsche / Förderband (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "168"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonverteilermast / Verteilermast Zuschlag",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "169"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonverdichtung Rüttler (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "170"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Rüttelflasche / Innenrüttler (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "171"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Rütteltisch / Plattenrüttler (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "172"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Einbauhilfe / Betonierer (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "173"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Beton einbauen / einbringen (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "174"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Beton verdichten und abziehen (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "175"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonoberfläche glätten / Flügelglätter (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "176"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonoberfläche besenstrich / Waschbeton (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "177"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Betonoberfläche Nachbehandlung / Abdecken (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "178"
-  },
-  {
-   "kat": "140 Betonpumpe und Einbau",
-   "text": "Beton schneiden / Fugen schneiden (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "179"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Streichmasse / Verkehrsflächen (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "180"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Estrich (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "181"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Estrich 25 mm (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "182"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Estrich 30–35 mm (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "183"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Estrich 40 mm (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "184"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Schutzschicht / Brücke (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "185"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Industriebelag / Hof (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "186"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Dachterrasse / Parkdeck (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "187"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Bitumenbahn-Abdichtung (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "188"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Handeinbau (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "189"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Maschineneinbau (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "190"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt aufbrechen / entfernen (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "191"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Reparatur / Ausbesserung (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "192"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Fugen / Randanschluss (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "193"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Kocher / Maschine (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "194"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Transport / Lieferung (je Fahrt)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "195"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Bitumen / Lieferung (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "196"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut AC 8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "197"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut AC 11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "198"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut AC 16 Binder (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "199"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut AC 22 Trag (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "200"
-  },
-  {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut SMA (je 1000 kg)",
-   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "201"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut Kaltmischgut (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Beton Konsistenz F2 (plastisch, je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "202"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Mischgut Sack (25 kg)",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Beton Konsistenz F3 (weich, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "203"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Asphalt Recycling-Granulat (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Beton Konsistenz F4 (sehr weich, je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "204"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Bitumenemulsion / Haftkleber (Liter)",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Beton Konsistenz F5 / F6 (fließfähig, je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "205"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Bitumen Voranstrich (Liter)",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Fließbeton (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "206"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Bitumen Dichtungsbahn (Rolle)",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Selbstverdichtender Beton SVB (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "207"
   },
   {
-   "kat": "180 Gussasphalt und Asphalt",
-   "text": "Gussasphalt Zuschlag Kleinmengen",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Pumpbeton (je m³)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "208"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Kalkzement (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Estrichbeton (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Magerbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "210"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Kalkputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Unterbeton / Sauberkeitsschicht (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "211"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Zementputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Sichtbeton SB1 (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "212"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Gipsputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Sichtbeton SB2 (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "213"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Leichtputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Sichtbeton SB3 / SB4 (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "214"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Sanierputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Leichtbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "215"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Wärmedämmputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Schwerbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "216"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Maschinenputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Faserbeton / Stahlfaserbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "217"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Handputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Kunststofffaserbeton / PP-Fasern (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "218"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Oberputz / Edelputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Dünnbettbeton / Feinbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "219"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Kratzputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Spritzbeton / Torkretbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "220"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Rieselputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Unterwasserbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "221"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Unterputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Rollbeton / Walzbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "222"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Innenputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Betonwarenbeton / erdfeucht (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "223"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Außenputz (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Straßenbeton / Verkehrsbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "224"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Silo (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Hochfester Beton C55 und höher (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "225"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Big Bag (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Ultrahochfester Beton UHPC (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "226"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Putzmörtel Sack 25 kg (Stück)",
-   "einheit": "C62",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Recyclingbeton / R-Beton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "227"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mauermörtel M5 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Klimaschonender Beton / CO₂-reduziert (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "228"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mauermörtel M10 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Zementarmer Beton / Hüttensandbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "229"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mauermörtel M15 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Farbiger Beton (Pigment, je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "230"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mauermörtel Leichtmörtel (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Weißer Beton / Weißzement (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "231"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mauermörtel Dünnbettmörtel (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Dämmbeton / Porenbeton-Mischung (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "232"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mauermörtel Sack 25 kg (Stück)",
-   "einheit": "C62",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Strahlenschutzbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "233"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel CT-C25 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Drainbeton / Filterbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "234"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel CT-C30 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Betonhaftbrücke / Haftvermittler (Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "235"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel Fließestrich (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "200 Konsistenz und Sonderbetone",
+   "text": "Prüfbeton / Probekörper (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "236"
   },
   {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel Schnellestrich (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "237"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel Fertigestrich / Silo (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "238"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel Zementestrich (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "239"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel Anhydritestrich (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "240"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Estrichmörtel Sack 25 kg (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "241"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Fugenmörtel (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "242"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Fugenmörtel Sack 25 kg (Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "243"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Vergussmörtel / Vergussbeton (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "244"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Vergussmörtel Sack (Stück)",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Betonverflüssiger BV (je m³)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "245"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Reparaturmörtel / Betonersatz (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "246"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Reparaturmörtel Sack (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "247"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Haftmörtel / Haftbrücke (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "248"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Spachtelmasse / Feinspachtel (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "249"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Klebemörtel Fliesen (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "250"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Klebemörtel Naturstein (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "251"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Klebemörtel WDVS (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "252"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Armierungsmörtel (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "253"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Betonkosmetik / Ausbesserungsmörtel (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "254"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Trasszementmörtel / Sichtmauerwerk (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "255"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Zementschlämme / Dichtschlämme (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "256"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Silo-Anlieferung Mörtel (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "257"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Silo-Miete Mörtel (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "258"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Silo-Miete Mörtel (je Woche)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "259"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mörtelmischer / Mischer-Miete (je Tag)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "260"
-  },
-  {
-   "kat": "210 Mörtel und Putz",
-   "text": "Mörtelpumpe / Putzmaschine (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "261"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Sand 0/2 gewaschen (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "270"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Sand 0/4 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "271"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Sand 0/4 gewaschen (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "272"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Mauersand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "273"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Putzsand 0/1 / 0/2 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "274"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Estrichsand 0/4 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "275"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Pflastersand / Splittbett 0/2 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "276"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Spielsand / Sandkasten (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "277"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Quarzsand / Filtersand (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "278"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Reitplatzsand / Sport (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "279"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Sand Bett / Rohrbettung 0/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "280"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kies 2/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "281"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kies 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "282"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kies 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "283"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kies 32/63 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "284"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Rundkies / Zierkies 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "285"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Rundkies / Zierkies 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "286"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kiessand 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "287"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kiessand 0/45 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "288"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Betonkies 0/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "289"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Betonkies 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "290"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Edelsplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "291"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Edelsplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "292"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Edelsplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "293"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Edelsplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "294"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Edelsplitt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "295"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Splitt 0/5 / Brechsand (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "296"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Splitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "297"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Splitt 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "298"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Splitt 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "299"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schotter 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "300"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schotter 0/45 (je 1000 kg)",
-   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "301"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schotter 0/56 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Fließmittel FM (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "302"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schotter 32/56 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Verzögerer VZ (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "303"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schotter 40/80 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Beschleuniger BE (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "304"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schotter 63/150 / Wasserbausteine (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Luftporenbildner LP (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "305"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Schottertragschicht 0/32 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Dichtungsmittel DM / wasserdicht (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "306"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Frostschutzkies 0/32 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Stabilisierer ST (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "307"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Frostschutzschotter 0/45 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Schwindreduzierer (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "308"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Recyclingschotter RC 0/32 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Rostschutz / Korrosionsinhibitor (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "309"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Recyclingschotter RC 0/45 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Frostschutzmittel Beton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "310"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Recyclingschotter RC 0/56 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Wintermittel / Frostschutz Frischbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "311"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Recycling-Mineralgemisch (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Pumphilfe / Pumpmittel (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "312"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Granulat / Brechsand (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Faserzusatz (Stahlfasern, je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "313"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Lavasand / Lavasplitt (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Faserzusatz (PP, je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "314"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Basaltsplitt / Basaltschotter (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Farbzusatz / Pigment (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "315"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Granitsplitt / Granitschotter (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Flugasche (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "316"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Kalksteinsplitt / Kalkschotter (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Silikastaub / Microsilica (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "317"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Muschelkalk / Dolomitsplitt (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Hüttensandmehl (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "318"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Mutterboden / Oberboden (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Trass (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "319"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Füllsand / Verfüllsand (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Kalksteinmehl (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "320"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Füllboden / Lehm (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Abbindeverzögerer Sichtbeton (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "321"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Bruchsteine / Mauersteine (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Entschalungsmittel (Liter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "322"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Findlinge / Steine groß (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Nachbehandlungsmittel / Curing (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "323"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Drainkies 8/16 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Betonkosmetik / Oberflächenhärter (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "324"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Dränagekies / Filterkies (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "300 Zusatzmittel und Zusatzstoffe",
+   "text": "Zusatzmittel nach Wunsch (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "325"
   },
   {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Vlies / Trennvlies (je m²)",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 24 m (Stunde)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "326"
-  },
-  {
-   "kat": "270 Sand, Kies und Zuschläge",
-   "text": "Zuschlagstoffe nach Wunsch (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "327"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 0/2 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "328"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 0/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "329"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "330"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "331"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "332"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "333"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "334"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 22/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "335"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitsplitt 32/45 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "336"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitschotter 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "337"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitschotter 0/45 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "338"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitschotter 0/56 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "339"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitschotter 32/56 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "340"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitschotter 45/90 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "341"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Granitschotter 63/125 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "342"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 0/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "343"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "344"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "345"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "346"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "347"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "348"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltsplitt 22/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "349"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltschotter 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "350"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltschotter 0/45 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "351"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltschotter 32/56 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "352"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Basaltschotter 45/90 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "353"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinsplitt 0/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "354"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinsplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "355"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinsplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "356"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinsplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "357"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinsplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "358"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinsplitt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "359"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinschotter 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "360"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinschotter 0/45 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "361"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kalksteinschotter 32/56 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "362"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackesplitt 0/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "363"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackesplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "364"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackesplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "365"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackesplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "366"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackesplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "367"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackesplitt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "368"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackeschotter 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "369"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackeschotter 0/45 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "370"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Diabas-/Grauwackeschotter 32/56 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "371"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Quarzitsplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "372"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Quarzitsplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "373"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Quarzitsplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "374"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Quarzitsplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "375"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Porphyrsplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "376"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Porphyrsplitt 5/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "377"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Porphyrsplitt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "378"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Porphyrsplitt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "379"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Porphyrsplitt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "380"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Rheinkies 0/8 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "381"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Rheinkies 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "382"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Rheinkies 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "383"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Moränenkies / Gletscherkies 0/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "384"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Moränenkies / Gletscherkies 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "385"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Weiß / Marmor 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "386"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Weiß / Marmor 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "387"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Anthrazit / Basalt 8/11 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "388"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Anthrazit / Basalt 11/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "389"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Anthrazit / Basalt 16/22 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "390"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Rot / Porphyr 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "391"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Rot / Porphyr 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "392"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Grau / Granit 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "393"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Grau / Granit 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "394"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Gelb / Dolomit 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "395"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Gelb / Dolomit 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "396"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Grün / Serpentin 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "397"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Grün / Serpentin 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "398"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Beige / Kalkstein 8/16 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "399"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Ziersplitt Beige / Kalkstein 16/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "400"
-  },
-  {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Packlage / Steinschüttung 100/300 (je 1000 kg)",
-   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "401"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Steinschlichtung / Wasserbausteine 200/500 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 32 m (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "402"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Wasserbaustein / Böschungssicherung LMB 5/40 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 36–42 m (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "403"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Wasserbaustein / Böschungssicherung LMB 10/60 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 52 m und mehr (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "404"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Wasserbaustein / Böschungssicherung CP 90/250 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 24 m (Pauschale je Einsatz)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "405"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Gleisschotter 31,5/63 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 32 m (Pauschale je Einsatz)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "406"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Gleisschotter Basalt (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 36–42 m (Pauschale je Einsatz)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "407"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Mineralbeton 0/32 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Auto 52 m und mehr (Pauschale je Einsatz)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "408"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Mineralbeton 0/45 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Anfahrt / Abfahrt",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "409"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Gabionenstein / Füllstein 40/80 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Mindestmietzeit (3 Std., Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "410"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Gabionenstein / Füllstein 80/120 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Wartezeit (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "411"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Gabionenstein / Füllstein 120/200 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Schlauchverlängerung / Endschlauch (je Meter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "412"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Pflasterbettung Splitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Rohrleitung / Steigleitung (je Meter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "413"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Pflasterbettung Splitt 1/3 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Rohrverlegung Gebäude (Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "414"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Pflasterbettung Brechsand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Anschlussleitung (je Meter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "415"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Pflasterbettung Granitbrechsand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Reinigung / Ausspülen",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "416"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Fugensplitt 1/3 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Pumpmenge (je m³ gepumpt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "417"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Fugensplitt 2/5 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe stationär / Elektropumpe (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "418"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Kabelsand / Rohrsand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Anhängerpumpe / Kleinpumpe (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "419"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Verfüllmaterial / Boden Z0 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Estrichpumpe (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "420"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter lose ab Lager (Selbstabholung, je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Beton-Schlauchführung / Einweiser (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "421"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Anlieferung Kipper (je Fahrt)",
-   "einheit": "C62",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Pumpenzuschlag kleine Menge",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "422"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Anlieferung Sattelkipper / Schubboden (je Fahrt)",
-   "einheit": "C62",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Zuschlag Nacht / Wochenende",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "423"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Anlieferung Big Bag (je Big Bag)",
-   "einheit": "C62",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Straßensperrung (Weiterberechnung)",
+   "einheit": "LS",
    "preis": 0,
-   "ust": 19,
+   "ust": 0,
    "nr": "424"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Anlieferung Sack 25 kg (Stück)",
-   "einheit": "C62",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Aufstellfläche Sicherung (Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "425"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Anlieferung Palette (je Palette)",
-   "einheit": "C62",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonpumpe Stützplatten / Unterlegplatten (Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "426"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Einbau / Einplanieren (je m²)",
-   "einheit": "MTK",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonkübel / Kran (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "427"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Einbau / Verdichten (je m²)",
-   "einheit": "MTK",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonkübel Krankübel (je Tag)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "428"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Schotter Einbau lagenweise / Planum (je m³)",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonrutsche / Förderband (je Tag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "429"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Splitt Einbau / Verteilen (je m²)",
-   "einheit": "MTK",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonverteilermast / Verteilermast Zuschlag",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "430"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Splitt Aufschüttung / Ausfahrt (je m³)",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonverdichtung Rüttler (Stunde)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "431"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Zuschlag Staffelung / Kleinmengen (je Lieferung)",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Rüttelflasche / Innenrüttler (je Tag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "432"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Zuschlag Lieferung Samstag / Express",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Rütteltisch / Plattenrüttler (je Tag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "433"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Wiegeschein / Wägekarte (Pauschale)",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Einbauhilfe / Betonierer (Stunde)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "434"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Güteprüfung Körnung / Siebanalyse (je Probe)",
-   "einheit": "C62",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Beton einbauen / einbringen (je m³)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "435"
   },
   {
-   "kat": "328 Schotter, Splitt und Naturstein",
-   "text": "Prüfzeugnis Gesteinskörnung / CE (Pauschale)",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Beton verdichten und abziehen (je m²)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "436"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichkies 0/8 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonoberfläche glätten / Flügelglätter (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "437"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichkies 0/4 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonoberfläche besenstrich / Waschbeton (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "438"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichkies 0/16 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Betonoberfläche Nachbehandlung / Abdecken (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "439"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichsand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "400 Betonpumpe und Einbau",
+   "text": "Beton schneiden / Fugen schneiden (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "440"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichsand 0/4 gewaschen (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "441"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton trocken (Fertigmischung) (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "442"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton CT-C20 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "443"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton CT-C25 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "444"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton CT-C30 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "445"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton Schnellestrich (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "446"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel Kalkzement (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "447"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel Zementputz (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "448"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel Maschinenputz (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "449"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzsand 0/1 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "450"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzsand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "451"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzsand 0/3 gewaschen (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "452"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand 0/2 gewaschen (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "453"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand 0/1 (TÜV / DIN EN 1176, geprüft) (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "454"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand Weiß / Quarz (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "455"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand Sandkasten Sack 25 kg (nur Stück) (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "456"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand 0/2 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "457"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand 0/4 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "458"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand / Verfüllsand ungewaschen (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "459"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand Z0 (Hinweis Qualität) (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "460"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllkies 0/32 (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "461"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllboden / Lehm (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "462"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichkies liefern frei Baustelle (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "463"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichsand liefern frei Baustelle (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "464"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel liefern Silo (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "465"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand liefern Kipper (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "466"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand liefern Kipper (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "467"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen / einbringen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "468"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen 50 mm (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "469"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen 65 mm (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "470"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen 80 mm (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "471"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen Verbund (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "472"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen auf Trennlage (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "473"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrichbeton einbauen schwimmend (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "474"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich abziehen / glätten (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "475"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich verdichten / Rüttelbohle (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "476"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich glätten maschinell / Flügelglätter (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "477"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich Randdämmstreifen (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "478"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich Dehnungsfugen / Fugenprofil (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "479"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich Bewehrung / Matte (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "480"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich Nachbehandlung / Abdecken (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "481"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Estrich Oberfläche schleifen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "482"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel verarbeiten Handputz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "483"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel verarbeiten Maschinenputz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "484"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel verarbeiten Außenputz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "485"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel verarbeiten Innenputz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "486"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel verarbeiten Unterputz / Grundputz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "487"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putzmörtel verarbeiten Oberputz / Reibeputz (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "488"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putz Armierung / Gewebe (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "489"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Putz Kantenschutz / Eckschiene (je lfm)",
-   "einheit": "MTR",
-   "preis": 0,
-   "ust": 19,
-   "nr": "490"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand einbauen / verteilen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "491"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand einbauen Fallschutz 30 cm (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "492"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand einbauen Sandkasten (je Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "493"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand Vlies / Trennlage (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "494"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand Austausch / Auffrischung (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "495"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Spielsand Entsorgung Altsand (Weiterberechnung)",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Streichmasse / Verkehrsflächen (je m²)",
    "einheit": "LS",
-   "preis": 0,
-   "ust": 0,
-   "nr": "496"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand einbauen / verteilen (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "497"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand einbauen lagenweise 30 cm (je m³)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "498"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand verdichten Rüttelplatte (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "499"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand verdichten Walze (je m²)",
-   "einheit": "MTK",
-   "preis": 0,
-   "ust": 19,
-   "nr": "500"
-  },
-  {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand verdichten Stampfer (je m²)",
-   "einheit": "MTK",
    "preis": 0,
    "ust": 19,
    "nr": "501"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand Hohlräume verfüllen / Rohrgraben (je lfm)",
-   "einheit": "MTR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Estrich (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "502"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand Fundament / Mauer hinterfüllen (je lfm)",
-   "einheit": "MTR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Estrich 25 mm (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "503"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand Kellerverfüllung (je m³)",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Estrich 30–35 mm (je m²)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "504"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand Sandbett Pflaster / Platten (je m²)",
-   "einheit": "MTK",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Estrich 40 mm (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "505"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Füllsand Planum feinplanieren (je m²)",
-   "einheit": "MTK",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Schutzschicht / Brücke (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "506"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtungsprüfung / Plattendruckversuch (je Messpunkt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Industriebelag / Hof (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "507"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtungsprüfung Proctorversuch (je Probe)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Dachterrasse / Parkdeck (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "508"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtungsprüfung Zuschlag Bodenart",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Bitumenbahn-Abdichtung (je m²)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "509"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtung Rüttelplatte / Maschine (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Handeinbau (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "510"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtung Walze / Walzenzug (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Maschineneinbau (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "511"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtung Stampfer / Vibrationsstampfer (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt aufbrechen / entfernen (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "512"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Verdichtung Handverdichtung (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Reparatur / Ausbesserung (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "513"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Kies / Sand einplanieren Bagger / Radlader (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Fugen / Randanschluss (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "514"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Kies / Sand einplanieren Handarbeit (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Kocher / Maschine (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "515"
   },
   {
-   "kat": "437 Einbau, Verdichtung und Estrichkies",
-   "text": "Kies / Sand einplanieren Kleingerät Minibagger (Stunde)",
-   "einheit": "HUR",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Transport / Lieferung (je Fahrt)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "516"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Sand: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Bitumen / Lieferung (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "517"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Sand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut AC 8 (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "518"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Sand: Selbstabholung ab Lager (je 1000 kg)",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut AC 11 (je 1000 kg)",
    "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "519"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichsand: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut AC 16 Binder (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "520"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut AC 22 Trag (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "521"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichsand: Selbstabholung ab Lager (je 1000 kg)",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut SMA (je 1000 kg)",
    "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "522"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzsand: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut Kaltmischgut (je 1000 kg)",
+   "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "523"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Mischgut Sack (25 kg)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "524"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzsand: Selbstabholung ab Lager (je 1000 kg)",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Asphalt Recycling-Granulat (je 1000 kg)",
    "einheit": "KGM",
    "preis": 0,
    "ust": 19,
    "nr": "525"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mauersand: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Bitumenemulsion / Haftkleber (Liter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "526"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mauersand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Bitumen Voranstrich (Liter)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "527"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mauersand: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Bitumen Dichtungsbahn (Rolle)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "528"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Spielsand: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
+   "kat": "500 Gussasphalt und Asphalt",
+   "text": "Gussasphalt Zuschlag Kleinmengen",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "529"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Spielsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "530"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Spielsand: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "531"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Füllsand: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "532"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Füllsand: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "533"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Füllsand: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "534"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kies: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "535"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kies: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "536"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kies: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "537"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichkies: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "538"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichkies: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "539"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichkies: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "540"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Betonkies: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "541"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Betonkies: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "542"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Betonkies: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "543"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Splitt: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "544"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Splitt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "545"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Splitt: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "546"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Schotter: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "547"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Schotter: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "548"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Schotter: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "549"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Granitsplitt: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "550"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Granitsplitt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "551"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Granitsplitt: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "552"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Basaltsplitt: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "553"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Basaltsplitt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "554"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Basaltsplitt: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "555"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Recyclingschotter: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "556"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Recyclingschotter: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "557"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Recyclingschotter: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "558"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Frostschutzmaterial: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "559"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Frostschutzmaterial: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "560"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Frostschutzmaterial: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "561"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mutterboden: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "562"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mutterboden: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "563"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mutterboden: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "564"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzmörtel: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "565"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzmörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "566"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzmörtel: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "567"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mauermörtel: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "568"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mauermörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "569"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mauermörtel: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "570"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichmörtel: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "571"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichmörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "572"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichmörtel: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "573"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Fugenmörtel: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "574"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Fugenmörtel: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "575"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Fugenmörtel: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "576"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Trockenbeton: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "577"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Trockenbeton: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "578"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Trockenbeton: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "579"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Fertigbeton (Transportbeton): lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "580"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Fertigbeton (Transportbeton): Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "581"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Fertigbeton (Transportbeton): Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "582"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Gussasphalt: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "583"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Gussasphalt: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "584"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Gussasphalt: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "585"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Asphalt Mischgut: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "586"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Asphalt Mischgut: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "587"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Asphalt Mischgut: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "588"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Zement: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "589"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Zement: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "590"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Zement: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "591"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kalk: lose Kipper bis 10 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "592"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kalk: Sattelkipper / Schubboden bis 26 t (je Fahrt)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "593"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kalk: Selbstabholung ab Lager (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "594"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Sand: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "595"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Sand: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "596"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kies: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "597"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kies: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "598"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Splitt: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "599"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Splitt: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "600"
-  },
-  {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzmörtel: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Stütze (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "601"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Putzmörtel: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Wand (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "602"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichmörtel: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Decke / Filigrandecke (je m²)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "603"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Estrichmörtel: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Treppe (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "604"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Trockenbeton: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Balkonplatte (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "605"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Trockenbeton: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Fundament / Köcher (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "606"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Zement: Big Bag 1000 kg (je Stück)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Garage (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "607"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Zement: Sack 25 kg auf Palette (je Palette)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertigteil Keller / Fertigkeller (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "608"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Silo Putzmörtel / Estrichmörtel (je Fahrt)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonrohr / Betonrohr DN 300 (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "609"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Silozug Zement / Kalk (je Fahrt)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonrohr DN 500 (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "610"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Silo-Aufstellung / Rückholung (Pauschale)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonrohr DN 800 (je lfm)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "611"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Silo-Standzeit (je Tag)",
-   "einheit": "DAY",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonrohr DN 1000 (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "612"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Kran-LKW / Mitnahmestapler (je Fahrt)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonschacht / Schachtring (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "613"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung per Förderband / Schleuderwagen (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonschachtabdeckung / Konus (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "614"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Abladen von Hand (Stunde)",
-   "einheit": "HUR",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonbordstein (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "615"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Abladen auf Baustelle erschwert (Zuschlag)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonrandstein (je lfm)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "616"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung zu festem Termin / Zeitfenster (Zuschlag)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonrinne / Rinnenstein (je lfm)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "617"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Samstag / Sonntag (Zuschlag)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonplatten / Gehwegplatten (je m²)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "618"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Express / Sofort (Zuschlag)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonpflaster (je m²)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "619"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Teilmengen / mehrere Abladestellen (Zuschlag)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Rasengittersteine (je m²)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "620"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung mit Rückfracht / Abfuhr Aushub (je Fahrt)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonpalisade (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "621"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Wiegeschein / Lieferschein (Pauschale)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonblockstein / Mauerstein (Stück)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "622"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Mindermengenzuschlag unter 5 t (je Lieferung)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "L-Stein / Winkelstützmauer (Stück)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "623"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Frachtfreie Menge (Hinweis)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonzaun / Betonzaunpfosten (Stück)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "624"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Wartezeit Entladung (je angefangene 10 Min.)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfundament Pfosten (Stück)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "625"
   },
   {
-   "kat": "517 Lieferung einzelner Baustoffe",
-   "text": "Lieferung Leerfahrt (Pauschale)",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonbrunnenring / Betonring (Stück)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "626"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement CEM I 42,5 N (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonsockel / Betonklotz (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "627"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement CEM I 52,5 R (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betontreppe / Stufen (je Stufe)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "628"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement CEM II / A-LL 32,5 (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonschwelle / Leitwand / Leitelement (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "629"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement CEM II 42,5 N (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonbarriere / Verkehrsbarriere (je lfm)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "630"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement CEM III (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Beton-Wassertank / Zisterne (Stück)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "631"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement lose / Silozug (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonfertiggarage (Pauschale)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "632"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement Big Bag (je 1000 kg)",
-   "einheit": "KGM",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Betonkeller (Hinweis, Einzelangebot)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "633"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Weißzement (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Montage Fertigteile Kran (Stunde)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "634"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Schnellzement (Sack 25 kg)",
-   "einheit": "C62",
+   "kat": "600 Fertigteile und Betonwaren",
+   "text": "Transport Fertigteile (Schwertransport)",
+   "einheit": "LS",
    "preis": 0,
    "ust": 19,
    "nr": "635"
   },
   {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Tonerdeschmelzzement (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "636"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trasszement (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "637"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Kalkhydrat / Weißkalk (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "638"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Kalkhydrat lose (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "639"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Kalkputz / Sumpfkalk (Eimer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "640"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Branntkalk / Stückkalk (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "641"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Putzgips / Baugips (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "642"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Stuckgips / Modellgips (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "643"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Anhydrit / Binder (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "644"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Bitumen Voranstrich (Eimer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "645"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Bitumen Dickbeschichtung (Eimer)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "646"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Betonzusatz / Dichtungsschlämme (Sack)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "647"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trockenbeton / Fertigbeton Sack (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "648"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trockenbeton / Fertigbeton Sack (Sack 40 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "649"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trockenbeton / Estrich Sack (Sack 40 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "650"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trockenbeton / Fundament Sack (Sack 40 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "651"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trockenbeton / Pfostenbeton schnell (Sack 25 kg)",
-   "einheit": "C62",
-   "preis": 0,
-   "ust": 19,
-   "nr": "652"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Trockenbeton Big Bag (je 1000 kg)",
-   "einheit": "KGM",
-   "preis": 0,
-   "ust": 19,
-   "nr": "653"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Betonmischung Palette (je Palette)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "654"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Zement Palette 40 Sack (je Palette)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "655"
-  },
-  {
-   "kat": "627 Zement, Kalk und Bindemittel",
-   "text": "Mörtel Palette (je Palette)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "656"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Stütze (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "660"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Wand (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "661"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Decke / Filigrandecke (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "662"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Treppe (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "663"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Balkonplatte (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "664"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Fundament / Köcher (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "665"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Garage (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "666"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertigteil Keller / Fertigkeller (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "667"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonrohr / Betonrohr DN 300 (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "668"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonrohr DN 500 (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "669"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonrohr DN 800 (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "670"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonrohr DN 1000 (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "671"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonschacht / Schachtring (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "672"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonschachtabdeckung / Konus (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "673"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonbordstein (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "674"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonrandstein (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "675"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonrinne / Rinnenstein (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "676"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonplatten / Gehwegplatten (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "677"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonpflaster (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "678"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Rasengittersteine (je m²)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "679"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonpalisade (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "680"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonblockstein / Mauerstein (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "681"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "L-Stein / Winkelstützmauer (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "682"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonzaun / Betonzaunpfosten (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "683"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfundament Pfosten (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "684"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonbrunnenring / Betonring (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "685"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonsockel / Betonklotz (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "686"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betontreppe / Stufen (je Stufe)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "687"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonschwelle / Leitwand / Leitelement (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "688"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonbarriere / Verkehrsbarriere (je lfm)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "689"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Beton-Wassertank / Zisterne (Stück)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "690"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonfertiggarage (Pauschale)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "691"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Betonkeller (Hinweis, Einzelangebot)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "692"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Montage Fertigteile Kran (Stunde)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "693"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
-   "text": "Transport Fertigteile (Schwertransport)",
-   "einheit": "LS",
-   "preis": 0,
-   "ust": 19,
-   "nr": "694"
-  },
-  {
-   "kat": "660 Fertigteile und Betonwaren",
+   "kat": "600 Fertigteile und Betonwaren",
    "text": "Verlegung / Einbau Fertigteile (je Stück)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "695"
+   "nr": "636"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5362,7 +1850,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "700"
+   "nr": "701"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5370,7 +1858,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "701"
+   "nr": "702"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5378,7 +1866,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "702"
+   "nr": "703"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5386,7 +1874,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "703"
+   "nr": "704"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5394,7 +1882,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "704"
+   "nr": "705"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5402,7 +1890,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "705"
+   "nr": "706"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5410,7 +1898,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "706"
+   "nr": "707"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5418,7 +1906,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "707"
+   "nr": "708"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5426,7 +1914,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "708"
+   "nr": "709"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5434,7 +1922,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "709"
+   "nr": "710"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5442,7 +1930,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "710"
+   "nr": "711"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5450,7 +1938,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "711"
+   "nr": "712"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5458,7 +1946,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "712"
+   "nr": "713"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5466,7 +1954,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "713"
+   "nr": "714"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5474,7 +1962,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "714"
+   "nr": "715"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5482,7 +1970,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "715"
+   "nr": "716"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5490,7 +1978,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "716"
+   "nr": "717"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5498,7 +1986,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "717"
+   "nr": "718"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5506,7 +1994,7 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "718"
+   "nr": "719"
   },
   {
    "kat": "700 Prüfung und Qualität",
@@ -5514,407 +2002,407 @@
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "719"
+   "nr": "720"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Druckfestigkeit 7 Tage (je Würfel)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "720"
+   "nr": "801"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Druckfestigkeit 28 Tage (je Würfel)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "721"
+   "nr": "802"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Druckfestigkeit Zylinder (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "722"
+   "nr": "803"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Biegezugfestigkeit (je Balken)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "723"
+   "nr": "804"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Spaltzugfestigkeit (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "724"
+   "nr": "805"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung E-Modul (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "725"
+   "nr": "806"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Rohdichte Festbeton (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "726"
+   "nr": "807"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Wassereindringtiefe WU (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "727"
+   "nr": "808"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Frost- / Tausalzwiderstand (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "728"
+   "nr": "809"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Karbonatisierungstiefe (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "729"
+   "nr": "810"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Chloridgehalt (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "730"
+   "nr": "811"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Sulfatgehalt (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "731"
+   "nr": "812"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Zementgehalt / Zusammensetzung (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "732"
+   "nr": "813"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Gesteinskörnung Siebanalyse (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "733"
+   "nr": "814"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Wassergehalt / w/z-Wert (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "734"
+   "nr": "815"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Ultraschall (je Messpunkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "735"
+   "nr": "816"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Rückprallhammer (je Messpunkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "736"
+   "nr": "817"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Bewehrungssuche / Ortung (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "737"
+   "nr": "818"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Haftzugfestigkeit (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "738"
+   "nr": "819"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Abreißversuch / Oberfläche (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "739"
+   "nr": "820"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Bohrkern Druckfestigkeit (je Kern)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "740"
+   "nr": "821"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Bohrkern Entnahme (je Kern)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "741"
+   "nr": "822"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Bohrkern Verschließen (je Kern)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "742"
+   "nr": "823"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Gutachten / Bewertung (Stunde)",
    "einheit": "HUR",
    "preis": 0,
    "ust": 19,
-   "nr": "743"
+   "nr": "824"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Probenahme auf Baustelle (je Einsatz)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "744"
+   "nr": "825"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Probenabholung / Transport (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "745"
+   "nr": "826"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Eilprüfung / 3-Tages-Wert (Zuschlag)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "746"
+   "nr": "827"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Betonprüfung Prüfstelle akkreditiert (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "747"
+   "nr": "828"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Mörtelprüfung Druck- / Biegezugfestigkeit (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "748"
+   "nr": "829"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Mörtelprüfung Haftzug (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "749"
+   "nr": "830"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Estrichprüfung Feuchtemessung CM (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "750"
+   "nr": "831"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Estrichprüfung Härteprüfung (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "751"
+   "nr": "832"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Estrichprüfung Ebenheit (je Messung)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "752"
+   "nr": "833"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Asphaltprüfung Bohrkern / Bindemittelgehalt (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "753"
+   "nr": "834"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Asphaltprüfung Verdichtungsgrad (je Messstelle)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "754"
+   "nr": "835"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Bodenprüfung Plattendruckversuch (je Messpunkt)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "755"
+   "nr": "836"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Bodenprüfung Proctor / Verdichtungsgrad (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "756"
+   "nr": "837"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Schotterprüfung Siebanalyse (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "757"
+   "nr": "838"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Schotterprüfung Frostbeständigkeit / Kornform (je Probe)",
    "einheit": "C62",
    "preis": 0,
    "ust": 19,
-   "nr": "758"
+   "nr": "839"
   },
   {
-   "kat": "720 Prüfung (Labor und Baustelle)",
+   "kat": "800 Prüfung (Labor und Baustelle)",
    "text": "Prüfbericht Beton / Mörtel / Asphalt (Pauschale)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "759"
+   "nr": "840"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Kostenvoranschlag / Angebot",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "760"
+   "nr": "901"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Beratung / Mengenberechnung (Stunde)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "761"
+   "nr": "902"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Aufmaß / Massenermittlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "762"
+   "nr": "903"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Rabatt",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "763"
+   "nr": "904"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Mengenrabatt / Staffelpreis",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "764"
+   "nr": "905"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Abschlagszahlung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "765"
+   "nr": "906"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Schlussrechnung",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "766"
+   "nr": "907"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Gutschrift",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "767"
+   "nr": "908"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Rückgabe Restmengen (Hinweis)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "768"
+   "nr": "909"
   },
   {
-   "kat": "760 Sonstiges",
+   "kat": "900 Sonstiges",
    "text": "Stornierung / Ausfallgebühr (kurzfristig abbestellt)",
    "einheit": "LS",
    "preis": 0,
    "ust": 19,
-   "nr": "769"
+   "nr": "910"
   }
  ]
 }
