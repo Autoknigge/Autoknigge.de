@@ -1,0 +1,1152 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Gärtner",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Gärtnermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Gärtner / Landschaftsgärtner",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Helfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Baumpfleger",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maschinenstunde Minibagger",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maschinenstunde Radlader / Traktor",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maschinenstunde Rasenmäher / Aufsitzmäher",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maschinenstunde Häcksler",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Lieferung / Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasen mähen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasen vertikutieren",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasen düngen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasen neu ansäen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rollrasen verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasen aerifizieren / Belüften",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasenkanten stechen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasen walzen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Rasenfläche vorbereiten (Fräsen)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Mähroboter einrichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Rasen",
+   "text": "Mähroboter Wartung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Beet anlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Beet pflegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Unkraut entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Stauden pflanzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Sträucher pflanzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Hecke pflanzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Rosen pflanzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Zwiebelblumen pflanzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Balkonbepflanzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Kübelbepflanzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Jahreszeitliche Bepflanzung (Frühjahr, Herbst)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Mulchen / Rindenmulch ausbringen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Bewässerung einrichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Hochbeet anlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "120 Pflanzen und Beete",
+   "text": "Staudenbeet planen / gestalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Staude",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Strauch",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Rose",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Hecke (je Pflanze)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Baum (Hochstamm)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Obstbaum",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Kübelpflanze",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Sommerblumen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Zwiebeln (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Rasensamen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Rollrasen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Pflanzerde (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Rindenmulch (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Dünger (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Pflanzenschutzmittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Pflanzgefäß / Kübel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "130 Pflanzenmaterial",
+   "text": "Pflanzenzubehör (Stütze, Band, Kleinteile)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Hecke schneiden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Hecke schneiden (je Meter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Hecke auslichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Baumschnitt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Obstbaumschnitt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Formschnitt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Baum fällen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Baum fällen mit Seilklettertechnik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Wurzelstock fräsen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Astwerk häckseln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Baumpflege / Kronensicherung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Totholz entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Gehölzschnitt (nach Aufwand)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Sträucher schneiden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Bäume und Hecken",
+   "text": "Efeu / Kletterpflanzen schneiden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Pflaster verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Platten verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Randsteine setzen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Kies / Splitt Weg anlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Terrasse anlegen (Platten)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Terrasse aus Holz / WPC",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Einfahrt pflastern",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Weg anlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Gartentreppe",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Mauer / Trockenmauer",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Palisaden setzen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Mähkante setzen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Stützwand / Winkelstein",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Pflaster reinigen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Pflaster und Wege",
+   "text": "Fugen verfüllen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Zaun errichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Sichtschutz errichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Gartentor einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Pergola / Sonnensegel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Gartenhaus aufstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Fundament für Gartenhaus",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Spielgerät aufbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Teich anlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Teich reinigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Brunnen / Wasserspiel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Gartenbeleuchtung (Montage)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "320 Zaun und Garten",
+   "text": "Carport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Gartenpflege nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Frühjahrsputz Garten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Herbstputz Garten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Laub entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Laub entfernen (m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Unkraut entfernen (Wege)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Winterschutz Pflanzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Gartenbewässerung winterfest machen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Gartenbewässerung in Betrieb nehmen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Dauerpflege / Gartenpflegevertrag (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Rasenpflegepaket (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Gartenabfall abfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Gartenpflege",
+   "text": "Rodung / Fläche roden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "510 Winterdienst",
+   "text": "Winterdienst Räumen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Winterdienst",
+   "text": "Winterdienst Streuen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Winterdienst",
+   "text": "Winterdienst Pauschale (Saison)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Winterdienst",
+   "text": "Winterdienst Bereitschaft",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Winterdienst",
+   "text": "Streumittel (Salz, Splitt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Mutterboden anliefern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Boden austauschen / auffüllen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Erdaushub",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Planieren / Gelände modellieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Drainage verlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Regenwasserversickerung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Kies / Schotter anliefern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Sand anliefern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Entsorgung Erdaushub",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Fundament Zaun / Mauer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Erdarbeiten",
+   "text": "Sand / Splitt Unterbau",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Material nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gartenplanung / Entwurf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Pflanzplan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gartenberatung vor Ort",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "911"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Grünschnittentsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "912"
+  }
+ ]
+}

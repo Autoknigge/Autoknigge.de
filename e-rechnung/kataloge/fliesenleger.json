@@ -1,0 +1,944 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Fliesenleger",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Fliesenlegermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Fliesenleger (Geselle)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Arbeitszeit Helfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Notdienst",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Lieferung / Transport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Wandfliesen verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Wandfliesen Großformat",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Wandfliesen Diagonal / Muster",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Bad Wandfliesen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Küche Spiegelfliesen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Mosaikfliesen Wand",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Fliesen in Wandnische",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Fliesenspiegel Küche",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Naturstein Wand",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Feinsteinzeug Wand",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Wandfliesen mit Dekor / Bordüre",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Wandfliesen",
+   "text": "Fliesen schneiden / Passstücke",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Bodenfliesen verlegen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Bodenfliesen Großformat",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Bodenfliesen Diagonal / Muster",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Feinsteinzeug Boden",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Naturstein Boden",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Mosaik Boden",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Fußbodenheizung fliesen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Fliesen im Außenbereich (Terrasse / Balkon)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Fliesen auf Treppe",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Treppenstufe fliesen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Fliesen in Dusche (Bodenablauf)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "120 Bodenfliesen",
+   "text": "Bodenfliesen im Gewerbe (Fliesenboden)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Sockelleiste Fliese verlegen",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Profilleiste Edelstahl / Alu",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Abschlussprofil",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Eckprofil",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Silikonfuge",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Silikonfuge erneuern",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Dehnungsfuge",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Fugenmörtel einarbeiten (Fugen)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "130 Sockel, Profile und Fugen",
+   "text": "Fugen erneuern",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Untergrund prüfen / vorbereiten",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Untergrund grundieren",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Ausgleichsmasse / Spachtelung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Verbundabdichtung Bad",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Verbundabdichtung Balkon / Terrasse",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Dichtband / Dichtmanschetten (Dusche)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Entkopplungsmatte",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Estrich schleifen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Trittschalldämmung",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Estrich ausbessern",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Wandfläche ausgleichen / begradigen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Altfliesen entfernen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Vorbereitung und Abdichtung",
+   "text": "Altbelag entfernen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Dusche barrierefrei fliesen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Duschwanne einfliesen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Badewanne einfliesen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Badewanne verkleiden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Badezimmer komplett fliesen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Bodengleiche Dusche herstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Duschrinne einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Revisionsklappe einbauen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Nische in der Dusche herstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Handtuchhalter / Ablage montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Bad und Dusche",
+   "text": "Badmöbel montieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Fliese tauschen (einzeln)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Rissige Fliese reparieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Silikonfugen erneuern (Bad)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Fliesen reinigen / Grundreinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Fliesen imprägnieren / versiegeln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Zementschleier entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Hohlstellen beseitigen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Fliesen überfliesen (neu auf alt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Fliesen überstreichen / beschichten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Schimmel in Fugen entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Bodenablauf erneuern",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Reparatur und Sanierung",
+   "text": "Wasserschaden Bad (Fliesen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Terrasse fliesen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Balkon fliesen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Eingang / Treppe fliesen",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Fliesen im Außenbereich verlegen (Splitt)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Stelzlager / Platten auf Stelzlager",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Naturstein Außenbereich",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Entwässerungsrinne",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Außenbereich",
+   "text": "Rutschhemmung / Antirutsch",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Wandfliese (Quadratmeter)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Bodenfliese (Quadratmeter)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Feinsteinzeug",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Naturstein",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Mosaikmatte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Fliesenkleber (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Fugenmörtel (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Silikon (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Grundierung (Liter)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Abdichtung (Eimer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Ausgleichsmasse (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Profilleiste (Stab)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Fliesenkreuze / Kleinmaterial",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Verbrauchsmaterial (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Trennscheiben / Zubehör",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Material nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Fliesenmuster / Beratung im Fliesenhaus",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Bestellung / Fliesenlieferung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Reststücke / Fliesenreste entsorgen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "911"
+  }
+ ]
+}
