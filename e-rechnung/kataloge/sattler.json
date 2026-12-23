@@ -1,0 +1,2616 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Sattler",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Sattlermeister / Feintäschner",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Sattler / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Polsterer / Raumausstatter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Schuhmacher / Lederarbeiten (Hinweis)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Lederwerker / Zuschneider",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Näher / Näherin",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Beratung / Anprobe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß vor Ort",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / Abholung / Lieferung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Abholung / Rücklieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Versand / Porto (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Schutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altmaterial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kostenvoranschlag / Begutachtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Dokumentation / Fotos (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitzbezüge neu (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitzbezüge Leder (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitzbezüge Alcantara / Stoff (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitzbezüge Kunstleder (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitzpolster erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitzheizung einbauen (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitznähte reparieren (je Stelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitz Lederreparatur / Einrisse (je Stelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitz Leder färben / Farbauffrischung (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Sitz Leder reinigen / pflegen (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Rücksitzbank neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Kopfstützen beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Armlehne beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Mittelkonsole beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Lenkrad beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Lenkrad Leder / Alcantara (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Schaltknauf / Schaltmanschette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Handbremsgriff / Manschette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Türverkleidungen beziehen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Türverkleidungen Leder (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Armaturenbrett beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Armaturenbrett Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Dachhimmel neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Dachhimmel Alcantara (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Dachhimmel Sonnenblenden (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Fußmatten / Bodenbelag (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Teppich / Bodenbelag Fahrzeug (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Kofferraum / Verkleidung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Kofferraum Teppich (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck neu / Cabrio-Verdeck (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck neu Stoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck neu Vinyl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck Heckscheibe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck Dichtungen (je Stelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Verdeck Persenning / Abdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Oldtimer Innenraum (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Oldtimer Innenraum komplett (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Oldtimer Material nach Originalmuster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Wohnmobil / Caravan Polster (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Wohnmobil / Caravan Gardinen / Verdunklung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Wohnmobil / Caravan Matratzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Boot / Yacht Polster (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Boot / Yacht Persenning / Sprayhood (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei LKW / Bus Sitze beziehen (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Traktor / Baumaschine Sitz (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Kutsche / Gespann (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Motorrad Sitzbank beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Motorrad Sitzbank Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Motorrad Tank-/Seitentaschen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "110 Autosattlerei und Fahrzeuginnenraum",
+   "text": "Autosattlerei Motorrad Windschild / Verkleidung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Sofa neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Sofa 2-Sitzer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Sofa 3-Sitzer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Sessel neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Stuhl neu beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Stuhl Sitzfläche beziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Stuhl komplett aufpolstern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Hocker / Bank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Esszimmer-Stühle (Satz zu 4)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Barhocker / Gastronomie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Bürostuhl / Chefsessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Bettkopfteil / Kopfteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Boxspringbett (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Sitzbank / Eckbank (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Eckbank Gastronomie (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Wandpaneele / Wandpolster (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Akustikpaneele beziehen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Kissen / Zierkissen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Sitzkissen / Bankauflagen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Matratze / Auflage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Polsterfüllung erneuern / Schaumstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Federn / Federkern erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Gurtung / Gurte erneuern (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Rosshaar / Naturpolster (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Antikmöbel / Restaurierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Antikmöbel / Biedermeier / Rokoko (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Stoff / Bezugsstoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Leder / Lederbezug (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Kunstleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Zierleisten / Nägel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Reparatur Nähte (je Stelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Reparatur Bezug / Riss (je Stelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Reinigung / Aufbereitung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Hotel / Gastronomie / Objekt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Büro / Praxis / Wartezimmer (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Schreibtischstuhl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Kirchenbank / Kniebank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Polstern Theatersessel / Kinosessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Gardinen nähen (je Fenster)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Vorhänge / Rollos (je Fenster)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Dekoration (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Markisenstoff / Bezug (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Sonnenschutz / Sonnensegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Planen / LKW-Planen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Planen / Abdeckplanen nähen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Planen / Gartenmöbel-Hüllen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Planen / Bootsplanen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Planen / Cabrio-Abdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "120 Polster, Möbel und Raumausstattung",
+   "text": "Raumausstattung Zeltplanen / Zelt reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Tasche nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Handtasche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Aktentasche / Businesstasche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Laptoptasche / Hülle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Rucksack Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Reisetasche Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Schultasche / Ranzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Gürtel nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Gürtel Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Geldbörse / Portemonnaie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Brieftasche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Schlüsseletui / Etui (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Brillenetui / Hülle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Handyhülle / Hülle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Uhrenarmband (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Armband / Schmuck (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Hundehalsband / Leine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Hundehalsband nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Hundegeschirr nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Pferdehalfter / Zaumzeug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Holster / Futteral (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Werkzeugtasche / Werkzeugrolle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Kochmesser-Scheide / Etui (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Jagdtasche / Jagdbedarf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Jagd / Gewehrriemen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Jagd / Messerscheide (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Fahrradsattel Leder / Brooks (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Fahrradtasche Leder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Griffe / Lenkergriffe Leder (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Gravur / Prägung (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Monogramm / Initialen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Firmenlogo / Prägung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Geschenkartikel / Gravur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederkleidung / Jacke ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederkleidung / Hose ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederkleidung / Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederkleidung / Reißverschluss tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederkleidung / Futter tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Taschenreparatur / Henkel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Taschenreparatur / Reißverschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Taschenreparatur / Naht (je Stelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Taschenreparatur / Futter (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederpflege / Imprägnierung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Lederfärben / Färbung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Anfertigung Prototyp / Muster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Kleinserie / Staffelpreis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "210 Lederwaren und Taschen",
+   "text": "Lederwaren Sonderanfertigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel neu / Maßsattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Dressursattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Springsattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Vielseitigkeitssattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Westernsattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Gangpferdesattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Distanzsattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Kindersattel / Ponysattel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel gebraucht aufarbeiten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel anpassen / Sattelanpassung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelkammer neu polstern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelkammer / Kissen / Wolle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelkammer Kopfeisen anpassen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelbaum prüfen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelbaum reparieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel neu beziehen / Sitzfläche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelblätter erneuern (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Pauschen / Knie Pauschen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Steigbügelriemen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelgurt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Gurtstrippen (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Nähte erneuern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Reinigung / Pflege (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Leder aufbereiten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Satteldecke / Satteldecken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelzubehör / Zubehör (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelanprobe / Probereiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Beratung / Anprobe Pferd (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Beratung / Anprobe Reiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Vermessung Pferd / Rücken (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Sattel Sattelcheck / Jahrescheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug / Trense neu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug / Trense anpassen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug / Reithalfter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug / Zügel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug / Stirnriemen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug / Kopfstück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Zaumzeug Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Halfter / Halfter nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Halfter / Führstrick (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Halfter / Gebiss-Zubehör (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Longiergurt / Longe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Vielseitigkeit / Brustgurt / Vorderzeug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "342"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Springgamaschen / Gamaschen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "343"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Reitstiefel / Reiterstiefel reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "344"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Chaps / Reitgamaschen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "345"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Reitjacke / Reithose ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "346"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Reitkappe / Reithelm (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "347"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Fahrsport (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "348"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Fahrsport Kutschgeschirr (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "349"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Pferdegeschirr reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "350"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Brustblattgeschirr (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Kummet (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Kutschzügel (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr / Leinen (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Geschirr Gespann Anpassung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Pferdedecken nähen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Pferdedecken reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Abschwitzdecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Regendecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Stalldecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Fliegendecke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Reinigung / Imprägnierung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Decken / Anfertigung nach Maß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Stalltechnik / Halfterhalter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Stalltechnik / Putzbox / Zubehör (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "310 Reitsport und Pferdeausrüstung",
+   "text": "Reitsport Beschläge / Ersatzteile Sattlerei (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen LKW neu (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen LKW reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen LKW Spriegel / Gestell (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Schiebeplane (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Markisen / Sonnenschutz Bezug (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Zelte / Festzelte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Pavillon / Dach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Industrie / Maschinenabdeckung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Boots- / Yachtplanen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Cabrio-Abdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Planen Beschriftung Planen (Hinweis, siehe Werbetechnik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Schutzkleidung / Industrie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Schutzhüllen / Maschinenhüllen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Technische Textilien / Sonderanfertigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Tragegurte / Sicherungsgurte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Gurtzeug / Auffanggurt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Sicherheitsausrüstung / Zubehör (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Lederschürze / Arbeitsschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Werkzeuggürtel / Werkzeugtasche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Reparatur Rucksack / Tasche Industrie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Nähen schwere Materialien / Industrie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Nähen Kunststoff / Gewebe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Nähen Kleinserie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Gewerbe Sonderanfertigung nach Zeichnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung antikes Leder / Museum (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung Kutschen- / Sattlerei (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung alte Taschen / Koffer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung Koffer / Reisekoffer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung Truhen / Lederbezug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung Buchbinderei Leder (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung Ledertapete / Wandbespannung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Sattlerei Gewerbe, Technik und Sonstiges",
+   "text": "Restaurierung Fahrzeug Oldtimer Sattlerei (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder Glatt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder Nappa (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder Nubuk / Veloursleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder pflanzlich gegerbt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder gewachst / Pull-up (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder Sattelleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Rindleder Blankleder / Zaumleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Ziegenleder / Schafleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Büffelleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Hirschleder / Wildleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Kunstleder (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Leder Alcantara / Mikrofaser (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Polsterstoff Meterware (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Bezugsstoff Auto / Fahrzeug (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Markisenstoff Acryl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Planenstoff PVC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Cabrio-Verdeckstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Dachhimmelstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Stoff Filz / Wollfilz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Füllung Schaumstoff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Füllung Polsterwatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Füllung Rosshaar / Kokos (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Füllung Federn / Daunen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Füllung Gummihaar (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Füllung Latex (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Gurtband / Gurte (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "525"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Garn Nähgarn Polyester (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "526"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Garn Nähgarn Leinen / Hanf (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "527"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Garn Zwirn / Lederzwirn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "528"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Nieten / Druckknöpfe (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "529"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Schnallen / Ösen (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "530"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Reißverschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "531"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Reißverschluss Schieber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "532"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Kleber / Lederkleber (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "533"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Kleber / Kontaktkleber (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "534"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Kleber / Sprühkleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "535"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Lederfarbe / Lederfärbemittel (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "536"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Lederpflege / Lederfett (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "537"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Lederpflege / Lederöl (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "538"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Lederpflege / Imprägnierung (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "539"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Lederpflege / Reiniger (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "540"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Nadeln / Nähnadeln (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "541"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Messer / Klingen / Lochzange (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "542"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Zierleisten / Zierkordel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "543"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Polsternägel / Zierstifte (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "544"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Polsterfüße / Rollen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "545"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Verbrauchsmaterial Sattlerei (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "546"
+  },
+  {
+   "kat": "510 Material",
+   "text": "Verschnitt / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "547"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Anprobe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Musterstück / Prototyp (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}
