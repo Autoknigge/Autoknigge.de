@@ -1,0 +1,3144 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Brunnenbauer und Tiefbohrung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Brunnenbauermeister / Tiefbohrmeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Brunnenbauer / Geselle",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Bohrgeselle / Bohrhelfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Bohrmeister / Bohrgerätführer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Maschinist / Baggerfahrer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Geologe / Hydrogeologe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Vermessungstechniker / Einmessung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Pumpenmonteur / Installateur",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Elektriker (Pumpenanschluss)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Arbeiten im Gelände / schwierig zugänglich",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Bohrgerät / Transport Bohrgerät (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Bohrgerät Rückfahrt (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Fahrzeug / Servicewagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung / Aufbau Bohrplatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung / Abbau Bohrplatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Absperrung / Sicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Wasseranschluss / Spülwasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Stromaggregat (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Container / WC (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Bohrschlammgrube / Absetzbecken (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Auffangwanne / Umweltschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung Fahrbahnplatten / Baggermatten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zufahrt herstellen / Wegebau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Aufmaß / Besichtigung / Standortprüfung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Leitungsortung / Kampfmittelprüfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "028"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Genehmigung / Behörde (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "029"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Bohrgut / Bohrschlamm (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "030"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Spülung / Abwasser (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "031"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung belastetes Material / Altlasten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "032"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Geologisches Gutachten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "033"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "034"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Trinkwasserbrunnen Tiefe bis 50 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Trinkwasserbrunnen Tiefe bis 100 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Trinkwasserbrunnen Tiefe bis 150 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Trinkwasserbrunnen Tiefe bis 200 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Gartenbrunnen Tiefe bis 50 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Gartenbrunnen Tiefe bis 100 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Gartenbrunnen Tiefe bis 150 m (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Spülbohrverfahren bis 50 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Spülbohrverfahren bis 100 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Spülbohrverfahren bis 150 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Schlagbohrverfahren bis 50 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Schlagbohrverfahren bis 100 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Schlagbohrverfahren bis 150 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Rammbrunnen / Schlagbrunnen (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Bohrloch Trockenbohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Bohrloch Imlochhammer (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Bohrloch Drehbohren (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Fels / Hartgestein (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Lockergestein / Sand (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Lehm / Ton (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Kies (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenbohrung Bohrung Wasserhaltung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Filterrohr PVC (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Filterrohr Edelstahl (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Vollrohr PVC (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Vollrohr Edelstahl (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Sumpfrohr (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Kiesschüttung / Filterkies (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Tonsperre / Abdichtung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Ringraumverfüllung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenkopf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenkappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Schachtring (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Schachtdeckel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Betonrohr (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Kunststoffschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Tauchpumpenschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Hauswasserwerk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Brunnenschacht / Brunnenabdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Entsandung / Entsanden (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Klarpumpen / Brunnenentwicklung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Klarpumpen / Spülen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Klarpumpen / Intensivspülen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Pumpversuch / Leistungstest (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Pumpversuch Dauerpumpversuch (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Pumpversuch / Abschlusspumpversuch (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Pumpversuch / Förderrate messen (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Wasserstand / Ruhewasserspiegel messen (je Messstelle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Wasserprobe entnehmen (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Wasseranalyse Labor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "149"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Trinkwasseruntersuchung / TrinkwV (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "150"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Desinfektion / Chlorung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Dokumentation / Bohrprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Schichtenverzeichnis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Dokumentation / Fotodoku (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Meldung Behörde / Wasserrecht (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "110 Brunnenbau",
+   "text": "Brunnenausbau Anzeige / Anmeldung Brunnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenkamera / Kamerabefahrung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenkamera / Befahrung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenkamera / Befahrungsbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenreinigung / mechanisch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenreinigung / Hochdruckspülung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenreinigung / chemisch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenreinigung / Regenerierung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenreinigung / Entsanden (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenreinigung / Entschlammen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Filter erneuern / Ersatz (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Filter reinigen / Bürsten (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Filter reinigen / Hochdruck (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Rohr erneuern / Ersatz (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Rohr reparieren / Muffe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenkopf erneuern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenabdichtung / Einbau Packer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenabdichtung / Nachverpressung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenvertiefung / tieferbohren (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenvertiefung / Nachbohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnen verfüllen / stilllegen (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnen verfüllen / Tonbohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnen verfüllen / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnen verfüllen / Meldung Behörde (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "179"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenabdeckung / Sicherheit (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Notbrunnen / Notversorgung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenkontrolle / Wartung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenkontrolle / Jahreswartung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenüberprüfung / Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Brunnenüberprüfung / Pumpentest (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Notdienst / Pumpenausfall (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "120 Brunnensanierung und Brunnenreparatur",
+   "text": "Brunnensanierung Notdienst / Wasserausfall (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe / Unterwasserpumpe 3\" (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe / Unterwasserpumpe 4\" (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe / Unterwasserpumpe 5–6\" (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Einbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Ausbau / Wartung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Steigleitung / Rohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Steigleitung / PE-Rohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Steigleitung / Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Anschlusskabel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Sicherungsseil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Rückschlagventil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Druckschalter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Trockenlaufschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1100"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Tauchpumpe Frequenzumrichter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1101"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Hauswasserwerk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1102"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Hauswasserwerk Einbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1103"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Hauswasserwerk Druckkessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1104"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Hauswasserautomat (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1105"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Gartenpumpe / Jetpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1106"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Kreiselpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1107"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Kolbenpumpe / Handpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1108"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Handpumpe / Schwengelpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1109"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Solarpumpe / Solarbrunnenpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1110"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Beregnung / Bewässerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1111"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Beregnung / Rasen / Garten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1112"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Beregnung / Rohrleitungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1113"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Beregnung / Steuerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1114"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Frostschutz / Frostsicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1115"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Trinkwasser PE (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1116"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Graben / Erdarbeiten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1117"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Hausanschluss / Durchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1118"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wasseruhr / Zähler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1119"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wasserfilter / Enteisenung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1120"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wasserfilter / Entmanganung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1121"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wasserfilter / Aktivkohle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1122"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wasserfilter / Sandfilter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1123"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wasseraufbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1124"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau UV-Entkeimung / Desinfektion (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1125"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Rückspülfilter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1126"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Druckbehälter / Membrankessel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1127"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Zisterne / Brauchwasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1128"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Zisterne / Regenwassernutzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1129"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Zisterne / Pumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1130"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Rückspülung / Steuerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1131"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Inbetriebnahme / Einweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1132"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Elektroanschluss / Schaltkasten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1133"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Steuerung / Schaltschrank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1134"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Fernüberwachung / Füllstand (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1135"
+  },
+  {
+   "kat": "130 Pumpen, Wasserversorgung und Hausanschluss",
+   "text": "Pumpe Leitungsbau Wartungsvertrag (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "1136"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Tiefe bis 50 m (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Tiefe bis 100 m (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Tiefe bis 150 m (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Tiefe bis 200 m (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Tiefe bis 300 m (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Tiefe bis 500 m (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Doppel-U-Sonde bis 50 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Doppel-U-Sonde bis 100 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Doppel-U-Sonde bis 150 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Doppel-U-Sonde bis 200 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Doppel-U-Sonde bis 300 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Koaxialsonde bis 50 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Koaxialsonde bis 100 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Koaxialsonde bis 150 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Koaxialsonde bis 200 m (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Meterpreis (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Meterpreis Lockergestein (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Meterpreis Festgestein (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Meterpreis Hartgestein (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Meterpreis Wasserführende Schichten (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag Gas / artesisch (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag Hohlräume / Karst (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag Verrohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag beengte Platzverhältnisse (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag Hanglage / Gefälle (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag Kleinbohrgerät (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrung Zuschlag Innenraum / Garage (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Sonde (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Sondenfuß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Hinterfüllung / Zementation (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Hinterfüllung / Dämmer / Thermozement (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Verpressrohr (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Verpressung / Dichtigkeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Abstandshalter (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Sondenkopf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Sondenschacht / Verteilerschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Verteiler / Sammler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Sondenverbindung / Anbindeleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Sondenleitung Graben (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Leitungsgraben / Erdarbeiten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Hauseinführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Wanddurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Frostschutzmittel / Sole (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Solebefüllung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Einbau Entlüftung / Spülung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Druckprobe (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Durchflussmessung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Dichtheitsprüfung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Thermal Response Test / TRT (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Sondentemperaturmessung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Protokoll / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Bohrprofil (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Prüfung Abnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Wärmepumpe Anschluss Sole (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Wärmepumpe Anschluss / Hinweis Heizungsbauer (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Wärmepumpe Anschluss / Hinweis Elektriker (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Genehmigung wasserrechtlich (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "256"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Genehmigung Bergamt / Anzeige (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Genehmigung geologische Auskunft (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Genehmigung Planung / Antrag (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Genehmigung Bohrung Vorerkundung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Planung Wärmebedarf / Sondenauslegung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Planung Geothermie-Gutachten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "262"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Förderantrag / Hilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "210 Erdwärme: Sondenbohrung",
+   "text": "Erdwärmesonde Bohrloch verfüllen / stilllegen (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Flächenkollektor Verlegung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Flächenkollektor Rohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Flächenkollektor Aushub (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Flächenkollektor Sand / Bettung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Flächenkollektor Verteilerschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Grabenkollektor (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Spiralkollektor / Erdwärmekorb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Erdwärmekorb Einbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Erdwärmekorb Aushub (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Energiepfahl / Energiepfähle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Energiepfahl Einbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Grundwasser-Wärmepumpe / Förderbrunnen (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Grundwasser-Wärmepumpe / Schluckbrunnen (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Grundwasser-Wärmepumpe / Pumpversuch (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Grundwasser-Wärmepumpe / Wasseranalyse (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "279"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Grundwasser-Wärmepumpe / Genehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "280"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Eisspeicher / Zisterne / Speicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Eisspeicher Rohrleitungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Eisspeicher Erdarbeiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Kalte Nahwärme / Netz (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Saisonspeicher (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Thermische Aktivierung Fundamente (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Thermische Aktivierung Bodenplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Sondenfeld Gewerbe / mehrere Sonden (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Sondenfeld Planung / Auslegung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Sondenfeld Bohrungen / Anzahl (je Sonde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Sondenfeld Verteilung / Sammelleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Sondenfeld Messtechnik / Monitoring (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Sondenfeld Regeneration / Kühlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "220 Erdwärme: Kollektoren und Sonderverfahren",
+   "text": "Erdkollektor Wärmepumpe / Kühlung / Freecooling (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung ab 100 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung ab 200 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung ab 300 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung ab 500 m (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Kernbohrung / Gewinnung Bohrkerne (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Kernbohrung Auswertung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Rammkernsondierung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Baugrunduntersuchung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Baugrund / Schürfe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Baugrund / Sondierung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Baugrund / Rammsondierung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Grundwassermessstelle (je Bohrung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Grundwassermessstelle Ausbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Grundwassermessstelle Pegel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Grundwassermessstelle Probenahme (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Altlastenerkundung / Bodenproben (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Altlastenerkundung Analyse (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Entwässerungsbohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Entwässerung Hang (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Dränage / Horizontalbohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Horizontalbohrung / Spülbohrung (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Horizontalbohrung / Erdraketen (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Horizontalbohrung / Leerrohr (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Horizontalbohrung / Grabenlos (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Ankerbohrung / Verpressanker (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Ankerbohrung / Bodenanker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Ankerbohrung / Mikropfahl (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Ankerbohrung / Verpressung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Pfahlgründung / Bohrpfahl (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Pfahlgründung / Verrohrt (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Lichtschacht / Bohrung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Kernbohrung Beton (Hinweis, Bohrunternehmen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Kernbohrung Gebäude / Leitungen (Hinweis, Bohrunternehmen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Sprengbohrung / Sprengloch (je Bohrmeter)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Bewässerungsbrunnen / Landwirtschaft (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Löschwasserbrunnen / Feuerwehr (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Brauchwasserbrunnen / Industrie (je Brunnen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Mineralwasserbrunnen / Thermalbrunnen (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "337"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Quellfassung / Quellsanierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "338"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Quellfassung / Quellschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "339"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Quellfassung / Leitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "340"
+  },
+  {
+   "kat": "310 Tiefbohrungen und Spezialbohrungen",
+   "text": "Tiefbohrung Bohrung Teichbau / Brunnen Teich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "341"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterrohr PVC DN 100 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterrohr PVC DN 125 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterrohr PVC DN 150 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterrohr PVC DN 200 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterrohr Edelstahl DN 100 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterrohr Edelstahl DN 150 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vollrohr PVC DN 100 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vollrohr PVC DN 125 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vollrohr PVC DN 150 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vollrohr Edelstahl DN 100 (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Vollrohr Stahl / Bohrrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Sumpfrohr / Bodenkappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterkies 1–2 mm (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterkies 2–3 mm (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Filterkies 3–5 mm (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Quellton / Tonquellung (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Tonpellets / Tonsperre (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Bentonit / Dichtmaterial (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Zement / Verpressmaterial (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Thermozement / Sondenverfüllung (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Dämmer / Verpressmaterial (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Erdwärmesonde Doppel-U PE 32 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Erdwärmesonde Doppel-U PE 40 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Erdwärmesonde Koaxial PE (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Sondenfuß / Sondenspitze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Sondenkopf / Verbindung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Material",
+   "text": "PE-Rohr Anbindeleitung 32 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Material",
+   "text": "PE-Rohr Anbindeleitung 40 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Material",
+   "text": "PE-Rohr Anbindeleitung 50 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Material",
+   "text": "PE-Rohr Trinkwasser 25 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Material",
+   "text": "PE-Rohr Trinkwasser 32 mm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Solemischung / Frostschutz (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Wasserwerke / Verbindungsstücke (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Brunnenkopf / Brunnenkappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schachtring Beton DN 1000 (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schachtring Beton DN 800 (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schachtdeckel Guss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Schachtdeckel Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Kleinteile / Dichtungen / Verbinder (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Bohrspülung / Bohrzusatz (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Bohrmeißel / Bohrkrone / Verschleiß (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Bohrgestänge / Verschleiß (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Bohrhammer / Imlochhammer Verschleiß (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Treibstoff / Diesel Bohrgerät (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "443"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Wasser / Spülwasser (Weiterberechnung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "444"
+  },
+  {
+   "kat": "410 Material",
+   "text": "Verbrauchsmaterial Bohrung (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "445"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Kleinbohrgerät (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Kompaktbohrgerät (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Großbohrgerät / LKW (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Bohrwagen / Raupe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Spülbohrgerät (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Rammgerät (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrgerät Bohrgerät mit Mannschaft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bagger Minibagger / Kompaktbagger (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bagger Kettenbagger (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bagger Radlader (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Kran / Mobilkran Einbau Sonde (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Kran / Mobilkran Einbau Pumpe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Kompressor / Druckluft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Wasserwagen / Tankwagen (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Schlammpumpe / Spülpumpe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Absetzbecken / Schlammcontainer (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Stromaggregat (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Verpressgerät / Mischanlage (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Kamera / Bohrlochkamera (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Pumpversuchsanlage / Messtechnik (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Wasserfass / Wassertransport (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Saugwagen / Entsorgung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Bohrlochmessgeräte / Logging (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "510 Geräte und Maschinen",
+   "text": "Thermal-Response-Test-Gerät (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Standortberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Machbarkeitsstudie / Voruntersuchung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Versicherung / Bohrrisiko (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "911"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Bohrung ergebnislos / trockene Bohrung (Hinweis, Vergütung nach Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "912"
+  }
+ ]
+}
