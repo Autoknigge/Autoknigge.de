@@ -1,0 +1,4176 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Landwirtschaft, Lohnunternehmen und Futtermittel",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Fahrer Schlepper / Traktor",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Fahrer Häcksler / Mähdrescher",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Fahrer Güllefass / Gülletechnik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Fahrer LKW / Anhänger",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Landwirt / Facharbeiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Monteur / Mechaniker Landtechnik",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Disponent / Einsatzleitung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Schlepper 100 PS inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Schlepper 150 PS inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Schlepper 200 PS inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Schlepper 300 PS und mehr inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Radlader / Hoflader inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Teleskoplader inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Bagger / Minibagger inkl. Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Anbaugerät / Arbeitsgerät (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Fahrtzeit / Überführung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "010 Arbeitszeit und Maschinenstunden",
+   "text": "Zuschlag Erntespitze / Termin",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / Überführung Maschine (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Überführung Tieflader / Schwertransport (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale je km (Maschine)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Rüstzeit / Umbau Anbaugerät (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Wartezeit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kraftstoffzuschlag / Dieselzuschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Dieselkosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "025"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Reinigung Maschine / Waschplatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "026"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Verschmutzung Straße / Reinigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "027"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Mautgebühr / Sondergenehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "028"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Genehmigung / Ausnahmegenehmigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "029"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Flächenaufmaß / Satelliten-Vermessung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "030"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Dokumentation / Düngeplan / Aufzeichnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "031"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinflächen / Hanglage / Feldrand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "032"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Nassstellen / schwieriger Boden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "033"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen mit Güllefass (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen mit Schleppschlauch (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen mit Schleppschuh (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen mit Injektor / Scheibenegge (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen mit Breitverteiler (je m³, Hinweis Düngeverordnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen Grünland (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen Acker (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen im Frühjahr (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen im Herbst (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen mit Verschlauchung (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen Pumpe / Schlauchwagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen Pumpe / Fass (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle ausbringen Stundenabrechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllefass 8 m³ (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllefass 12 m³ (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllefass 18 m³ (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllefass 24 m³ (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllefass Tandem / Sattel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle fahren / Transport zum Feld (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle fahren / Transport über Entfernung (je m³ und km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle fahren / Transport zur Biogasanlage (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle rühren / Aufrühren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle rühren Rührwerk (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle absaugen / Grube leeren (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle absaugen Kanal / Spaltenboden (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle absaugen Güllebehälter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllelager reinigen / Hochdruck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Güllegrube entleeren / Notentleerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle Probenahme / Nährstoffanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle Düngebedarfsermittlung / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle Separation / Feststoff (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle Verschlauchung Schlauch verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle Verschlauchung Schlauch aufnehmen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gülle Anzeige / Meldung Behörde (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gärrest ausbringen (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Gärrest fahren / Transport (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Jauche ausbringen (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Klärschlamm ausbringen (Hinweis, Genehmigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Flüssigdünger ausbringen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Ammoniakreduzierung / Zuschlag Emissionsminderung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "110 Gülle und Wirtschaftsdünger ausbringen",
+   "text": "Zuschlag Düngeverordnung Sperrzeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Festmist laden (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Festmist laden mit Frontlader (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Festmist streuen / ausbringen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Festmist streuen Streuer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Festmist streuen Dungstreuer 8 t (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Festmist streuen Dungstreuer 12 t (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist entsorgen / abfahren (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist entsorgen / abfahren (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist Container stellen / abholen (je Container)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist Container 10 m³ (je Container)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist Container 20 m³ (je Container)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist abholen vom Hof (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist abholen Pferdestall (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist abholen / Biogasanlage (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist abholen / Kompostierung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist Lagerung / Mistplatte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist umsetzen / Kompostwender (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist kompostieren / Mietenpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Mist Deponiegebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Stall mechanisch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Hand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Tiefstreu (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Laufstall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Boxenlaufstall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Schweinestall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Entmistung Geflügelstall / Kot (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Hühnertrockenkot ausbringen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Hühnertrockenkot abfahren (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Pferdemist abfahren (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Einstreu liefern / einbringen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Einstreu Stroh Ballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Einstreu Späne (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Einstreu Sägemehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Einstreu Kalk / Hygienekalk (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Stalldesinfektion / Reinigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Stallreinigung Hochdruck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Stallreinigung Pauschale (je Stall)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Stall ausmisten komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "120 Mist und Festmist",
+   "text": "Tierseuche / Desinfektion (Hinweis, Behörde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage pressen Rundballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage pressen Rundballen Wickeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage pressen Quaderballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage pressen Quaderballen Wickeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage pressen Rundballen inkl. Folie (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Wickelfolie (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Netz / Garn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Ballen transportieren (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Ballen stapeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Ballen laden (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Ballen entsorgen / Folie (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Fahrsilo walzen / verdichten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Fahrsilo anlegen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Fahrsilo abdecken Folie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Fahrsilo Siloschutzgitter (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Silierhilfsmittel / Siliermittel (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Siliermittel Dosierung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Futter häckseln (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Maishäckseln (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Grashäckseln (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Ganzpflanzensilage GPS häckseln (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Zuckerrübenblatt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Häcksler 4-Reihig (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Häcksler 6-Reihig (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Häcksler 8-Reihig (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Häcksler Pick-up Gras (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Häcksler Mais (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Transportwagen / Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Transport / Häckselkette (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Transport zum Silo (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Silofräse / Entnahme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Futterwagen mischen / vorlegen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Futtermischwagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Mischration TMR (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Futteranalyse / Qualität (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Trockenmassebestimmung (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Gärqualität prüfen (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Silage und Futterernte",
+   "text": "Silage Lohnernte Gesamtpaket (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais häckseln (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais häckseln mit Reihenunabhängigem Gebiss (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais Korn dreschen / Körnermais (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais CCM ernten / Corn-Cob-Mix (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais Silomais Ernte komplett (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais säen Einzelkorn (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais säen Mulchsaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais säen Direktsaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais Pflege / Hacken (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais Pflanzenschutz spritzen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais Düngung Unterfußdüngung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mais Stoppelbearbeitung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide dreschen Weizen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide dreschen Gerste (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide dreschen Roggen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide dreschen Hafer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide dreschen Triticale (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide dreschen Dinkel (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Raps dreschen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Raps Schwaden / Direktdrusch (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Sonnenblumen dreschen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Erbsen / Ackerbohnen dreschen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Soja dreschen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Körnerleguminosen dreschen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher 5 m Schnittbreite (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher 7 m Schnittbreite (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher 9 m Schnittbreite (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher 12 m Schnittbreite (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher Zuschlag Lagergetreide (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher Zuschlag Hanglage (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher Zuschlag feuchtes Korn (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher Zuschlag Strohhäcksler (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Mähdrescher Zuschlag Strohschwad (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Strohpressen Rundballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Strohpressen Quaderballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Strohpressen Quaderballen groß (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Stroh häckseln / einarbeiten (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Stroh abfahren / Transport (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Stroh laden / stapeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Stroh liefern frei Hof (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide transportieren (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide trocknen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide trocknen je % Feuchte (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide reinigen / Aufbereitung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide einlagern (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide verladen / LKW (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide wiegen / Brückenwaage (je Wägung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide Probenahme / Qualität (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Getreide Beizen / Saatgutbehandlung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Rüben roden (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Rüben Zuckerrüben roden (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Rüben Futterrüben roden (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Kartoffeln roden (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Kartoffeln legen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Kartoffeln Dammformer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Kartoffeln Transport (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "220 Mais, Getreide und Gras",
+   "text": "Gemüse ernten (Hinweis, Spezialmaschine)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Mähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Frontmähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Scheibenmähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Trommelmähwerk (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Mähaufbereiter (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Kombination Front-Heck (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2100"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Böschung / Randstreifen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2101"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras mähen Hang / Hangmäher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2102"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras wenden Kreiselheuer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2103"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras zetten / Zettwender (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2104"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras schwaden Kreiselschwader (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2105"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras schwaden Doppelschwader (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2106"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras schwaden Bandschwader (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2107"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras pressen Rundballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2108"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras pressen Quaderballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2109"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras pressen Quaderballen Heu (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2110"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras pressen Quaderballen Stroh (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2111"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu pressen Rundballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2112"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu pressen Quaderballen (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2113"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu pressen Quaderballen groß (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2114"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu wenden / schwaden / pressen komplett (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2115"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Rundballen wickeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2116"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Ballen transportieren (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2117"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Ballen einfahren / stapeln (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2118"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Belüftung / Heutrocknung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2119"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Ballen liefern frei Hof (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2120"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Ballen Pferdeheu (je Ballen)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2121"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Ballen Pferdeheu Qualität / Analyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2122"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heu Ballen entsorgen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "2123"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide pflegen / Mulchen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2124"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide nachsäen / Übersaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2125"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide striegeln / abschleppen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2126"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide walzen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2127"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide düngen / Düngerstreuer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2128"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide Pflegeschnitt / Nachmahd (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2129"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide Unkraut / Disteln bekämpfen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2130"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide Zaun auf-/abbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2131"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide Zaun Weidezaun Elektro (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2132"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Weide Zaun Draht / Holz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2133"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Grünland Umbruch / Neuansaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2134"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Grünland Scheibenegge / Fräse (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2135"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Grünland Wiese walzen / planieren (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2136"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Grünland Maulwurf / Wühlmaus (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2137"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Grünland Pflege Kleinflächen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2138"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Streuobstwiese mähen / mulchen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2139"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Landschaftspflege / Mulcher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2140"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Mulcher Frontmulcher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2141"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Mulcher Böschungsmulcher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2142"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Mulcher Auslegermäher / Ausleger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2143"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Heckenschnitt / Auslegerschere (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2144"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras Grassamen liefern (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2145"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras Saatgutmischung Weide (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2146"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras Saatgutmischung Wiese (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2147"
+  },
+  {
+   "kat": "230 Heu, Gras und Grünland",
+   "text": "Gras Saatgutmischung Pferdeweide (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2148"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflügen Beetpflug (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2149"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflügen Drehpflug (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2150"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Grubbern / Grubber (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2151"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Grubbern Stoppelbearbeitung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2152"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Kreiselegge (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2153"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Scheibenegge (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2154"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Kreiselegge + Drille (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2155"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Eggen / Saatbettbereitung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2156"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Fräsen / Bodenfräse (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2157"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Fräsen Gartenfräse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2158"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Walzen / Cambridgewalze (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2159"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Walzen Glattwalze (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2160"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Drillmaschine (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2161"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Einzelkornsaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2162"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Streuer / Übersaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2163"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Direktsaat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2164"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Zwischenfrucht / Gründüngung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2165"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Wildacker / Blühstreifen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2166"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Säen Blühstreifen / Greening (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2167"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Mineraldünger (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2168"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Kalk / Kalken (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2169"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Kali / Phosphat (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2170"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Harnstoff (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2171"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Düngerstreuen Pneumatik (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2172"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Feldspritze (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2173"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Selbstfahrer (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2174"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Unkraut (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2175"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Fungizid / Insektizid (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2176"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Wachstumsregler (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2177"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz spritzen Pflanzenschutz-Genehmigung (Hinweis Sachkunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2178"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz Mittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "2179"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Pflanzenschutz Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2180"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Hacken Hackgerät (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2181"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Hacken Reihenhacke (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2182"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Striegeln Bio-Betrieb (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2183"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Flächenbearbeitung nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2184"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Bodenprobe entnehmen (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2185"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Bodenanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2186"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Dränage spülen / reinigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2187"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Steine sammeln / Steinlese (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2188"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Steine sammeln Steinsammler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2189"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Flächenvorbereitung / Planieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2190"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Feldwege instand setzen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2191"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Gräben ziehen / räumen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2192"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Rodung / Baumstümpfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2193"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Kalkung Pauschale (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2194"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Zwischenfrucht umbrechen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2195"
+  },
+  {
+   "kat": "240 Bodenbearbeitung und Aussaat",
+   "text": "Stilllegungsfläche mulchen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2196"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Heu Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Heu Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Heu Pferdeheu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Heulage Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Heulage Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Grassilage Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Grassilage Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Maissilage (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Maissilage Siloanlieferung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Ganzpflanzensilage (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Stroh Rundballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Stroh Quaderballen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Stroh gehäckselt (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Hafer (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Gerste (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Weizen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Roggen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mais Körner (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Triticale (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Sojaschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Rapsschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Rapskuchen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Sonnenblumenschrot (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Maiskleber (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Trockenschnitzel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Melasseschnitzel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Zuckerrübenpresslinge (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Biertreber (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Schlempe / Pressschnitzel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Kartoffeln / Futterkartoffeln (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "329"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterrüben (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "330"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Rind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "331"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Milchvieh (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "332"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Kälber (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "333"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Mastrind (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "334"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Schwein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "335"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Ferkel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "336"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Mastschwein (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "337"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Geflügel (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "338"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Legehennen (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "339"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Pferd (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "340"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mischfutter Schaf / Ziege (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "341"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Müsli / Pferdemüsli (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "342"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Pellets / Presslinge (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "343"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Luzerne / Grünmehl (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "344"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Grascobs / Heucobs (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "345"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mineralfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "346"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Leckstein / Salzleckstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "347"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Salz / Viehsalz (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "348"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Mineralstoffmischung (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "349"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Vitamine / Zusatzstoffe (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "350"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Milchaustauscher (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "351"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Kälbermilch (Sack)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "352"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Kraftfutter lose (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "353"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Kraftfutter Sack 25 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "354"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Kraftfutter Big Bag (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "355"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterkalk (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "356"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Fett / Futterfett (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "357"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Melasse (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "358"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Pferdekraftfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "359"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Hundefutter / Trockenfutter (Hinweis)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "360"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Geflügelfutter Alleinfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "361"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Taubenfutter / Vogelfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "362"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Fischfutter (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "363"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Wildfutter / Wildacker (je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "364"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Bio-Futter (Aufpreis je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "365"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel gentechnikfrei (Aufpreis je 1000 kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "366"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Silo Pumpen (je Lieferung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Silozug (je Lieferung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Mindermenge (Zuschlag)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Samstag (Zuschlag)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Futterbandmischen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Futterberatung / Rationsberechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Futtermittelanalyse (je Probe)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Futterplan (Pauschale)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "310 Futtermittel liefern",
+   "text": "Futtermittel Futterlieferung Futterbeschaffung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Futter / Silage Hänger (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Getreide / Korn Hänger (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Rüben / Kartoffeln (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Stroh / Heu Ballen (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Dünger / Kalk (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Holz / Hackschnitzel (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Holz / Stammholz (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Maschinen Tieflader (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Tiere / Tiertransporter (Hinweis, Zulassung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Biomasse / Substrate (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Erde / Mutterboden (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Material Kipper (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Container (je Container)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Transport Fuhrunternehmen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Muldenkipper / Kipper 3-Achs (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Kipper Anhänger 12 t (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Kipper Anhänger 18 t (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Schubboden-Anhänger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Abschiebewagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Ladewagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Ladewagen Gras / Heu (je Ladung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Dungladewagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Muldenwagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Rundballenwagen / Ballenwagen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Containerfahrzeug (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Tankwagen Wasser (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Tankwagen Diesel / Heizöl (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Tankwagen Milch (Hinweis, Molkerei)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Wasser ausbringen / Weide (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Wasserfass Weide (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Beregnungsanlage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Rohrleitung verlegen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Rohrleitung abbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Regner / Kanone (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Transport und Logistik Landwirtschaft",
+   "text": "Beregnung Wasserentnahme (Hinweis, Genehmigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Holzspalten / Spalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Brennholz liefern Meterholz (je Raummeter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Brennholz liefern Ofenfertig (je Raummeter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Hackschnitzel häckseln (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Hackschnitzel liefern (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Holz häckseln Häcksler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Holz rücken / Rückezug (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Holz rücken Forstschlepper (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Holz rücken Seilwinde (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Holz fällen Forstmaschine (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Baumfällung / Fällen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Wurzelstock fräsen / Stubbenfräse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Forstmulcher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Forstmulcher / Waldrand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Weihnachtsbaum liefern (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Schnittgut abfahren (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Strauchschnitt häckseln (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Biomasse / Grünschnitt abfahren (je Fuhre)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Kompost liefern (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Kompost ausbringen (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Rindenmulch liefern (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Mutterboden liefern (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Mutterboden ausbringen / planieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "522"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Erdarbeiten Hof / Planum (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "523"
+  },
+  {
+   "kat": "510 Forst, Holz und Landschaftspflege",
+   "text": "Hofbefestigung / Schotter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "524"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Pferdeeinstellplatz / Box (Monat, Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Pferdepension Vollpension (Monat, Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Pferdepension Teilpension (Monat, Hinweis)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Weidegang / Weidegebühr (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Paddock / Auslauf (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Stallmiete / Futtermiete (Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Misten / Boxenpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Füttern / Fütterungsdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Weide pflegen / Koppelpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Zaun reparieren / Weidezaun (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Tränke / Wasserversorgung reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Reitplatz pflegen / Reitplatz abziehen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Reitplatz Sand / Boden (je m³)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Reithalle Boden pflegen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Hufschmied / Hufbeschlag (Hinweis, siehe Pferdesport)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Tierarztbesuch Stall (Hinweis, siehe Tierarzt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Schafe scheren (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Schafe Klauenpflege (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Schafe weiden / Wanderschäfer (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Kühe melken / Melkdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Kühe Klauenpflege / Klauenschneiden (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Kälber tränken / Kälberdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Rinder treiben / Viehhandel (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Geflügel ausstallen / Hühner fangen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Hühner ausstallen / Mastgeflügel (je 1000 Tiere)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "624"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Eier abholen / Direktvermarkter (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "625"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Bienenvölker aufstellen / Bestäubung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "610 Pferde- und Tierhaltung (Dienstleistung)",
+   "text": "Wild / Jagd / Wildschaden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schlepper mieten ohne Fahrer (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schlepper mieten ohne Fahrer (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "629"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Häcksler mieten ohne Fahrer (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "630"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Mähdrescher mieten ohne Fahrer (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "631"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Güllefass mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "632"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Güllefass mieten (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "633"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Miststreuer mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "634"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Presse mieten Rundballen (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "635"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Presse mieten Quaderballen (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "636"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Wickler mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "637"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Wender / Schwader mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "638"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Mähwerk mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "639"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Pflug / Grubber mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "640"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Sämaschine mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "641"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Düngerstreuer mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "642"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Feldspritze mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "643"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Walze mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "644"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Anhänger mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "645"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Ladewagen mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "646"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Teleskoplader mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "647"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Hoflader mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "648"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Radlader mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "649"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Bagger mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "650"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Häcksler Hänger mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "651"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Mulcher mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "652"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Holzspalter mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "653"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Strohstreuer mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "654"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Futtermischer / Futterwagen mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "655"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Rührwerk mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "656"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Pumpe / Pumpfass mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "657"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schlauchwagen / Verschlauchung mieten (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "658"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Kaution Maschine (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "659"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Versicherung Mietmaschine (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "660"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Kraftstoff Mietmaschine (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "661"
+  },
+  {
+   "kat": "620 Maschinenmiete und Lohnarbeit ohne Fahrer",
+   "text": "Schaden / Wartung Mietmaschine (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "662"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Flächenbesichtigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutachten / Ernteschaden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr (Wetter, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wetterausfall / Wartezeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "910"
+  }
+ ]
+}
