@@ -1,0 +1,1376 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Physiotherapie",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Behandlungszeit (nach Zeit)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Erstbefund / Erstuntersuchung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Befundaufnahme / Anamnese",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Verlaufskontrolle / Folgebefund",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Beratung / Therapieplanung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Bewegungsanalyse / Ganganalyse",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Haltungsanalyse",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Hausbesuch (Zeit)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "008"
+  },
+  {
+   "kat": "010 Zeit und Befund",
+   "text": "Schriftlicher Befundbericht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Hausbesuchspauschale / Wegepauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Fahrtkosten je km",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Ausfallhonorar (nicht abgesagter Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Rezeptbearbeitung / Verwaltungspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Zuzahlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Bescheinigung / Attest",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Therapiebericht an Arzt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Rechnungsduplikat",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Zuschlag Sonn- und Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "018"
+  },
+  {
+   "kat": "020 Nebenkosten und Pauschalen",
+   "text": "Zuschlag Abend / Samstag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "019"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (20 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (30 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (45 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik Einzel (60 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik Gruppe (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik am Gerät (KG-Gerät)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik ZNS (Bobath)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik ZNS (Vojta)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik ZNS (PNF)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Atemtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik bei Mukoviszidose",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Säuglingsgymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Rückenschule (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Beckenbodentraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Schwangerschaftsgymnastik / Rückbildungsgymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Osteoporose-Gymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Herz-Kreislauf-Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Wirbelsäulengymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Medizinische Trainingstherapie (MTT)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Krankengymnastik im Bewegungsbad",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Gangschulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Sturzprophylaxe / Gleichgewichtstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Krankengymnastik",
+   "text": "Haltungs- und Bewegungsschulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "123"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Manuelle Therapie (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "124"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Klassische Massage (20 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "125"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Klassische Massage (30 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "126"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Teilmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "127"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Ganzkörpermassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "128"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Bindegewebsmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "129"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Segmentmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "130"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Colonmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "131"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Fußreflexzonenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "132"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Reflexzonentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "133"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Triggerpunktbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "134"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Faszientherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "135"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Myofasziale Release",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Kiefergelenksbehandlung (CMD)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Lymphdrainage (30 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Lymphdrainage (45 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Lymphdrainage (60 Min.)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Kompressionsbandage anlegen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Kinesio-Taping",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Craniosacrale Therapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Osteopathie (Hinweis Qualifikation)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Chirotherapie (Hinweis Qualifikation)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Dorn- / Breuss-Methode",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Narbenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Sportmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Hot-Stone-Massage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Wirbelsäulenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Schulter-Nacken-Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Manuelle Therapie und Massage",
+   "text": "Tiefenmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Wärmetherapie (Heißluft / Rotlicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Fango / Packung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Heiße Rolle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Kältetherapie / Eisanwendung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Kryotherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Elektrotherapie (Reizstrom)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Ultraschalltherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Iontophorese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "TENS",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Interferenzstrom",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Magnetfeldtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Lasertherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Stoßwellentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Hydrotherapie / Güsse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Kneipp-Anwendungen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Bäder (Teilbad / Vollbad)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Unterwassermassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "169"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Extension / Traktion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Inhalation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "171"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Saugwellentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "172"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Schlingentisch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "173"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Elektrostimulation",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "174"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Vibrationstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "175"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Bewegungsbad (Aqua-Gymnastik)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "176"
+  },
+  {
+   "kat": "130 Physikalische Therapie",
+   "text": "Aqua-Fitness (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "177"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Ergotherapie Einzel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Ergotherapie Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Ergotherapie Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Motorisch-funktionelle Behandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Sensorische Integration",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Hirnleistungstraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Handtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Hilfsmittelberatung / Wohnraumanpassung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Logopädie Einzel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Logopädie Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Stimmtherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Sprachtherapie Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Schlucktherapie (Dysphagie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Podologie / medizinische Fußpflege (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Neurologische Therapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Ergotherapie und Logopädie",
+   "text": "Rehabilitation nach Schlaganfall",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "215"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Rückenfit-Kurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Pilates (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Yoga-Kurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Funktionelles Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Faszientraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Gesundheitssport-Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Präventionskurs (§ 20 SGB V, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Seniorengymnastik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Betriebliche Gesundheitsförderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Gesundheitsvortrag / Workshop",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Personal Training / Therapeutisches Training",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Entspannungskurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Wellnessmassage (Selbstzahler)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Aromaölmassage",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Wellness-Paket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Schnuppertermin / Probebehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "10er-Karte Selbstzahler",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "220 Prävention und Wellness (Selbstzahler)",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Ambulante Reha / Anschlussbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Postoperative Nachbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Sporttherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Trainingstherapie Reha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Schulterreha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Kniereha / Endoprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Hüftreha / Endoprothese",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Rückenreha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Neurologische Reha",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Herzgruppe / Lungensport (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Prothesen- / Orthesentraining",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Kinesiologisches Taping",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Rehabilitation",
+   "text": "Rehapaket (Serie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "312"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Theraband / Gymnastikband",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Gymnastikball",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Faszienrolle",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Kinesio-Tape (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Wärmekissen / Kirschkernkissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Kältepack / Coolpack",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Massageöl / Massagecreme",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Einmalauflage / Liegenpapier",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Lagerungshilfe / Kissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Gleichgewichtskissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Rückenstütze / Lordosekissen",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Bandage / Orthese",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Gehstützen / Hilfsmittel",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Hanteln / Kleingerät",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Fußeinlagen / Einlagenberatung",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Pflegeprodukte (Salbe / Gel)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Fitnessmatte",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Hilfsmittel und Material",
+   "text": "Heimtrainingsprogramm (Material)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "907"
+  }
+ ]
+}
