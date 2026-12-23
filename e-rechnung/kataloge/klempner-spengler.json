@@ -1,0 +1,3352 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Klempner und Spengler",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Spenglermeister / Klempnermeister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "000"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Spengler / Klempner (Geselle)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Helfer / Hilfskraft",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Werkstatt / Zuschnitt",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Aufmaß / Planung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Bauleiter / Beratung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Arbeiten in Höhe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "010 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Kleinmaterial / Befestigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Hubarbeitsbühne / Kran (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "012"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Gerüst (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "013"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altmetall / Schrott (Gutschrift, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "014"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Bauschutt (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "015"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinaufträge",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Aufmaß vor Ort (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "020 Anfahrt und Nebenkosten",
+   "text": "Dokumentation / Fotodoku",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "100"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne halbrund Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne kastenförmig Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne Kunststoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne Kunststoff weiß / braun / grau (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne Sonderprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Hängerinne / Einhängerinne (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Standrinne / Vorhangrinne (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne einbauen im Zuge Sanierung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne demontieren / entsorgen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne reinigen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne abdichten / Rinnenkleber (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Dachrinne ausrichten / Gefälle prüfen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Rinnenhalter / Rinnenhaken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Rinnenwinkel / Innen- und Außenwinkel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Rinnenboden / Endstück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Rinnenverbinder / Rinnenstoß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Rinnenkessel / Ablaufstutzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Rinnenheizung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Laubschutzgitter / Rinnensieb (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Schneefanggitter (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Schneefangrohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Eisfang (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "110 Dachrinnen",
+   "text": "Überlaufsicherung / Notüberlauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr rund Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr eckig Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Kunststoff (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Bogen / Knie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Abzweig / Y-Stück (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Rohrschelle / Halter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Standrohr (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Regenwasserklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Laubfang / Regenwasserfilter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Regenwassersammler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Wasserspeier (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Zierstück / Kupfer-Stutzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Anschluss an Entwässerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Fallrohr Revisionsöffnung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Regenwasser-Fallrohr einbinden Kanal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Regenwasserspeicher anschließen (Pauschale)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Regenwassernutzung Zubehör (Hinweis)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Notentwässerung / Speier Flachdach (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Dachablauf / Gully (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Dachablauf beheizt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Dachablauf Anschlussmanschette (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "120 Fallrohre und Entwässerung",
+   "text": "Terrassenablauf / Balkonablauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Firstblech Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gratblech Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kehlblech Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Ortgangblech Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Traufblech Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Wandanschlussblech Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Zink / Titanzink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Aluminium (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Stahlblech verzinkt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Stahlblech beschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Blei (Hinweis, Spezialfall) (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verwahrung / Mauerabdeckung Aluminium farbbeschichtet (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Mauerabdeckung Alu (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Mauerabdeckung Zink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Attikaabdeckung Zink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Attikaabdeckung Alu (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Attikaabdeckung Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Brüstungsabdeckung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Fensterbank außen Zink (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Fensterbank außen Alu (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Fensterbank außen Kupfer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Fensterbank außen Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Fensterbank außen Naturstein / Beton (Hinweis)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Gesimsabdeckung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Sockelabdeckung / Sockelblech (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Tropfkante / Abtropfprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Windfeder / Windfedern (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Lüftungsblech / Lüftungsprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Verkleidungsblech / Wandverkleidung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Dachrandprofil / Dachrandabschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Dehnungsfugenabdeckung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Schornsteineinfassung Zink (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Schornsteineinfassung Kupfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Schornsteineinfassung Blei / Bleiersatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kaminhaube / Kaminabdeckung Zink (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kaminhaube / Kaminabdeckung Edelstahl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Kaminhaube / Kaminabdeckung Kupfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Dunstrohrhaube / Entlüftungshaube (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Lüfterhaube / Lüftungskappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Rohrdurchführung Dach (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Dachdurchdringung Abdichtung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Bleimanschette / Bleiersatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Anschluss Dachfenster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Anschluss Photovoltaik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Anschluss Dachluke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "210 Blecharbeiten am Dach",
+   "text": "Blitzableiter Abdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Stehfalzdach Titanzink (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Stehfalzdach Kupfer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Stehfalzdach Aluminium (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Stehfalzdach Edelstahl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Winkelstehfalz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Doppelstehfalz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Leistendach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Rautendach / Schindeln Metall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Aluminium Schuppen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Zinkblech Falzung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Kupfer patiniert (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2100"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach farbig beschichtet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2101"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Trapezprofil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2102"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Wellprofil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2103"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Sandwichpaneel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2104"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Kassetten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2105"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Sinuswelle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2106"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Industrie / Halle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2107"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Turm / Haube (Hinweis, Einzelangebot)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2108"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Kuppel (Hinweis, Einzelangebot)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2109"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Bogendach (Zuschlag)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2110"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Konvex / Konkav (Zuschlag)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2111"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach Gefälleänderung / Anschluss (Zuschlag)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2112"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach demontieren / entsorgen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2113"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach reparieren / abdichten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2114"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Metalldach nachfalzen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2115"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Zink (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2116"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Kupfer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2117"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Alu (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2118"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Edelstahl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2119"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Cortenstahl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2120"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Sandwichpaneel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2121"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Trapezblech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2122"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Wellblech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2123"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Kassetten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2124"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Schindeln Metall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2125"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Lochblech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2126"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Fassadenverkleidung Streckmetall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2127"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Dachausstieg / Dachluke Blech (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2128"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Gaubenverkleidung Zink / Kupfer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2129"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Gaubenverkleidung Alu (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2130"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Gaubenverkleidung Schiefer (Hinweis, siehe Dachdecker)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2131"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Erkerverkleidung Metall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2132"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Giebelverkleidung Metall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2133"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Dachaufbauten verkleiden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2134"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Schornsteinverkleidung Metall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2135"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Treppenhausdach / Lichtschacht Blech (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2136"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Vordach Metall (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2137"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Vordach Glas / Stahl (Hinweis)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2138"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Wetterfahne / Dachzierde (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2139"
+  },
+  {
+   "kat": "220 Metalldächer und Fassaden",
+   "text": "Turmspitze / Kugel (Hinweis, Einzelangebot)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2140"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Standard (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2141"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn diffusionsoffen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2142"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn kaschiert (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2143"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Vlies (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2144"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Polyethylen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2145"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Polypropylen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2146"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Alu-kaschiert (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2147"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Dampfbremsbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2148"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Dampfsperrbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2149"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Sd-Wert variabel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2150"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Selbstklebe (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2151"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Nahtverklebung / Klebeband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2152"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Anschlussband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2153"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Tackerklammern / Zubehör (Pauschale)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2154"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn verlegen auf Sparren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2155"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn verlegen auf Schalung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2156"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Bitumen-Unterdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2157"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Konterlattung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2158"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterspannbahn Konterlattung Nägel / Schrauben (Pauschale)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2159"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterdeckbahn UV-beständig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2160"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterdeckbahn temporär / Notdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2161"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterdeckbahn Rolle 1,5 m (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2162"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterdeckbahn Rolle 1,5 × 50 m (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2163"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Unterdeckbahn Rolle 1,5 × 75 m (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2164"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dampfbremse Rolle (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2165"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dichtband Dach (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2166"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Butylband (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2167"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Bitumenschweißbahn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2168"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Bitumenvoranstrich (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2169"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Bitumenbahn selbstklebend (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2170"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dachfolie / Abdichtungsfolie PVC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2171"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dachfolie EPDM (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2172"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dachfolie TPO (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2173"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Schutzvlies / Trennlage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2174"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dachdichtungsband Alu / Butyl (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2175"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Dichtmasse / Dachdichtstoff (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2176"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Wandanschlussbahn / Anschlussbahn (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2177"
+  },
+  {
+   "kat": "230 Unterspannbahnen und Abdichtung",
+   "text": "Lüftungsdach / Hinterlüftung prüfen (Hinweis)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "2178"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Wasserleitung Kupfer / Edelstahl / Mehrschicht (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Wasserleitung PE / PEX (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Abwasserleitung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Abwasserleitung Gusseisen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Abwasserleitung PVC / PP (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrleitungen einbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrdämmung / Isolierung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Armatur / Wasserhahn tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Siphon / Geruchsverschluss tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Spülkasten / WC-Spülung reparieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Waschbecken montieren / anschließen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Spüle / Spülbecken anschließen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Duschwanne / Badewanne anschließen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Geräteanschluss Waschmaschine / Spülmaschine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Boiler / Durchlauferhitzer anschließen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrverstopfung beseitigen (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrverstopfung Pauschale (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrreinigung Spirale / Hochdruck (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Kamera-Inspektion Rohr (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Leckortung Wasser (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Leckortung Wasser Pauschale (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrbruch reparieren (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohrbruch Notdienst (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rohr abdichten / Schelle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Wasserhahn tropft / Dichtungen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Eckventil / Absperrventil tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Druckprüfung Leitung (je Prüfung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Hauswasseranschluss prüfen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Hauswasserstation / Druckminderer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Wasserzähler montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Regenwasser-Hebeanlage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "330"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Hebeanlage / Abwasserpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "331"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Rückstauklappe / Rückstausicherung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Entwässerungsrinne / Bodeneinlauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "333"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Hofablauf / Kellerablauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Drainage / Dränagerohr (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "310 Sanitär- und Klempnerarbeiten",
+   "text": "Revisionsschacht / Kontrollschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Notdienst Rinne / Dach (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Notdienst Sturmschaden (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Notdienst Rohrbruch (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Notdienst Wasserschaden (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Rinnenreparatur / Rinne abdichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Rinne löten (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Rinne löten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Rinne kleben / Reparaturkleber (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Rinne neu aufhängen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Fallrohr reparieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Fallrohr verstopft beseitigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Dachanschluss reparieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Kamineinfassung abdichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Schornsteinkopf abdichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Dachfenster abdichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blechdach abdichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blechdach nachlöten (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blechdach nachfalzen (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Bleche austauschen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Verfärbung / Patina aufbereiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Kupfer patinieren / Patina erzeugen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Zink beschichten / lackieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Alu beschichten / lackieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blech reinigen / entfetten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Korrosionsschutz Blech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Löten / Schweißen Zink (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Löten / Hartlöten Kupfer (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Löten Edelstahl (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Aluminiumschweißen (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blechbearbeitung Werkstatt (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blech abkanten / zuschneiden (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Blech rollen / falzen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Sonderanfertigung Blechteile (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Sonderanfertigung Blechteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Zeichnung / Aufmaß Sonderanfertigung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Prüfung / Wartung Dachentwässerung (je Dach)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Wartungsvertrag Klempner (Jahr)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Gutachten / Bauteilprüfung (Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "410 Reparatur und Notdienst",
+   "text": "Versicherungsgutachten Schaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Blitzschutzanlage prüfen (Hinweis, Fachbetrieb)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Fangleitung Dach (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Ableitung Fassade (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Erdung / Erder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Dachständer / Dachhalter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Trennstelle Blitzschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Potentialausgleich Dachentwässerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Solaranlage Befestigung Blech (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Schneefang Dachhaken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Laufrost / Trittstufe Dach (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Dachleiter / Steigleiter Blech (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Dachhaken / Sicherheitsdachhaken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Seilsicherung Dach (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Vogelabwehr / Taubenspikes (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Moosabwehr Zinkstreifen / Kupferstreifen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Algenschutz Blech (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Wetterhahn / Zierstücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "510 Blitzschutz und Zubehör",
+   "text": "Türmchen / Dachreiter (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Zinkblech Rolle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Zinkblech Tafel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Titanzink-Blech Rolle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Titanzink-Blech Tafel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Kupferblech Rolle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Kupferblech Tafel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Kupferband / Kupferstreifen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Aluminiumblech Rolle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Aluminiumblech Tafel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Aluminium-Coil beschichtet (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Edelstahlblech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Stahlblech verzinkt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Stahlblech beschichtet (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Cortenstahlblech (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Bleiblech / Bleiersatz (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Bleiersatz-Bahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rinnenprofil Zink 6-teilig (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rinnenprofil Kupfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rinnenprofil Alu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rinnenprofil Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Fallrohr Zink / Kupfer / Alu (Stück, 3 m)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Fallrohr Kunststoff (Stück, 3 m)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rohrschellen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rohrschellen Zink / Kupfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Nieten / Blindnieten (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "624"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Schrauben / Dichtscheiben (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "625"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Dachdecknägel / Stifte (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Lötzinn / Lötdraht (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Flussmittel / Lötwasser (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Gas / Brenngas Löten (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "629"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Dichtmasse / Dachdichtstoff (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "630"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Silikon / MS-Polymer (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "631"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Butylband / Dichtband (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "632"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Dachdichtband selbstklebend (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "633"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Bitumenbahn / Schweißbahn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "634"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Unterspannbahn (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "635"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Dampfbremse / Dampfsperre (Rolle)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "636"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Kleber Rinne / Rinnenkleber (Tube)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "637"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Rinnenkleber 2K (Kartusche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "638"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Konterlatten / Dachlatten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "639"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Schalungsplatten / OSB (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "640"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Verbindungsmittel Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "641"
+  },
+  {
+   "kat": "610 Material",
+   "text": "Verschnitt / Verlust (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "642"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "900"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Beratung / Aufmaß",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "901"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "902"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "903"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "904"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "905"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "906"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "907"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "908"
+  },
+  {
+   "kat": "910 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "909"
+  }
+ ]
+}
