@@ -1,4 +1,5 @@
 import { newData, normalize } from "./core.js";
+import { stamp } from "./sync.js";
 // Speicherung im Browser (localStorage). Format = Sicherungsdatei der Android-App (E-Rechnung-Daten.json).
 const KEY = "erechnung-web-daten";
 export function load() {
@@ -6,6 +7,7 @@ export function load() {
   return normalize(newData());
 }
 export function save(data) {
+  try { stamp(data); } catch (e) {}
   try { localStorage.setItem(KEY, JSON.stringify(data)); localStorage.setItem(KEY + "-zeit", String(Date.now())); return true; } catch (e) { return false; }
 }
 export const lastSave = () => +localStorage.getItem(KEY + "-zeit") || 0;

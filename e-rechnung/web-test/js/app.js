@@ -7,6 +7,7 @@ import { embedFacturX } from "./embed.js";
 import { SRGB_ICC_B64 } from "./icc.js";
 import * as OB from "./objekte.js";
 import * as ER from "./erbackup.js";
+import { mergeSync } from "./sync.js";
 
 let data = S.load();
 const $ = s => document.querySelector(s);
@@ -31,9 +32,10 @@ async function writeFolder() {
   } catch (e) { folderOk = false; folderMsg = "⚠ Ordner nicht beschreibbar"; return false; }
 }
 /** Datei im Ordner mit den Daten hier zusammenführen und das Ergebnis zurückschreiben. Liefert die Zusammenfassung. */
+const syncText = r => r.st ? `Abgeglichen: ${r.st.added} neu, ${r.st.updated} aktualisiert, ${r.st.removed} gelöscht` + (r.st.conflicts ? `, ${r.st.conflicts} Konflikte (lokale Fassung behalten)` : "") : `Abgeglichen: ${r.newInv} Belege und ${r.newCust} Kunden neu, ${r.changedInv + r.changedCust} aktualisiert`;
 async function syncFolder() {
   const cur = await folderText(); let r = { newInv: 0, newCust: 0, changedInv: 0, changedCust: 0 };
-  if (cur) { const m = mergeData(data, S.importJson(cur)); data = m.data; r = m; }
+  if (cur) { const inc = S.importJson(cur); if (inc.sync && inc.sync.meta && Object.keys(inc.sync.meta).length) { const m = mergeSync(data, inc); data = m.data; r = { newInv: m.stats.added, newCust: m.stats.removed, changedInv: m.stats.updated, changedCust: 0, st: m.stats }; } else { const m = mergeData(data, inc); data = m.data; r = m; } }
   S.save(data); const txt = S.exportJson(data); await F.write(folder, FILE, txt); lastFolderText = txt; folderConflict = false;
   folderMsg = "Abgeglichen mit Ordner „" + folder.name + "“ um " + hhmm(); status(true); return r;
 }
@@ -610,7 +612,7 @@ function bindFolderCard() {
   $("#fpick").onclick = async () => { try { const h = await F.pick(); folder = h; folderOk = await F.hasPermission(h, true); if (folderOk) { await writeFolder(); status(true); toast("Sicherungsordner gewählt"); } viewSettings(); } catch (e) { if (e.name !== "AbortError") msg(e.name === "SecurityError" ? "Diesen Ordner erlaubt der Browser nicht (z. B. „Dokumente“ selbst). Lege einen Unterordner an, z. B. „E-Rechnung“, und wähle den." : "Fehler: " + e.message); } };
   const fp = $("#fperm"); if (fp) fp.onclick = async () => { folderOk = await F.hasPermission(folder, true); if (folderOk) await writeFolder(); status(true); viewSettings(); };
   const fn = $("#fnow"); if (fn) fn.onclick = async () => { await persistNow(); toast(folderOk ? "Im Ordner gespeichert" : "Ordner nicht beschreibbar"); };
-  const fs = $("#fsync"); if (fs) fs.onclick = async () => { try { const r = await syncFolder(); toast(`Abgeglichen: ${r.newInv} Belege und ${r.newCust} Kunden neu, ${r.changedInv + r.changedCust} aktualisiert`); viewSettings(); } catch (e) { toast("Fehler beim Abgleich: " + e.message); } };
+  const fs = $("#fsync"); if (fs) fs.onclick = async () => { try { const r = await syncFolder(); toast(syncText(r)); viewSettings(); } catch (e) { toast("Fehler beim Abgleich: " + e.message); } };
   const fr = $("#fread"); if (fr) fr.onclick = async () => { try { const txt0 = await F.read(folder, FILE); const d = S.importJson(txt0); if (!confirm(`Aus dem Ordner einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die Daten hier werden ersetzt.`)) return; data = d; lastFolderText = txt0; await persistNow(); toast("Eingelesen"); viewSettings(); } catch (e) { msg("Keine lesbare Datei im Ordner: " + e.message); } };
   const fd = $("#fdel"); if (fd) fd.onclick = async () => { await F.forget(); folder = null; folderOk = false; folderMsg = ""; status(true); viewSettings(); };
 }
@@ -674,8 +676,9 @@ function viewSettings() {
         if (list.length && confirm(`In dieser Datei sind 0 gespeicherte Kunden, aber ${d.invoices.length} Belege mit ${list.length} verschiedenen Kunden. Sollen diese ${list.length} Kunden aus den Belegen angelegt werden?`)) { d.customers = list; derived = list.length; }
       }
       if (mergeMode) {
-        const r = mergeData(data, d);
-        if (!confirm(`Zusammenführen?\nNeu hinzu: ${r.newInv} Belege, ${r.newCust} Kunden. Geändert (die Version aus der Datei bzw. mit mehr Zahlungen/Mahnungen gewinnt): ${r.changedInv} Belege, ${r.changedCust} Kunden.\nNichts wird gelöscht.`)) return;
+        const hasSync = d.sync && d.sync.meta && Object.keys(d.sync.meta).length;
+        const r = hasSync ? (m => ({ data: m.data, newInv: m.stats.added, newCust: m.stats.removed, changedInv: m.stats.updated, changedCust: 0, sy: true }))(mergeSync(data, d)) : mergeData(data, d);
+        if (!confirm(r.sy ? `Zusammenführen?\nNeu vom Handy: ${r.newInv}. Von dort aktualisiert (neuere Änderung gewinnt): ${r.changedInv}. Dort gelöscht, hier entfernt: ${r.newCust}. Gilt für Belege, Kunden, Firma, Katalog und Einstellungen.` : `Zusammenführen?\nNeu hinzu: ${r.newInv} Belege, ${r.newCust} Kunden. Geändert (die Version aus der Datei bzw. mit mehr Zahlungen/Mahnungen gewinnt): ${r.changedInv} Belege, ${r.changedCust} Kunden.\nNichts wird gelöscht.`)) return;
         data = r.data; if (logoData && !logo()) localStorage.setItem("erechnung-web-logo", logoData); persistNow(); toast("Zusammengeführt"); viewSettings(); return;
       }
       const info = `Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden${derived ? " (aus den Belegen angelegt)" : ""}, ${d.catalog.length} Katalogpositionen, Firma: ${d.company.name || "nicht eingetragen"}.\nDie jetzigen Daten hier werden ersetzt. Fortfahren?`;
