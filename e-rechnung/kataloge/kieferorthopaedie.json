@@ -1,0 +1,1304 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Kieferorthopädie",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Heilkundliche ärztliche und zahnärztliche Leistungen sind in der Regel umsatzsteuerfrei (§ 4 Nr. 14 UStG). Produkte, Verkauf und nicht heilkundliche Leistungen sind meist steuerpflichtig. Den Steuersatz je Position bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kieferorthopäde / Kieferorthopädin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zahnarzt / Zahnärztin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Prophylaxeassistenz / ZMP (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zahnmedizinische Fachangestellte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Behandlungszeit nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Dokumentation / Berichte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Terminausfall (Ausfallhonorar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Express / kurzfristig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Porto / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kopien / Unterlagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Erstberatung / Beratungsgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Anamnese / Befunderhebung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Klinische Untersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Panoramaschichtaufnahme (OPG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Fernröntgenseitenbild (FRS)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Röntgenaufnahme Einzelzahn",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Digitale Volumentomographie (DVT, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Abformung / Gipsmodell",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Intraoralscan (digitale Abformung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Modellanalyse / Kephalometrische Analyse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Fotostatus (extra- und intraoral)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Funktionsanalyse Kiefergelenk",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Manuelle Strukturanalyse Kiefergelenk",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Behandlungsplan / Therapieplanung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Heil- und Kostenplan erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Beratung Aligner / Spange (Wahl der Therapie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Zweitmeinung / Zweitberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Befundbericht an Hauszahnarzt / Kieferchirurg",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Diagnostik und Planung",
+   "text": "Gutachten / Stellungnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Brackets Metall (Zahnspange fest, je Kiefer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Brackets Keramik (Zahnspange fest, je Kiefer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Brackets selbstligierend (je Kiefer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Linguale Zahnspange (Innenseite, je Kiefer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Multiband-Apparatur Einsetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Bänder / Bukkalröhrchen setzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Bogen einsetzen (Bogenwechsel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Bogen wechseln Folgetermin",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Gummizüge / Elastics",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Ligaturen / Gummiringe wechseln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Separieren (Zahnzwischenräume)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Mini-Implantat setzen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Zusatzapparatur Multiband",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Entfernung der festen Spange (Debonding)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Politur nach Entfernung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Behandlung Erwachsene (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Behandlung Jugendliche (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Feste Zahnspange",
+   "text": "Teilbehandlung Frontzähne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aligner-Behandlung komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aligner-Behandlung leicht (bis 10 Schienen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aligner-Behandlung mittel (bis 20 Schienen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aligner-Behandlung umfangreich (über 20 Schienen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aligner-Schiene Nachbestellung (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aligner Refinement / Nachkorrektur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Attachments (Zahnaufbauten) setzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "IPR / Schmelzreduktion (je Kiefer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Herausnehmbare Spange Einzelkiefer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Herausnehmbare Spange Doppelkiefer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Aktivator / Funktionsregler",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Plattenapparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Dehnplatte",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Anpassung herausnehmbare Spange",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Reparatur herausnehmbare Spange",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Aligner und herausnehmbare Spangen",
+   "text": "Kontrolltermin Aligner",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "216"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Frühbehandlung Milchgebiss",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Frühbehandlung Wechselgebiss",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Kinderberatung / Erstvorstellung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Lückenhalter (Platzhalter)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Habit-Abgewöhnung (Daumenlutscher)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Funktionskieferorthopädie (Kind)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Mundmuskeltraining / Myofunktionelle Therapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Kontrolle Zahnwechsel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Dehnung Oberkiefer (Kind)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Frühbehandlung und Kinder",
+   "text": "Interzeptive Behandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "260"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Kontrolltermin Zahnspange",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Kontrolltermin Retainer",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Notfalltermin (Spange locker)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Bracket neu kleben (je Bracket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Band erneuern / neu zementieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Bogen Ersatz (Notbogen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Retainer neu kleben",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Retainer ersetzen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Spange reparieren (herausnehmbar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Verlorene Spange / Ersatz (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Verlorene Aligner / Ersatz (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Schmerz- / Druckstellenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Kontrolle und Reparatur",
+   "text": "Wachs / Schutz (Hinweis, Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "313"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Festsitzender Retainer Unterkiefer (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Festsitzender Retainer Oberkiefer (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Herausnehmbarer Retainer (Platte)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Tiefziehschiene Retention (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Retainer Kontrolle (Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Retentionsbehandlung Pauschale (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Retention",
+   "text": "Retainer entfernen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "357"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Gaumennahterweiterung (GNE)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Herbst-Apparatur / Scharnier",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Headgear / Außenspange",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Gesichtsmaske (Delaire)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Quad-Helix",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Distalisierung (Pendulum, Distal Jet)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Miniimplantat Verankerung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Kombinierte kieferorthopädisch-chirurgische Behandlung (Dysgnathie, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Vorbereitung Kiefer-Operation (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Knirscherschiene / Aufbissschiene",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Schnarcherschiene / Unterkieferprotrusionsschiene",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Kiefergelenktherapie / Schienentherapie",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Lippen-Kiefer-Gaumenspalte Behandlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Retinierte Zähne freilegen / Anschlingen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Lückenschluss / Lückenbehandlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Spezialbehandlungen",
+   "text": "Nichtanlage / Implantatvorbereitung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "416"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Professionelle Zahnreinigung (PZR)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Zahnreinigung bei Zahnspange",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Zahnreinigung bei Aligner",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Fluoridierung / Lackierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Mundhygieneinstruktion",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Mundhygiene-Training Kinder",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Fissurenversiegelung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Bleaching nach Behandlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Zahnsteinentfernung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Prophylaxe und Hygiene",
+   "text": "Hygienepauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Zahnbürste Spangenbürste (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Interdentalbürste (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Zahnseide / Superfloss (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Mundspülung Fluorid (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Zahnspangenbox / Aufbewahrung (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Reinigungstabletten Spange (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Wachs gegen Druckstellen (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Schutz-Pflegeset Zahnspange",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Laborleistung Gips / Modell",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Laborleistung Retainer / Schiene",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Laborleistung Aligner / Set-up",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Laborleistung Apparatur",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Fremdlabor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Material nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Material und Labor",
+   "text": "Einwegmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Privatbehandlung nach GOZ (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "551"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Behandlung nach GOÄ (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "552"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Kassenleistung Eigenanteil (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "553"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Mehrkostenvereinbarung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "554"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Zusatzleistung Selbstzahler (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "555"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Steigerungsfaktor (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "556"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Heil- und Kostenplan Besprechung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "557"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Abschlagsrechnung Behandlungsabschnitt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "558"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Quartalsrechnung / Rate (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "559"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Ratenzahlung / Finanzierung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "560"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Schlussabrechnung Behandlungsende",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "561"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Erstattung Versicherung / Beihilfe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "562"
+  },
+  {
+   "kat": "550 Abrechnung und Zuzahlungen",
+   "text": "Mahngebühr (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "563"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Terminverschiebung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  }
+ ]
+}

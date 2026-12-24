@@ -1,0 +1,1224 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Ernährungsberatung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Ernährungsberatung kann umsatzsteuerfrei sein, wenn sie als Heilbehandlung auf ärztliche Verordnung erfolgt (§ 4 Nr. 14 UStG), reine Beratung und Kurse sind meist steuerpflichtig. Den Steuersatz je Position bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Ernährungsberater / Ernährungsberaterin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Ernährungswissenschaftler / Oecotrophologe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Diätassistent / Diätassistentin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Ernährungscoach (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Köchin / Koch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Vorbereitung / Auswertung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Plan- und Rezepterstellung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale Hausbesuch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Terminausfall (Ausfallhonorar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Abend",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Express / kurzfristig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Porto / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Druck / Kopien (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Raummiete (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Lebensmittel / Zutaten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Erstgespräch / Anamnese (60 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Erstgespräch / Anamnese (90 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Folgeberatung 30 Minuten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Folgeberatung 45 Minuten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Folgeberatung 60 Minuten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Online-Beratung / Video (60 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Telefonberatung (30 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Beratung vor Ort / Hausbesuch (60 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Ernährungsprotokoll auswerten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Ernährungsanalyse (Software, Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Ernährungsplan erstellen (individuell)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Ernährungsplan Anpassung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Rezeptsammlung individuell",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Zwischenreflexion / Standortgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Abschlussgespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Kurzberatung 15 Minuten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Einzelberatung",
+   "text": "Schriftliche Beratung / E-Mail-Support (Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Wochenplan Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Einkaufsliste / Einkaufsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Supermarkt-Tour (Einkaufsbegleitung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Küchencoaching / Kochen lernen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Meal-Prep-Plan",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Vorratsschrank-Check",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Haushalts- und Familienernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Ernährung für Berufstätige / Schichtarbeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Ernährung auf Reisen / Fasten (Plan)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Intervallfasten Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Planung und Alltag",
+   "text": "Mindful Eating / Essverhalten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Abnehm-Programm (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Gewichtsreduktion 12 Wochen (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Gewichtsstabilisierung / Jojo-Effekt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Wiegetermin / Kontrolle",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Körperanalyse (Bioimpedanz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Körperzusammensetzung / Umfänge messen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "BMI / Bauchumfang Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Ernährungsumstellung Basisprogramm",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Low Carb / Keto Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Mediterrane Ernährung Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Pflanzenbasierte / vegane Ernährung Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Vegetarische Ernährung Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Gewicht und Abnehmen",
+   "text": "Gewichtszunahme / Untergewicht Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Diabetes Typ 2 Ernährungsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Diabetes Typ 1 Ernährungsberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Blutzuckerfreundliche Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Zöliakie / Glutenfrei",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Laktoseintoleranz / Fruktoseintoleranz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Nahrungsmittelallergie Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Reizdarm / FODMAP Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Magen-Darm-Erkrankungen (CED, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Bluthochdruck / Herz-Kreislauf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Cholesterin / Fettstoffwechsel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Gicht / Harnsäure",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Nierenerkrankung Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Leber / Fettleber Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Krebs / Tumor Ernährung (Begleitung, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Rheuma / entzündungshemmende Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Osteoporose Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Schilddrüse (Hashimoto) Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Wechseljahre Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Schwangerschaft / Stillzeit Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "PCOS / Hormon Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Ernährungstherapie auf ärztliche Verordnung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Ernährungsberatung nach § 43 SGB V (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Gesundheit und Erkrankungen",
+   "text": "Bescheinigung für Krankenkasse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Kinderernährung Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Beikost / Babyernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Übergewicht Kinder / Jugendliche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Essstörungen Begleitung (Hinweis, keine Therapie)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Elterngespräch / Familienberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Schulverpflegung Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Ernährung im Alter (Senioren)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Mangelernährung Senioren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Kau- und Schluckbeschwerden Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Ernährung im Pflegeheim (Beratung Küche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Ernährung Sport / Leistungssport",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Kinder, Familie und Senioren",
+   "text": "Sporternährung Wettkampf",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Ernährungskurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Kochkurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Kochkurs Gruppe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Workshop halbtags",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Workshop ganztags",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Online-Kurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Webinar",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Gruppenprogramm Abnehmen (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Präventionskurs (Hinweis, Zertifizierung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Vortrag Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Eltern-Kind-Kochkurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Seminar Gesundheit und Ernährung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Gruppen, Kurse und Workshops",
+   "text": "Teilnahmebescheinigung / Zertifikat",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Betriebliche Gesundheitsförderung Vortrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Betriebskantine Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Speiseplan-Beratung Kita / Schule",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Speiseplan Prüfung (DGE-Standard)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Menü- und Rezeptentwicklung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Allergenkennzeichnung Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Hygiene / HACCP Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Mitarbeiterschulung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Inhouse-Workshop (Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Gesundheitstag Stand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Verpflegungskonzept erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Betriebe und Einrichtungen",
+   "text": "Lebensmittelkalkulation / Nährwertberechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Starterpaket (Erstgespräch und Plan)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Beratungspaket 3 Termine",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Beratungspaket 5 Termine",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Beratungspaket 10 Termine",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Begleitprogramm 12 Wochen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Jahresbegleitung (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Online-Programm (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Paar-Programm",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Familien-Paket",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Gutschein (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Pakete und Programme",
+   "text": "Gutschein Erstberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Rezeptbuch / Kochbuch (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Arbeitsmappe / Workbook (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Ernährungsplan als Heft / PDF (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Küchenwaage (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Messbecher / Kochzubehör (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Nahrungsergänzung (Verkauf, Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Gewürzmischung / Zutat (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Meal-Prep-Boxen (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Lebensmittelprobe / Verkostung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Produkte und Material",
+   "text": "Testmaterial / Verbrauch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "551"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "552"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "553"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "554"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "555"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Terminverschiebung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "556"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "557"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "558"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Datenschutz / Einwilligung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "559"
+  }
+ ]
+}
