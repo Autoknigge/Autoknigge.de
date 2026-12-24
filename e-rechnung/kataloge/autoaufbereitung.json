@@ -1,0 +1,2160 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Autoaufbereitung und Fahrzeugpflege",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrzeugaufbereiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrzeugaufbereitung Meister / Detailing-Experte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Lackierer / Polierer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Innenraumreiniger / Sattler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Helfer / Auszubildende/r (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer / Hol- und Bringdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Mobile Aufbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung / Fahrzeugcheck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Express / Same-Day",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale mobile Aufbereitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hol- und Bringservice (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hol- und Bringservice Flughafen / Bahnhof (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Wasser / Strom vor Ort (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Reinigungsmittel / Abwasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrzeug ersatz / Mietwagen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Standgebühr / Lagerung Fahrzeug (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Stark verschmutzt / Tierhaare / Schimmel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen Kleinwagen (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen Kompaktklasse (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen Mittelklasse / Kombi (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen SUV / Van (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen Transporter / Großraum (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen Oberklasse / Luxus (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen mit Felgenreinigung Kleinwagen (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen mit Felgenreinigung Kompaktklasse (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen mit Felgenreinigung Mittelklasse / Kombi (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen mit Felgenreinigung SUV / Van (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen mit Felgenreinigung Transporter / Großraum (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche außen mit Felgenreinigung Oberklasse / Luxus (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche Motorrad (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche Transporter bis 3,5 t (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche Wohnmobil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche Wohnwagen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche Lkw (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Handwäsche Boot (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Waschanlage Standard (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Waschanlage Premium (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Waschstraße mit Unterbodenwäsche (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Trockenwäsche / Waterless Wash (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Schaumwäsche / Snow Foam (je Wäsche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Felgen reinigen (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Felgen versiegeln (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Reifenpflege / Reifenglanz (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Radkästen reinigen (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Motorraum reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Motorraum reinigen mit Konservierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Unterboden reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Unterbodenwäsche mit Hohlraumkonservierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Dach reinigen / Cabriodach (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Glas reinigen außen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Insektenentfernung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Harz / Baumharz entfernen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Teer / Flugrost entfernen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Lackreinigung Knete / Clay Bar (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Flugrostentfernung (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Chrom / Zierleisten polieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Wäsche und Außenreinigung",
+   "text": "Fahrzeug trocknen / Glanzpolitur (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Basis Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Basis Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Basis Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Basis SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Basis Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Basis Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Komplett Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Komplett Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Komplett Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Komplett SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Komplett Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung Komplett Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenreinigung stark verschmutzt (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Polsterreinigung Textil (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Polsterreinigung Leder (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Sitzbezug reinigen / Fleckenentfernung (je Sitz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Ledersitze pflegen / Conditioning (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Leder-Rissreparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Himmel reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Dachhimmel straffen / neu beziehen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Teppich / Fußmatten reinigen (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Fußmatten Neu (Satz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Kofferraum reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Armaturenbrett pflegen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Kunststoffteile pflegen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Türverkleidung / Seitenverkleidung reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Lüftung / Klimaanlage reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Klimaanlage desinfizieren / Ozonbehandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Geruchsbeseitigung Zigarettenrauch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Geruchsbeseitigung Tiergeruch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Geruchsbeseitigung Schimmel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Geruchsbeseitigung Ozon (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Tierhaare entfernen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Kindersitz reinigen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Kindersitz desinfizieren (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Innenraum desinfizieren / Viren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Verschmutzung Biohazard / Unfall (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Rauch- / Brandgeruch Behandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Wasserschaden Innenraum trocknen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Innenreinigung und Geruchsbeseitigung",
+   "text": "Schimmel entfernen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 1-stufig Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 1-stufig Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 1-stufig Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 1-stufig SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 1-stufig Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 1-stufig Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 2-stufig Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 2-stufig Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 2-stufig Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 2-stufig SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 2-stufig Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 2-stufig Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 3-stufig / Hochglanz Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 3-stufig / Hochglanz Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 3-stufig / Hochglanz Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 3-stufig / Hochglanz SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 3-stufig / Hochglanz Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackpolitur 3-stufig / Hochglanz Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Anti-Hologramm (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung nach Unfall (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Verkauf / Rückgabe (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Leasing-Rückgabe (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Oldtimer (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Motorrad (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Wohnmobil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Boot / Yacht (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackaufbereitung Bauteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Lackkratzer polieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Steinschlag / Lackpunkt ausbessern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Smart Repair Delle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Smart Repair Kratzer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Smart Repair Felge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Smart Repair Stoßfänger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Spot Repair Lack (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Ausbeulen ohne Lackieren / PDR Delle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Hagelschaden / PDR (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Scheinwerfer polieren / aufbereiten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Scheinwerfer aufbereiten Satz (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Rücklichter aufbereiten (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Windschutzscheibe aufbereiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "200 Politur, Lackaufbereitung und Lackpflege",
+   "text": "Windschutzscheibe Kratzer entfernen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wachsversiegelung Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wachsversiegelung Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wachsversiegelung Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wachsversiegelung SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wachsversiegelung Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wachsversiegelung Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackversiegelung Sealant Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackversiegelung Sealant Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackversiegelung Sealant Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackversiegelung Sealant SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackversiegelung Sealant Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackversiegelung Sealant Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 1 Jahr Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 1 Jahr Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 1 Jahr Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 1 Jahr SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 1 Jahr Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 1 Jahr Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 3 Jahre Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 3 Jahre Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 3 Jahre Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 3 Jahre SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 3 Jahre Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 3 Jahre Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 5 Jahre Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 5 Jahre Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 5 Jahre Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 5 Jahre SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 5 Jahre Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung 5 Jahre Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung Felgen (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung Glas (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung Leder / Textil (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung Kunststoff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung Cabrio-Verdeck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Keramikversiegelung Boot (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Nano-Versiegelung (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Liquid Wax / Spray (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Wartungspflege Keramik (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Auffrischung Versiegelung (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Front (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Teilbereiche (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Komplett (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Einstiegsleisten (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Ladekante (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Spiegelkappen (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Lackschutzfolie PPF Scheinwerfer (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Steinschlagschutzfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Scheibentönung / Tönungsfolie (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Scheibentönung Rückscheiben (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Folierung Teilfolierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Folierung Vollfolierung (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Folierung Dach / Spiegel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Folierung Chrom Delete (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "250 Versiegelung, Keramik und Schutzfolie",
+   "text": "Hydrophobe Beschichtung Scheibe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Hohlraumversiegelung Fahrzeug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Hohlraumkonservierung Neuwagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Hohlraumkonservierung Oldtimer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Unterbodenschutz auftragen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Unterbodenschutz Steinschlagschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Unterbodenschutz Wachs / Bitumen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Rostschutz Bauteil behandeln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Rostumwandler / Entrostung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Motorraumkonservierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Achsen konservieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Winterfestmachung / Einlagerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Einlagerung Oldtimer / Winterlager (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Einlagerung Cabrio / Motorrad (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Stilllegungspflege (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Unterbodenschutz, Hohlraum und Konservierung",
+   "text": "Konservierung Langzeit (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Verkaufsaufbereitung Paket Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Verkaufsaufbereitung Paket Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Verkaufsaufbereitung Paket Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Verkaufsaufbereitung Paket SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Verkaufsaufbereitung Paket Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Verkaufsaufbereitung Paket Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Premium-Aufbereitung innen und außen Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Premium-Aufbereitung innen und außen Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Premium-Aufbereitung innen und außen Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Premium-Aufbereitung innen und außen SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Premium-Aufbereitung innen und außen Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Premium-Aufbereitung innen und außen Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Leasingrückgabe-Paket Kleinwagen (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Leasingrückgabe-Paket Kompaktklasse (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Leasingrückgabe-Paket Mittelklasse / Kombi (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Leasingrückgabe-Paket SUV / Van (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Leasingrückgabe-Paket Transporter / Großraum (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Leasingrückgabe-Paket Oberklasse / Luxus (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Neuwagenaufbereitung / Neuwagenpflege (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Gebrauchtwagenaufbereitung Händler (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Autohaus-Aufbereitung Staffel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Fuhrpark-Aufbereitung Staffel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Mietwagen-Aufbereitung (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Taxi / Fahrdienst Aufbereitung (je Fahrzeug)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Hochzeitsauto / Oldtimer-Aufbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Wohnmobil-Komplettaufbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Motorrad-Komplettaufbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Boot / Yacht Aufbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Aufbereitungs-Abo wöchentlich (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Aufbereitungs-Abo monatlich (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Firmen-Abo Fuhrpark (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Gutschein Autoaufbereitung (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "10er-Karte Wäsche (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Mobile Aufbereitung beim Kunden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "400 Komplettpakete und Abos",
+   "text": "Aufbereitung Firmenparkplatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Pflegemittel / Reiniger (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Polituren / Polierpads (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Versiegelungsmittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Folienmaterial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Fußmatten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Lufterfrischer / Duftbaum (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Abdeckplane / Autoabdeckung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Pflegeset / Pflegeprodukte (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Wachs / Spray (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Scheibenreiniger (je Flasche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Material und Zubehör",
+   "text": "Mikrofasertücher / Zubehör (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Fahrzeugzustandsprotokoll / Fotodokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Haftung / Vorschäden (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Hinweis: Wertgegenstände im Fahrzeug (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  }
+ ]
+}
