@@ -1,6 +1,7 @@
 import * as C from "./core.js";
 import * as S from "./store.js";
 import { renderPdf, pdfFileName } from "./pdf.js";
+import * as F from "./folder.js";
 
 let data = S.load();
 const $ = s => document.querySelector(s);
@@ -9,9 +10,21 @@ const CATALOG_BASE = "https://autoknigge.de/e-rechnung/kataloge/";
 const logo = () => localStorage.getItem("erechnung-web-logo") || "";
 
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = "none", 2600); }
-let saveTimer;
-function persist() { clearTimeout(saveTimer); saveTimer = setTimeout(() => { const ok = S.save(data); $("#saved").textContent = ok ? "Gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) : "⚠ Speichern im Browser fehlgeschlagen – bitte Sicherung herunterladen!"; }, 300); }
-function persistNow() { clearTimeout(saveTimer); S.save(data); $("#saved").textContent = "Gespeichert"; }
+let saveTimer, folder = null, folderOk = false, folderMsg = "";
+const FILE = "E-Rechnung-Daten.json";
+async function writeFolder() {
+  if (!folder || !folderOk) return false;
+  try { await F.write(folder, FILE, S.exportJson(data)); folderMsg = "In Ordner „" + folder.name + "“ gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }); return true; }
+  catch (e) { folderOk = false; folderMsg = "⚠ Ordner nicht beschreibbar"; return false; }
+}
+function status(ok) { $("#saved").textContent = !ok ? "⚠ Speichern im Browser fehlgeschlagen – bitte Sicherung herunterladen!" : folderMsg || ("Im Browser gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })); }
+function persist() { clearTimeout(saveTimer); saveTimer = setTimeout(async () => { const ok = S.save(data); await writeFolder(); status(ok); }, 300); }
+async function persistNow() { clearTimeout(saveTimer); const ok = S.save(data); await writeFolder(); status(ok); }
+async function initFolder() {
+  if (!F.supported()) return;
+  folder = await F.getHandle(); folderOk = !!folder && await F.hasPermission(folder, false);
+  if (folderOk) { folderMsg = "Sicherungsordner: " + folder.name; status(true); }
+}
 
 // ---- Bindung von Eingabefeldern an Objekte: data-b="pfad" data-t="num|bool" ----
 function getp(o, path) { return path.split(".").reduce((a, k) => a == null ? a : a[k], o); }
@@ -91,6 +104,7 @@ function viewStart() {
   const recent = [...data.invoices].sort((a, b) => b.date.localeCompare(a.date) || b.number.localeCompare(a.number)).slice(0, 6);
   app().innerHTML = `
   ${!data.company.name ? `<div class="notice">Willkommen! Trage zuerst unter <a href="#einstellungen" style="color:#e8d9a8">Einstellungen</a> deine Firmendaten ein. Hast du schon die Android-App, kannst du dort auch deine Sicherungsdatei (E-Rechnung-Daten.json) einlesen.</div>` : ""}
+  ${folderBanner()}
   <div class="notice">Deine Daten liegen nur in diesem Browser auf diesem Gerät. Lade regelmäßig unter „Einstellungen“ eine Sicherung herunter${last ? ` (zuletzt gespeichert im Browser: ${new Date(last).toLocaleString("de-DE")})` : ""}.</div>
   <div class="row"><button id="nR">＋ Neue Rechnung</button><button class="sec" id="nA">＋ Neues Angebot</button><button class="sec" id="nQ">＋ Quittung</button></div>
   <div class="stats" style="margin:14px 0">
@@ -101,8 +115,16 @@ function viewStart() {
   </div>
   <h2>Zuletzt bearbeitet</h2>${belegTable(recent) || `<p class="dim">Noch keine Belege.</p>`}`;
   $("#nR").onclick = () => newBeleg("invoice"); $("#nA").onclick = () => newBeleg("offer"); $("#nQ").onclick = () => newBeleg("receipt");
-  bindRows();
+  bindRows(); bindFolderPerm();
 }
+function folderBanner() {
+  if (folder && folderOk) return `<div class="notice" style="border-color:#2f5a3c;background:#14241a;color:#bfe3c9">✓ Automatische Sicherung in deinen Ordner „${esc(folder.name)}“ ist aktiv.</div>`;
+  if (folder) return `<div class="notice">Der Sicherungsordner „${esc(folder.name)}“ braucht nach dem Neustart des Browsers deine Erlaubnis. <button class="small" id="fperm">Zugriff erlauben</button></div>`;
+  if (F.supported()) return `<div class="notice">Tipp: Wähle unter <a href="#einstellungen" style="color:#e8d9a8">Einstellungen</a> einen Sicherungsordner. Dann speichert die Seite deine Daten bei jeder Änderung selbst dorthin.</div>`;
+  const dl = +localStorage.getItem("erechnung-web-lastdl") || 0, days = dl ? Math.floor((Date.now() - dl) / 86400000) : null;
+  return `<div class="notice">Dein Browser kann nicht selbst in einen Ordner speichern. Lege dir deshalb einen Ordner an, der <b>außerhalb des Browsers</b> liegt (z. B. „Dokumente/E-Rechnung“), und lade dort regelmäßig die Sicherung ab (Einstellungen → Sicherung herunterladen). ${days === null ? "Du hast noch keine Sicherung heruntergeladen." : days > 7 ? `<b>Die letzte Sicherung ist ${days} Tage alt.</b>` : `Letzte Sicherung: vor ${days} Tag(en).`}</div>`;
+}
+function bindFolderPerm() { const b = $("#fperm"); if (b) b.onclick = async () => { folderOk = await F.hasPermission(folder, true); if (folderOk) { await writeFolder(); status(true); toast("Sicherungsordner aktiv"); route(); } }; }
 function belegTable(list) {
   if (!list.length) return "";
   return `<div class="card" style="padding:4px 12px"><table><thead><tr><th>Nr.</th><th>Art</th><th>Datum</th><th>Kunde</th><th class="r">Betrag</th><th>Status</th></tr></thead><tbody>${list.map(i => { const [s, c] = statusOf(i);
@@ -288,6 +310,29 @@ async function loadCatalog(file) {
 }
 
 // ---- Einstellungen ----
+function folderCard() {
+  if (!F.supported()) return `<p>Dein Browser (z. B. Firefox, Safari oder ein Handy-Browser) darf nicht selbst in einen Ordner schreiben. So bleiben deine Daten trotzdem sicher:</p>
+   <ol><li>Lege dir auf dem Gerät einen Ordner an, der <b>außerhalb des Browsers</b> liegt, z. B. <b>Dokumente/E-Rechnung</b>.</li>
+   <li>Stelle im Browser ein, dass er beim Herunterladen nach dem Speicherort fragt (oder den Ordner als Download-Ordner festlegt).</li>
+   <li>Lade regelmäßig, am besten nach jeder Arbeitssitzung, unten die Sicherung herunter und speichere sie in diesem Ordner.</li></ol>
+   <p class="dim">Mit Chrome oder Edge am PC geht es automatisch.</p>`;
+  return `<p class="dim">Wähle einmal einen Ordner auf deinem Rechner. Die Seite schreibt dann bei jeder Änderung die Datei <b>E-Rechnung-Daten.json</b> hinein.<br>
+   Chrome erlaubt nicht den Ordner „Dokumente“ selbst, aber einen Unterordner: lege z. B. <b>Dokumente/E-Rechnung</b> an und wähle den.</p>
+   <p>${folder ? `Aktueller Ordner: <b>${esc(folder.name)}</b> – ${folderOk ? `<span class="ok">aktiv</span>` : `<span class="warn">Zugriff muss erlaubt werden</span>`}` : "Noch kein Ordner gewählt."}</p>
+   <div class="row"><button id="fpick">${folder ? "Anderen Ordner wählen …" : "Ordner wählen …"}</button>
+   ${folder && !folderOk ? `<button class="sec" id="fperm">Zugriff erlauben</button>` : ""}
+   ${folder && folderOk ? `<button class="sec" id="fnow">Jetzt speichern</button><button class="sec" id="fread">Aus dem Ordner einlesen</button>` : ""}
+   ${folder ? `<button class="danger small" id="fdel">Ordner vergessen</button>` : ""}</div><p id="fmsg" class="dim"></p>`;
+}
+function bindFolderCard() {
+  if (!F.supported()) return;
+  const msg = t => { const m = $("#fmsg"); if (m) m.textContent = t; };
+  $("#fpick").onclick = async () => { try { const h = await F.pick(); folder = h; folderOk = await F.hasPermission(h, true); if (folderOk) { await writeFolder(); status(true); toast("Sicherungsordner gewählt"); } viewSettings(); } catch (e) { if (e.name !== "AbortError") msg(e.name === "SecurityError" ? "Diesen Ordner erlaubt der Browser nicht (z. B. „Dokumente“ selbst). Lege einen Unterordner an, z. B. „E-Rechnung“, und wähle den." : "Fehler: " + e.message); } };
+  const fp = $("#fperm"); if (fp) fp.onclick = async () => { folderOk = await F.hasPermission(folder, true); if (folderOk) await writeFolder(); status(true); viewSettings(); };
+  const fn = $("#fnow"); if (fn) fn.onclick = async () => { await persistNow(); toast(folderOk ? "Im Ordner gespeichert" : "Ordner nicht beschreibbar"); };
+  const fr = $("#fread"); if (fr) fr.onclick = async () => { try { const d = S.importJson(await F.read(folder, FILE)); if (!confirm(`Aus dem Ordner einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die Daten hier werden ersetzt.`)) return; data = d; await persistNow(); toast("Eingelesen"); viewSettings(); } catch (e) { msg("Keine lesbare Datei im Ordner: " + e.message); } };
+  const fd = $("#fdel"); if (fd) fd.onclick = async () => { await F.forget(); folder = null; folderOk = false; folderMsg = ""; status(true); viewSettings(); };
+}
 function viewSettings() {
   app().innerHTML = `<h2>Einstellungen</h2><div class="card"><h3 style="margin-top:0">Meine Firma</h3>${partyForm("company", "company")}
    <div class="row"><label>Logo für Belege:</label><input type="file" id="lg" accept="image/png,image/jpeg" style="max-width:260px">${logo() ? `<img src="${logo()}" style="height:36px;background:#fff;border-radius:4px"><button class="danger small" id="lgx">entfernen</button>` : ""}</div></div>
@@ -295,13 +340,15 @@ function viewSettings() {
    ${inp("prefix", "Rechnungsnummer beginnt mit")}${inp("payDays", "Zahlungsziel (Tage)", { t: "num", inputmode: "numeric" })}${inp("defaultVat", "Standard-USt (%)", { t: "num" })}
    ${sel("payMethod", "Standard-Zahlart", C.PAY_METHODS)}${inp("skontoPct", "Standard-Skonto (%)", { t: "num" })}${inp("skontoDays", "Skonto: Tage", { t: "num" })}</div>
    ${chk("kleinunternehmer", "Ich bin Kleinunternehmer nach § 19 UStG (keine Umsatzsteuer)")}</div>
-  <div class="card"><h3 style="margin-top:0">Sicherung</h3><p class="dim">Das Format ist dasselbe wie die Sicherungsdatei <b>E-Rechnung-Daten.json</b> der Android-App. Du kannst die Datei dort einlesen und umgekehrt.</p>
+  <div class="card"><h3 style="margin-top:0">Sicherungsordner</h3>${folderCard()}</div>
+  <div class="card"><h3 style="margin-top:0">Sicherung als Datei</h3><p class="dim">Das Format ist dasselbe wie die Sicherungsdatei <b>E-Rechnung-Daten.json</b> der Android-App. Du kannst die Datei dort einlesen und umgekehrt.</p>
    <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="im">Sicherung einlesen …</button><input type="file" id="imf" accept=".json,application/json" style="display:none"></div>
    <p class="dim" style="font-size:13px">Beim Einlesen werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
   wire(app(), data, null);
   // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
-  $("#ex").onclick = () => { persistNow(); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
+  bindFolderCard();
+  $("#ex").onclick = () => { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
   $("#im").onclick = () => $("#imf").click();
   $("#imf").onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const d = S.importJson(await f.text()); if (!confirm(`Sicherung einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die jetzigen Daten hier werden ersetzt.`)) return; data = d; persistNow(); toast("Sicherung eingelesen"); viewSettings(); } catch (err) { toast("Fehler: " + err.message); } };
   $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem("erechnung-web-logo", r.result); viewSettings(); }; r.readAsDataURL(f); };
@@ -310,4 +357,4 @@ function viewSettings() {
 }
 
 window.addEventListener("beforeunload", () => S.save(data));
-route();
+initFolder().then(route);
