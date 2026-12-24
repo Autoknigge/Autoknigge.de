@@ -1,0 +1,1608 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Personalverleih und Zeitarbeit",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Arbeitnehmerüberlassung ist umsatzsteuerpflichtig (19 %). Benötigt wird eine Erlaubnis nach AÜG. Preise sind Stundenverrechnungssätze, bitte je Position anpassen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Disposition / Einsatzplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Personalberater / Recruiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Account-Manager / Kundenbetreuung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Lohnbuchhaltung / Abrechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Einsatzbegleitung vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Vorauswahl / Interviews (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit und Verwaltung",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Überstunden 25 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Überstunden 50 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Nachtarbeit 25 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Nachtarbeit 40 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Sonntag 50 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Feiertag 100 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Samstag 25 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Schicht / Wechselschicht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Schwerarbeit / Gefahr (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag kurzfristiger Einsatz / Eilauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Einsatzort außerhalb (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Fahrtkosten Mitarbeiter (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Unterkunft / Verpflegung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Arbeitskleidung / PSA (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Werkzeug / Ausstattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "009 Zuschläge",
+   "text": "Zuschlag Einarbeitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Helfer / Hilfskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Produktionshelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Lagerhelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Kommissionierer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Verpacker / Sortierer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Reinigungskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Küchenhilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Spüler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Service-Hilfskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Haushaltshilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Bau-Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Maler-Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Garten-Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Umzugshelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Packer / Verlader (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Fahrer-Beifahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Aushilfe Büro (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Aushilfe Verkauf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Promoter / Messehelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Eventhelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Saisonkraft (Ernte / Landwirtschaft) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Verleih Helfer und Hilfskräfte",
+   "text": "Sortierer / Verpackung Landwirtschaft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Elektriker / Elektrofachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Elektroinstallateur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Elektroniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Industrieelektriker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Mechatroniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Schlosser / Metallbauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Schweißer (Facharbeiter) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Schweißer zertifiziert (Prüfung) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "CNC-Fräser / Dreher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Zerspanungsmechaniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Maschinenbediener (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Maschinenführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Anlagenführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Monteur / Industriemonteur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Installateur / Anlagenmechaniker SHK (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Heizungsbauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Klimatechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Kältetechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Maurer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Zimmerer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Dachdecker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Maler / Lackierer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Fliesenleger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Trockenbauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Estrichleger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Tischler / Schreiner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Gerüstbauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Baumaschinenführer / Baggerfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Kranführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Staplerfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Fahrer Klasse B (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Fahrer Klasse C / CE (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Kraftfahrer Nahverkehr (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Kraftfahrer Fernverkehr (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Kfz-Mechatroniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Lagerfachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Fachkraft für Lagerlogistik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Qualitätsprüfer / QS (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Qualitätsmanagement Fachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Instandhalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Industriemechaniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Lackierer Industrie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Verleih Fachkräfte Handwerk und Industrie",
+   "text": "Oberflächenbehandler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Pflegefachkraft (Altenpflege) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Pflegefachkraft (Krankenpflege) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Pflegehelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Altenpflegehelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Betreuungskraft § 53b (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Krankenschwester / Krankenpfleger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "OP-Pflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Intensivpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Rettungssanitäter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Medizinische Fachangestellte (MFA) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Zahnmedizinische Fachangestellte (ZFA) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Physiotherapeut (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Ergotherapeut (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Erzieher / Erzieherin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Kinderpfleger / Kinderpflegerin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Sozialassistent / Sozialpädagoge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Heilerziehungspfleger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Hauswirtschaftskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Praxis-Aushilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Verleih Pflege, Gesundheit und Soziales",
+   "text": "Arzthelfer / Assistenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Bürokraft / Sachbearbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Sachbearbeiter Buchhaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Buchhalter / Finanzbuchhalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Lohnbuchhalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Bilanzbuchhalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Steuerfachangestellte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Rechtsanwaltsfachangestellte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Empfang / Rezeption (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Telefonist / Call-Center (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Kundenservice (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Vertriebsinnendienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Einkauf / Disposition (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Assistenz Geschäftsführung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Verwaltungsfachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Datenerfassung / Dateneingabe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Projektassistenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "IT-Support / Helpdesk (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "IT-Administrator (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Softwareentwickler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Webentwickler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Verleih Büro, Verwaltung und kaufmännisch",
+   "text": "Grafiker / Mediengestalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Koch / Köchin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Beikoch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Küchenchef / Sous-Chef (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Servicekraft / Kellner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Barkeeper (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Barista (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Hotel Rezeption (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Zimmermädchen / Housekeeping (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Hotelfachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Eventmitarbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Messehostess / Hostess (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Security / Sicherheitsdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Garderobe / Einlass (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Aufbauhelfer / Bühnenhelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Veranstaltungstechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Verleih Gastronomie, Hotel und Event",
+   "text": "Cateringhelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Arbeitnehmerüberlassung Grundpreis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Mindestlohn / Lohnuntergrenze AÜG (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassung Monatsbasis Vollzeit (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassung Wochenbasis (je Woche)",
+   "einheit": "WEE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassung Tagesbasis (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassung Stundenbasis (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassung Mindesteinsatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassung Mindestabnahme (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Einsatzverlängerung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Einsatzende / Kündigungsfrist (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Equal Pay nach 9 Monaten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Überlassungshöchstdauer 18 Monate (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Vermittlungsprovision Direktvermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Vermittlungsprovision nach Übernahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Übernahmegebühr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Übernahme nach 3 Monaten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Übernahme nach 6 Monaten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Übernahme nach 12 Monaten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Headhunting / Direktansprache (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Personalsuche Fachkraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Personalsuche Führungskraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Bewerbermanagement (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Stellenanzeige schalten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Referenzprüfung / Background-Check (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Eignungstest / Assessment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Einstellungsuntersuchung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "350 Überlassung und Vermittlung",
+   "text": "Führungszeugnis (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Projektteam / Gruppe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Saisonprojekt (je Woche)",
+   "einheit": "WEE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Inventurteam (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Umzugsteam (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Eventteam (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Erntehelfer Gruppe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Produktionsspitze Team (je Woche)",
+   "einheit": "WEE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Winterdienst Team (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Reinigungsteam (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Bau-Team / Handwerkerkolonne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Lager-Team / Umschlag (je Schicht)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Schichtmodell 2-Schicht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Schichtmodell 3-Schicht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Kontingent / Rahmenvertrag (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Zeitarbeit Pakete und Projekte",
+   "text": "Pauschalpreis Projekt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rahmenvertrag / AÜV (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rabatt Mengenrabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mitarbeiter-Ausfall Ersatz (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Versicherung / Haftung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Erlaubnis nach § 1 AÜG (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Steuerhinweis: Überlassung 19 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  }
+ ]
+}
