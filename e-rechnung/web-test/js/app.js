@@ -693,8 +693,13 @@ function viewSettings() {
 
 window.addEventListener("beforeunload", () => S.save(data));
 // Beim Zurückkehren zum Tab (z. B. nach der Arbeit am Handy) automatisch abgleichen, aber nie mitten in einer Eingabe
-window.addEventListener("focus", async () => {
-  if (!folder || !folderOk || !/^#?(start|belege|mahnwesen|auswertung|kunden|katalog)?$/.test(location.hash)) return;
-  try { const cur = await folderText(); if (cur && cur !== lastFolderText) { const r = await syncFolder(); if (r.newInv + r.newCust + r.changedInv + r.changedCust) { toast("Änderungen aus dem Ordner übernommen"); route(); } } } catch (e) {}
-});
+let autoBusy = false;
+async function autoSync() {
+  if (autoBusy || !folder || !folderOk || !/^#?(start|belege|mahnwesen|auswertung|eingang|kunden|katalog)?$/.test(location.hash)) return;
+  autoBusy = true;
+  try { const cur = await folderText(); if (cur && cur !== lastFolderText) { const r = await syncFolder(); if (r.newInv + r.newCust + r.changedInv + r.changedCust) { toast("Änderungen aus dem Ordner übernommen"); route(); } } } catch (e) {} finally { autoBusy = false; }
+}
+window.addEventListener("focus", autoSync);
+// alle 30 Sekunden nachsehen, solange die Seite sichtbar ist
+setInterval(() => { if (!document.hidden) autoSync(); }, 30000);
 initFolder().then(route);
