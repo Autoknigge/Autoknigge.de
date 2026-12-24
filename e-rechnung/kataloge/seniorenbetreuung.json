@@ -1,0 +1,960 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Seniorenbetreuung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Pflege- und Betreuungsleistungen können umsatzsteuerfrei sein (§ 4 Nr. 16 UStG), reine Haushaltshilfe meist nicht. Bitte je Position mit der Steuerberatung prüfen. Abrechnung über Pflegekasse (Entlastungsbetrag § 45b SGB XI) ist ein eigenes Verfahren.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Betreuungskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Alltagsbegleiter / Alltagsbegleiterin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Seniorenbetreuer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Pflegehelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hauswirtschaftskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fachkraft / Pflegefachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Nachtwache (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Betreuung Demenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung Angehörige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Organisation / Koordination (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / kurzfristig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Parkgebühr / Auslagen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kilometerpauschale Begleitfahrt (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Eintritt / Auslagen Ausflug (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Einkaufsauslagen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Telefon / Notruf Auslagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Betreuung stundenweise (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Betreuung halbtags (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Betreuung ganztags (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Gesellschaft leisten / Vorlesen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Spaziergang / Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Gedächtnistraining / Beschäftigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Spiele / Basteln / Musik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Singen / Musik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Kochen gemeinsam (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Demenzbetreuung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Betreuung bettlägerig (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Sturzprophylaxe / Mobilisation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Entlastung pflegende Angehörige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Verhinderungspflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Betreuungsgruppe / Tagesgruppe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Seniorencafé / Gruppenangebot (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Gruppe Ausflug (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Betreuung und Alltagsbegleitung",
+   "text": "Urlaubsbegleitung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Arztbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Krankenhausbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Behördengang Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Einkaufsbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Friedhof / Kirche Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Fahrdienst Arzt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Fahrdienst Einkauf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Fahrdienst Besuch (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Begleitung Veranstaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Begleitung Reha / Kur (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Rollstuhltransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Begleitung Bank / Post (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Begleitung und Fahrdienst",
+   "text": "Wartezeit Arzt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Haushaltshilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Wäsche waschen / bügeln (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Wohnung reinigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Kochen / Essen zubereiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Einkaufen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Mahlzeiten vorbereiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Essen auf Rädern Organisation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Bettwäsche wechseln (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Blumen / Haustier versorgen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Müll / Entsorgung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Garten- und Balkonpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Post / Papierkram (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Termine organisieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Medikamente erinnern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Haushalt und Alltag",
+   "text": "Haustierbetreuung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "24-Stunden-Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "24-Stunden-Betreuung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Betreuung mit Wohnen im Haushalt (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Nachtbetreuung (je Nacht)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Bereitschaftsdienst Nacht (je Nacht)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Wochenendbetreuung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Urlaubsvertretung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Kurzzeitpflege / Vertretung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Vermittlung Betreuungskraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Vermittlungsprovision (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Agenturgebühr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Betreuungskraft Auslagen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Unterkunft / Verpflegung Betreuer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 24-Stunden-Betreuung und Wohnen",
+   "text": "Reisekosten Betreuungskraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Grundpflege Hilfe beim Anziehen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Körperpflege Unterstützung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Toilettengang / Inkontinenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Mobilisation / Transfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Essen reichen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Medikamentengabe / Erinnerung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Lagerung / Dekubitusprophylaxe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Hilfe beim Aufstehen / Zubettgehen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Pflegebett / Hilfsmittel einweisen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Hausnotruf Einweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Hilfsmittel Beschaffung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Pflegehilfsmittel Abrechnung Pflegekasse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Entlastungsbetrag Abrechnung § 45b (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Pflegeberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Pflege und Unterstützung",
+   "text": "Pflegegrad Antragshilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Beratungsgespräch Erstgespräch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Hausbesuch Bedarfsanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Betreuungsplan erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Angehörigengespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Vorsorgevollmacht / Patientenverfügung Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Wohnraumanpassung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Hausnotruf Vermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Pflegedienst Koordination (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Umzug ins Heim Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Heimplatzsuche (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Beratung und Organisation",
+   "text": "Haushaltsauflösung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Betreuungsvertrag / Vereinbarung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Steuerhinweis: Pflege / Betreuung ggf. umsatzsteuerfrei (Hinweis, § 4 Nr. 16 UStG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  }
+ ]
+}
