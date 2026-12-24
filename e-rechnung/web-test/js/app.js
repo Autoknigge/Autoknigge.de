@@ -2,6 +2,9 @@ import * as C from "./core.js";
 import * as S from "./store.js";
 import { renderPdf, pdfFileName } from "./pdf.js";
 import * as F from "./folder.js";
+import { buildXml } from "./xml.js";
+import { embedFacturX } from "./embed.js";
+import { SRGB_ICC_B64 } from "./icc.js";
 
 let data = S.load();
 const $ = s => document.querySelector(s);
@@ -184,6 +187,7 @@ function viewBeleg(id) {
   <div class="card"><div class="tot" id="tot"></div></div></div>
   ${inv.offer || inv.receipt || isNew ? "" : `<div class="card"><h3 style="margin-top:0">Zahlungen</h3><div id="pay"></div></div>`}
   <div class="row"><button id="sv">Speichern</button><button class="sec" id="pdf">PDF herunterladen</button>
+   ${inv.offer || inv.receipt ? "" : `<button class="sec" id="xr">XRechnung (XML)</button><button class="sec" id="zf">ZUGFeRD-PDF</button>`}
    ${!isNew && !inv.offer && !inv.credit && !inv.receipt ? `<button class="sec" id="gs">Gutschrift dazu</button>` : ""}
    ${!isNew && inv.offer && !inv.convertedTo ? `<button class="sec" id="toR">In Rechnung umwandeln</button>` : ""}
    <span class="sp"></span>${!isNew ? `<button class="danger" id="del">Löschen</button>` : ""}</div>`;
@@ -205,6 +209,20 @@ function viewBeleg(id) {
   $("#addp").onclick = () => { inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); };
   $("#sv").onclick = () => saveBeleg(inv, isNew);
   $("#pdf").onclick = () => { try { const d = renderPdf(inv, { logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" }); d.save(pdfFileName(inv)); } catch (e) { toast("PDF-Fehler: " + e.message); } };
+  const safe = x => String(x).replace(/[^A-Za-z0-9_.-]/g, "_");
+  const markExported = () => { if (!isNew) { const k = data.invoices.findIndex(i => i.id === inv.id); if (k >= 0 && !data.invoices[k].exported) { data.invoices[k].exported = true; inv.exported = true; persist(); } } };
+  const pre = () => { const pr = C.problems(inv); if (pr.length) { toast("Erst fehlende Angaben ergänzen (siehe oben)."); window.scrollTo(0, 0); return false; } return true; };
+  const xr = $("#xr"); if (xr) xr.onclick = () => { if (!pre()) return; S.download(`${safe(inv.number)}_xrechnung.xml`, "application/xml", buildXml(inv, "xrechnung")); markExported(); toast("XRechnung erzeugt"); };
+  const zf = $("#zf"); if (zf) zf.onclick = async () => {
+    if (!pre()) return;
+    try {
+      const pdf = new Uint8Array(renderPdf(inv, { logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" }).output("arraybuffer"));
+      const icc = Uint8Array.from(atob(SRGB_ICC_B64), c => c.charCodeAt(0));
+      const out = await embedFacturX(pdf, buildXml(inv, "zugferd"), icc, C.docName(inv) + " " + inv.number);
+      if (!out) return toast("Das ZUGFeRD-PDF konnte nicht erzeugt werden. Bitte XRechnung (XML) nutzen.");
+      S.download(`${safe(inv.number)}_zugferd.pdf`, "application/pdf", new Blob([out], { type: "application/pdf" })); markExported(); toast("ZUGFeRD-PDF erzeugt");
+    } catch (e) { toast("Fehler: " + e.message); }
+  };
   const del = $("#del"); if (del) del.onclick = () => { if (confirm("Diesen Beleg wirklich löschen?")) { data.invoices = data.invoices.filter(i => i.id !== inv.id); data.freeNumbers.push(inv.number); draft = null; persistNow(); go("belege"); } };
   const gs = $("#gs"); if (gs) gs.onclick = () => { const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; g._new = true; draft = g; go("beleg/neu"); route(); };
   const toR = $("#toR"); if (toR) toR.onclick = () => { saveBeleg(inv, false, true); const r = makeInvoice("invoice"); r.buyer = structuredClone(inv.buyer); r.positions = structuredClone(inv.positions); r.offerRef = inv.number; r.discountPct = inv.discountPct; r.note = inv.note; r.kleinunternehmer = inv.kleinunternehmer; r._new = true; draft = r; go("beleg/neu"); route(); };
