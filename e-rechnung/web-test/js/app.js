@@ -324,6 +324,7 @@ function drawBezug(inv, redraw) {
   const hasVeh = data.vehicleMode || ["plate", "fin", "vehMake", "hsn", "tsn", "vehEz", "huDate"].some(k => inv[k]);
   const types = OB.OBJ_TYPES.filter(t => data.objTypes.includes(t.id) || inv.objs.some(o => o.type === t.id));
   if (!hasVeh && !types.length) { box.innerHTML = ""; return; }
+  let scanMsg = "";
   const draw = () => {
     const sync = () => { if (!cu) return; for (const o of inv.objs) { const k = cu.objs.findIndex(x => x.id === o.id); if (k >= 0) cu.objs[k] = structuredClone(o); } };
     box.innerHTML = `<div class="card"><h3 style="margin-top:0">Bezug zum Auftrag</h3>
@@ -331,7 +332,8 @@ function drawBezug(inv, redraw) {
       ${vs.length ? `<select id="vpick" style="max-width:380px;margin-bottom:8px"><option value="">– Fahrzeug des Kunden wählen –</option>${vs.map((v, i) => `<option value="${i}">${esc(C.vehicleLabel(v))}</option>`).join("")}</select>` : ""}
       <div class="grid">${inp("inv.plate", "Kennzeichen")}${inp("inv.vehMake", "Hersteller / Modell")}${inp("inv.fin", "FIN (17 Zeichen)")}${inp("inv.vehEz", "Erstzulassung")}${inp("inv.hsn", "HSN (Feld 2.1)")}${inp("inv.tsn", "TSN (Feld 2.2)")}${inp("inv.huDate", "Nächste HU (MM/JJJJ)")}</div>
       <div id="hub">${huBadge(inv.huDate)}</div>
-      <div class="row"><button class="sec small" id="vsave">Fahrzeug beim Kunden speichern</button></div>` : ""}
+      <div class="row"><button class="sec small" id="vsave">Fahrzeug beim Kunden speichern</button><button class="sec small" id="vscan">📷 Fahrzeugschein aus Foto lesen</button><input type="file" id="vscanf" accept="image/*" style="display:none"></div>
+      <div id="vscanmsg">${scanMsg}</div>` : ""}
      ${types.map(t => { const own = cu ? cu.objs.filter(o => o.type === t.id) : []; const extra = inv.objs.filter(o => o.type === t.id && !own.some(x => x.id === o.id));
        return `<h4 style="margin:12px 0 4px">${esc(t.plural)}</h4>${[...own, ...extra].map(o => `<label class="chk"><input type="checkbox" data-pick="${esc(o.id)}" ${inv.objs.some(x => x.id === o.id) ? "checked" : ""}>${esc(OB.objTitle(o))}</label>`).join("") || `<p class="dim" style="margin:2px 0">Noch keine gespeichert.</p>`}
        <button class="sec small" data-new="${t.id}">＋ ${esc(t.label)} neu</button>`; }).join("")}
@@ -339,6 +341,24 @@ function drawBezug(inv, redraw) {
     </div>`;
     wire(box, { inv }, p => { if (p.startsWith("inv.objs.")) sync(); if (p === "inv.huDate") $("#hub").innerHTML = huBadge(inv.huDate); redraw(); });
     const vp = $("#vpick"); if (vp) vp.onchange = () => { if (vp.value === "") return; const v = vs[+vp.value]; Object.assign(inv, { plate: v.plate, fin: v.fin, vehMake: v.make, vehEz: v.ez, hsn: v.hsn, tsn: v.tsn, huDate: v.hu }); draw(); redraw(); persist(); };
+    const sf = $("#vscanf"), sb = $("#vscan"); if (sb) sb.onclick = () => sf.click();
+    if (sf) sf.onchange = async e => {
+      const f = e.target.files[0]; e.target.value = ""; if (!f) return; const msg = $("#vscanmsg");
+      msg.innerHTML = `<p class="dim">Texterkennung wird geladen und läuft auf deinem Rechner (nichts wird hochgeladen). Beim ersten Mal dauert das etwas …</p>`;
+      try {
+        const [OCR, FZ] = await Promise.all([import("./ocr.js"), import("./fahrzeugschein.js")]);
+        const r = await OCR.readPhoto(f, (st, pr) => { msg.innerHTML = `<p class="dim">Texterkennung: ${esc(st === "rotation" ? "Foto wird gedreht probiert (" + pr + "°)" : st)}${st !== "rotation" && pr ? " " + Math.round(pr * 100) + " %" : ""} …</p>`; });
+        const v = FZ.parseFahrzeugschein(r.text);
+        const set = (k, val) => { if (val) inv[k] = val; };
+        set("plate", v.plate); set("fin", v.fin); set("vehMake", v.make); set("vehEz", v.ez); set("hsn", v.hsn); set("tsn", v.tsn); set("huDate", v.hu);
+        const got = [["Kennzeichen", v.plate], ["FIN", v.fin], ["Erstzulassung", v.ez], ["Hersteller/Modell", v.make], ["HSN", v.hsn], ["TSN", v.tsn], ["HU", v.hu]];
+        const miss = got.filter(g => !g[1]).map(g => g[0]);
+        scanMsg = `<div class="notice"><b>Gelesen, bitte prüfen!</b> ${miss.length ? "Nicht erkannt: " + miss.join(", ") + ". " : ""}${v.holder ? `Halter: ${esc(v.holder.name)}, ${esc(v.holder.street)}, ${esc(v.holder.zip)} ${esc(v.holder.city)}. <button class="small" id="vholder">Als Kunden übernehmen</button>` : ""}
+          <details><summary>Erkannter Text</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text)}</pre></details></div>`;
+        draw(); redraw(); persist();
+        const hb = $("#vholder"); if (hb) hb.onclick = () => { Object.assign(inv.buyer, { name: v.holder.name, street: v.holder.street, zip: v.holder.zip, city: v.holder.city }); persist(); viewBeleg(inv._new ? "neu" : inv.id); };
+      } catch (err) { scanMsg = ""; msg.innerHTML = `<p class="bad">Foto konnte nicht gelesen werden: ${esc(err.message)}</p>`; }
+    };
     const vs2 = $("#vsave"); if (vs2) vs2.onclick = () => { if (!cu) return toast("Bitte erst den Kunden speichern („Als neuen Kunden speichern“), dann kann das Fahrzeug bei ihm abgelegt werden."); const v = { plate: inv.plate, fin: inv.fin, make: inv.vehMake, ez: inv.vehEz, hsn: inv.hsn, tsn: inv.tsn, hu: inv.huDate };
       if (!v.plate && !v.fin) return toast("Kennzeichen oder FIN fehlt."); const k = cu.vehicles.findIndex(x => C.sameVehicle(x, v)); if (k >= 0) cu.vehicles[k] = v; else cu.vehicles.push(v); persistNow(); toast("Fahrzeug beim Kunden gespeichert"); draw(); };
     box.querySelectorAll("[data-pick]").forEach(cb => cb.onchange = () => { const id = cb.dataset.pick; if (cb.checked) { const o = (cu ? cu.objs : []).find(x => x.id === id); if (o && !inv.objs.some(x => x.id === id)) inv.objs.push(structuredClone(o)); } else inv.objs = inv.objs.filter(x => x.id !== id); draw(); redraw(); persist(); });
