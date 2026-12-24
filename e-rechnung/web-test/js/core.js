@@ -103,3 +103,29 @@ export function nextCatalogNr(cat, kat) { // einfache Artikelnummer für eigene 
   for (let n = code + 1; n < 1000; n++) { const s = String(n).padStart(3, "0"); if (!used.has(s)) return s; }
   return "";
 }
+
+// ---- Mahnwesen ----
+const BASISZINS = [["2026-01-01", 1.27], ["2026-07-01", 1.52], ["2027-01-01", 2.02]]; // Basiszinssatz § 247 BGB (Bundesbank), prüfen auf bundesbank.de
+export const basisZins = iso => { let r = BASISZINS[0][1]; for (const [d, v] of BASISZINS) if (d <= iso) r = v; return r; };
+export const reminderName = l => l === 1 ? "Zahlungserinnerung" : l === 2 ? "Mahnung" : "Letzte Mahnung";
+export const lastReminderLevel = inv => Math.max(0, ...(inv.reminders || []).map(r => parseInt(String(r).split("|")[1], 10) || 1));
+export const lastReminderDeadline = inv => { const l = (inv.reminders || []).slice(-1)[0]; return l ? (String(l).split("|")[2] || "") : ""; };
+export const nextReminderLevel = inv => Math.min(3, lastReminderLevel(inv) + 1);
+export const isOverdue = (inv, todayIso) => !inv.offer && !inv.receipt && !inv.credit && !!inv.dueDate && inv.dueDate < todayIso && payState(inv) < 2;
+export function reminderDue(inv, todayIso) {
+  if (!isOverdue(inv, todayIso) || !inv.exported) return false;
+  const last = lastReminderLevel(inv); if (last >= 3) return false; if (last === 0) return true;
+  const dl = lastReminderDeadline(inv); return !dl || dl < todayIso;
+}
+export function reminderCalc(inv, todayIso, ratePct, fee) {
+  const open = openAmount(inv), days = Math.max(0, daysBetween(inv.dueDate, todayIso));
+  const interest = ratePct > 0 ? r2(open * ratePct * days / 36500) : 0;
+  const f = r2(Math.max(0, fee || 0));
+  return { open, days, interest, fee: f, total: r2(open + interest + f) };
+}
+/** Inhalt des GiroCodes (EPC-QR, Version 002); null wenn keine Zahlung nötig oder Angaben fehlen. */
+export function epcPayload(inv, amount, force) {
+  const iban = (inv.seller.iban || "").replace(/ /g, "").toUpperCase(), total = amount ?? totals(inv).gross;
+  if (inv.credit || inv.offer || (inv.payMethod !== "transfer" && !force) || !iban || total <= 0 || !inv.seller.name) return null;
+  return ["BCD", "002", "1", "SCT", (inv.seller.bic || "").replace(/ /g, "").toUpperCase(), inv.seller.name.slice(0, 70), iban, "EUR" + total.toFixed(2), "", "", ("Rechnung " + inv.number).slice(0, 140), ""].join("\n");
+}

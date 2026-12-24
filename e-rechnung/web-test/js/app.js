@@ -1,6 +1,6 @@
 import * as C from "./core.js";
 import * as S from "./store.js";
-import { renderPdf, pdfFileName } from "./pdf.js";
+import { renderPdf, renderReminder, pdfFileName } from "./pdf.js";
 import * as F from "./folder.js";
 import { buildXml } from "./xml.js";
 import { embedFacturX } from "./embed.js";
@@ -57,12 +57,12 @@ const partyForm = (p, kind) => `<div class="grid">
 </div>`;
 
 // ---- Navigation ----
-const NAV = [["start", "Start"], ["belege", "Belege"], ["kunden", "Kunden"], ["katalog", "Katalog"], ["einstellungen", "Einstellungen"]];
+const NAV = [["start", "Start"], ["belege", "Belege"], ["mahnwesen", "Mahnwesen"], ["auswertung", "Auswertung"], ["kunden", "Kunden"], ["katalog", "Katalog"], ["einstellungen", "Einstellungen"]];
 function renderNav(cur) { $("#nav").innerHTML = NAV.map(([k, l]) => `<a href="#${k}" class="${cur === k ? "on" : ""}">${l}</a>`).join(""); }
 function route() {
   const [view, arg] = (location.hash.slice(1) || "start").split("/");
   renderNav(view.replace(/^(beleg)$/, "belege").replace(/^kunde$/, "kunden"));
-  const v = { start: viewStart, belege: viewBelege, beleg: viewBeleg, kunden: viewKunden, kunde: viewKunde, katalog: viewKatalog, einstellungen: viewSettings }[view] || viewStart;
+  const v = { start: viewStart, mahnwesen: viewMahn, auswertung: viewAuswertung, belege: viewBelege, beleg: viewBeleg, kunden: viewKunden, kunde: viewKunde, katalog: viewKatalog, einstellungen: viewSettings }[view] || viewStart;
   window.scrollTo(0, 0); v(arg);
 }
 window.addEventListener("hashchange", route);
@@ -109,6 +109,7 @@ function viewStart() {
   ${!data.company.name ? `<div class="notice">Willkommen! Trage zuerst unter <a href="#einstellungen" style="color:#e8d9a8">Einstellungen</a> deine Firmendaten ein. Hast du schon die Android-App, kannst du dort auch deine Sicherungsdatei (E-Rechnung-Daten.json) einlesen.</div>` : ""}
   ${folderBanner()}
   <div class="notice">Deine Daten liegen nur in diesem Browser auf diesem Gerät. Lade regelmäßig unter „Einstellungen“ eine Sicherung herunter${last ? ` (zuletzt gespeichert im Browser: ${new Date(last).toLocaleString("de-DE")})` : ""}.</div>
+  ${(() => { const n = data.invoices.filter(i => C.reminderDue(i, C.today())).length; return n ? `<div class="notice"><b>${n} Rechnung(en)</b> sind überfällig und können gemahnt werden. <a href="#mahnwesen" style="color:#e8d9a8">Zum Mahnwesen</a></div>` : ""; })()}
   <div class="row"><button id="nR">＋ Neue Rechnung</button><button class="sec" id="nA">＋ Neues Angebot</button><button class="sec" id="nQ">＋ Quittung</button></div>
   <div class="stats" style="margin:14px 0">
    <div class="stat"><span class="dim">Umsatz ${year} (netto)</span><b>${C.money(rev)} €</b></div>
@@ -189,6 +190,7 @@ function viewBeleg(id) {
   <div class="row"><button id="sv">Speichern</button><button class="sec" id="pdf">PDF herunterladen</button>
    ${inv.offer || inv.receipt ? "" : `<button class="sec" id="xr">XRechnung (XML)</button><button class="sec" id="zf">ZUGFeRD-PDF</button>`}
    ${!isNew && !inv.offer && !inv.credit && !inv.receipt ? `<button class="sec" id="gs">Gutschrift dazu</button>` : ""}
+   ${!isNew && C.isOverdue(inv, C.today()) ? `<button class="sec" id="mh">${C.reminderName(C.nextReminderLevel(inv))} erstellen</button>` : ""}
    ${!isNew && inv.offer && !inv.convertedTo ? `<button class="sec" id="toR">In Rechnung umwandeln</button>` : ""}
    <span class="sp"></span>${!isNew ? `<button class="danger" id="del">Löschen</button>` : ""}</div>`;
   const redraw = () => { $("#tot").innerHTML = totalsHtml(inv); $("#probs").innerHTML = C.problems(inv).length ? `<div class="notice"><b>Noch fehlt:</b><ul class="pr" style="color:#e8d9a8">${C.problems(inv).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>` : ""; };
@@ -223,8 +225,9 @@ function viewBeleg(id) {
       S.download(`${safe(inv.number)}_zugferd.pdf`, "application/pdf", new Blob([out], { type: "application/pdf" })); markExported(); toast("ZUGFeRD-PDF erzeugt");
     } catch (e) { toast("Fehler: " + e.message); }
   };
+  const mh = $("#mh"); if (mh) mh.onclick = () => reminderDialog(inv);
   const del = $("#del"); if (del) del.onclick = () => { if (confirm("Diesen Beleg wirklich löschen?")) { data.invoices = data.invoices.filter(i => i.id !== inv.id); data.freeNumbers.push(inv.number); draft = null; persistNow(); go("belege"); } };
-  const gs = $("#gs"); if (gs) gs.onclick = () => { const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; g._new = true; draft = g; go("beleg/neu"); route(); };
+  const gs = $("#gs"); if (gs) gs.onclick = () => { const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; for (const k of ["orderRef", "buyerRef", "plate", "fin", "vehMake", "vehEz", "huDate", "hsn", "tsn", "propertyAddr", "payMethod"]) g[k] = inv[k]; g.objs = structuredClone(inv.objs || []); g.discountPct = inv.discountPct; g._new = true; draft = g; go("beleg/neu"); route(); };
   const toR = $("#toR"); if (toR) toR.onclick = () => { saveBeleg(inv, false, true); const r = makeInvoice("invoice"); r.buyer = structuredClone(inv.buyer); r.positions = structuredClone(inv.positions); r.offerRef = inv.number; r.discountPct = inv.discountPct; r.note = inv.note; r.kleinunternehmer = inv.kleinunternehmer; r._new = true; draft = r; go("beleg/neu"); route(); };
 }
 function saveBeleg(inv, isNew, quiet) {
@@ -264,6 +267,80 @@ function drawPayments(inv, redraw) {
    <div class="row"><input type="date" id="pdt" value="${C.today()}" style="max-width:170px"><input id="pam" inputmode="decimal" placeholder="Betrag" value="${open > 0 ? String(open).replace(".", ",") : ""}" style="max-width:130px"><button class="sec small" id="padd">Zahlung erfassen</button></div>`;
   box.querySelectorAll("[data-pd]").forEach(b => b.onclick = () => { inv.payments.splice(+b.dataset.pd, 1); inv.paid = false; persist(); drawPayments(inv, redraw); });
   $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
+}
+
+// ---- Mahnwesen ----
+function reminderDialog(inv) {
+  const td = C.today(), kind = inv.buyer.kind || (data.customers.find(c => c.name === inv.buyer.name && c.zip === inv.buyer.zip) || {}).kind || "";
+  const business = kind === "business", add = business ? 9 : 5, rate0 = Math.round((C.basisZins(td) + add) * 100) / 100;
+  let level = C.nextReminderLevel(inv);
+  const ov = document.createElement("div"); ov.style.cssText = "position:fixed;inset:0;background:#000a;z-index:30;display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto";
+  ov.innerHTML = `<div class="card" style="max-width:520px;width:100%;margin:auto"><h2 style="margin-top:0">${esc(C.reminderName(level))}</h2>
+   <p class="dim">Rechnung ${esc(inv.number)} · ${esc(inv.buyer.name)} · fällig ${C.fmtDate(inv.dueDate)}</p>
+   ${[1, 2, 3].map(l => `<label class="chk"><input type="radio" name="lv" value="${l}" ${l === level ? "checked" : ""}>${["Zahlungserinnerung (freundlich)", "Mahnung (bestimmter)", "Letzte Mahnung (mit Hinweis auf Inkasso / gerichtliche Schritte)"][l - 1]}</label>`).join("")}
+   <div class="grid" style="margin-top:8px"><div><label>Frist in Tagen ab heute</label><input id="rd" value="7" inputmode="numeric"></div>
+   <div><label>Zinssatz % pro Jahr</label><input id="rr" value="${String(rate0).replace(".", ",")}" inputmode="decimal"></div></div>
+   <label class="chk"><input type="checkbox" id="ri">Verzugszinsen berechnen</label>
+   <label class="chk" style="${business ? "" : "color:var(--dim)"}"><input type="checkbox" id="rf" ${business ? "" : "disabled"}>${business ? "Pauschale 40 € berechnen (§ 288 Abs. 5 BGB)" : "Pauschale 40 € (nur bei Geschäftskunden; in der Kundenakte „Unternehmer“ wählen)"}</label>
+   <p class="dim" style="font-size:12px">Vorbelegt: Basiszinssatz ${String(C.basisZins(td)).replace(".", ",")} % plus ${add} Prozentpunkte (${business ? "Geschäftskunde" : "Privatkunde bzw. Kundenart nicht festgelegt"}). Der Basiszinssatz ändert sich zum 1.1. und 1.7., bitte auf bundesbank.de prüfen. Keine Rechtsberatung.</p>
+   <p id="rc" class="warn"></p><div class="row"><button id="rok">PDF erstellen</button><button class="sec" id="rcancel">Abbrechen</button></div></div>`;
+  document.body.appendChild(ov);
+  const num = id => parseFloat(ov.querySelector(id).value.replace(",", ".")) || 0;
+  const upd = () => { const ri = ov.querySelector("#ri").checked, rf = ov.querySelector("#rf").checked; const c = C.reminderCalc(inv, td, ri ? num("#rr") : 0, rf ? 40 : 0);
+    ov.querySelector("#rc").innerHTML = `Offen ${C.money(c.open)} €${c.interest > 0 ? ` + Zinsen ${C.money(c.interest)} € (${c.days} Tage)` : ""}${c.fee > 0 ? ` + Pauschale ${C.money(c.fee)} €` : ""}<br><b>Zu zahlen ${C.money(c.total)} €</b>`; };
+  ov.addEventListener("input", upd); ov.addEventListener("change", e => { if (e.target.name === "lv") level = +e.target.value; upd(); }); upd();
+  ov.querySelector("#rcancel").onclick = () => ov.remove();
+  ov.querySelector("#rok").onclick = () => {
+    const days = Math.min(60, Math.max(1, Math.round(num("#rd")) || 7)), ri = ov.querySelector("#ri").checked, rf = ov.querySelector("#rf").checked, deadline = C.plusDays(td, days);
+    try {
+      const doc = renderReminder(inv, { level, todayIso: td, deadlineIso: deadline, ratePct: ri ? num("#rr") : 0, fee: rf ? 40 : 0, logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" });
+      const k = data.invoices.findIndex(i => i.id === inv.id);
+      if (k >= 0) { data.invoices[k].reminders = [...(data.invoices[k].reminders || []), `${td}|${level}|${deadline}`]; inv.reminders = data.invoices[k].reminders; persistNow(); }
+      doc.save(`${String(inv.number).replace(/[^A-Za-z0-9_.-]/g, "_")}_${C.reminderName(level).toLowerCase().replace(/ /g, "_")}_${td}.pdf`);
+      ov.remove(); toast(C.reminderName(level) + " erstellt"); route();
+    } catch (e) { toast("Fehler: " + e.message); }
+  };
+}
+function viewMahn() {
+  const td = C.today();
+  const list = data.invoices.filter(i => C.isOverdue(i, td)).sort((a, b) => a.dueDate.localeCompare(b.dueDate));
+  const sum = list.reduce((a, i) => a + C.openAmount(i), 0);
+  app().innerHTML = `<h2>Mahnwesen</h2><p class="dim">Überfällige Rechnungen. Tippe auf eine Zeile und dann auf „… erstellen“, um die nächste Stufe als PDF zu schreiben.</p>
+   ${list.length ? `<div class="notice">${list.length} überfällige Rechnung(en), zusammen offen: <b>${C.money(sum)} €</b></div><div class="card" style="padding:4px 12px"><table><thead><tr><th>Nr.</th><th>Kunde</th><th>Fällig</th><th class="r">Tage</th><th class="r">Offen</th><th>Stand</th></tr></thead><tbody>${list.map(i => { const lv = C.lastReminderLevel(i), due = C.reminderDue(i, td);
+     return `<tr class="click" data-go="beleg/${i.id}"><td>${esc(i.number)}</td><td>${esc(i.buyer.name)}</td><td>${C.fmtDate(i.dueDate)}</td><td class="r">${C.daysBetween(i.dueDate, td)}</td><td class="r">${C.money(C.openAmount(i))} €</td>
+     <td>${!i.exported ? `<span class="pill">noch nicht verschickt?</span>` : lv ? `<span class="pill ${lv >= 2 ? "bad" : "warn"}">${C.reminderName(lv)}${due ? " → nächste fällig" : ""}</span>` : `<span class="pill warn">Erinnerung fällig</span>`}</td></tr>`; }).join("")}</tbody></table></div>` : `<p class="ok">Keine überfälligen Rechnungen.</p>`}`;
+  bindRows();
+}
+
+// ---- Auswertung ----
+let ayear = C.today().slice(0, 4);
+function viewAuswertung() {
+  const years = [...new Set([C.today().slice(0, 4), ...data.invoices.map(i => i.date.slice(0, 4)).filter(Boolean)])].sort().reverse();
+  const inv = data.invoices.filter(i => !i.offer && !i.receipt && i.date.startsWith(ayear));
+  const sign = i => i.credit ? -1 : 1;
+  const months = Array.from({ length: 12 }, (_, m) => { const l = inv.filter(i => +i.date.slice(5, 7) === m + 1); const o = { n: l.length, net: 0, tax: 0, gross: 0, rates: {} };
+    for (const i of l) { const t = C.totals(i); o.net += sign(i) * t.net; o.tax += sign(i) * t.taxTotal; o.gross += sign(i) * t.gross; for (const x of t.taxes) { const r = (o.rates[x.rate] ||= { net: 0, tax: 0 }); r.net += sign(i) * x.basis; r.tax += sign(i) * x.tax; } } return o; });
+  const rates = [...new Set(months.flatMap(m => Object.keys(m.rates).map(Number)))].sort((a, b) => b - a);
+  const tot = months.reduce((a, m) => ({ n: a.n + m.n, net: a.net + m.net, tax: a.tax + m.tax, gross: a.gross + m.gross }), { n: 0, net: 0, tax: 0, gross: 0 });
+  const byCust = new Map(); for (const i of inv) byCust.set(i.buyer.name, (byCust.get(i.buyer.name) || 0) + sign(i) * C.totals(i).net);
+  const top = [...byCust.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+  const open = data.invoices.filter(i => !i.offer && !i.receipt && !i.credit && C.payState(i) < 2), openSum = open.reduce((a, i) => a + C.openAmount(i), 0);
+  const MN = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"], f = C.money;
+  app().innerHTML = `<h2>Auswertung</h2><div class="row"><select id="ay" style="max-width:140px">${years.map(y => `<option ${y === ayear ? "selected" : ""}>${y}</option>`).join("")}</select><span class="sp"></span><button class="sec" id="csv">Belege als CSV (für den Steuerberater)</button></div>
+   <div class="stats" style="margin:10px 0"><div class="stat"><span class="dim">Umsatz netto ${ayear}</span><b>${f(tot.net)} €</b></div><div class="stat"><span class="dim">Umsatzsteuer ${ayear}</span><b>${f(tot.tax)} €</b></div><div class="stat"><span class="dim">Brutto ${ayear}</span><b>${f(tot.gross)} €</b></div><div class="stat"><span class="dim">Noch offen (alle Jahre)</span><b>${f(openSum)} €</b><span class="dim">${open.length} Rechnung(en)</span></div></div>
+   <div class="card" style="padding:4px 12px;overflow:auto"><table><thead><tr><th>Monat</th><th class="r">Belege</th>${rates.map(r => `<th class="r">Netto ${r} %</th><th class="r">USt ${r} %</th>`).join("")}<th class="r">Netto</th><th class="r">Brutto</th></tr></thead><tbody>
+   ${months.map((m, k) => `<tr><td>${MN[k]}</td><td class="r">${m.n || ""}</td>${rates.map(r => `<td class="r">${m.rates[r] ? f(m.rates[r].net) : ""}</td><td class="r">${m.rates[r] ? f(m.rates[r].tax) : ""}</td>`).join("")}<td class="r">${m.n ? f(m.net) : ""}</td><td class="r">${m.n ? f(m.gross) : ""}</td></tr>`).join("")}
+   <tr><th>Summe</th><th class="r">${tot.n}</th>${rates.map(r => `<th class="r">${f(months.reduce((a, m) => a + (m.rates[r]?.net || 0), 0))}</th><th class="r">${f(months.reduce((a, m) => a + (m.rates[r]?.tax || 0), 0))}</th>`).join("")}<th class="r">${f(tot.net)}</th><th class="r">${f(tot.gross)}</th></tr></tbody></table></div>
+   <p class="dim" style="font-size:13px">Gezählt nach Rechnungsdatum (Gutschriften werden abgezogen), ohne Angebote und Quittungen. Das ist eine Übersicht, keine Umsatzsteuer-Voranmeldung und keine Steuerberatung.</p>
+   <h3>Beste Kunden ${ayear} (netto)</h3>${top.length ? `<div class="card" style="padding:4px 12px"><table><tbody>${top.map(([n, v]) => `<tr><td>${esc(n)}</td><td class="r">${f(v)} €</td></tr>`).join("")}</tbody></table></div>` : `<p class="dim">Keine Belege.</p>`}`;
+  $("#ay").onchange = e => { ayear = e.target.value; viewAuswertung(); };
+  $("#csv").onclick = () => {
+    const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`, n = v => String(v.toFixed(2)).replace(".", ",");
+    const rows = [["Art", "Nummer", "Datum", "Leistungsdatum", "Fällig", "Kunde", "PLZ", "Ort", "Netto", "USt", "Brutto", "Bezahlt", "Offen", "Status"].map(q).join(";")];
+    for (const i of data.invoices.filter(x => x.date.startsWith(ayear)).sort((a, b) => a.date.localeCompare(b.date) || a.number.localeCompare(b.number))) { const t = C.totals(i), sg = i.credit ? -1 : 1;
+      rows.push([C.docName(i), i.number, C.fmtDate(i.date), C.fmtDate(i.serviceDate), C.fmtDate(i.dueDate), i.receipt ? "Barverkauf" : i.buyer.name, i.buyer.zip, i.buyer.city].map(q).concat([n(sg * t.net), n(sg * t.taxTotal), n(sg * t.gross), n(C.paidSum(i)), n(i.credit || i.offer || i.receipt ? 0 : C.openAmount(i)), q(statusOf(i)[0])]).join(";")); }
+    S.download(`Belege-${ayear}.csv`, "text/csv;charset=utf-8", "\uFEFF" + rows.join("\r\n")); toast("CSV heruntergeladen");
+  };
 }
 
 // ---- Kunden ----

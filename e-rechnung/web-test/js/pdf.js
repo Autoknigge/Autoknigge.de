@@ -1,4 +1,4 @@
-import { totals, lineTotal, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2 } from "./core.js";
+import { totals, lineTotal, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2, epcPayload, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -114,6 +114,7 @@ export function renderPdf(inv, opts = {}) {
   }
   if (inv.credit) para("Der Betrag wird mit offenen Forderungen verrechnet bzw. auf Ihr Konto erstattet.");
   if (inv.offer) para(`Dieses Angebot ist gültig bis ${fmtDate(inv.dueDate)}.`);
+  { const payload = epcPayload(inv); if (payload) { ensure(100); try { drawQr(doc, payload, ML, y, 78); font("normal", 9, 0); text("GiroCode: Mit der Banking-App scannen,", ML + 90, y + 34); text("dann sind IBAN, Betrag und Verwendungszweck ausgefüllt.", ML + 90, y + 47); y += 90; } catch (e) {} } }
   ensure(40); y += 6; font("normal", 10); text("Mit freundlichen Grüßen", ML, y); y += 14;
   if (opts.signature) { try { const p = doc.getImageProperties(opts.signature); const sc = Math.min(140 / p.width, 50 / p.height); ensure(60); doc.addImage(opts.signature, p.fileType, ML, y, p.width * sc, p.height * sc); y += p.height * sc + 4; } catch (e) {} }
   else y += 22;
@@ -123,3 +124,53 @@ export function renderPdf(inv, opts = {}) {
 }
 
 export const pdfFileName = inv => `${docName(inv)}-${inv.number || "Entwurf"}.pdf`.replace(/[^\w.\-äöüÄÖÜß]+/g, "_");
+
+function drawQr(doc, payload, x, y, size) {
+  const qr = window.qrcode(0, "M"); qr.stringToBytes = window.qrcode.stringToBytesFuncs["UTF-8"]; qr.addData(payload, "Byte"); qr.make();
+  const n = qr.getModuleCount(), cell = size / n; doc.setFillColor(0, 0, 0);
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) doc.rect(x + c * cell, y + r * cell, cell + 0.2, cell + 0.2, "F");
+}
+
+/** Zahlungserinnerung (level 1) oder Mahnung (2, 3) zu einer überfälligen Rechnung, eine A4-Seite. */
+export function renderReminder(inv, opts) {
+  const { level, todayIso, deadlineIso, ratePct, fee } = opts;
+  const { jsPDF } = window.jspdf; const doc = new jsPDF({ unit: "pt", format: "a4", compress: true });
+  const s = inv.seller, b = inv.buyer, calc = reminderCalc(inv, todayIso, ratePct, fee), gross = totals(inv).gross;
+  const font = (st = "normal", sz = 10.5, col = 0) => { doc.setFont("helvetica", st); doc.setFontSize(sz); doc.setTextColor(col); };
+  let y = 60;
+  if (opts.logo) { try { const p = doc.getImageProperties(opts.logo); const sc = Math.min(190 / p.width, 48 / p.height); doc.addImage(opts.logo, p.fileType, ML, y - 12, p.width * sc, p.height * sc); } catch (e) {} }
+  font("bold", 12); doc.text(s.name, MR, y, { align: "right" }); font("normal", 10);
+  doc.text(`${s.street}, ${s.zip} ${s.city}`, MR, y + 13, { align: "right" });
+  font("normal", 7.5, 110); doc.text(`${s.street} · ${s.zip} ${s.city}`, ML, y + 50);
+  font("normal", 10.5); let by = y + 68;
+  for (const l of [b.name, b.street, `${b.zip} ${b.city}`.trim()]) if (l) { doc.text(l, ML, by); by += 13; }
+  doc.text(fmtDate(todayIso), MR, y + 68, { align: "right" });
+  y = by + 34;
+  font("bold", 20); doc.text(`${reminderName(level)} zur Rechnung ${inv.number}`, ML, y); y += 28;
+  const para = str => { font("normal", 10.5); for (const l of doc.splitTextToSize(str, 500)) { doc.text(l, ML, y); y += 14; } y += 6; };
+  para("Sehr geehrte Damen und Herren,");
+  para(`zu unserer Rechnung Nr. ${inv.number} vom ${fmtDate(inv.date)} über ${money(gross)} € (fällig am ${fmtDate(inv.dueDate || inv.date)}) konnten wir bis heute keinen vollständigen Zahlungseingang feststellen.`);
+  if (level >= 3) para(`Trotz unserer Zahlungserinnerung und Mahnung ist der Betrag weiterhin offen. Dies ist unsere letzte Mahnung. Wir fordern Sie auf, den unten genannten Gesamtbetrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Nach fruchtlosem Ablauf der Frist werden wir die Forderung ohne weitere Ankündigung gerichtlich geltend machen bzw. ein Inkassounternehmen beauftragen.`);
+  else if (level === 2) para(`Trotz unserer Zahlungserinnerung ist der Betrag noch offen. Wir bitten Sie, den unten genannten Gesamtbetrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Andernfalls behalten wir uns weitere Schritte vor.`);
+  else para(`Möglicherweise haben Sie die Zahlung übersehen. Wir bitten Sie, den offenen Betrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Falls sich Ihre Zahlung mit diesem Schreiben überschnitten hat, betrachten Sie es bitte als gegenstandslos.`);
+  if (skontoAmount(inv) > 0) para("Ein vereinbarter Skonto ist abgelaufen und kann nicht mehr abgezogen werden.");
+  y += 4; doc.setDrawColor(200); doc.line(ML, y, MR, y); y += 16;
+  const row = (label, v, strong) => { font(strong ? "bold" : "normal", 10.5); doc.text(label, 400, y, { align: "right" }); doc.text(money(v) + " €", MR, y, { align: "right" }); y += 15; };
+  row("Rechnungsbetrag", gross); const paid = paidSum(inv); if (paid > 0) row("bereits bezahlt", -paid);
+  row("Offener Betrag", calc.open);
+  if (calc.interest > 0) row(`Verzugszinsen ${ratePct} % für ${calc.days} Tage`.replace(".", ","), calc.interest);
+  if (calc.fee > 0) row("Pauschale", calc.fee);
+  y += 2; doc.line(400, y - 8, MR, y - 8); row(`Zu zahlen bis ${fmtDate(deadlineIso)}`, calc.total, true); y += 6;
+  para(s.iban ? `Bitte überweisen Sie den Betrag unter Angabe der Rechnungsnummer ${inv.number} auf das unten genannte Konto.` : `Bitte zahlen Sie den Betrag unter Angabe der Rechnungsnummer ${inv.number}.`);
+  if (calc.fee > 0 || calc.interest > 0) para("Verzugszinsen und Pauschale beruhen auf § 288 BGB.");
+  para("Mit freundlichen Grüßen");
+  if (opts.signature) { try { const p = doc.getImageProperties(opts.signature); const sc = Math.min(190 / p.width, 46 / p.height); doc.addImage(opts.signature, p.fileType, ML, y, p.width * sc, p.height * sc); y += 50; } catch (e) { y += 20; } } else y += 20;
+  font("normal", 10.5); doc.text(s.contact || s.name, ML, y);
+  const payload = epcPayload(inv, calc.total, true);
+  if (payload) { try { drawQr(doc, payload, ML, 700, 80); font("normal", 9); doc.text("GiroCode: Mit der Banking-App scannen,", ML + 92, 734); doc.text("dann sind IBAN, Betrag und Verwendungszweck ausgefüllt.", ML + 92, 747); } catch (e) {} }
+  font("normal", 8, 90);
+  doc.setDrawColor(200); doc.line(ML, 796, MR, 796);
+  doc.text([s.name, `${s.street}, ${s.zip} ${s.city}`, s.phone || s.mobile, s.email].filter(Boolean).join(" · "), ML, 807);
+  doc.text([s.vatId && `USt-IdNr. ${s.vatId}`, s.taxNo && `Steuernr. ${s.taxNo}`, s.bank, s.iban && `IBAN ${s.iban}`, s.bic && `BIC ${s.bic}`].filter(Boolean).join(" · "), ML, 818);
+  return doc;
+}
