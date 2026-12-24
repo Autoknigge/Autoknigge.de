@@ -1,0 +1,936 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Psychotherapie",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Heilkundliche psychotherapeutische Behandlungen sind in der Regel umsatzsteuerfrei (§ 4 Nr. 14 UStG), Coaching, Gutachten ohne Heilzweck, Schulungen und Produkte meist steuerpflichtig. Den Steuersatz je Position bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Psychotherapeut / Psychotherapeutin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Psychologischer Psychotherapeut (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kinder- und Jugendlichenpsychotherapeut (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Heilpraktiker Psychotherapie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Behandlungszeit nach Aufwand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Dokumentation / Berichte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hausbesuch Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Terminausfall (Ausfallhonorar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Abend",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Express / kurzfristig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Porto / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kopien / Unterlagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Erstgespräch / Sprechstunde (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Probatorische Sitzung (50 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Psychotherapeutische Sprechstunde (25 Minuten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Anamnese / Erstuntersuchung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Diagnostik (Testverfahren, je Verfahren)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Intelligenzdiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Leistungsdiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Persönlichkeitsdiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Psychodiagnostische Testung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Fremdanamnese / Angehörigengespräch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Testauswertung / Befundbericht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Differentialdiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Kinder- und Jugenddiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Entwicklungsdiagnostik",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Behandlungsplan / Therapieplanung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Diagnostik und Erstgespräch",
+   "text": "Konsiliarbericht / Bericht an Arzt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Einzeltherapie 25 Minuten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Einzeltherapie 50 Minuten (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Einzeltherapie 80 Minuten (Doppelsitzung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Einzeltherapie 100 Minuten (Doppelsitzung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Einzeltherapie Online / Video (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Einzeltherapie Telefon (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Kurzzeittherapie (Kontingent)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Langzeittherapie (Kontingent)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Verhaltenstherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Tiefenpsychologisch fundierte Psychotherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Analytische Psychotherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Systemische Therapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Traumatherapie / EMDR (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Hypnotherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Gesprächstherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Krisenintervention (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Akutbehandlung (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Rezidivprophylaxe (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Therapie Kinder und Jugendliche (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Einzeltherapie",
+   "text": "Eltern- und Bezugspersonengespräch (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Paartherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Familientherapie (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Familiengespräch / Erziehungsberatung (Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Gruppentherapie (je Teilnehmer, Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Gruppentherapie 100 Minuten (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Angehörigenberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Selbsthilfegruppe Anleitung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Gruppe für Kinder / Jugendliche",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Trauergruppe / Gesprächsgruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Paar-, Familien- und Gruppentherapie",
+   "text": "Entspannungsgruppe (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Psychologische Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Lebensberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Erziehungsberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Stressmanagement Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Entspannungsverfahren Anleitung (Einzel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Autogenes Training Kurs (je Teilnehmer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Progressive Muskelentspannung Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Achtsamkeitstraining (MBSR) Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Resilienztraining Gruppe",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Burnout-Prävention Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Schlafberatung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Prüfungsangst Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Online-Beratung / Chat",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Beratung und Prävention",
+   "text": "Telefonberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Psychologisches Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Gutachten für Behörden / Gericht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Attest / Bescheinigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Befundbericht für Krankenkasse",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Bericht für Antrag Kostenübernahme (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Stellungnahme / Kurzbericht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Arbeitsunfähigkeit / Bescheinigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Bescheinigung Therapieteilnahme",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Gutachten Verkehrspsychologie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Gutachten und Bescheinigungen",
+   "text": "Kopie Behandlungsunterlagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Behandlung auf Rezept / Kassenabrechnung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Behandlung Privat / Selbstzahler (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Abrechnung nach GOP / GOÄ (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Kostenerstattungsverfahren (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Zuzahlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Ausfallhonorar (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Privatliquidation Rechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Beihilfe / private Krankenversicherung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Abrechnung",
+   "text": "Selbstzahler-Vereinbarung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "359"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Fachbuch / Arbeitsmaterial (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Arbeitsblätter / Unterlagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Entspannungs-CD / Audio (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Testmaterial (Verbrauch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Schulung Mitarbeiter / Betrieb",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Vortrag / Seminar (Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Supervision (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Fortbildung für Fachpersonal",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Webinar / Online-Kurs",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Material und Schulung",
+   "text": "Inhouse-Workshop Betriebliche Gesundheit (Tag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Kostenvoranschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Terminverschiebung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  }
+ ]
+}
