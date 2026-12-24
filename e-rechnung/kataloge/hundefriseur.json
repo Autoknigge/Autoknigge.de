@@ -1,0 +1,1256 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Hundefriseur und Hundesalon",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hundefriseur / Groomer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hundefriseurmeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hundebadewärter / Badehelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Assistenz / Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Mobiler Hundesalon (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung Pflege / Fellanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Express / kurzfristig",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hol- und Bringservice (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mobiler Hundesalon Anfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Haare / Fell (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad klein bis 5 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad klein bis 10 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad mittel bis 20 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad groß bis 35 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad sehr groß über 35 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad mit Shampoo Spezial (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad Anti-Juck / Medizin-Shampoo (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Bad Fellpflege Kur / Conditioner (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Fellpflege / Bürsten (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Entfilzen leicht (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Entfilzen stark (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Entfilzen Zuschlag nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Unterwolle ausbürsten (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Unterwolle entfernen / Furminator (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Ohrenpflege (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Zahnpflege / Zähne putzen (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Krallen schneiden (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Krallen schleifen (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Pfotenpflege (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Pfotenbalsam / Pfotenschutz (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Anal drüsen ausdrücken (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Augenpflege / Tränenspuren (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Parfüm / Duft (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Flohbehandlung / Parasiten (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Milben / Hautpflege (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Komplettpflege klein (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Komplettpflege mittel (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Komplettpflege groß (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Komplettpflege sehr groß (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Komplettpflege Langhaar Zuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Bad und Pflege",
+   "text": "Komplettpflege Doppelfell Zuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Schur klein bis 5 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Schur klein bis 10 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Schur mittel bis 20 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Schur groß bis 35 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Schur sehr groß über 35 kg (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Komplettschur klein (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Komplettschur mittel (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Komplettschur groß (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Teilschur / Pflegeschnitt (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Scherenschnitt / Rassegerechter Schnitt (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Pudel / Doodle (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Terrier (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Cocker / Spaniel (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Schnauzer (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Yorkshire / Malteser (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Bichon / Havaneser (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Shih Tzu / Lhasa (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Border Collie / Langhaar (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Golden Retriever / Setter (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Bearded Collie / Briard (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Rasseschnitt Afghane / Windhund (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Trimmen Handtrimmen (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Trimmen Rauhaar / Drahthaar (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Trimmen Terrier (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Trimmen Zuschlag Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Scheren Gesicht / Kopf (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Pfoten ausscheren (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Bauch / Hintern sauber schneiden (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Hygieneschnitt (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Hygieneschnitt Rute / Hinterlauf (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Welpenschnitt / Erstschnitt (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Seniorenpflege / ruhiger Hund (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Show-Schnitt / Ausstellung (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Schur, Schnitt und Trimmen",
+   "text": "Foto-Schnitt / Shooting-Pflege (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Spa-Behandlung Hund (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Fellpflege Massage (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Haarkur Hund (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Hundemassage entspannend (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Pfoten Maniküre (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Färben / Tönen Hundefell (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Glitzer / Pflege-Deko (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Schleife / Bandana (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Zahnstein entfernen mechanisch (Hinweis, nur Tierarzt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Ohrenreinigung Tiefenreinigung (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Fellwechsel Intensivpflege (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Allergiker-Pflege (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Hautpflege nach Rezept (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Scheren Operationsfeld (Hinweis, Tierarzt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Trockenfön / Trocknen (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Trocknung Boxer / Kabine (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Wellness Paket (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Welpen-Schnupperpaket (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Seniorenpaket (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Spezialbehandlungen",
+   "text": "Mehrhundepaket (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Katzenpflege Bürsten (je Katze)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Katzenpflege Bad (je Katze)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Katzenpflege Krallen schneiden (je Katze)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Katzenpflege Fell entfilzen (je Katze)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Katze scheren / Löwenschur (je Katze)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Katze Hygieneschnitt (je Katze)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Kaninchen Krallen / Pflege (je Tier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Meerschweinchen Krallen / Pflege (je Tier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Katzenpflege und Kleintiere",
+   "text": "Frettchen / Kleintier Pflege (je Tier)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Salonmiete Hundesalon (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Selbstwaschplatz / Wannenplatz (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Selbstbedienungs-Hundewäsche (je Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Waschplatz Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Trockner Nutzung (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Wasser / Shampoo Pauschale (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Desinfektion Salon / Tisch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Handtuch / Wäsche Pauschale (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Hundekorb Leihe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Salon, Gerät und Hygiene",
+   "text": "Kunden-Warteraum / Betreuung (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Shampoo Hund (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Conditioner / Fellspülung (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Bürste / Kamm (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Furminator / Unterwollbürste (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Schere / Trimmmesser (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Krallenzange (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Pfotenbalsam (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Ohrenreiniger (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Zahnpflege-Set (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Halsband (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Geschirr (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Leine (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Hundekleidung / Mantel (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Hundespielzeug (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Leckerli / Snack (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Bandana / Schleife (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Pflegeset (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Produkte und Zubehör",
+   "text": "Geschenkgutschein Hundesalon (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Pflege-Abo Hund (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Pflegepaket 4 Termine (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Pflegepaket 6 Termine (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Treue-Rabatt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Mehrhundrabatt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Familienpaket (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "10er-Karte Bad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Pakete und Abos",
+   "text": "Welpenpaket Pflege (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Terminausfall / No-Show (Ausfallgebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Hinweis: Verhalten / Beißvorfall / Haftung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Impf- und Gesundheitsnachweis Pflicht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  }
+ ]
+}
