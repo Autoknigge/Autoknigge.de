@@ -1,0 +1,1360 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Glaser und Glasbau",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Glaser (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Glasermeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Montagehelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Aufmaß vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kranführer / Glaskran (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Glaskran / Vakuumheber (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hubwagen / Glasheber (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Gerüst / Hubbühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altglas (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verglasung Transportschaden Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 2-fach 4/16/4 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 2-fach 4/16/4 Wärmeschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 2-fach 4/16/4 Schallschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 2-fach 4/16/4 Sicherheit VSG (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 2-fach 4/16/4 Sonnenschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 3-fach Standard (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 3-fach Wärmeschutz Ug 0,5 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 3-fach Schallschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 3-fach Sicherheit VSG / P4A (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 3-fach Sonnenschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Isolierglas 3-fach Warme Kante (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Einfachglas 4 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Einfachglas 6 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Verbundsicherheitsglas VSG 8.8.2 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Einscheibensicherheitsglas ESG 8 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Ornamentglas / Strukturglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Milchglas / Satinato (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Floatglas klar 4 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Glas gebogen / Sonderform (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Glas Brandschutz EI30 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Glas Brandschutz EI60 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Glas Einbruchhemmend P6B (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Glas Beschuss / Panzerglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe Notverglasung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Fenster Holz (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Fenster Kunststoff (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Fenster Alu (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Haustür (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Balkontür (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Dachfenster (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Wintergarten (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Schaufenster (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Scheibe tauschen Kfz / Fahrzeug (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Verglasung Sprossenglas / Sprosse (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Verglasung Glasleisten / Dichtprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Verglasung Verklotzung / Montage (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Dichtung erneuern Fenster (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Dichtung erneuern Haustür (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Fenstersilikon / Verfugung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Fenster einstellen / justieren (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Beschlag tauschen (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Fenstergriff tauschen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Kippbeschlag / Scharniere (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Fenster- und Türverglasung",
+   "text": "Fensterreparatur Kleinreparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Eckeinstieg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Nische (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Walk-in (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Pendeltür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Schiebetür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Falttür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Badewannenaufsatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung mit Sonderbeschichtung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschabtrennung Sondermaß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschwand Glas 8 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschwand Glas 10 mm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschwand Nanobeschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschwand Beschläge (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschwand Dichtungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Duschglas tauschen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Badspiegel nach Maß (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Badspiegel beleuchtet / LED (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Badspiegel Facettenschliff (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Spiegelwand Garderobe (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Spiegelwand Sport / Tanzstudio (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Spiegel Kleber / Montage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Spiegel Rahmen / Sonderform (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glastisch / Tischplatte nach Maß (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasplatte Schreibtisch (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasplatte Schrank / Regalboden (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasregal / Wandregal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Küchenrückwand Glas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Küchenrückwand Glas bedruckt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Küchenrückwand Glas hinterlackiert (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glastüren Innen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasschiebetür Innen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasschiebewand Büro (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Ganzglastür / Pendeltür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Ganzglasanlage Eingang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasanlage Beschläge / Drücker (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glaswand freistehend (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glastrennwand Büro (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glaswand Brandschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasbrüstung / Absturzsicherung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasgeländer Balkon (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasgeländer Treppe (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Französischer Balkon Glas (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasgeländer mit Edelstahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasgeländer gerahmt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasüberdachung Terrasse (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasvordach (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasvordach VSG (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasdach / Glasüberdachung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasfassade / Pfosten-Riegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glaselement Treppenhaus (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Wintergartenverglasung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Gewächshaus Glas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasbausteine einbauen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasbausteine tauschen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasbausteine Fenster (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasdekor / Glasmalerei (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glassandstrahlen / Mattierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasdruck / Digitaldruck Glas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasfolie / Sichtschutzfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasfolie / Sonnenschutzfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasfolie / Splitterschutzfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "150 Glasbau, Duschen und Möbel",
+   "text": "Glasreinigung nach Montage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Glaser 24 h (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Notverglasung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Scheibe sichern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Sturmschaden (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Einbruchschaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Zuschlag Nacht (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Notdienst Zuschlag Sonn- und Feiertag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasbruch Beseitigung / Entsorgung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasbruch Absicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasbruch Versicherung Abwicklung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Schaufensterscheibe Notverschluss (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Plexiglas / Acrylglas Zuschnitt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Plexiglas Abtrennung / Spuckschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Plexiglas Theke / Kasse (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Plexiglas Vitrine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Polycarbonat / Stegplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glaskeramik / Ceranfeld tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Kaminscheibe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Ofentür Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Backofenscheibe tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Mikrowelle / Hausgerät Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Vitrine Glas (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasvitrine Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasbilderrahmen / Bildverglasung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Bilderrahmen Museumsglas (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasbilder / Glaskunst (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Bleiverglasung / Tiffany (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Bleiverglasung Restaurierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Kirchenfenster / Restaurierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasschleiferei / Schliff (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glasbohrung / Ausschnitt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glaskante polieren / Fase (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glas Transport / Anlieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Glas Lagerung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Statik / Glasstatik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Prüfzeugnis / Zertifikat (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Aufmaß mit Laser (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "250 Reparatur, Notdienst und Sonderarbeiten",
+   "text": "Montage mit Kran (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  }
+ ]
+}

@@ -1,0 +1,1168 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Energieberater und Gebäudeenergie",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Förderanträge müssen in der Regel vor Beginn der Maßnahme gestellt werden. Beratungsleistungen können je nach Förderprogramm bezuschusst werden.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Energieberater (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Gebäudeenergieberater / Architekt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Messtechniker / Thermograf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sachverständiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fördermittelberater (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Messgeräte / Blower-Door (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Thermografiekamera (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Drohne für Aufmaß (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Software / Berechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Dokumentation / Fotos (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Bedarfsausweis Wohngebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Verbrauchsausweis Wohngebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Nichtwohngebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Mehrfamilienhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Denkmal / Sondergebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Aktualisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Vorort-Termin (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieausweis Aushangpflicht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Bestandsgebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Neubau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Sanierungsfahrplan iSFP (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Vor-Ort-Beratung BAFA (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Einzelmaßnahmen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Heizung / Wärmepumpe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Fenster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Dach / Fassade (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Lüftung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung PV / Speicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Eigenverbrauch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Mieterstrom (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Gewerbe / Betrieb (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Energieaudit DIN 16247 (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Contracting Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Kommunen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Wirtschaftlichkeitsrechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Amortisationsrechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Fördermittelanträge KfW (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Fördermittelanträge BAFA (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Fördermittelanträge Land / Kommune (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Baubegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Qualitätssicherung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Bestätigung nach Durchführung BnD (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Technische Projektbeschreibung TPB (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Nachweis Mindestanforderungen GEG (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung GEG-Nachweis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Wärmeschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Feuchteschutz / Tauwasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Sommerlicher Wärmeschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Energieausweis, Beratung und Gutachten",
+   "text": "Energieberatung Kostenrahmen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Gebäudehülle außen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Gebäudehülle innen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Dach / Dachboden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Fenster / Türen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Heizung / Rohre (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Fußbodenheizung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Photovoltaik (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Elektro / Schaltschrank (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Industrie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Thermografie Bericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Wohnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Einfamilienhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Mehrfamilienhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Nichtwohngebäude (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Leckageortung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Zwischenmessung Baufortschritt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Abschlussmessung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Blower-Door-Test Messprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Luftdichtheit Konzept (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "U-Wert-Messung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Feuchtemessung Bauteil (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Taupunktberechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Schimmelanalyse (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Wärmebrückenanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Wärmebrückenberechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Heizlastberechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Raumweise Heizlast (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Hydraulischer Abgleich Berechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Hydraulischer Abgleich Durchführung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Hydraulischer Abgleich nachträglich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Heizungsprüfung / Heizungscheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Heizungsoptimierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Verbrauchsanalyse Energie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Energiemonitoring (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Energiemonitoring Jahresvertrag (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Lastgang / Smart Meter Auswertung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Messung Raumklima (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Messung CO₂ / Lüftung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Messung Schall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Messungen, Thermografie und Prüfung",
+   "text": "Messung Beleuchtung / Lux (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Wärmepumpe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Pelletheizung / Biomasse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Solarthermie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung PV-Anlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Speicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Fußbodenheizung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Lüftungsanlage KWL (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Dämmung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Fenstertausch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Dachsanierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Fassadensanierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Kellerdecke (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Gesamtsanierung KfW-Effizienzhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Effizienzhaus 40 / 55 / 70 (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Denkmalsanierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Nullenergiehaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Passivhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Planung Plus-Energie-Haus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Ausschreibung / Angebotsvergleich (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Bauleitung Energie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Bauüberwachung energetisch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis KfW Bestätigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis BAFA Verwendungsnachweis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis Mindestwärmeschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis GEG Neubau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis GEG Altbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis EnEV-Nachweis alt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis Schallschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Nachweis Brandschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Fachunternehmererklärung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Mieterstromkonzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Quartierskonzept / Wärmeplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Wärmeplanung kommunal (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Kommunale Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Informationsveranstaltung / Vortrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Schulung Hausbesitzer / Verwalter (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Dokumentation / Abschlussbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Gutachten Gericht / Gerichtsgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Förderung, Planung und Nachweise",
+   "text": "Privatgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Fördermittel KfW / BAFA beantragen vor Beginn der Maßnahme (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Zulassung als Energie-Effizienz-Experte (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  }
+ ]
+}
