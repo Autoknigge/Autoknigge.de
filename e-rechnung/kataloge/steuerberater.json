@@ -239,7 +239,7 @@
   {
    "kat": "050 Auslagen und Nebenkosten",
    "text": "Fahrtkosten (je km)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "055"
@@ -351,7 +351,7 @@
   {
    "kat": "100 Steuerberatung – Laufende Leistungen",
    "text": "Umsatzsteuer-Voranmeldung (je Quartal)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "106"
@@ -551,7 +551,7 @@
   {
    "kat": "150 Buchhaltung, Lohn und Abschluss",
    "text": "Finanzbuchhaltung (je Beleg)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "152"
@@ -559,7 +559,7 @@
   {
    "kat": "150 Buchhaltung, Lohn und Abschluss",
    "text": "Finanzbuchhaltung (je Buchungszeile)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "153"
@@ -687,7 +687,7 @@
   {
    "kat": "150 Buchhaltung, Lohn und Abschluss",
    "text": "Lohnbuchhaltung (je Arbeitnehmer / Monat)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "169"
@@ -695,7 +695,7 @@
   {
    "kat": "150 Buchhaltung, Lohn und Abschluss",
    "text": "Lohnabrechnung (je Abrechnung)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "170"
@@ -711,7 +711,7 @@
   {
    "kat": "150 Buchhaltung, Lohn und Abschluss",
    "text": "Meldung Sozialversicherung (je Meldung)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "172"
@@ -727,7 +727,7 @@
   {
    "kat": "150 Buchhaltung, Lohn und Abschluss",
    "text": "Personalbüro / Personalverwaltung (je Mitarbeiter)",
-   "einheit": "LS",
+   "einheit": "C62",
    "preis": 0,
    "ust": 19,
    "nr": "174"
@@ -1107,6 +1107,454 @@
    "preis": 0,
    "ust": 19,
    "nr": "310"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung laufend (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Belege digital (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Kontoauszüge verarbeiten (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Kassenbuch (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Rechnungsprüfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Forderungsmanagement / Mahnwesen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Offene Posten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Anlagenbuchhaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Kostenstellen / Controlling (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Monatsauswertung BWA (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Jahresabschluss Einzelunternehmer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Jahresabschluss Personengesellschaft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Jahresabschluss GmbH (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Jahresabschluss UG (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Jahresabschluss Verein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Lagebericht / Anhang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Offenlegung Bundesanzeiger (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung E-Rechnung Umstellung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung DATEV-Anbindung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Buchhaltung Kassensystem / TSE Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung je Mitarbeiter (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Minijob (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "372"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Aushilfen (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "373"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Geschäftsführer (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "374"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Neuanmeldung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "375"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Abmeldung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "376"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Lohnsteueranmeldung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "377"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Sozialversicherung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "378"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Jahresmeldung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "379"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Lohnsteuerbescheinigung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "380"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Arbeitsverträge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "381"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Lohnkonto (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "382"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Reisekosten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "383"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Lohnabrechnung Betriebsprüfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "384"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Einkommensteuer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "385"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Gewerbesteuer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "386"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Umsatzsteuer Jahres (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "387"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Körperschaftsteuer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "388"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Gesonderte Feststellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "389"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Schenkung / Erbschaft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "390"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Grundsteuer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "391"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Kapitalertrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "392"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Photovoltaik / Einspeisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "393"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Ausländische Einkünfte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "394"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Rente / Pension (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "395"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuererklärung Vermietung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "396"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Zusammenfassende Meldung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "397"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Einspruch / Rechtsbehelf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "398"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Prüfungsbegleitung Finanzamt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "399"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Steuerliche Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "400"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Gründungsberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "401"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Nachfolge / Unternehmensübergabe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "402"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Erbschaft / Testament Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "403"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Rentenberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "404"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Betriebswirtschaftliche Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "405"
+  },
+  {
+   "kat": "350 Digitale Buchhaltung, Lohn und Zusatzleistungen",
+   "text": "Fördermittelberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19.0,
+   "nr": "406"
   }
  ]
 }
