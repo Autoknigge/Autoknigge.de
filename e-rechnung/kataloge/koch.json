@@ -1,0 +1,1464 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Koch (Privatkoch und Eventkoch)",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Speisen zum Mitnehmen oder Liefern können mit 7 % besteuert sein, Speisen mit Service und Getränke mit 19 %. Den Steuersatz je Position bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Koch / Köchin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Küchenchef / Chefkoch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sous-Chef (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beikoch / Küchenhilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Spüler / Abwasch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Servicekraft / Kellner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Barkeeper (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer / Lieferant (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Planung / Menüberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Einkauf / Besorgung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Aufbau / Abbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Abend / Nacht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Lieferung Speisen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Transport Geräte / Equipment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Einkaufsfahrt / Besorgung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Parkgebühr / Auslagen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Einwegmaterial / Verpackung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Speiseabfälle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Reinigung Küche nach Einsatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Abendessen daheim 2 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Abendessen daheim 4 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Abendessen daheim 6 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Abendessen daheim 8 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Menü 3 Gänge (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Menü 4 Gänge (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Menü 5 Gänge (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Menü 7 Gänge (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Menü Fine Dining (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Brunch (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Frühstück (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Mittagessen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Weinbegleitung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Wochenplan / Meal Prep (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Vorkochen / Gefrierfach füllen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Familienessen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Kindergeburtstag Essen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Geburtstag / Feier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Hochzeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Betriebsfeier / Firmenessen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Weihnachtsessen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Silvester Menü (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Grillabend / BBQ (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Grillbuffet (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Spezialküche vegan / vegetarisch (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Spezialküche glutenfrei / laktosefrei (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Spezialküche Diät / Ernährungsplan (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch Mittagstisch regelmäßig (je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch mit Einkauf (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Privatkoch und Mietkoch",
+   "text": "Mietkoch mit Aufräumen / Reinigung (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Buffet warm (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Buffet kalt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Buffet gemischt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Flying Buffet / Fingerfood (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Fingerfood Canapés (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Suppen- / Eintopfbuffet (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Grillstation Live (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Showcooking (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Showcooking Pauschale (je Veranstaltung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Live-Cooking Station (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Streetfood-Stand (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Foodtruck Einsatz (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Menü Hochzeit (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Menü Firmenfeier (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Menü Weihnachtsfeier (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Menü Trauerfeier / Leichenschmaus (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Menü Geburtstag (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Menü Schulung / Seminar (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Kaffee und Kuchen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Frühstücksbuffet (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Brunchbuffet (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Mittagessen Kantinenbetrieb (je Portion)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Catering Lieferung kalt (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Catering Lieferung warm (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Catering Lunchboxen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Lunchpaket / Mittagsbox (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Getränke / Getränkepauschale (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Wein / Sekt / Bier (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Sektempfang (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Event- und Gastronomiekoch",
+   "text": "Mitternachtssnack (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Einzelperson (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Gruppe (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Gruppe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Paar / Date-Night (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Kinder (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Junggesellenabschied (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Teambuilding Firma (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs bei Ihnen zu Hause (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs italienisch / mediterran (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs asiatisch (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs vegetarisch / vegan (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Grillen / BBQ (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Brot und Brötchen backen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Pasta / Nudeln (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Fisch / Meeresfrüchte (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Menü 3 Gänge (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Grundlagen / Basics (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Messerkunde (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Fermentieren / Einmachen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochkurs Weihnachtsmenü (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Online-Kochkurs / Live-Stream (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Rezeptheft / Rezeptsammlung (Verkauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Kochschürze / Kochbuch (Verkauf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Kochkurse und Workshops",
+   "text": "Gutschein Kochkurs (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Menüplanung / Speiseplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Speiseplan erstellen Woche (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Rezeptentwicklung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Rezeptentwicklung Produkt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Kalkulation / Warenkalkulation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Küchenorganisation / Küchenberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Hygienekonzept / HACCP (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Hygieneschulung Mitarbeiter (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Allergenkennzeichnung / Zutatenliste (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Speisekarte gestalten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Küchenübernahme / Vertretung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Küchenvertretung Urlaub / Krankheit (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Gastronomie-Beratung Konzept (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Eröffnung / Neustart Restaurant Beratung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Küchenequipment-Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Probe-Essen / Verkostung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Food-Fotografie Styling (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Küchenplanung und Beratung",
+   "text": "Foodstyling Shooting (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Geschirr / Besteck (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Gläser (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Tischwäsche / Servietten (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Buffetausstattung / Chafing Dish (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Warmhalteboxen / Thermoboxen (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Grill / Gasgrill (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Mobile Küche / Kochstation (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Induktionsplatten / Herde (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Kühlzelle / Kühlgeräte (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Zelt / Küchenzelt (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Tische / Stühle (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Stehtische (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Heizpilz / Heizstrahler (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Spülmobil / Geschirrspüler (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Serviceteam (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Barteam (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Barkeeper-Service (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Garderobe / Hostess (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Aufbauhelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Geräte, Equipment und Personal",
+   "text": "Reinigungsteam nach Event (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Lebensmittel nach Aufwand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Fleisch / Fisch (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Gemüse / Obst (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Bio-Zutaten / Regional (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Gewürze / Öl / Basics (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Getränke (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Spezialzutaten / Delikatessen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Backwaren / Brot (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Desserts / Süßes (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Verpackungsmaterial / Einwegschalen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Kerzen / Dekoration Tisch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Blumen / Tischdeko (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Zutaten und Material",
+   "text": "Menükarten / Tischkarten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Gutschein Mietkoch (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Gutschein Candle-Light-Dinner (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Candle-Light-Dinner Paar (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Geschenkpaket Genuss (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Abo wöchentlich kochen (je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Meal-Prep-Abo (je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Catering-Paket Büro (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "Stammkunden-Rabatt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Pakete und Gutscheine",
+   "text": "10er-Karte Kochkurs (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Beratung / Erstgespräch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Allergiehinweis / Haftung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Steuerhinweis: Verpflegung 7 % / 19 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  }
+ ]
+}

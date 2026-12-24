@@ -1,0 +1,1136 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Viehtransport und Nottransport",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Der Steuersatz für Tiertransporte und grenzüberschreitende Strecken hängt vom Einzelfall ab (z. B. § 4 Nr. 3 UStG). Bitte je Position mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer mit Tierkenntnis / Viehtreiber (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beifahrer / Helfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Verlader / Treiber (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Disposition / Tourenplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit Be- und Entladen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit Behörde / Amtstierarzt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale (Leerfahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Leerfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Rückfahrt leer (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mautgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fährkosten / Überfahrt (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Reinigung und Desinfektion Fahrzeug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Desinfektion nach Seuchenverdacht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Einstreu / Stroh (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Tränke / Futter unterwegs (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Rind Einzeltier Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Rind Mehrere Tiere Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Rind Transport je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Rind Ganzer Wagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Rind Zug-Transport / Hängerzug (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Kuh Transport Schlachthof (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Kuh Transport Zuchtviehmarkt (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Kuh Transport Weide (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Kalb Transport / Kälber (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Kalb Transport Mastbetrieb (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Jungvieh / Färsen Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Bullen Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Zuchtbulle Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Ochsen / Mastrinder (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Mutterkuh mit Kalb (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Hochtragende Kuh Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Viehtransport Rind und Kalb",
+   "text": "Mutterkuhherde Weidewechsel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schwein Mastschweine Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schwein Ferkel Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schwein Zuchtsau Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schwein Eber Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schwein Schlachtschweine (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schwein Ganzer Wagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schaf Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Schaf Herde / Wanderschäfer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Lamm Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Ziege Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Zicklein Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Kleintiere / Kaninchen (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Geflügel Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Geflügel Hühner / Legehennen (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Gänse / Enten Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Alpaka / Lama Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Viehtransport Schwein, Schaf und Ziege",
+   "text": "Wildgehege / Damwild (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Einzeltransport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Doppeltransport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Turniertransport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Transport Klinik / Tierklinik (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Transport Zucht / Deckstation (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Fohlen mit Stute (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Pensionstall Wechsel (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Auslandstransport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pferd Notfalltransport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Pony / Esel / Kleinpferd (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Hund / Katze Tierfahrt (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Tierumzug / Hoftierumzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Zootier / Wildtier Transport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Tiertransporter Anhänger mit Fahrer (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Tiertransporter Anhänger ohne Fahrer (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Fahrzeug Miete Viehtransporter (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Pferde, Kleintiere und Spezialtransport",
+   "text": "Fahrzeug Miete Viehhänger (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfalltransport Tier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Nottransport Tierklinik / Tierarzt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Nottransport Kuh (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Nottransport Pferd (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Nottransport Schwein (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Nottransport Kleintiere (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notschlachtung Transport (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Festliegende Kuh / Bergung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Bergung Tier mit Kran / Hebegerät (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Bergung Tier Seil / Winde (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Bergung Tier aus Graben / Gewässer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall 24h Bereitschaft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall 24h Einsatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Nacht / Wochenende / Feiertag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Sofortabholung innerhalb 1 Stunde (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Tierseuche / Räumung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Evakuierung Hof / Hochwasser (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Evakuierung Herde (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Brand / Stall evakuieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Unfall mit Tiertransport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Verendete Tiere Abholung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Tierkörperbeseitigung Begleitung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Tierarzt-Begleitung / Fahrt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Sanitäts- und Hilfsfahrzeug (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Nottransport und Notfall",
+   "text": "Notfall Ersatzfahrzeug (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Verladen / Treiben (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Verladen mit Verladerampe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Verladen Mobile Rampe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Verladen Hof / Weide (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Verladen Gruppe / Herde (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Entladen am Zielort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Begleitdokumente / Transportpapiere (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Tiertransport-Zulassung / Sachkundenachweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Fahrzeugabnahme / Zulassung Tiertransporter (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Transportplan / Fahrtenbuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Fahrtenbuch / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Viehverkehrsverordnung / Meldung HIT (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Gesundheitszeugnis / Amtstierarzt (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Veterinärbescheinigung / Export (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Tierseuchen / Sperrbezirk Genehmigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Ohrmarken / Kennzeichnung prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Auslandstransport Genehmigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Zollabwicklung / Grenzübertritt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Ruhezeit / Versorgung Tiere (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Wiegen / Verwiegung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Be- und Entladen, Dokumente und Genehmigungen",
+   "text": "Tierwohl-Begleitung / Kontrolle (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Strecke bis 100 km (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Strecke 100 bis 250 km (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Strecke 250 bis 500 km (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Strecke über 500 km (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Auslandstransport EU je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Auslandstransport Nicht-EU je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Zweiter Fahrer / Doppelbesatzung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Übernachtung Fahrer (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Spesen Fahrer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Rückladung / Leerfahrt-Ausgleich (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Sammeltransport mehrere Betriebe (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Lang- und Auslandsstrecken",
+   "text": "Sammeltour Mastbetriebe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Haftung / Tierverlust (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Transportversicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Steuerhinweis: Beförderung 19 % / Auslandsstrecken ggf. 0 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  }
+ ]
+}
