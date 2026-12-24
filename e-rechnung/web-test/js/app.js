@@ -249,10 +249,17 @@ async function viewKatalog() {
   app().innerHTML = `<h2>Katalog</h2><div class="card"><p>Aktueller Katalog: <b>${data.catalogName ? esc(data.catalogName) : "keiner geladen"}</b> (${data.catalog.length} Positionen). Die Preise sind leer und werden von dir eingetragen (netto).</p>
    <div class="row"><button id="lc">Katalog für meine Branche laden …</button></div><div id="cl"></div></div>
    <div class="row"><input id="q" placeholder="Positionen suchen …" style="max-width:340px" value="${esc(kqs)}"><span class="sp"></span><button class="sec" id="addc">＋ Eigene Position</button></div><div id="tbl"></div>`;
+  const open = viewKatalog.open || (viewKatalog.open = new Set());
   const drawTbl = () => {
     const q = kqs.toLowerCase().split(/\s+/).filter(Boolean);
-    const l = data.catalog.map((c, i) => [c, i]).filter(([c]) => q.every(w => (c.text + " " + c.kat + " " + c.nr).toLowerCase().includes(w))).slice(0, 150);
-    $("#tbl").innerHTML = l.length ? `<div class="card" style="padding:4px 12px"><table><thead><tr><th>Nr.</th><th>Kategorie</th><th>Position</th><th>Einheit</th><th>Preis netto</th><th>USt %</th></tr></thead><tbody>${l.map(([c, i]) => `<tr><td>${esc(c.nr)}</td><td class="dim">${esc(c.kat)}</td><td><input data-b="c.${i}.text" style="min-width:200px"></td><td><select data-b="c.${i}.einheit">${C.UNITS.map(([v, n]) => `<option value="${v}">${n}</option>`).join("")}</select></td><td><input data-b="c.${i}.preis" data-t="num" inputmode="decimal" style="width:96px"></td><td><input data-b="c.${i}.ust" data-t="num" style="width:60px"></td></tr>`).join("")}</tbody></table>${data.catalog.length > 150 ? `<p class="dim">Nur die ersten 150 Treffer – Suche verfeinern.</p>` : ""}</div>` : `<p class="dim">Keine Positionen.</p>`;
+    const groups = new Map();
+    data.catalog.forEach((c, i) => { if (q.every(w => (c.text + " " + c.kat + " " + c.nr).toLowerCase().includes(w))) { if (!groups.has(c.kat)) groups.set(c.kat, []); groups.get(c.kat).push(i); } });
+    const keys = [...groups.keys()].sort((x, y) => x.localeCompare(y, "de", { numeric: true }));
+    $("#tbl").innerHTML = keys.length ? keys.map(k => {
+      const ids = groups.get(k), isOpen = q.length > 0 || open.has(k);
+      return `<div class="card grp" style="padding:12px 16px"><div class="gh" data-k="${esc(k)}" style="cursor:pointer;color:var(--gold);font-size:17px">${isOpen ? "▾" : "▸"} ${esc(k)} <span class="dim">(${ids.length})</span></div>${isOpen ? ids.slice(0, 200).map(i => `<div class="crow"><span class="cnr">${esc(data.catalog[i].nr)}</span><input class="ctx" data-b="c.${i}.text"><select data-b="c.${i}.einheit">${C.UNITS.map(([v, n]) => `<option value="${v}">${n}</option>`).join("")}</select><input class="cpr" data-b="c.${i}.preis" data-t="num" inputmode="decimal" placeholder="Preis netto"><input class="cvat" data-b="c.${i}.ust" data-t="num" inputmode="decimal" title="USt %"><span class="dim">% USt</span></div>`).join("") : ""}</div>`;
+    }).join("") : `<p class="dim">Keine Positionen.</p>`;
+    $("#tbl").querySelectorAll(".gh").forEach(g => g.onclick = () => { const k = g.dataset.k; open.has(k) ? open.delete(k) : open.add(k); drawTbl(); });
     wire($("#tbl"), { c: data.catalog }, null);
   };
   $("#q").oninput = e => { kqs = e.target.value; drawTbl(); };
