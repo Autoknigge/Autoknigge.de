@@ -1,0 +1,552 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Pflegeeltern und Pflegekinder",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Pflegegeld für Pflegekinder wird in der Regel vom Jugendamt gezahlt und nicht in Rechnung gestellt. Dieser Katalog ist für Abrechnungen mit Trägern oder Behörden gedacht. Die Steuer bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Pflegeperson / Pflegeeltern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Erziehungsstelle / Fachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Pädagogische Fachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Berichte / Dokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "050 Auslagen",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Auslagen",
+   "text": "Fahrtkosten Umgangskontakte (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Auslagen",
+   "text": "Fahrten Arzt / Therapie (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Auslagen",
+   "text": "Fahrten Schule / Kita (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Auslagen",
+   "text": "Porto / Telefon (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Auslagen",
+   "text": "Kopien / Schreibauslagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Kind (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Unterhalt (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Erziehungsbeitrag (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Vollzeitpflege (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Bereitschaftspflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Kurzzeitpflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Wochenendpflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Heilpädagogische Pflege (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Sozialpädagogische Pflegestelle (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Erziehungsstelle (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Pflegegeld Verwandtenpflege (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Erstausstattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Bekleidung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Einschulung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Ferien / Freizeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Geburtstag / Weihnachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Fahrtkosten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Schulbedarf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Nachhilfe / Förderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Beihilfe Therapie / Gesundheit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Mehrbedarf Behinderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Pflegegeld und Unterhalt",
+   "text": "Kindergeld / Anrechnung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Betreuung Vollzeitpflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Betreuung Bereitschaftspflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Betreuung Kurzzeitpflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Betreuung Tagespflege Kind (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Betreuung Umgangskontakte begleiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Elternarbeit / Besuchskontakte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Hilfeplangespräch Jugendamt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Fallkonferenz / Hilfeplan (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Entwicklungsbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Entwicklungsdokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Therapiebegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Förderplan Mitwirkung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Schulgespräch / Elterngespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Übergang Familie / Rückführung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Notaufnahme / Inobhutnahme (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Notaufnahme Bereitschaft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Wochenend- und Ferienbetreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Betreuung und Erziehung",
+   "text": "Besuchskinder / Entlastung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Fortbildung Pflegeeltern (je Termin)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Schulung Pflegeeltern Grundkurs (je Termin)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Supervision / Fallberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Beratung Pflegefamilie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Beratung Traumapädagogik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Elternschule / Erziehungsberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Fortbildung und Beratung",
+   "text": "Austausch / Pflegeelterngruppe (je Termin)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Pflegegeld wird vom Jugendamt gezahlt und ist steuerfrei (Hinweis, § 3 Nr. 11 EStG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Abrechnung über Jugendamt / Träger (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "259"
+  }
+ ]
+}

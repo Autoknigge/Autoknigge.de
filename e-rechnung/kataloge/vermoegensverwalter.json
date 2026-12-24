@@ -1,0 +1,728 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Vermögensverwalter",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Vermögensverwaltung ist teils umsatzsteuerfrei (§ 4 Nr. 8 UStG), Beratung und Verwaltung von Immobilien meist 19 %. Bitte je Position mit der Steuerberatung prüfen. Erlaubnispflichten (KWG/WpIG) sind zu beachten.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Vermögensverwalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Vermögensverwalter Senior / Partner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Finanzanalyst / Portfolio-Manager (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Assistenz / Administration (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Immobilienverwalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Buchhalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Steuerberater Zusammenarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Depotgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Kontoführung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Börsenplatzgebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Reisekosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Porto / Kopien (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Verwaltungshonorar Vermögen (je Jahr, Prozent vom Vermögen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Verwaltungshonorar Vermögen (je Quartal)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Verwaltungshonorar Vermögen (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Mindesthonorar (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Erfolgshonorar Performance-Fee (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Anlageberatung Erstgespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Anlagestrategie erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Portfolioaufbau / Erstanlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Rebalancing / Umschichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Vermögensübersicht / Reporting (je Quartal)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Jahresbericht Vermögen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Steuerreporting (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Depotprüfung / Depotcheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Vermögensanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Risikoanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Altersvorsorge Planung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Entnahmeplan Ruhestand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Vermögensnachfolge Planung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Stiftungsberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Vermögensverwaltung nach Honorar",
+   "text": "Familienvermögen Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Konto- und Depotführung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Überweisungen und Zahlungsverkehr (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Mieteingang / Mietverwaltung (je Objekt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Nebenkostenabrechnung Objekt (je Objekt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Immobilienverwaltung Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Mietverträge verwalten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Instandhaltung koordinieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Handwerker beauftragen / überwachen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Hausgeld / WEG Verwaltung (je Objekt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Wertpapierverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Dividenden- und Zinsabrechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Kapitalerträge Meldung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Versicherungsverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Verträge verwalten / kündigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Rentenansprüche prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Rechnungen prüfen / Zahlungsfreigabe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Steuerunterlagen sammeln (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Treuhand / Verwahrung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Vermögensverwaltung nach Aufwand",
+   "text": "Vollmacht verwalten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Vermögensverwaltung für Minderjährige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Vermögensverwaltung für Erben / Nachlass (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Nachlassverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Testamentsvollstreckung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Testamentsvollstreckung Pauschale (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Treuhänderische Vermögensverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Familienstiftung Verwaltung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Vorsorgevollmacht Vermögen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Vermögensverwaltung für Pflegebedürftige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Betreuungsvermögen Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Insolvenzverwaltung Zusammenarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Vermögenspflege für Dritte",
+   "text": "Scheidung / Zugewinn Vermögensaufstellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Beratung Anlagestrategie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Beratung Immobilieninvestment (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Beratung Fördermittel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Beratung Versicherungen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Finanzplan erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Vermögensstatus / Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Marktanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Bewertung Immobilie Zusammenarbeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Bewertung Unternehmensbeteiligung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Due Diligence Anlage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Compliance / Geldwäsche Identifizierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Kundenakte anlegen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Kundengespräch Quartal (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Beratung, Gutachten und Sonderleistungen",
+   "text": "Seminar / Vortrag Vermögen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Steuerhinweis: Vermögensverwaltung teils USt-frei (Hinweis, § 4 Nr. 8 UStG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Erlaubnispflicht KWG / WpIG (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  }
+ ]
+}

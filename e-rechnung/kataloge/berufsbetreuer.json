@@ -1,0 +1,776 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Berufsbetreuer (rechtliche Betreuung)",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Die Vergütung nach VBVG läuft oft über die Staatskasse. Steuer (0 % oder 19 %) bitte je Position mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Berufsbetreuer / Betreuer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Betreuer Vertretung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sozialarbeiter / Fachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Büro / Verwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Behördentermin / Gerichtstermin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Gutachtentermin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "008"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Fahrtkosten ÖPNV (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Porto / Telefon (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Kopien / Schreibauslagen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Aufwendungsersatz (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Auslagen Gericht / Behörden (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Parkgebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Auslagen und Fahrtkosten",
+   "text": "Gebühren Notar / Grundbuch (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Gesundheitssorge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Aufenthaltsbestimmung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Vermögenssorge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Wohnungsangelegenheiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Behördenangelegenheiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Rechtliche Vertretung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Post- und Fernmeldeverkehr (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Heimverträge / Pflegeverträge prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Antragstellung Sozialleistungen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Antragstellung Grundsicherung / Wohngeld (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Antragstellung Pflegegrad (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Antragstellung Schwerbehinderung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Antragstellung Eingliederungshilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Arztgespräch / Untersuchung begleiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Einwilligung Behandlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Unterbringung / Heimplatz organisieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Wohnungsauflösung begleiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Umzug organisieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Betreuungsvertrag prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Betreuungsplan erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Erstgespräch Betreuter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Hausbesuch Betreuter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Telefonat Betreuter / Angehörige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Schriftverkehr / Korrespondenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Betreuung und Vertretung",
+   "text": "Termin Betreuungsbehörde (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "125"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Kontoführung / Überwachung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Zahlungsverkehr / Überweisungen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Rechnungen prüfen und bezahlen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Schuldenregulierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Steuererklärung Betreuter (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Einkommens- / Rentenangelegenheiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Versicherungsangelegenheiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Mietangelegenheiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Immobilienverwaltung Betreuter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Nachlass / Erbschaft Betreuter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Jahresabrechnung Gericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Rechnungslegung Gericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Vermögensverzeichnis erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Schlussbericht / Abschlussbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Jahresbericht / Betreuungsbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Vermögensverwaltung im Rahmen der Betreuung",
+   "text": "Bericht an Betreuungsgericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Vergütungspauschale Monat (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Vergütungspauschale Quartal (je Quartal)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale Heimbewohner mittellos (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale Heimbewohner vermögend (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale ambulant betreut mittellos (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale ambulant betreut vermögend (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale erste 3 Monate (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale Monate 4–6 (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale Monate 7–12 (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Pauschale ab 13. Monat (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Stundensatz Fachkraft nach VBVG (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Stundensatz Betreuer mit Hochschulabschluss (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Stundensatz Betreuer mit Ausbildung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Stundensatz Betreuer ohne Ausbildung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Auslagen / Aufwendungsersatz Pauschale (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Abrechnung gegenüber Staatskasse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Pauschalen nach VBVG",
+   "text": "Abrechnung gegenüber Betreutem (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "217"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Betreuung Neuanordnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Betreuung Verlängerung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Betreuerwechsel Übergabe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Sterbefall / Nachlass abwickeln (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Bestattung organisieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Wohnung kündigen / Haushalt auflösen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Anwalt / Gericht Zusammenarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Verfahrenspflegschaft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Verfahrensbeistand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Vorsorgevollmacht Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Patientenverfügung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Fallkonferenz / Hilfeplan (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Sozialamt Verhandlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Sonderleistungen und Verfahren",
+   "text": "Pflegedienst koordinieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "264"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Steuerhinweis: Vergütung ggf. umsatzsteuerfrei (Hinweis, § 4 Nr. 16 UStG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "308"
+  }
+ ]
+}
