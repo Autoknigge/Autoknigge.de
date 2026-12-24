@@ -1227,6 +1227,894 @@
    "preis": 0,
    "ust": 19,
    "nr": "561"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Bereitschaft 24 Stunden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Einsatzpauschale Tag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Einsatzpauschale Abend 18–22 Uhr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Einsatzpauschale Nacht 22–6 Uhr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Zuschlag Wochenende",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Zuschlag Sonntag / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Zuschlag Weihnachten / Silvester",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Zuschlag Anfahrt außerhalb Stadtgebiet",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Eilzuschlag innerhalb 30 Minuten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Arbeitszeit Nacht (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Arbeitszeit Wochenende (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Arbeitszeit Feiertag (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Leerfahrt / Fehlanfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Kostenvoranschlag telefonisch (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Legitimation / Ausweis Prüfung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Bescheinigung für Versicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "600 Notdienst und Zuschläge",
+   "text": "Notdienst Barzahlung vor Ort (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Autotür öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "651"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Auto öffnen ohne Beschädigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "652"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Auto Kofferraum öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "653"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Autoschlüssel Verlust Notdienst (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "654"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Motorradschloss öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "655"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Fahrradschloss öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "656"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Wohnwagen / Wohnmobil öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "657"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Anhängerkupplung Schloss öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "658"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Briefkasten öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "659"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Kellertür / Kellerverschlag öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "660"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Tresor öffnen zerstörungsfrei (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "661"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Tresor öffnen Aufbohren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "662"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Tresor Schloss austauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "663"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Möbelschloss öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "664"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Aktenschrank / Büromöbel öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "665"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Vorhängeschloss aufbohren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "666"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Garage Tor öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "667"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Rollladen entriegeln (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "668"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Fenster öffnen Notöffnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "669"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Badezimmertür öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "670"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Kindersicherung / eingeschlossenes Kind (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "671"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Tür zugezogen mit Riegel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "672"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Mehrfachverriegelung Notöffnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "673"
+  },
+  {
+   "kat": "650 Sonderöffnung und Fahrzeug",
+   "text": "Panzerriegel Notöffnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "674"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notverschluss Tür nach Einbruch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notverschluss Fenster nach Einbruch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notverschluss mit Holzplatte (je m²)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notverschluss Haustür (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notverschluss Terrassentür (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notsicherung Tür mit Riegel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Notverriegelung Fenster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Tür instand setzen nach Einbruch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Tür ausbessern / Beschlag ersetzen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Schlosskasten ersetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Türblatt provisorisch richten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "711"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Zylinder nach Einbruch tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "712"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Schloss nach Schlüsselverlust tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "713"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Schlösser nach Auszug / Mieterwechsel (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "714"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Gefahrenabwehr / Absicherung Objekt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "715"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Objektbewachung Notdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "716"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Bericht / Bestätigung für Polizei (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "717"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Dokumentation Schäden Fotos (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "718"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Sturmschaden Tür / Tor sichern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "719"
+  },
+  {
+   "kat": "700 Notsicherung nach Einbruch oder Schaden",
+   "text": "Brandschaden Objekt sichern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "720"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Brandschutztür Schloss prüfen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "751"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Brandschutztür Beschlag tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "752"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Fluchttür Panikschloss prüfen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "753"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Fluchttür Panikschloss tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "754"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Fluchtwegsicherung / Türwächter (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "755"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Notausgang Beschlag tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "756"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Gewerbe Zylinder tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "757"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Gewerbe Schließanlage Notfall (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "758"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Hoteltürschloss / Kartenschloss öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "759"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Hotel Zimmerschloss tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "760"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Büro Tür öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "761"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Geschäft / Laden Notöffnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "762"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Schaufenster sichern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "763"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Rolltor / Sektionaltor Notöffnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "764"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Lagerhalle Tür öffnen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "765"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Schlüsseltresor / Schlüsselkasten (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "766"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Schlüsselverwaltung Hausverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "767"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Schlüsselübergabe / Schlüsselübergabeprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "768"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Schlüsselhinterlegung / Schlüsselnotdienst Abo (je Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "769"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Wartung Schließsysteme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "770"
+  },
+  {
+   "kat": "750 Gewerbe, Brandschutz und Fluchtwege",
+   "text": "Wartung Zutrittsanlage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "771"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüssel kopieren Sicherheitsschlüssel (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "801"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüssel Sonderanfertigung (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "802"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüssel nach Code fräsen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "803"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüssel nach Schloss fertigen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "804"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüssel kürzen / anpassen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "805"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüsselanhänger / Kennzeichnung (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "806"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Briefkastenschlüssel (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "807"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Fahrradschlüssel (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "808"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Möbelschlüssel (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "809"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Tresorschlüssel nachfertigen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "810"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Vorhängeschloss Schlüssel (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "811"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüsselkarte / Chipkarte programmieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "812"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Transponderschlüssel kopieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "813"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Schlüsselrohling (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "814"
+  },
+  {
+   "kat": "800 Schlüssel, Kopien und Sonderanfertigung",
+   "text": "Gebäudeschlüssel Gewerbe (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "815"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Sicherheitsberatung Hausbesuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "851"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Schwachstellenanalyse Wohnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "852"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Schwachstellenanalyse Gewerbe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "853"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Sicherheitskonzept Objekt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "854"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Beratung Versicherung / Einbruchschutz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "855"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Prüfung Türen und Fenster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "856"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Fördermittelberatung KfW Einbruchschutz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "857"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Nachrüstung Sicherheitstechnik Paket (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "858"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Sicherheitsbescheinigung für Versicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "859"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Smart-Home Zutritt Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "860"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Videoüberwachung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "861"
+  },
+  {
+   "kat": "850 Beratung und Sicherheit",
+   "text": "Alarmanlage Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "862"
   }
  ]
 }
