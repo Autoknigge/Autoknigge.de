@@ -1,0 +1,1584 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Tierwirt und Tierhaltung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Tierwirt / Tierwirtin",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Schäfer / Schafhalter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Geflügelhalter / Geflügelwirt",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Landwirt / Hofhelfer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hilfskraft / Aushilfe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Berater / Schulung / Kursleiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Saison / Hochsaison",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Transport Tiere / Völker (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Versandkarton (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Versand / Porto (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Futter / Zucker / Winterfutter (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Tierarztkosten / Medikamente (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung / Tierkörperbeseitigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Verkauf Zuchtschaf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Verkauf Lamm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Verkauf Zuchtbock (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Verkauf Schlachtlamm (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Schur / Schafschur (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Klauenpflege (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Entwurmung / Impfung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Ablammbetreuung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Lammaufzucht (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Weidepflege / Hütehund (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Beweidung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Deichpflege (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Wanderschäferei (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Biotoppflege (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Photovoltaik-Beweidung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Obstwiesen (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Hütedienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Zaunbau (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Landschaftspflege / Weidezaun (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Rohwolle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Wollverkauf / Kardiert (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Wollverarbeitung / Spinnerei (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Garn / Strickwolle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Filzprodukte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Schaffelle / Lammfell (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Schafwolldämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Wolle Schafwolle Pellets / Dünger (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Fleischverkauf / Lammfleisch (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Fleischverkauf / Lammpaket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Fleischverkauf / Hofschlachtung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Schafe Milch / Käse (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Ziegen Verkauf Zuchtziege (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Ziegen Landschaftspflege / Beweidung (je ha)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Ziegen Milch / Ziegenkäse (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Ziegen Schur / Klauenpflege (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Esel / Lama / Alpaka Verleih (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Esel / Lama / Alpaka Führung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Schafhaltung, Landschaftspflege und Wolle",
+   "text": "Schafhaltung Esel / Lama / Alpaka Wanderung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Freilandhaltung 10er (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Freilandhaltung 6er (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Bio 10er (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Bodenhaltung 10er (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Eier einzeln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Eier Karton 30 Stück (Karton)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Eier Großabnehmer (je Karton)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Eier gefärbt / Ostereier (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Eier verpackt / Geschenkbox (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Brutei (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Küken Eintagsküken (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Küken Aufzucht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Küken Junghennen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Junghennen Legehennen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hähne / Zuchthahn (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Rassegeflügel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Enten / Gänse (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Enten Aufzucht / Mast (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Gänse Weihnachtsgans (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Gänse Weihnachtsgans (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Puten / Truthahn (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hähnchen / Brathähnchen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Suppenhuhn (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Wachteln / Wachteleier (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerhaltung Mietservice / Mietküken (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerpatenschaft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerpatenschaft Jahr (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerstall Reinigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerstall Betreuung / Urlaubsvertretung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerstall Mobilstall (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Hühnerstall Einrichtung (Hinweis, Einzelangebot)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Futter Legehennen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Futter Körnerfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Futter Muschelkalk / Grit (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Futter Einstreu / Stroh (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Futter Medikamente / Impfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Schlachtung / Hausschlachtung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Schlachtung / Lohnschlachtung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Schlachtung / Rupfen / Ausnehmen (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Geflügel Eier Schlachtung / Verpackung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Verkauf (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Wochenmarkt Standgebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Wochenmarkt Verkauf (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Automat / Selbstbedienung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Lieferung / Abokiste (je Monat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Lieferung / Abokiste (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Wurst / Fleisch (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "197"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Wurst / Dosenwurst (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "198"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Fleischpaket / Mischpaket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "199"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Milch / Rohmilch (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 7,
+   "nr": "200"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Milch / Butter / Käse (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "201"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Nudeln / Mehl / Getreide (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "202"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Kartoffeln / Gemüse (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "203"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Marmelade / Eingemachtes (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "204"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Geschenkkorb / Präsentkorb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Hofcafé / Kaffee und Kuchen (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Hoffest / Catering (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Hofführung / Bauernhoferlebnis (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Kindergeburtstag / Bauernhof (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Urlaub auf dem Bauernhof (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Ferienwohnung / Heuhotel (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Streichelzoo (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Tierpatenschaft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "150 Geflügel, Eier und Direktvermarktung",
+   "text": "Direktvermarktung Hofladen Gutschein / Hofgutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Mutterkuh / Zuchtkuh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Kalb / Zuchtkalb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Mastrind / Jungbulle (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Mastrind / Fleischrind (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Bulle / Zuchtbulle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Kuh / Milchkuh (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Besamung / Deckbulle (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Besamung / Besamung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Klauenpflege (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Enthornung / Kälberenthornung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Kälberaufzucht (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 7,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Weidepacht / Weidetiere (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Weidegang Pension (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Pensionstiere Rind (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Fleischverkauf Rind / Halbe (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Fleischverkauf Rind / Viertel (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Rinder Fleischverkauf Rind / Paket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Ferkel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Mastschwein (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Zuchtsau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Eber / Zuchteber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Fleischverkauf Schwein / Halbes (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Fleischverkauf Schwein / Paket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Fleischverkauf Wurst / Schinken (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Pensionstiere Schwein (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Hausschlachtung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "276"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Lohnschlachtung (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Lohnschlachtung Zerlegen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Schweine Lohnschlachtung Wurstherstellung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Pensionstiere Pferd (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Pensionstiere Hund / Katze (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Pensionstiere Kleintiere (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Pensionstiere Urlaubsbetreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Pensionstiere Sonderfutter / Medikation (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "284"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Abgabe (je Ladung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Düngung / Ausbringung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Strohverkauf (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Heuverkauf (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Silage Verkauf (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Einstreu verkaufen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Gülle / Mist Tierkörperbeseitigung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "291"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Tierarztkosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "292"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Tierarzt Impfung / Herdenbetreuung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "293"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Herdenmanagement / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Herdenmanagement / Dokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Zuchtverband / Eintragung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "296"
+  },
+  {
+   "kat": "250 Tierhaltung allgemein (Rinder, Schweine, Pensionstiere)",
+   "text": "Tierhaltung Tierseuchenkasse / Beiträge (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "297"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Wollgarn / Wollvlies (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Weidezaun / Litze (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Weidezaunpfähle / Isolatoren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Weidezaungerät / Akku (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Futter Heu (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Futter Stroh (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Futter Kraftfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Futter Mineralfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Futter Lecksteine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Einstreu Späne / Stroh (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Eierkartons 10er (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Eierkartons 6er (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Eierkartons / Stempel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Tränken / Futtertröge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Stallzubehör / Kleinteile (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Material und Bedarf",
+   "text": "Verbrauchsmaterial Tierhaltung (Pauschale)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Gutschein Hofführung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  }
+ ]
+}

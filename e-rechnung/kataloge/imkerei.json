@@ -1,0 +1,960 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Imkerei",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Imkermeister / Imker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hilfskraft / Aushilfe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Berater / Schulung / Kursleiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Saison / Hochsaison",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / An- und Abfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Transport Tiere / Völker (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Standortmiete / Pacht Bienenstand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Wanderung / Tracht Anfahrt (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Versandkarton (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Versand / Porto (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Futter / Zucker / Winterfutter (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Ableger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Jungvolk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Wirtschaftsvolk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Königin (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Königin begattet (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Bienenpaket (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Kunstschwarm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Verkauf Schwarm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Miete Bestäubung (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Bestäubung Obstbau (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Bestäubung Raps (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Bestäubung Gewächshaus (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Bestäubung Obstplantage (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Bestäubung Transport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Bienenpatenschaft / Volkpatenschaft (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Patenschaft Honig / Patenvolk (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Frühjahrsdurchsicht (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Varroabehandlung (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Einwinterung (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Fütterung (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Honigernte (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Wanderung (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Bienenstand betreuen (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Seuchenkontrolle (je Volk)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Völkerpflege Schwarmeinfang (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Schwarm abholen / Schwarmeinfang (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Bienenvolk Wespen / Hornissen beraten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 7,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Blütenhonig 500 g (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Blütenhonig 250 g (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Blütenhonig 1000 g (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Sommerblüte / Frühtracht (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Waldhonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Rapshonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Lindenhonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Akazienhonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Kastanienhonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Heidehonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Sonnenblumenhonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Cremehonig (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honig Eimer 5 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honig Eimer 12,5 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honig Großgebinde (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honigwaben / Wabenhonig (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "144"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honigwaben / Kerzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honigwaben / Bienenwachs (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "146"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Pollen / Blütenpollen (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "147"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Propolis (Flasche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "148"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Gelée Royale (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "149"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Met / Honigwein (Flasche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "150"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honiggeschenk / Probierset (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "151"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Hochzeits- / Firmenhonig mit Etikett (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Individuelles Etikett (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "153"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Bienenwachs Kerzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Bienenwachs Tücher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "155"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Bienenwachs Salbe / Balsam (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "156"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Bienenwachs Wachsplatten / Mittelwände (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Bienenwachs Mittelwände gießen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Lohnschleuderung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Lohnabfüllung (Glas)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honiglagerung / Reifung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 7,
+   "nr": "161"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Honiganalyse / Labor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei besichtigen / Führung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Schaubienenstock / Schauimkerei (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 7,
+   "nr": "164"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerkurs / Anfängerkurs (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerkurs / Schnupperkurs (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei-Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkereibedarf Verkauf (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei-Ausrüstung / Beuten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei-Ausrüstung / Rähmchen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei-Ausrüstung / Schleuder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei-Ausrüstung / Schutzanzug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "100 Imkerei",
+   "text": "Imkerei Honig Imkerei-Ausrüstung / Smoker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigglas 250 g (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigglas 500 g (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigglas 1000 g (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigglas Deckel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigetiketten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigeimer 5 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Honigeimer 12,5 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Rähmchen / Mittelwände (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Beute / Zarge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Futterteig / Zuckerlösung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Varroa-Behandlung / Ameisensäure (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Varroa-Behandlung / Oxalsäure (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Schleier / Handschuhe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Bienenflucht / Absperrgitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Bienenfutter / Winterfutter (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Material und Bedarf",
+   "text": "Kerzenformen / Dochte (Packung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Imker-Patenschaft / Bienenpatenschaft (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschein Hofführung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  }
+ ]
+}

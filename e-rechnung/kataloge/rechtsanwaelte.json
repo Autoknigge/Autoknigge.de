@@ -1,0 +1,1256 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Rechtsanwälte",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Rechtsanwalt / Rechtsanwältin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fachanwalt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Syndikus / Berater (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Rechtsanwaltsfachangestellte / Büro (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Referendar / Praktikant (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung telefonisch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Videoberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Besprechung / Termin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Aktenstudium / Recherche (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Schriftsatz / Gutachten erstellen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Reisezeit / Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Tagessatz Rechtsanwalt",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Tagessatz Sachbearbeiter",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Halbtagessatz (4 Stunden)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Monatspauschale (laufende Beratung)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Jahrespauschale",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Pauschalvergütung (Vereinbarung)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Erfolgshonorar (Hinweis, nur nach Maßgabe der Gesetze)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Rahmenvertrag / Dauermandat (Monat)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "024"
+  },
+  {
+   "kat": "017 Tagessätze und Pauschalen",
+   "text": "Beratungspaket (Stunden-Kontingent)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "025"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Auslagenpauschale (Post / Telekommunikation, 20 %)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Auslagenpauschale Pauschalsatz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Dokumentenpauschale (Kopien / Scans)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Porto / Versand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Fahrtkosten (je km)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Tage- und Abwesenheitsgeld",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Reisekosten (Bahn / Flug, Beleg)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Übernachtung (Beleg)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Parkgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Gerichtskosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Gerichtsvollzieher-Gebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Notarkosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Grundbuchkosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Handelsregister / Registergebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "064"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Zeugengebühren / Sachverständigenkosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "065"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Übersetzungskosten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "066"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Recherchekosten / Datenbanken (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "067"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Fremdgeld / Treuhandgeld (Hinweis, kein Umsatz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "068"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Aktenversendung / Aktenversand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "069"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Kostenrechnung / Kostenfestsetzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "070"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Zahlungsverkehr / Bankgebühren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "071"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Erstellung von Abschriften",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "072"
+  },
+  {
+   "kat": "050 Auslagen und Nebenkosten",
+   "text": "Beglaubigungen (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "073"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Erstberatung (Verbraucher)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Erstberatung (pauschal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung / Rechtsauskunft (nach Zeit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung per E-Mail / Rechtsauskunft schriftlich",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Schriftliches Gutachten (Rechtsgutachten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Geschäftsgebühr (außergerichtliche Vertretung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Geschäftsgebühr (Rahmen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Mahnschreiben / Fristsetzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Abmahnung / Unterlassungserklärung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Vertragsentwurf erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Vertragsprüfung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "AGB / Datenschutz (Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Allgemeine Geschäftsbedingungen erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Mietvertrag prüfen / erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Arbeitsvertrag prüfen / erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Kündigung / Kündigungsschutz (Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Aufhebungsvertrag / Abfindung (Verhandlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Zeugnis prüfen / Zeugnis verhandeln",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Forderungseinzug (außergerichtlich)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Vergleich / Einigung (außergerichtlich)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Mediation (je Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Verhandlung / Schlichtung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Eingabe an Behörde / Widerspruch",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Widerspruchsverfahren (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Antrag Beratungshilfe / Prozesskostenhilfe (Unterstützung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Vollmacht erstellen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Patientenverfügung / Vorsorgevollmacht (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Testament / Erbvertrag (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Erbrecht / Nachlass",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Familienrecht / Scheidung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Verkehrsrecht / Unfall",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Mietrecht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Arbeitsrecht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Verbraucherrecht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Rechtsberatung – Außergerichtlich",
+   "text": "Beratung Strafrecht (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Verfahrensgebühr (erste Instanz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Verfahrensgebühr (Berufung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Verfahrensgebühr (Revision)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Terminsgebühr (erste Instanz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Terminsgebühr (Berufung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Einigungsgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Einigungsgebühr (ermäßigt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Erledigungsgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Zusatzgebühr (Verfahren)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Prozesskostenhilfe-Vergütung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Mahnverfahren (Verfahrensgebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Vollstreckungsauftrag (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Zwangsvollstreckung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Beschwerde / Rechtsmittel (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Arrest / Einstweilige Verfügung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Kostenfestsetzungsverfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Streitwertbeschwerde (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Strafsache Verteidigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Bußgeldverfahren Verteidigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Verkehrsordnungswidrigkeit (Vertretung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Verwaltungsgerichtliches Verfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Sozialgerichtliches Verfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Arbeitsgerichtliches Verfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Familiengerichtliches Verfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Erbscheinsverfahren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Insolvenzverfahren (Vertretung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Handelsregisteranmeldung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Notartermin begleiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Zeugenbeistand",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Gerichtstermin Reisekosten / Abwesenheit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Gerichtliche Vertretung und Gebühren (RVG)",
+   "text": "Stundenhonorar nach Vereinbarung (statt Gesetzesgebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Handelsregisteranmeldung vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Gesellschaftsvertrag entwerfen (GmbH / UG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Gesellschafterbeschluss entwerfen",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Gewerbeanmeldung / Gewerbeummeldung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Vereinsgründung / Satzung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Eintragung Vereinsregister",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Grundbuchantrag vorbereiten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Beglaubigungen koordinieren",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Apostille / Legalisation (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Markenanmeldung (Vermittlung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Patent- / Gebrauchsmuster (Hinweis, Patentanwalt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Domainstreit / Namensrecht (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Urheberrecht / Lizenzvertrag (Beratung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Wettbewerbsrecht / Abmahnschutz",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Datenschutzbeauftragter (extern, Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "DSGVO-Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Compliance-Beratung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Notar-nahe und Registerleistungen",
+   "text": "Hinweisgeber-System / Whistleblowing (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Rechtsgutachten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Stellungnahme / Kurzgutachten",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Bescheinigung / Bestätigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Treuhandtätigkeit (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Verwaltung / Testamentsvollstreckung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Betreuung / Vermögenssorge (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Nachlassabwicklung (Gebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Hausverwaltung / WEG-Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Schiedsverfahren / Schiedsrichter",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Vertragsverwaltung (Dauer)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Fristenüberwachung / Mandatsverwaltung (Monat)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Archivierung / Aktenaufbewahrung (Jahr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Aktenübergabe bei Mandatswechsel",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Gutachten, Treuhand und Sonstiges",
+   "text": "Bescheinigung für Banken / Behörden",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Vergütungsvereinbarung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Vorschuss / Abschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Stornierung / Ausfallhonorar",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  }
+ ]
+}

@@ -1,0 +1,2968 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Veranstaltungstechnik",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Veranstaltungstechniker / Meister",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Tontechniker / FOH",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Monitormischer / Monitor-Techniker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Lichttechniker / Lichtoperator",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Lichtdesigner / Programmierer",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Videotechniker / Operator",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Bühnenmeister / Rigger",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Rigger / Höhenarbeiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Stagehand / Bühnenhelfer / Roadie",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Aufbauhelfer / Stagehand",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Fahrer LKW / Tourbus",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Produktionsleiter / Technischer Leiter",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Stagemanager / Bühnenmanager",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Backliner / Instrumententechniker",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Medientechniker / Streaming-Operator",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Pyrotechniker (Hinweis, Befähigungsschein)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Sicherheitsbeauftragter / Sifa (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "017"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Elektrofachkraft / Strom-Verteilung",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "018"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Planer / CAD / Disposition",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "019"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "020"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Zuschlag Überstunden ab 10 Std.",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "021"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Zuschlag Sonntag / Feiertag",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "022"
+  },
+  {
+   "kat": "000 Arbeitszeit Technik und Aufbau",
+   "text": "Zuschlag Arbeiten in Höhe",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "023"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / Reisekosten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Reisekosten Bahn / Flug (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Übernachtung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Spesen / Tagegeld (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Telefon / Porto / Versand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Bürokosten / Verwaltungsaufwand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Versicherung Veranstaltung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Genehmigungen / Gebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "GEMA-Gebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Künstlersozialabgabe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Vorfinanzierung / Auslagen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinprojekt / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Ausfallgebühr / Stornierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "064"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Anfahrt / Transport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "065"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Anfahrt je km (Transporter / LKW)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "066"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Transporter / Sprinter (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "067"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "LKW 7,5 t (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "068"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "LKW 12 t (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "069"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Sattelzug / Tourtruck (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "070"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Tourbus / Nightliner (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "071"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Fahrerzuschlag / Auslöse (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "072"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Übernachtung Crew (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "073"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Verpflegung Crew / Catering (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "074"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Parken / Stellplatz (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "075"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Genehmigung / Sondernutzung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "076"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Ladezeit / Be- und Entladen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "077"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "078"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Versicherung Equipment (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "079"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Transportversicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "080"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Verbrauchsmaterial / Gaffa / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "081"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Kabelbrücken / Kabelkanäle (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "082"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Dokumentation / Pläne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "083"
+  },
+  {
+   "kat": "065 Technik Transport und Nebenkosten",
+   "text": "Ausfallgebühr / Stornierung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "084"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung klein (bis 100 Personen, Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung mittel (bis 300 Personen, Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung groß (bis 1000 Personen, Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Open Air groß (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Hochzeit / Feier (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Konferenz / Vortrag (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Kirche / Trauerfeier (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "PA-Anlage Topteile (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "PA-Anlage Subwoofer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "PA-Anlage Line-Array (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "PA-Anlage Delay-Linien (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "PA-Anlage Endstufen (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Monitor-Wedge / Bühnenmonitor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "In-Ear-Monitoring (je Kanal)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mischpult digital 16 Kanäle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mischpult digital 32 Kanäle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mischpult digital 48+ Kanäle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mischpult analog (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Stagebox / Digitalbox (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Funkmikrofon Handsender (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Funkmikrofon Taschensender / Headset (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Funkmikrofon Mehrkanal-System (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mikrofon dynamisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mikrofon Kondensator (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mikrofon Instrument / Drum-Set (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mikrofonständer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "DI-Box (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Mikrofonkabel / XLR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Lautsprecherkabel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Multicore / Splitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Effektgeräte / Prozessor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Playback / Zuspieler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "CD-Player / DJ-Controller (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "DJ-Equipment komplett (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Tonaufzeichnung / Mitschnitt (je Veranstaltung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Dolmetscheranlage / Simultan (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Konferenzsystem / Diskussionsanlage (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Hörhilfe / Induktionsschleife (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Bühnenaufbau Soundcheck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Betrieb (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Tontechnik / Beschallung",
+   "text": "Beschallung Betrieb (je Veranstaltung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtpaket klein (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtpaket mittel (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtpaket groß (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtpaket Hochzeit / Feier (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtpaket Show / Konzert (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "LED-PAR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "LED-Bar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "LED-Spot / Profiler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Moving Head Spot (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Moving Head Wash (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Moving Head Beam (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Scanner / Effektlicht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Follow-Spot / Verfolger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Fresnel / PC-Scheinwerfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Stufenlinse / Theaterscheinwerfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Blinder / Strobe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Laser (Stück, Hinweis Laserschutz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Nebelmaschine / Hazer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Nebelfluid / Hazerfluid (Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtpult / Lighting Console (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtsteuerung DMX / Art-Net (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Dimmer-Pack (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtprogrammierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtdesign / Lichtplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtstativ / T-Bar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Traversenaufbau Licht (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Pflanzen- / Ambientebeleuchtung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Uplight / Raumbeleuchtung (Satz)",
+   "einheit": "SET",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichterketten / Festbeleuchtung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Fassadenbeleuchtung / Anstrahlung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Laserschutz / Projektion (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtbetrieb (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Lichttechnik",
+   "text": "Lichtbetrieb (je Veranstaltung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Beamer / Projektor 5000 lm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Beamer / Projektor 10000 lm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Beamer / Projektor 20000+ lm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Leinwand Frontprojektion (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Leinwand Rückprojektion (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "LED-Wand / Videowand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "LED-Wand Indoor (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "LED-Wand Outdoor (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "LED-Wand Aufbau / Rigging (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "LED-Wand Steuerung / Prozessor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Monitor / Display 55 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Monitor / Display 75 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "TV-Stativ / Standfuß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Videomischer / Switcher (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Kamera Broadcast / Studio (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Kamera PTZ (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Kameramann / Operator (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Bildregie / Videoregie (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Streaming-Setup (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Livestream Hochzeit / Event (je Veranstaltung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Livestream Konferenz (je Veranstaltung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Streaming-Server / Plattform (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Aufzeichnung / Mitschnitt Video (je Veranstaltung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Präsentationstechnik / Laptop (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Präsentationssystem / Clicker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Bildmischung / Cuts (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Zeitlupe / Replay (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Medienserver / Content (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Content-Erstellung Grafik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Videokabel / HDMI / SDI (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Videotechnik und Projektion",
+   "text": "Videoübertragung / Bildverteilung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne 2×1 m (je Element)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne 4×3 m (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne 6×4 m (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne 8×6 m (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne 10×8 m (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Open Air mit Dach (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Podest / Praktikabel (je Element)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Treppe / Rampe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Geländer / Sicherung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Bühnenrock / Skirting (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Bodenbelag Tanzboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Teppich / Tanzteppich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Vorhang / Backdrop (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Molton / Vorhang schwarz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Hintergrund / Rückwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Bühnenbild / Deko (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Auf- und Abbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Bühne Auf- und Abbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse 29 cm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse 40 cm (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Truss Rundbogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Ground-Support (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Stützen / Tower (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Kettenzug 500 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Kettenzug 1000 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Kettenzug 2000 kg (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Steuerung Kettenzug (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Rigging nach Plan (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Rigging-Gutachten / Lastberechnung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "279"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Abnahme Prüfung / DGUV 17 (je Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Traverse Sicherung / Sekundärsicherung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt / Veranstaltungszelt 5×5 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt 10×10 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt 10×20 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt Festzelt 20×30 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt Bodenbelag / Zeltboden (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt Seitenwände / Fenster (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt Beheizung / Heizung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt Beleuchtung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "250 Bühne, Traversen und Rigging",
+   "text": "Zelt Strom / Verteilung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromverteiler 63 A (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromverteiler 125 A (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromverteiler 250 A (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromverteiler Unterverteilung / Unterverteiler (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromaggregat 20 kVA (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromaggregat 60 kVA (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromaggregat 125 kVA (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromaggregat Treibstoff (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromaggregat Anlieferung / Betrieb (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromanschluss Baustrom / Festanschluss (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Kabel CEE 16 A (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Kabel CEE 32 A (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Kabel CEE 63 A (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Kabel Powerlock / Powerlock-Kabel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Kabelbrücke / Kabelschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Kabelbrücke 5-Kanal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromerzeuger Leihe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Stromverteilung Aufbau / Betrieb (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Prüfung ortsveränderliche Betriebsmittel DGUV V3 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Sicherheitsbeleuchtung / Notbeleuchtung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Rettungsweg / Fluchtweg Kennzeichnung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Absperrgitter / Fußgängerbarriere (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Absperrgitter Mojo-Barrier (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Crowd-Barrier / Wellenbrecher (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Sicherheitskonzept / Veranstaltungskonzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Sicherheitsdienst / Ordnungsdienst (Hinweis, siehe Sicherheitsdienst)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Feuerwehr / Sanitätsdienst (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "327"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Brandsicherheitswache (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "328"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Brandschutzkonzept (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "329"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Statik / Standsicherheitsnachweis (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "330"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Abnahme Bauaufsicht / TÜV (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "331"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Fliegende Bauten Prüfbuch (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "332"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Lärmschutz / Messung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "333"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Pegelmessung / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "334"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Wetterüberwachung / Windmessung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "335"
+  },
+  {
+   "kat": "300 Strom, Generator und Sicherheit",
+   "text": "Evakuierungsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "336"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Nebel / Bodennebel Show (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Nebel Co2-Jet (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Konfettikanone (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Konfetti Nachfüllung (Packung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Luftschlangen / Streamer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Pyrotechnik Bühnen-Show (Hinweis, Befähigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Pyrotechnik Feuerwerk (Hinweis, Fachfirma)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Feuerwerk Kleinfeuerwerk (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Flammenprojektor / Fire Show (Hinweis, Befähigung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Schaumparty / Schaum (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Seifenblasen / Bubble (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Schneemaschine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Windmaschine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Lasershow (Paket, Laserschutz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Hologramm / 3D-Show (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Drohnenshow (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Leuchtballons / Lichtinstallation (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Mapping / Videomapping (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Spiegelkugel / Discokugel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Tanzfläche LED (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Sternenhimmel / Lichtvorhang (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Spezialeffekte, Pyro und Show",
+   "text": "Bühneneffekte / Special FX (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Hochzeitspaket Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Geburtstagsfeier Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Firmenfeier / Betriebsfest Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Konzert klein Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Konzert mittel Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Konzert groß Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Festival Technikpaket (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Messe / Stand Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Messestand Beleuchtung / Beschallung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Kongress / Tagung Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Konferenzraum Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Hybrid-Event / Streaming-Paket (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Sportveranstaltung Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Stadtfest / Open Air Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Straßenfest Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Vereinsfest Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Karneval / Fasching Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Weihnachtsmarkt Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Theater / Aufführung Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Kirche / Gottesdienst Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Schule / Aula Technik (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Gala / Preisverleihung (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Produktpräsentation / Launch (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Aufzeichnung / TV-Produktion (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Silent Disco (Paket)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Tagesmiete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Wochenendmiete (je Wochenende)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Wochenmiete (je Woche)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Kaution (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Reinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Schaden / Verlust (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Anlieferung / Abholung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "432"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Einweisung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "433"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Techniker vor Ort (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "434"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mietequipment Techniker Rufbereitschaft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "435"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Lautsprecher aktiv 12 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "436"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Lautsprecher aktiv 15 Zoll (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "437"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Subwoofer 18 Zoll aktiv (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "438"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mikrofon Gesang dynamisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "439"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mikrofon Funk Handheld (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "440"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Mikrofon Headset / Lavalier (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "441"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Stromgenerator 5 kVA (Stück, je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "442"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Stromgenerator 20 kVA (Stück, je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "443"
+  },
+  {
+   "kat": "400 Mietequipment und Technikpakete",
+   "text": "Stromgenerator 60 kVA (Stück, je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "444"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Tonanlage Gaststätte / Bar (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Tonanlage Kirche (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Tonanlage Turnhalle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Tonanlage Schule / Aula (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Tonanlage Konferenzraum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Lichtanlage Bühne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Lichtanlage Gastronomie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Videotechnik Besprechungsraum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Beamer / Leinwand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation LED-Wand fest (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Medientechnik Hörsaal (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Digital Signage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Steuerung Raum / Medien (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Verkabelung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Verkabelung Cat / Glasfaser (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Rack / Schrank (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Montagematerial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Inbetriebnahme / Einmessung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Einweisung / Schulung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "469"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Installation Dokumentation / Revision (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "470"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Wartung / Service Tonanlage (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "471"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Wartung / Service Lichtanlage (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "472"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Wartung / Service Medientechnik (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "473"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Wartungsvertrag Veranstaltungstechnik (Jahr)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "474"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Reparatur Veranstaltungstechnik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "475"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Reparatur Veranstaltungstechnik Werkstatt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "476"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Ersatzteile / Verschleißteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "477"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Prüfung Elektro / DGUV V3 (je Gerät)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "478"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Prüfung Lautsprecher / Aufhängung (je Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "479"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Prüfung Anschlagmittel / Hebezeug (je Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "480"
+  },
+  {
+   "kat": "450 Fest- und Dauerinstallation",
+   "text": "Prüfung Rigging / Traversen (je Prüfung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "481"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabel verlegen Strom (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabel verlegen Audio / Signal (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabel verlegen Video / SDI / HDMI (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabel verlegen Netzwerk / LAN (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabelbrücke verlegen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabelkanal / Kabelmatte (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Verkabelung Bühne / FOH (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Verkabelung Licht / DMX (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Stromverteilung verlegen / aufbauen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Verlegung Stromgenerator / Aggregat anschließen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Verlegung Anschluss an Baustrom / Festanschluss (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Aufbau Lautsprecher / PA stellen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Aufbau Mikrofone / Stative / Bühnenpositionen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Aufbau Bühnentechnik komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Aufbau Bühnentechnik komplett (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Abbau Bühnentechnik komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Abbau Bühnentechnik komplett (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Verlegung Bodenbelag / Teppich Tanzfläche (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Verlegung Absperrung / Gitter (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "519"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Kabelverlegung Tagesabrechnung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "520"
+  },
+  {
+   "kat": "500 Verlegung, Verkabelung und Aufbau",
+   "text": "Sound- und Lichtcheck / Einmessung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "521"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "551"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Beratung / Erstgespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "552"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "553"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "554"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Sonstige Leistung nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "555"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Beratung / Konzept / Besichtigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "556"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Technische Planung / Technikplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "557"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "558"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "559"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "560"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "561"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "562"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "GEMA / Lizenzen (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "563"
+  },
+  {
+   "kat": "550 Sonstiges",
+   "text": "Künstlersozialabgabe (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "564"
+  }
+ ]
+}
