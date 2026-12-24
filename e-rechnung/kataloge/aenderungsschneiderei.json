@@ -1,0 +1,1216 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Änderungsschneiderei",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Änderungsschneider / Schneidermeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Schneider / Geselle (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Näherin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Anprobe / Beratung / Abstecken (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit / Hausbesuch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express (24 Stunden)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Same-Day / Sofortservice",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Abholung / Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt / Hausbesuch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Versand / Porto (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verpackung / Kleiderhülle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial / Garn / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mindestauftrag / Zuschlag Kleinauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kostenvoranschlag / Begutachtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose kürzen mit Umschlag (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose kürzen mit Originalsaum (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose enger machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose Bund enger / weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose Schritt ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose Beine enger machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose Beine weiter / Schlag (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose Gürtelschlaufen versetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hose Bügelfalte (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Jeans kürzen Originalsaum (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Jeans enger machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Jeans Bund enger machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Jeans Reißverschluss ersetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Rock kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Rock enger / weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Rock Bund ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Rock Futter erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Faltenrock / Plissee kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Lederhose ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Trachtenhose ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Hosen und Röcke",
+   "text": "Hosenaufschlag / Saum (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Ärmel kürzen (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Ärmel kürzen mit Knopfloch (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Ärmel verlängern (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko enger machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Schulter ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Länge ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Futter erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Sakko Kragen / Revers ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Mantel kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Mantel enger / weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Mantel Futter erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Jacke kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Jacke enger / weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Jacke Ärmel kürzen (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Jacke Reißverschluss ersetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Lederjacke ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Daunenjacke / Steppjacke ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Weste ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Uniform ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Sakkos, Jacken und Mäntel",
+   "text": "Trachtenjacke / Janker ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Hemd Ärmel kürzen (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Hemd enger machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Hemd weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Hemd Kragen wenden / erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Hemd Manschetten erneuern (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Hemd Länge kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Bluse enger / weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Bluse Ärmel kürzen (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Kleid kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Kleid enger / weiter machen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Kleid Träger ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Kleid Reißverschluss ersetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Kleid Futter erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Abendkleid ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Brautkleid ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Brautkleid Saum kürzen / Schleppe (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Brautkleid Korsett / Schnürung (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Brautjungfernkleid ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Dirndl ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Dirndl Schürze / Mieder (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "T-Shirt / Pullover kürzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Pullover / Strick ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Kinderkleidung ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Hemden, Blusen und Kleider",
+   "text": "Schwangerschaftskleidung ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Knopf annähen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Knopfloch nähen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Knöpfe ersetzen (Satz)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Reißverschluss ersetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Reißverschluss reparieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Reißverschluss Schieber tauschen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Naht öffnen / schließen (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Naht nachnähen (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Loch stopfen / Kunststopfen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Riss flicken (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Flicken aufnähen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Ellenbogenschoner / Flicken (Paar)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Taschen reparieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Taschenfutter erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Futter reparieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Saum reparieren (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Gummiband erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Klettverschluss erneuern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Druckknöpfe / Haken ersetzen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Gürtelschlaufen reparieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Mottenloch / Brandloch reparieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Reparaturen",
+   "text": "Sitzfläche Hose verstärken (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Vorhänge kürzen (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Vorhänge nähen / säumen (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Gardinen kürzen (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Gardinenband / Faltenband (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Kissenbezüge nähen / ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Bettwäsche ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Tischwäsche / Tischdecke säumen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Sofabezug / Hussen ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Fahnen / Banner nähen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Schürze / Arbeitskleidung ändern (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Monogramm / Stickerei (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Etikett / Label einnähen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Namensschild / Aufnäher (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Wappen / Abzeichen annähen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Maskottchen / Kuscheltier reparieren (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Taschen / Rucksack reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Pelzjacke / Pelz ändern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Kleidung bügeln / dämpfen (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Heimtextilien und Sonstiges",
+   "text": "Kleidung reinigen / Aufbereitung (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Stoff nach Bedarf (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Futterstoff (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Einlage / Vlieseline (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Nähgarn (Rolle)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Reißverschluss (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Reißverschluss lang / Jacke (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Knöpfe (Packung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Druckknöpfe / Haken / Ösen (Packung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Gummiband (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Gurtband / Band (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Klettband (je lfm)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Gürtelschnalle / Zubehör (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Flicken / Aufnäher (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Material",
+   "text": "Verschnitt / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Gutschein / Geschenkgutschein",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Nicht abgeholte Ware / Lagergebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  }
+ ]
+}
