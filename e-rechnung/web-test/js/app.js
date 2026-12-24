@@ -560,7 +560,16 @@ function viewKunde(idx) {
   const c = data.customers[+idx]; if (!c) return go("kunden");
   app().innerHTML = `<div class="row"><h2 style="margin:0">Kunde</h2><span class="sp"></span><a href="#kunden" class="dim">← zurück</a></div><div class="card" id="custcard">${partyForm("c", "customer")}</div>
    <div id="cbezug"></div>
-   <div class="row"><button id="ok">Fertig</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
+   <div class="row"><button id="ok">Fertig</button><button class="sec" id="vcf">Als Kontakt speichern (.vcf)</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
+  $("#vcf").onclick = () => {
+    if (!c.name) return toast("Bitte einen Namen eintragen.");
+    const e = t => String(t || "").replace(/\\/g, "\\\\").replace(/[;,]/g, m => "\\" + m).replace(/\r?\n/g, "\\n");
+    const L = ["BEGIN:VCARD", "VERSION:3.0", `FN:${e(c.contact || c.name)}`, `N:${e(c.contact ? c.contact.split(" ").slice(-1)[0] : c.name)};${e(c.contact ? c.contact.split(" ").slice(0, -1).join(" ") : "")};;;`];
+    if (c.contact) L.push(`ORG:${e(c.name)}`);
+    if (c.phone) L.push(`TEL;TYPE=WORK,VOICE:${e(c.phone)}`); if (c.mobile) L.push(`TEL;TYPE=CELL:${e(c.mobile)}`); if (c.email) L.push(`EMAIL:${e(c.email)}`);
+    if (c.street || c.zip || c.city) L.push(`ADR;TYPE=WORK:;;${e(c.street)};${e(c.city)};;${e(c.zip)};${e(c.country || "DE")}`);
+    L.push("END:VCARD"); S.download((c.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9_-]+/g, "_").replace(/^_+|_+$/g, "") || "Kontakt") + ".vcf", "text/vcard;charset=utf-8", L.join("\r\n") + "\r\n");
+  };
   wire(app(), { c }, null); attachLetterScan($("#custcard"), c, () => viewKunde(idx), ["iban", "bic", "bank", "taxNo"]); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
   $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten. Du kannst ihn 30 Tage lang aus dem Papierkorb zurückholen.")) { toTrash("customer", c.name, c); data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
 }
