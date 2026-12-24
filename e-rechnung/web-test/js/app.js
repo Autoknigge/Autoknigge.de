@@ -1,0 +1,306 @@
+import * as C from "./core.js";
+import * as S from "./store.js";
+import { renderPdf, pdfFileName } from "./pdf.js";
+
+let data = S.load();
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const CATALOG_BASE = "https://autoknigge.de/e-rechnung/kataloge/";
+const logo = () => localStorage.getItem("erechnung-web-logo") || "";
+
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = "none", 2600); }
+let saveTimer;
+function persist() { clearTimeout(saveTimer); saveTimer = setTimeout(() => { const ok = S.save(data); $("#saved").textContent = ok ? "Gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) : "⚠ Speichern im Browser fehlgeschlagen – bitte Sicherung herunterladen!"; }, 300); }
+function persistNow() { clearTimeout(saveTimer); S.save(data); $("#saved").textContent = "Gespeichert"; }
+
+// ---- Bindung von Eingabefeldern an Objekte: data-b="pfad" data-t="num|bool" ----
+function getp(o, path) { return path.split(".").reduce((a, k) => a == null ? a : a[k], o); }
+function setp(o, path, v) { const ks = path.split("."); const last = ks.pop(); const t = ks.reduce((a, k) => a[k], o); t[last] = v; }
+function wire(root, obj, onChange) {
+  root.querySelectorAll("[data-b]").forEach(el => {
+    const path = el.dataset.b, type = el.dataset.t;
+    const v = getp(obj, path);
+    if (el.type === "checkbox") el.checked = !!v; else el.value = v ?? "";
+    const h = () => {
+      let val = el.type === "checkbox" ? el.checked : el.value;
+      if (type === "num") val = parseFloat(String(val).replace(",", ".")) || 0;
+      setp(obj, path, val); if (onChange) onChange(path); persist();
+    };
+    el.addEventListener(el.tagName === "SELECT" || el.type === "checkbox" ? "change" : "input", h);
+  });
+}
+const inp = (path, label, o = {}) => `<div><label>${esc(label)}</label><input data-b="${path}" ${o.t ? `data-t="${o.t}"` : ""} ${o.type ? `type="${o.type}"` : ""} ${o.ph ? `placeholder="${esc(o.ph)}"` : ""} ${o.step ? `step="${o.step}"` : ""} ${o.inputmode ? `inputmode="${o.inputmode}"` : ""}></div>`;
+const sel = (path, label, opts, o = {}) => `<div><label>${esc(label)}</label><select data-b="${path}" ${o.t ? `data-t="${o.t}"` : ""}>${opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("")}</select></div>`;
+const chk = (path, label) => `<label class="chk"><input type="checkbox" data-b="${path}">${esc(label)}</label>`;
+const partyForm = (p, kind) => `<div class="grid">
+ ${inp(p + ".name", kind === "company" ? "Firmenname / Name" : "Name / Firma")}${inp(p + ".contact", "Ansprechpartner / Inhaber")}
+ ${inp(p + ".street", "Straße und Nr.")}${inp(p + ".zip", "PLZ", { inputmode: "numeric" })}${inp(p + ".city", "Ort")}${inp(p + ".country", "Land (Kürzel, z. B. DE)")}
+ ${inp(p + ".phone", "Telefon Festnetz")}${inp(p + ".mobile", "Telefon Mobil")}${inp(p + ".email", "E-Mail", { type: "email" })}
+ ${kind === "company" ? `${inp(p + ".vatId", "USt-IdNr.")}${inp(p + ".taxNo", "Steuernummer")}${inp(p + ".iban", "IBAN")}${inp(p + ".bic", "BIC")}${inp(p + ".bank", "Bank")}`
+ : `${inp(p + ".vatId", "USt-IdNr. (falls vorhanden)")}${inp(p + ".leitweg", "Leitweg-ID / Käuferreferenz (Behörden)")}${sel(p + ".kind", "Kundenart", [["", "nicht festgelegt"], ["business", "Unternehmer"], ["consumer", "Privatperson"]])}`}
+</div>`;
+
+// ---- Navigation ----
+const NAV = [["start", "Start"], ["belege", "Belege"], ["kunden", "Kunden"], ["katalog", "Katalog"], ["einstellungen", "Einstellungen"]];
+function renderNav(cur) { $("#nav").innerHTML = NAV.map(([k, l]) => `<a href="#${k}" class="${cur === k ? "on" : ""}">${l}</a>`).join(""); }
+function route() {
+  const [view, arg] = (location.hash.slice(1) || "start").split("/");
+  renderNav(view.replace(/^(beleg)$/, "belege").replace(/^kunde$/, "kunden"));
+  const v = { start: viewStart, belege: viewBelege, beleg: viewBeleg, kunden: viewKunden, kunde: viewKunde, katalog: viewKatalog, einstellungen: viewSettings }[view] || viewStart;
+  window.scrollTo(0, 0); v(arg);
+}
+window.addEventListener("hashchange", route);
+const go = h => { location.hash = h; };
+const app = () => $("#app");
+
+// ---- Hilfsfunktionen für Belege ----
+const typeLabel = i => C.docName(i);
+const statusOf = i => {
+  if (i.offer) return i.convertedTo ? ["erledigt", "ok"] : ["Angebot", ""];
+  if (i.receipt) return ["bezahlt", "ok"];
+  if (i.credit) return ["Gutschrift", ""];
+  const st = C.payState(i);
+  if (st === 2) return ["bezahlt", "ok"];
+  if (i.dueDate && C.daysBetween(i.dueDate, C.today()) > 0) return [st === 1 ? "teilweise · überfällig" : "überfällig", "bad"];
+  return [st === 1 ? "teilweise bezahlt" : "offen", "warn"];
+};
+function makeInvoice(kind) {
+  const d = C.today();
+  const inv = Object.assign(C.newInvoice(), {
+    offer: kind === "offer", credit: kind === "credit", receipt: kind === "receipt",
+    number: C.nextNumber(data, { credit: kind === "credit", offer: kind === "offer", receipt: kind === "receipt" }),
+    date: d, serviceDate: d, dueDate: C.plusDays(d, kind === "offer" ? 30 : data.payDays),
+    seller: structuredClone(data.company), kleinunternehmer: data.kleinunternehmer,
+    payMethod: kind === "receipt" ? "cash" : data.payMethod,
+    skontoPct: kind === "credit" ? 0 : data.skontoPct, skontoDays: kind === "credit" || data.skontoPct <= 0 ? 0 : data.skontoDays,
+    positions: [C.newPosition(data.defaultVat)], sign: kind === "offer" && !!data.signature
+  });
+  if (kind === "receipt") inv.cashSale = true;
+  return inv;
+}
+
+// ---- Start ----
+function viewStart() {
+  const inv = data.invoices.filter(i => !i.offer && !i.receipt);
+  const open = inv.filter(i => !i.credit && C.payState(i) < 2);
+  const over = open.filter(i => i.dueDate && C.daysBetween(i.dueDate, C.today()) > 0);
+  const year = C.today().slice(0, 4);
+  const rev = inv.filter(i => i.date.startsWith(year)).reduce((a, i) => a + (i.credit ? -1 : 1) * C.totals(i).net, 0);
+  const openSum = open.reduce((a, i) => a + C.openAmount(i), 0), overSum = over.reduce((a, i) => a + C.openAmount(i), 0);
+  const last = S.lastSave();
+  const recent = [...data.invoices].sort((a, b) => b.date.localeCompare(a.date) || b.number.localeCompare(a.number)).slice(0, 6);
+  app().innerHTML = `
+  ${!data.company.name ? `<div class="notice">Willkommen! Trage zuerst unter <a href="#einstellungen" style="color:#e8d9a8">Einstellungen</a> deine Firmendaten ein. Hast du schon die Android-App, kannst du dort auch deine Sicherungsdatei (E-Rechnung-Daten.json) einlesen.</div>` : ""}
+  <div class="notice">Deine Daten liegen nur in diesem Browser auf diesem Gerät. Lade regelmäßig unter „Einstellungen“ eine Sicherung herunter${last ? ` (zuletzt gespeichert im Browser: ${new Date(last).toLocaleString("de-DE")})` : ""}.</div>
+  <div class="row"><button id="nR">＋ Neue Rechnung</button><button class="sec" id="nA">＋ Neues Angebot</button><button class="sec" id="nQ">＋ Quittung</button></div>
+  <div class="stats" style="margin:14px 0">
+   <div class="stat"><span class="dim">Umsatz ${year} (netto)</span><b>${C.money(rev)} €</b></div>
+   <div class="stat"><span class="dim">Offene Forderungen</span><b>${C.money(openSum)} €</b></div>
+   <div class="stat"><span class="dim">Davon überfällig</span><b class="${over.length ? "bad" : ""}">${C.money(overSum)} €</b><span class="dim">${over.length} Beleg(e)</span></div>
+   <div class="stat"><span class="dim">Katalog</span><b style="font-size:16px">${data.catalogName ? esc(data.catalogName) : "keiner"}</b><span class="dim">${data.catalog.length} Positionen</span></div>
+  </div>
+  <h2>Zuletzt bearbeitet</h2>${belegTable(recent) || `<p class="dim">Noch keine Belege.</p>`}`;
+  $("#nR").onclick = () => newBeleg("invoice"); $("#nA").onclick = () => newBeleg("offer"); $("#nQ").onclick = () => newBeleg("receipt");
+  bindRows();
+}
+function belegTable(list) {
+  if (!list.length) return "";
+  return `<div class="card" style="padding:4px 12px"><table><thead><tr><th>Nr.</th><th>Art</th><th>Datum</th><th>Kunde</th><th class="r">Betrag</th><th>Status</th></tr></thead><tbody>${list.map(i => { const [s, c] = statusOf(i);
+    return `<tr class="click" data-go="beleg/${i.id}"><td>${esc(i.number)}</td><td>${typeLabel(i)}</td><td>${C.fmtDate(i.date)}</td><td>${esc(i.receipt ? "Barverkauf" : i.buyer.name)}</td><td class="r">${C.money(C.totals(i).gross)} €</td><td><span class="pill ${c}">${s}</span></td></tr>`; }).join("")}</tbody></table></div>`;
+}
+function bindRows() { document.querySelectorAll("[data-go]").forEach(r => r.onclick = () => go(r.dataset.go)); }
+let draft = null; // Beleg im Editor (Kopie)
+function newBeleg(kind) { draft = makeInvoice(kind); draft._new = true; go("beleg/neu"); }
+
+// ---- Belegliste ----
+let bq = "", bf = "all";
+function viewBelege() {
+  app().innerHTML = `<h2>Belege</h2><div class="row"><input id="q" placeholder="Suchen: Nummer, Kunde, Position …" style="max-width:340px" value="${esc(bq)}">
+   <select id="f" style="max-width:200px">${[["all", "Alle"], ["invoice", "Rechnungen"], ["offer", "Angebote"], ["credit", "Gutschriften"], ["receipt", "Quittungen"], ["open", "Offene Rechnungen"], ["over", "Überfällige"]].map(([v, l]) => `<option value="${v}" ${bf === v ? "selected" : ""}>${l}</option>`).join("")}</select>
+   <span class="sp"></span><button id="nR">＋ Rechnung</button><button class="sec" id="nA">＋ Angebot</button><button class="sec" id="nQ">＋ Quittung</button></div><div id="list"></div>`;
+  const draw = () => {
+    const q = bq.toLowerCase();
+    const l = data.invoices.filter(i => {
+      if (bf === "invoice" && (i.offer || i.credit || i.receipt)) return false; if (bf === "offer" && !i.offer) return false; if (bf === "credit" && !i.credit) return false; if (bf === "receipt" && !i.receipt) return false;
+      if (bf === "open" && (i.offer || i.receipt || i.credit || C.payState(i) === 2)) return false;
+      if (bf === "over" && !(!i.offer && !i.receipt && !i.credit && C.payState(i) < 2 && i.dueDate && C.daysBetween(i.dueDate, C.today()) > 0)) return false;
+      if (!q) return true;
+      return [i.number, i.buyer.name, i.buyer.city, i.plate, i.note, i.positions.map(p => p.desc).join(" ")].join(" ").toLowerCase().includes(q);
+    }).sort((a, b) => b.date.localeCompare(a.date) || b.number.localeCompare(a.number));
+    $("#list").innerHTML = belegTable(l) || `<p class="dim">Nichts gefunden.</p>`; bindRows();
+  };
+  $("#q").oninput = e => { bq = e.target.value; draw(); }; $("#f").onchange = e => { bf = e.target.value; draw(); };
+  $("#nR").onclick = () => newBeleg("invoice"); $("#nA").onclick = () => newBeleg("offer"); $("#nQ").onclick = () => newBeleg("receipt"); draw();
+}
+
+// ---- Beleg-Editor ----
+function viewBeleg(id) {
+  let inv;
+  if (id === "neu" && draft) inv = draft;
+  else { const f = data.invoices.find(i => i.id === id); if (!f) return go("belege"); if (!draft || draft.id !== id) draft = structuredClone(f); inv = draft; }
+  const isNew = !!inv._new, kind = inv.receipt ? "Quittung" : inv.offer ? "Angebot" : inv.credit ? "Gutschrift" : "Rechnung";
+  const cust = data.customers.map(c => [c.name + (c.city ? " · " + c.city : ""), c]).sort((a, b) => a[0].localeCompare(b[0], "de"));
+  app().innerHTML = `
+  <div class="row"><h2 style="margin:0">${isNew ? "Neue" : ""} ${kind} ${esc(inv.number)}</h2><span class="sp"></span><a href="#belege" class="dim">← zurück</a></div>
+  <div id="probs"></div>
+  <div class="card"><div class="grid">
+    ${inp("number", kind + "snummer")}${inp("date", "Datum", { type: "date" })}${inv.offer ? "" : inp("serviceDate", "Leistungsdatum", { type: "date" })}
+    ${inv.credit || inv.receipt ? "" : inp("dueDate", inv.offer ? "Gültig bis" : "Zahlbar bis", { type: "date" })}
+    ${inv.credit ? inp("refNumber", "Zur Rechnung Nr.") : ""}${inv.receipt || inv.offer ? "" : inp("buyerRef", "Ihre Referenz (optional)")}${inv.receipt ? "" : inp("orderRef", "Bestellnummer (optional)")}
+  </div></div>
+  ${inv.receipt ? "" : `<div class="card"><h3 style="margin-top:0">Kunde</h3>
+    <div class="row"><select id="cpick" style="max-width:360px"><option value="">– Kunde aus der Liste wählen –</option>${cust.map(([l, c]) => `<option value="${c.name ? esc(data.customers.indexOf(c)) : ""}">${esc(l)}</option>`).join("")}</select>
+    <label class="chk" style="margin:0"><input type="checkbox" id="savecust">Als neuen Kunden speichern</label></div>${partyForm("buyer", "buyer")}</div>`}
+  <div class="card"><h3 style="margin-top:0">Positionen</h3><div id="pos"></div>
+    <div class="row"><div style="flex:1;min-width:240px;position:relative"><input id="cs" placeholder="Aus dem Katalog suchen und hinzufügen …" autocomplete="off"><div id="sg" class="sugg" style="display:none;position:absolute;left:0;right:0;z-index:4"></div></div>
+    <button class="sec" id="addp">＋ Freie Position</button></div></div>
+  <div class="grid"><div class="card"><div class="grid">
+    ${inp("discountPct", "Rabatt auf alles (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.receipt ? "" : sel("payMethod", "Zahlart", C.PAY_METHODS)}
+    ${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoPct", "Skonto (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoDays", "Skonto: Tage", { t: "num", inputmode: "numeric" })}
+    </div>${chk("kleinunternehmer", "Kleinunternehmer (§ 19 UStG, keine Umsatzsteuer)")}${data.signature ? chk("sign", "Meine Unterschrift aufs Dokument") : ""}
+    <label style="margin-top:8px">Hinweis / Bemerkung (steht auf dem Dokument)</label><textarea data-b="note"></textarea></div>
+  <div class="card"><div class="tot" id="tot"></div></div></div>
+  ${inv.offer || inv.receipt || isNew ? "" : `<div class="card"><h3 style="margin-top:0">Zahlungen</h3><div id="pay"></div></div>`}
+  <div class="row"><button id="sv">Speichern</button><button class="sec" id="pdf">PDF herunterladen</button>
+   ${!isNew && !inv.offer && !inv.credit && !inv.receipt ? `<button class="sec" id="gs">Gutschrift dazu</button>` : ""}
+   ${!isNew && inv.offer && !inv.convertedTo ? `<button class="sec" id="toR">In Rechnung umwandeln</button>` : ""}
+   <span class="sp"></span>${!isNew ? `<button class="danger" id="del">Löschen</button>` : ""}</div>`;
+  const redraw = () => { $("#tot").innerHTML = totalsHtml(inv); $("#probs").innerHTML = C.problems(inv).length ? `<div class="notice"><b>Noch fehlt:</b><ul class="pr" style="color:#e8d9a8">${C.problems(inv).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>` : ""; };
+  wire(app(), inv, redraw); drawPositions(inv, redraw); redraw();
+  if (!inv.offer && !inv.receipt && !isNew) drawPayments(inv, redraw);
+  const cp = $("#cpick"); if (cp) cp.onchange = () => { if (cp.value === "") return; inv.buyer = structuredClone(data.customers[+cp.value]); viewBeleg(isNew ? "neu" : id); };
+  // Katalogsuche
+  const cs = $("#cs"), sg = $("#sg");
+  cs.oninput = () => {
+    const q = cs.value.trim().toLowerCase(); if (!q) { sg.style.display = "none"; return; }
+    const words = q.split(/\s+/); const hits = data.catalog.filter(c => words.every(w => (c.text + " " + c.kat + " " + c.nr).toLowerCase().includes(w))).slice(0, 40);
+    sg.innerHTML = hits.map((c, i) => `<div data-i="${data.catalog.indexOf(c)}"><b>${esc(c.text)}</b><br><span class="dim" style="font-size:12px">${esc(c.kat)} · ${C.unitName(c.einheit)} · ${C.money(c.preis)} € · ${c.ust} %</span></div>`).join("") || `<div class="dim">Nichts gefunden${data.catalog.length ? "" : " – lade zuerst einen Katalog"}</div>`;
+    sg.style.display = "block";
+    sg.querySelectorAll("[data-i]").forEach(d => d.onclick = () => { const c = data.catalog[+d.dataset.i]; const first = inv.positions.length === 1 && !inv.positions[0].desc && !inv.positions[0].price;
+      const np = { desc: c.text, qty: 1, unit: c.einheit, price: c.preis, vat: c.ust }; if (first) inv.positions = [np]; else inv.positions.push(np);
+      cs.value = ""; sg.style.display = "none"; drawPositions(inv, redraw); redraw(); persist(); });
+  };
+  $("#addp").onclick = () => { inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); };
+  $("#sv").onclick = () => saveBeleg(inv, isNew);
+  $("#pdf").onclick = () => { try { const d = renderPdf(inv, { logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" }); d.save(pdfFileName(inv)); } catch (e) { toast("PDF-Fehler: " + e.message); } };
+  const del = $("#del"); if (del) del.onclick = () => { if (confirm("Diesen Beleg wirklich löschen?")) { data.invoices = data.invoices.filter(i => i.id !== inv.id); data.freeNumbers.push(inv.number); draft = null; persistNow(); go("belege"); } };
+  const gs = $("#gs"); if (gs) gs.onclick = () => { const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; g._new = true; draft = g; go("beleg/neu"); route(); };
+  const toR = $("#toR"); if (toR) toR.onclick = () => { saveBeleg(inv, false, true); const r = makeInvoice("invoice"); r.buyer = structuredClone(inv.buyer); r.positions = structuredClone(inv.positions); r.offerRef = inv.number; r.discountPct = inv.discountPct; r.note = inv.note; r.kleinunternehmer = inv.kleinunternehmer; r._new = true; draft = r; go("beleg/neu"); route(); };
+}
+function saveBeleg(inv, isNew, quiet) {
+  const copy = structuredClone(inv); delete copy._new;
+  if (isNew) {
+    if (data.invoices.some(i => i.number === copy.number && i.credit === copy.credit && i.offer === copy.offer && i.receipt === copy.receipt)) { toast("Diese Nummer gibt es schon."); return false; }
+    data.invoices.push(copy); data.freeNumbers = data.freeNumbers.filter(n => n !== copy.number);
+    const sc = $("#savecust"); if (sc && sc.checked && copy.buyer.name && !data.customers.some(c => c.name === copy.buyer.name && c.street === copy.buyer.street)) data.customers.push(structuredClone(copy.buyer));
+  } else { const k = data.invoices.findIndex(i => i.id === copy.id); if (k >= 0) data.invoices[k] = copy; }
+  if (copy.receipt && !copy.payments.length) { copy.payments = [{ date: copy.date, amount: C.totals(copy).gross, discount: 0 }]; copy.paid = true; }
+  persistNow(); draft = null; if (!quiet) { toast("Gespeichert"); go("belege"); } return true;
+}
+function totalsHtml(inv) {
+  const t = C.totals(inv); let h = "";
+  if (t.allowance > 0) h += `<div><span>Zwischensumme</span><span>${C.money(t.lineSum)} €</span></div><div><span>Rabatt ${inv.discountPct} %</span><span>− ${C.money(t.allowance)} €</span></div>`;
+  if (inv.kleinunternehmer) return h + `<div class="g"><span>Gesamt</span><span>${C.money(t.gross)} €</span></div>`;
+  h += `<div><span>Netto</span><span>${C.money(t.net)} €</span></div>`;
+  for (const x of t.taxes) if (x.rate > 0 || t.taxes.length > 1) h += `<div><span>USt ${x.rate} %</span><span>${C.money(x.tax)} €</span></div>`;
+  return h + `<div class="g"><span>Brutto</span><span>${C.money(t.gross)} €</span></div>`;
+}
+function drawPositions(inv, redraw) {
+  const box = $("#pos");
+  box.innerHTML = `<table class="pos"><thead><tr><th style="width:38%">Beschreibung</th><th>Menge</th><th>Einheit</th><th>Preis netto</th><th>USt %</th><th class="r">Summe</th><th></th></tr></thead><tbody>${inv.positions.map((p, i) => `<tr>
+   <td class="poscell"><textarea data-b="positions.${i}.desc" style="min-height:44px"></textarea></td>
+   <td class="poscell"><input data-b="positions.${i}.qty" data-t="num" inputmode="decimal" style="width:80px"></td>
+   <td class="poscell"><select data-b="positions.${i}.unit">${C.UNITS.map(([v, l]) => `<option value="${v}">${l}</option>`).join("")}</select></td>
+   <td class="poscell"><input data-b="positions.${i}.price" data-t="num" inputmode="decimal" style="width:100px"></td>
+   <td class="poscell"><input data-b="positions.${i}.vat" data-t="num" inputmode="decimal" style="width:64px" ${inv.kleinunternehmer ? "disabled" : ""}></td>
+   <td class="r" id="lt${i}">${C.money(C.lineTotal(p))}</td><td><button class="danger small" data-rm="${i}">✕</button></td></tr>`).join("")}</tbody></table>`;
+  wire(box, inv, () => { inv.positions.forEach((p, i) => { const e = $("#lt" + i); if (e) e.textContent = C.money(C.lineTotal(p)); }); redraw(); });
+  box.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { inv.positions.splice(+b.dataset.rm, 1); if (!inv.positions.length) inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); });
+}
+function drawPayments(inv, redraw) {
+  const box = $("#pay"), t = C.totals(inv).gross, open = C.openAmount(inv);
+  box.innerHTML = `<p>Rechnungsbetrag <b>${C.money(t)} €</b> · bezahlt <b>${C.money(C.paidSum(inv))} €</b> · offen <b class="${open > 0 ? "warn" : "ok"}">${C.money(open)} €</b></p>
+   ${inv.payments.map((p, i) => `<div class="row" style="margin:3px 0">${C.fmtDate(p.date)} · ${C.money(p.amount)} €${p.discount ? ` (+ Skonto ${C.money(p.discount)} €)` : ""} <button class="danger small" data-pd="${i}">✕</button></div>`).join("")}
+   <div class="row"><input type="date" id="pdt" value="${C.today()}" style="max-width:170px"><input id="pam" inputmode="decimal" placeholder="Betrag" value="${open > 0 ? String(open).replace(".", ",") : ""}" style="max-width:130px"><button class="sec small" id="padd">Zahlung erfassen</button></div>`;
+  box.querySelectorAll("[data-pd]").forEach(b => b.onclick = () => { inv.payments.splice(+b.dataset.pd, 1); inv.paid = false; persist(); drawPayments(inv, redraw); });
+  $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
+}
+
+// ---- Kunden ----
+let kq = "";
+function viewKunden() {
+  app().innerHTML = `<h2>Kunden</h2><div class="row"><input id="q" placeholder="Suchen: Name, Ort …" style="max-width:340px" value="${esc(kq)}"><span class="sp"></span><button id="nk">＋ Neuer Kunde</button></div><div id="list"></div>`;
+  const draw = () => { const q = kq.toLowerCase(); const l = data.customers.map((c, i) => [c, i]).filter(([c]) => !q || [c.name, c.city, c.street, c.email, c.phone, c.mobile, c.vehicles.map(v => v.plate).join(" ")].join(" ").toLowerCase().includes(q)).sort((a, b) => a[0].name.localeCompare(b[0].name, "de"));
+    $("#list").innerHTML = l.length ? `<div class="card" style="padding:4px 12px"><table><thead><tr><th>Name</th><th>Ort</th><th>Kontakt</th></tr></thead><tbody>${l.map(([c, i]) => `<tr class="click" data-go="kunde/${i}"><td>${esc(c.name)}</td><td>${esc(c.zip + " " + c.city)}</td><td>${esc(c.email || c.phone || c.mobile)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="dim">Keine Kunden.</p>`; bindRows(); };
+  $("#q").oninput = e => { kq = e.target.value; draw(); };
+  $("#nk").onclick = () => { data.customers.push(C.newParty()); persist(); go("kunde/" + (data.customers.length - 1)); }; draw();
+}
+function viewKunde(idx) {
+  const c = data.customers[+idx]; if (!c) return go("kunden");
+  app().innerHTML = `<div class="row"><h2 style="margin:0">Kunde</h2><span class="sp"></span><a href="#kunden" class="dim">← zurück</a></div><div class="card">${partyForm("c", "customer")}</div>
+   <div class="row"><button id="ok">Fertig</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
+  wire(app(), { c }, null); $("#ok").onclick = () => { persistNow(); go("kunden"); };
+  $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten.")) { data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
+}
+
+// ---- Katalog ----
+let catIndex = null, kqs = "";
+async function viewKatalog() {
+  app().innerHTML = `<h2>Katalog</h2><div class="card"><p>Aktueller Katalog: <b>${data.catalogName ? esc(data.catalogName) : "keiner geladen"}</b> (${data.catalog.length} Positionen). Die Preise sind leer und werden von dir eingetragen (netto).</p>
+   <div class="row"><button id="lc">Katalog für meine Branche laden …</button></div><div id="cl"></div></div>
+   <div class="row"><input id="q" placeholder="Positionen suchen …" style="max-width:340px" value="${esc(kqs)}"><span class="sp"></span><button class="sec" id="addc">＋ Eigene Position</button></div><div id="tbl"></div>`;
+  const drawTbl = () => {
+    const q = kqs.toLowerCase().split(/\s+/).filter(Boolean);
+    const l = data.catalog.map((c, i) => [c, i]).filter(([c]) => q.every(w => (c.text + " " + c.kat + " " + c.nr).toLowerCase().includes(w))).slice(0, 150);
+    $("#tbl").innerHTML = l.length ? `<div class="card" style="padding:4px 12px"><table><thead><tr><th>Nr.</th><th>Kategorie</th><th>Position</th><th>Einheit</th><th>Preis netto</th><th>USt %</th></tr></thead><tbody>${l.map(([c, i]) => `<tr><td>${esc(c.nr)}</td><td class="dim">${esc(c.kat)}</td><td><input data-b="c.${i}.text" style="min-width:200px"></td><td><select data-b="c.${i}.einheit">${C.UNITS.map(([v, n]) => `<option value="${v}">${n}</option>`).join("")}</select></td><td><input data-b="c.${i}.preis" data-t="num" inputmode="decimal" style="width:96px"></td><td><input data-b="c.${i}.ust" data-t="num" style="width:60px"></td></tr>`).join("")}</tbody></table>${data.catalog.length > 150 ? `<p class="dim">Nur die ersten 150 Treffer – Suche verfeinern.</p>` : ""}</div>` : `<p class="dim">Keine Positionen.</p>`;
+    wire($("#tbl"), { c: data.catalog }, null);
+  };
+  $("#q").oninput = e => { kqs = e.target.value; drawTbl(); };
+  $("#addc").onclick = () => { const t = prompt("Bezeichnung der neuen Position:"); if (!t) return; data.catalog.unshift({ kat: "910 Sonstiges", text: t, einheit: "C62", preis: 0, ust: data.defaultVat, nr: C.nextCatalogNr(data.catalog, "910") }); persist(); drawTbl(); };
+  $("#lc").onclick = async () => {
+    $("#cl").innerHTML = `<p class="dim">Lade Liste …</p>`;
+    try {
+      if (!catIndex) { const r = await fetch(CATALOG_BASE + "index.json"); catIndex = (await r.json()).kataloge; }
+      $("#cl").innerHTML = `<input id="cq" placeholder="Branche suchen, z. B. Friseur, Elektriker, Steuerberater …" style="margin:10px 0"><div id="cr" class="sugg" style="max-height:340px"></div>`;
+      const show = () => { const w = $("#cq").value.toLowerCase().split(/\s+/).filter(Boolean); $("#cr").innerHTML = catIndex.filter(k => w.every(x => (k.name + " " + (k.stichworte || "") + " " + (k.beschreibung || "")).toLowerCase().includes(x))).slice(0, 60).map(k => `<div data-f="${esc(k.datei)}"><b>${esc(k.name)}</b><br><span class="dim" style="font-size:12px">${esc((k.beschreibung || "").slice(0, 140))}</span></div>`).join("") || `<div class="dim">Nichts gefunden</div>`;
+        $("#cr").querySelectorAll("[data-f]").forEach(d => d.onclick = () => loadCatalog(d.dataset.f)); };
+      $("#cq").oninput = show; show(); $("#cq").focus();
+    } catch (e) { $("#cl").innerHTML = `<p class="bad">Katalogliste konnte nicht geladen werden (${esc(e.message)}). Bitte Internetverbindung prüfen.</p>`; }
+  };
+  drawTbl();
+}
+async function loadCatalog(file) {
+  if (data.catalog.length && !confirm("Der bisherige Katalog (mit deinen Preisen) wird ersetzt. Fortfahren?")) return;
+  try {
+    const o = await (await fetch(CATALOG_BASE + file)).json();
+    if (o.format !== "e-rechnung-katalog") throw new Error("Falsches Dateiformat");
+    data.catalog = o.positionen.map(c => ({ kat: c.kat || "910 Sonstiges", text: c.text, einheit: c.einheit || "C62", preis: +c.preis || 0, ust: c.ust ?? 19, nr: c.nr || "" }));
+    data.catalogName = o.name; if (Array.isArray(o.objekte) && !data.objTypesInit) { data.objTypes = o.objekte; }
+    persistNow(); toast(`Katalog „${o.name}“ geladen`); viewKatalog();
+  } catch (e) { toast("Fehler: " + e.message); }
+}
+
+// ---- Einstellungen ----
+function viewSettings() {
+  app().innerHTML = `<h2>Einstellungen</h2><div class="card"><h3 style="margin-top:0">Meine Firma</h3>${partyForm("company", "company")}
+   <div class="row"><label>Logo für Belege:</label><input type="file" id="lg" accept="image/png,image/jpeg" style="max-width:260px">${logo() ? `<img src="${logo()}" style="height:36px;background:#fff;border-radius:4px"><button class="danger small" id="lgx">entfernen</button>` : ""}</div></div>
+  <div class="card"><h3 style="margin-top:0">Voreinstellungen</h3><div class="grid">
+   ${inp("prefix", "Rechnungsnummer beginnt mit")}${inp("payDays", "Zahlungsziel (Tage)", { t: "num", inputmode: "numeric" })}${inp("defaultVat", "Standard-USt (%)", { t: "num" })}
+   ${sel("payMethod", "Standard-Zahlart", C.PAY_METHODS)}${inp("skontoPct", "Standard-Skonto (%)", { t: "num" })}${inp("skontoDays", "Skonto: Tage", { t: "num" })}</div>
+   ${chk("kleinunternehmer", "Ich bin Kleinunternehmer nach § 19 UStG (keine Umsatzsteuer)")}</div>
+  <div class="card"><h3 style="margin-top:0">Sicherung</h3><p class="dim">Das Format ist dasselbe wie die Sicherungsdatei <b>E-Rechnung-Daten.json</b> der Android-App. Du kannst die Datei dort einlesen und umgekehrt.</p>
+   <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="im">Sicherung einlesen …</button><input type="file" id="imf" accept=".json,application/json" style="display:none"></div>
+   <p class="dim" style="font-size:13px">Beim Einlesen werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
+  <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
+  wire(app(), data, null);
+  // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
+  $("#ex").onclick = () => { persistNow(); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
+  $("#im").onclick = () => $("#imf").click();
+  $("#imf").onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const d = S.importJson(await f.text()); if (!confirm(`Sicherung einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die jetzigen Daten hier werden ersetzt.`)) return; data = d; persistNow(); toast("Sicherung eingelesen"); viewSettings(); } catch (err) { toast("Fehler: " + err.message); } };
+  $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem("erechnung-web-logo", r.result); viewSettings(); }; r.readAsDataURL(f); };
+  const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem("erechnung-web-logo"); viewSettings(); };
+  $("#wipe").onclick = () => { if (confirm("Wirklich ALLE Daten in diesem Browser löschen? Das geht nicht rückgängig. Hast du eine Sicherung?")) { data = C.normalize(C.newData()); persistNow(); localStorage.removeItem("erechnung-web-logo"); go("start"); route(); } };
+}
+
+window.addEventListener("beforeunload", () => S.save(data));
+route();
