@@ -1,0 +1,1488 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Abbruchunternehmen",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Abbruchmeister / Polier (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Abbruch-Facharbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bauhelfer / Hilfskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Baggerfahrer / Maschinist (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Radlader-Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kranfahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sprengmeister / Sprengberechtigter (Hinweis, Stunde)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Statiker / Sachverständiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sicherheitskoordinator SiGeKo (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Schadstoffsachkundiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Auszubildende/r / Azubi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitszeit Praktikant/in (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Großgeräte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Baustelleneinrichtung / Räumung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Absperrung / Bauzaun (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verkehrssicherung / Beschilderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Genehmigungen / Gebühren (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Statische Prüfung / Gutachten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Staubschutz / Befeuchtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Lärmschutz / Messung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Einfamilienhaus komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Mehrfamilienhaus komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Garage / Carport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Nebengebäude / Schuppen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Gewerbehalle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Stahlhalle / Leichtbauhalle (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Silo / Turm (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Schornstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Brücke / Bauwerk (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Gebäude nach Volumen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Gebäude nach Fläche (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Teilabbruch Gebäudeteil (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Dachstuhl / Holzkonstruktion (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Dacheindeckung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Geschossdecken (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Treppen (je Stufe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Fassade (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Fundamente / Bodenplatte (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Kellerwände (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Rückbau Keller verfüllen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Statisch notwendige Abstützung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch Handarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch mit Bagger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch mit Hydraulikhammer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch mit Schere / Zange (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Gebäudeabbruch",
+   "text": "Abbruch mit Greifer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Entkernung Wohnung komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Entkernung Gewerbefläche (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Entkernung Altbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Wände abbrechen nichttragend (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Wände abbrechen tragend mit Abfangung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Mauerdurchbruch / Wanddurchbruch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Türdurchbruch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Fensterdurchbruch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Decken abhängen / Unterdecke entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Estrich abbrechen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Fliesen abschlagen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Bodenbelag entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Putz abschlagen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Tapeten / Holzverkleidung entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Sanitäranlagen demontieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Heizkörper / Heizungsanlage demontieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Elektroinstallation demontieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Türen / Zargen ausbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Fenster ausbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Küche ausbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Einbauten / Einbauschränke entfernen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Treppe ausbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Stützen / Stahlträger ausbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Schächte / Aufzugschacht abbrechen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Entkernung und Innenabbruch",
+   "text": "Dämmung entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Betonabbruch unbewehrt (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Betonabbruch bewehrt (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Stahlbetonabbruch (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Betonschneiden / Betonsägen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Betonfräsen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Kernbohrung bis 100 mm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Kernbohrung über 100 mm (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Wandsägen / Mauersägen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Seilsägen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Betonabtrag Hochdruck / Wasserstrahlen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Sprengung / Sprengarbeiten (Hinweis, Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Platte / Bodenplatte aufbrechen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Pflasterfläche aufnehmen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Asphalt aufbrechen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Asphaltfräsen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Fundament aushub / entfernen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Erdaushub (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Grube / Teich verfüllen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Planieren / Geländeregulierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Rodung / Wurzelstock entfernen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Bäume fällen / Rodung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Betonabbruch und Erdarbeiten",
+   "text": "Rückverfüllung / Verdichtung (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Asbest Sanierung (Hinweis, nur Fachfirma)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Asbestzement-Platten demontieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Asbest Probenahme / Analyse (je Probe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Künstliche Mineralfasern (KMF) entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Teerhaltige Materialien / PAK entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Holzschutzmittel belastet entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Schimmelsanierung / Schimmelentfernung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "PCB / Schadstoffbelastung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Heizöltank ausbauen und entsorgen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Öltank reinigen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Gastank / Flüssiggastank entfernen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Kühlgeräte / FCKW entsorgen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Leuchtstoffröhren / Quecksilber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Batterien / Altöl entsorgen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Farben / Lacke / Lösungsmittel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Schadstoffkataster / Gutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Freimessung / Luftmessung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Schwarzbereich / Schleuse einrichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Schadstoffe und Sondermüll",
+   "text": "Entsorgungsnachweis / Begleitschein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Container 3 m³ gestellt / entsorgt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Container 5 m³ gestellt / entsorgt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Container 7 m³ gestellt / entsorgt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Container 10 m³ gestellt / entsorgt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Container 20 m³ gestellt / entsorgt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Absetzcontainer Bauschutt (je Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Bauschutt entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Bauschutt gemischt entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Beton / Mauerwerk recyceln (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Holz A1 / A2 entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Holz A3 / A4 entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Dachpappe / Bitumen entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Dämmstoffe entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Gipskarton entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Metall / Schrott entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Mineralwolle entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Gemischte Baustellenabfälle (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Boden / Erdaushub entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Boden belastet entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Deponiegebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Wiegekosten / Wiegeschein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Rücknahme Wertstoffe (Gutschrift)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Transport / LKW (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Transport Sattelzug (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "300 Entsorgung und Recycling",
+   "text": "Kippertransport (je Fahrt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Bagger 3 bis 8 t (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Bagger 8 bis 15 t (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Bagger 15 bis 30 t (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Bagger über 30 t (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Minibagger (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Abbruchbagger mit Schere (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Hydraulikhammer (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Radlader (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Kran / Autokran (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Hubarbeitsbühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Gerüst / Fassadengerüst (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Staubwand / Staubschutz (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Kompressor / Presslufthammer (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Betonschneidegerät (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Kernbohrgerät (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Wasserwagen / Berieselung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Absaugung / Staubsauger (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Notstrom / Aggregat (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Geräte und Maschinen",
+   "text": "Containerdienst (Hinweis, Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Abbruchantrag / Genehmigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Abbruchplanung / Konzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Rückbaukonzept / Entsorgungskonzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Statik / Standsicherheit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Gebäudebestandsaufnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Fotodokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Beweissicherung Nachbargebäude (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Bauleitung / Überwachung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Koordination Gewerke (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Versorgungsleitungen sperren / trennen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Hausanschlüsse trennen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Spartenauskunft / Leitungsauskunft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Lärm- / Erschütterungsüberwachung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Planung und Genehmigung",
+   "text": "Abnahme / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Besichtigung / Aufmaß (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Wartezeit",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gewährleistung / Nacharbeit (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  }
+ ]
+}
