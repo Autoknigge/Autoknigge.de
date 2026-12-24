@@ -1,0 +1,816 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Hufschmied",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hufschmied (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hufschmiedemeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Huforthopäde (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hufpfleger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Helfer / Pferdeführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung / Hufanalyse (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Notdienst / Eilauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Mehrere Pferde im Stall (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Wartezeit Pferd nicht bereit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Terminausfall / Absage (Ausfallgebühr)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung 4 Hufe (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung 2 Hufe vorn (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung 2 Hufe hinten (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung Pony (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung Kleinpferd (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung Fohlen (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung Esel / Maultier (je Tier)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Barhufbearbeitung Kaltblut / Großpferd (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufkorrektur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufkorrektur Zehe / Trachte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufrehe Korrekturbehandlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufabszess Behandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufkontrolle (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufpflege Paket 4 Termine (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Hufbearbeitung (Barhuf)",
+   "text": "Hufpflege Abo (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Eisen 4 Hufe (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Eisen 2 Hufe vorn (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Eisen 2 Hufe hinten (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Eisen Pony (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Aluminium (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Stollenbeschlag (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Wechselstollen (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Gleitschutz / Widia (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Rennbeschlag / Trab (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Polohufeisen (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Kunststoffbeschlag / Klebebeschlag (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Kaltbeschlag (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufbeschlag Heißbeschlag (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufeisen Nachbeschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufeisen Neubeschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufeisen aufschlagen / Eisen wieder aufnageln (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufeisen verlorenes Eisen (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Eisen anpassen (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufeisen Material (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Nägel / Zubehör (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufschuhe anpassen (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Hufbeschlag",
+   "text": "Hufschuhe Verkauf (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Orthopädischer Beschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Orthopädischer Beschlag (je Pferd)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufrehebeschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Strahlbeinbeschlag / Strahlbeinerkrankung (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Spat / Gleichbein Beschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufknorpelverknöcherung Beschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufbeinrotation Beschlag (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Eisen Sonderanfertigung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Eisen Sonderanfertigung Schmiedearbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Keilkissen / Ausgleich (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Zwanghuf Behandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufspalt Behandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufkrebs Behandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufbeinfraktur Nachbehandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Eisen mit Einlage / Pad (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Pad / Polster (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufverband / Hufschutz (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufreparatur Kunststoff (je Huf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Hufmaterial Klebstoff / Kunststoff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Röntgenbild Auswertung Zusammenarbeit Tierarzt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Orthopädischer Beschlag",
+   "text": "Beratung Tierarzt / Abstimmung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Schmiedearbeit nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Eisen / Stahl Material (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Kleinteile anfertigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Reparatur Hufschmiedegerät (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Anfertigung Stallgeräte / Beschläge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Eisen verzinken / lackieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Hufnägel / Zubehör (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Hufpflegeprodukt (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Hufschere / Raspel / Zubehör (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Schmiede- und Metallarbeiten",
+   "text": "Hufschuhe Zubehör (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Hufbeurteilung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Selbstbeschlag Kurs (je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Barhufkurs für Pferdebesitzer (je Person)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Hufpflege Kurs Gruppe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Hufschmied Praktikum / Lehre (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Stallberatung Hufgesundheit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Gutachten Hufe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Schulung und Beratung",
+   "text": "Hufgutachten für Tierarzt / Versicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Haftung / Pferdeverhalten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  }
+ ]
+}
