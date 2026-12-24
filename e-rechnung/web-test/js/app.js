@@ -10,6 +10,8 @@ import * as ER from "./erbackup.js";
 import { mergeSync } from "./sync.js";
 
 let data = S.load();
+function purgeTrashAtStart() { const n = data.trash.length; data.trash = data.trash.filter(t => Date.now() - t.deletedAt < 30 * 86400000); }
+purgeTrashAtStart();
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const CATALOG_BASE = "https://autoknigge.de/e-rechnung/kataloge/";
@@ -247,7 +249,7 @@ function viewBeleg(id) {
     } catch (e) { toast("Fehler: " + e.message); }
   };
   const mh = $("#mh"); if (mh) mh.onclick = () => reminderDialog(inv);
-  const del = $("#del"); if (del) del.onclick = () => { if (confirm("Diesen Beleg wirklich löschen?")) { data.invoices = data.invoices.filter(i => i.id !== inv.id); data.freeNumbers.push(inv.number); draft = null; persistNow(); go("belege"); } };
+  const del = $("#del"); if (del) del.onclick = () => { if (confirm("Diesen Beleg wirklich löschen?")) { toTrash("invoice", `${inv.number || "Entwurf"} · ${inv.buyer.name || ""}`, inv); data.invoices = data.invoices.filter(i => i.id !== inv.id); data.freeNumbers.push(inv.number); draft = null; persistNow(); go("belege"); } };
   const gs = $("#gs"); if (gs) gs.onclick = () => { const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; for (const k of ["orderRef", "buyerRef", "plate", "fin", "vehMake", "vehEz", "huDate", "hsn", "tsn", "propertyAddr", "payMethod"]) g[k] = inv[k]; g.objs = structuredClone(inv.objs || []); g.discountPct = inv.discountPct; g._new = true; draft = g; go("beleg/neu"); route(); };
   const toR = $("#toR"); if (toR) toR.onclick = () => { saveBeleg(inv, false, true); const r = makeInvoice("invoice"); r.buyer = structuredClone(inv.buyer); r.positions = structuredClone(inv.positions); r.offerRef = inv.number; r.discountPct = inv.discountPct; r.note = inv.note; r.kleinunternehmer = inv.kleinunternehmer; r._new = true; draft = r; go("beleg/neu"); route(); };
 }
@@ -290,6 +292,23 @@ function drawPayments(inv, redraw) {
   $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
 }
 
+// ---- Papierkorb (30 Tage, wird mit dem Handy abgeglichen) ----
+const TRASH_MS = 30 * 86400000;
+function toTrash(kind, label, item) { data.trash.push({ id: C.uid(), kind, label, deletedAt: Date.now(), item: structuredClone(item) }); }
+function purgeTrash() { const n = data.trash.length; data.trash = data.trash.filter(t => Date.now() - t.deletedAt < TRASH_MS); return n !== data.trash.length; }
+function restoreTrash(id) {
+  const k = data.trash.findIndex(t => t.id === id); if (k < 0) return false; const t = data.trash[k], it = t.item;
+  if (t.kind === "invoice") { if (data.invoices.some(i => i.id === it.id)) return false; data.invoices.push(C.normalize({ invoices: [it] }).invoices[0]); }
+  else if (t.kind === "customer") { if (data.customers.some(c => (c.name + "|" + c.zip).toLowerCase() === (it.name + "|" + it.zip).toLowerCase())) return false; data.customers.push(C.normalize({ customers: [it] }).customers[0]); }
+  else if (t.kind === "expense") { if (data.expenses.some(e => e.id === it.id)) return false; data.expenses.push(C.normalize({ expenses: [it] }).expenses[0]); }
+  data.trash.splice(k, 1); return true;
+}
+const trashCard = () => {
+  const KN = { invoice: "Beleg", customer: "Kunde", expense: "Eingangsrechnung" };
+  const rows = [...data.trash].sort((a, b) => b.deletedAt - a.deletedAt).map(t => `<div class="row" style="margin:6px 0"><span>${KN[t.kind] || "Eintrag"}: ${esc(t.label)} <span class="dim">(gelöscht vor ${Math.floor((Date.now() - t.deletedAt) / 86400000)} Tagen)</span></span><span class="sp"></span><button class="sec" data-tr="${t.id}">Zurückholen</button></div>`).join("");
+  return `<div class="card"><h3 style="margin-top:0">Papierkorb</h3><p class="dim" style="font-size:13px">Gelöschte Belege, Kunden und Eingangsrechnungen bleiben 30 Tage hier und lassen sich zurückholen. Der Papierkorb wird auch mit dem Handy abgeglichen.</p>${rows || '<p class="dim">Leer</p>'}</div>`;
+};
+
 // ---- Eingangsrechnungen (Lieferanten) ----
 const eur = v => C.money(+v || 0) + " €";
 const expOpen = e => !e.paidDate;
@@ -315,7 +334,7 @@ function viewEingangsbeleg(arg) {
   const chk = () => { const d = Math.round(((+e.net || 0) + (+e.tax || 0) - (+e.gross || 0)) * 100) / 100; $("#xchk").innerHTML = (+e.gross && Math.abs(d) > 0.02) ? `<span class="warn">Netto + Steuer ergibt nicht Brutto (Differenz ${C.money(d)} €). Bitte prüfen.</span>` : ""; };
   wire(app(), e, chk); chk();
   $("#ok").onclick = () => { persistNow(); go("eingang"); };
-  $("#del").onclick = () => { if (confirm("Eingangsrechnung löschen?")) { data.expenses = data.expenses.filter(x => x.id !== e.id); persistNow(); go("eingang"); } };
+  $("#del").onclick = () => { if (confirm("Eingangsrechnung löschen? Sie bleibt 30 Tage im Papierkorb.")) { toTrash("expense", `${e.number || "ohne Nr."} · ${e.supplier.name || ""}`, e); data.expenses = data.expenses.filter(x => x.id !== e.id); persistNow(); go("eingang"); } };
   $("#xs").onclick = () => $("#xsf").click();
   $("#xsf").onchange = async ev => {
     const f = ev.target.files[0]; ev.target.value = ""; if (!f) return; const msg = $("#xsm");
@@ -543,7 +562,7 @@ function viewKunde(idx) {
    <div id="cbezug"></div>
    <div class="row"><button id="ok">Fertig</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
   wire(app(), { c }, null); attachLetterScan($("#custcard"), c, () => viewKunde(idx), ["iban", "bic", "bank", "taxNo"]); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
-  $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten.")) { data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
+  $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten. Du kannst ihn 30 Tage lang aus dem Papierkorb zurückholen.")) { toTrash("customer", c.name, c); data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
 }
 
 // ---- Katalog ----
@@ -634,6 +653,7 @@ function viewSettings() {
    <h4 style="margin:14px 0 4px">Weitere Möglichkeiten</h4><p class="dim" style="font-size:13px">Das Format der JSON-Datei ist dasselbe wie <b>E-Rechnung-Daten.json</b> der App.</p>
    <div class="row"><button class="sec" id="ex">Sicherung als JSON herunterladen</button><button class="sec" id="im">Sicherung einlesen (ersetzt alles) …</button><input type="file" id="imf" accept=".json,.erbackup,application/json,application/octet-stream" style="display:none"></div>
    <p class="dim" style="font-size:13px">Beim Einlesen mit „ersetzt alles“ werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
+  ${trashCard()}
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
   wire(app(), data, null); attachLetterScan($("#firmcard"), data.company, () => { persistNow(); viewSettings(); }, []);
   app().querySelectorAll("[data-ot]").forEach(cb => cb.onchange = () => { const id = cb.dataset.ot; data.objTypes = data.objTypes.filter(x => x !== id); if (cb.checked) data.objTypes.push(id); data.objTypesInit = true; persist(); });
@@ -688,6 +708,7 @@ function viewSettings() {
   };
   $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem("erechnung-web-logo", r.result); viewSettings(); }; r.readAsDataURL(f); };
   const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem("erechnung-web-logo"); viewSettings(); };
+  document.querySelectorAll("[data-tr]").forEach(b => b.onclick = () => { if (restoreTrash(b.dataset.tr)) { persistNow(); toast("Zurückgeholt"); } else toast("Gibt es schon wieder."); viewSettings(); });
   $("#wipe").onclick = () => { if (confirm("Wirklich ALLE Daten in diesem Browser löschen? Das geht nicht rückgängig. Hast du eine Sicherung?")) { data = C.normalize(C.newData()); persistNow(); localStorage.removeItem("erechnung-web-logo"); go("start"); route(); } };
 }
 

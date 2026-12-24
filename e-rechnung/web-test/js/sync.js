@@ -12,7 +12,7 @@ const SECTION_APPLY = {
   "s:signature": (d, v) => { d.signature = v; },
   "s:settings": (d, v) => { Object.assign(d, v); },
 };
-const LISTS = [["invoices", "i:", i => i.id], ["customers", "c:", c => (c.name || "").trim().toLowerCase() + "|" + (c.zip || "").trim()], ["expenses", "e:", e => e.id]];
+const LISTS = [["invoices", "i:", i => i.id], ["customers", "c:", c => (c.name || "").trim().toLowerCase() + "|" + (c.zip || "").trim()], ["expenses", "e:", e => e.id], ["trash", "t:", t => t.id]];
 const DAY = 86400000, KEEP_DELETED = 400 * DAY;
 
 export function canon(v) {
@@ -39,7 +39,7 @@ export function stamp(d, now = Date.now()) {
     if (p && (p.h === h || p.h === "")) meta[key] = { h, t: p.t };
     else meta[key] = { h, t: initial ? 0 : now };
   }
-  if (prev) for (const key of Object.keys(prev.meta)) if (!(key in meta) && /^[ice]:/.test(key)) deleted[key] = now;
+  if (prev) for (const key of Object.keys(prev.meta)) if (!(key in meta) && /^[icet]:/.test(key)) deleted[key] = now;
   for (const key of Object.keys(deleted)) if (key in meta && deleted[key] <= meta[key].t) delete deleted[key]; else if (now - deleted[key] > KEEP_DELETED) delete deleted[key];
   d.sync = { meta, deleted };
   return d.sync;

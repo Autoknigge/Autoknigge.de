@@ -11,7 +11,7 @@ export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:""
 export const newExpense = () => ({ id:uid(), supplier:newParty(), number:"", date:"", dueDate:"", net:0, tax:0, gross:0, rate:19, paidDate:"", note:"" });
 export const newPosition = (vat = 19) => ({ desc:"", qty:1, unit:"C62", price:0, vat });
 export const newData = () => ({ company:newParty(), customers:[], invoices:[], vehicleMode:false, objTypes:[], objTypesInit:false, prefix:"RE-", kleinunternehmer:false, payDays:14,
-  catalog:[], expenses:[], defaultVat:19, autoCatalog:true, catalogName:"", signature:"", skontoPct:0, skontoDays:14, payMethod:"transfer", payMethods:[], freeNumbers:[] });
+  catalog:[], expenses:[], trash:[], defaultVat:19, autoCatalog:true, catalogName:"", signature:"", skontoPct:0, skontoDays:14, payMethod:"transfer", payMethods:[], freeNumbers:[] });
 export const newInvoice = () => ({ id:uid(), number:"", date:"", serviceDate:"", dueDate:"", seller:newParty(), buyer:newParty(), positions:[newPosition()], note:"", kleinunternehmer:false,
   buyerRef:"", orderRef:"", plate:"", fin:"", vehMake:"", vehEz:"", huDate:"", objs:[], hsn:"", tsn:"", propertyAddr:"", paid:false, credit:false, refNumber:"", exported:false,
   offer:false, receipt:false, offerRef:"", convertedTo:"", discountPct:0, skontoPct:0, skontoDays:0, payments:[], sign:false, custSig:"", custSigDate:"", payMethod:"transfer",
