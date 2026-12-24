@@ -1,0 +1,648 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Hebamme und Geburtsbegleitung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Leistungen von Hebammen sind nach § 4 Nr. 14 UStG umsatzsteuerfrei. Kurse und Zusatzleistungen können abweichen. Bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hebamme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hebamme Nachtdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Doula / Geburtsbegleiterin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Stillberaterin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kursleiterin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "009"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hausbesuch Anfahrt (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Rufbereitschaft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Geburt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hilfsmittel / Material (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Schwangerenvorsorge Termin (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Schwangerenvorsorge Hausbesuch (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Schwangerenvorsorge Ultraschall Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsvorbereitung Kurs Gruppe (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsvorbereitung Einzel (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsvorbereitung Paarkurs (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsvorbereitung Online (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsvorbereitung Akupunktur (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Rufbereitschaft Geburt außerklinisch (je Geburt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsbegleitung Klinik / Beleghebamme (je Geburt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsbegleitung Geburtshaus (je Geburt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsbegleitung Hausgeburt (je Geburt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsbegleitung Doula (je Geburt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsbegleitung Hypnobirthing (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtshilfe Notfall / Weiterleitung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Beratung Geburtsplan (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Wassergeburt Ausstattung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtswanne Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Geburtsstuhl / Hocker Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Rückbildungsgymnastik Kurs (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Rückbildungsgymnastik Einzel (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Schwangerschaft und Geburt",
+   "text": "Beckenbodentraining (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wochenbettbetreuung Hausbesuch (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wochenbettbetreuung 12 Wochen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wochenbettbetreuung Beratungsgespräch (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wochenbettbetreuung Telefonberatung (je Gespräch)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wochenbettbetreuung Wochenende (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wochenbettbetreuung Nacht (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Stillberatung Einzelberatung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Stillberatung Hausbesuch (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Stillberatung Beratung Flasche (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Stillberatung Milchpumpe Einweisung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Milchpumpe Miete (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Stillhütchen / Stillhilfsmittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Baby-Massage Kurs (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Babymassage Einzel (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Babyschwimmen Anleitung (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Säuglingspflege Anleitung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Säuglingspflege Wiegen / Gewichtskontrolle (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Neugeborenen-Untersuchung U2 Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Beikost-Beratung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Schlafberatung Baby (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Trageberatung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Trageberatung Hausbesuch (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Kinderwunsch Beratung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Zyklusberatung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Wechseljahre Beratung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Familienplanung / Verhütung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Eltern-Kind-Gruppe (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "PEKiP / Spielgruppe (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Geschwister-Vorbereitung (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Elterncafé / Stillgruppe (je Treffen)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Postpartale Betreuung Depression Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Fehlgeburt / Sternenkind Begleitung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Trauerbegleitung Eltern (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Wochenbett und Nachsorge",
+   "text": "Beratung Elterngeld Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "184"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  }
+ ]
+}

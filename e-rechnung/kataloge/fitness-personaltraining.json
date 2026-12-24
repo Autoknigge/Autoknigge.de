@@ -1,0 +1,832 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Fitness, Personal Training und Sportkurse",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Personal Trainer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Trainer Gruppe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Yogalehrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Ernährungsberater (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Physiotherapeut Kooperation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Rezeption / Studioleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Equipment / Geräte Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Raummiete (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Trainingsmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten Hausbesuch (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training 30 Min. (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training 45 Min. (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training 60 Min. (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training 10er-Karte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training 20er-Karte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Probetraining (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Erstgespräch / Fitnesscheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Trainingsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Trainingsplan Online (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Ernährungsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Hausbesuch (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Outdoor (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Studio (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Firmen (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Paar (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Kleingruppe 3 Personen (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Online (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Videoanalyse (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Reha-Nachsorge (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Rückentraining (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Schwangerschaft / Rückbildung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Senioren (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Kinder / Jugend (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Leistungssport (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Abnehmen (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Muskelaufbau (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Mobility / Faszien (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Boxen / Kampfsport (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Laufen / Marathon (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Triathlon (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Golf / Tennis (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Fitness-Coaching Monat (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Messung InBody / Körperanalyse (je Messung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Leistungsdiagnostik (je Messung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Personal Training und Einzeltraining",
+   "text": "Personal Training Laktattest (je Messung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Fitness (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Aerobic (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Zumba (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Spinning / Indoor Cycling (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs BodyPump (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Bauch-Beine-Po (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Rückenfit (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Pilates (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Yoga (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Faszienyoga (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Qi Gong / Tai Chi (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Tabata / HIIT (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Aqua-Fitness (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Walking / Nordic Walking (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Kinderturnen (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Eltern-Kind (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Seniorenfitness (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Schwangerschaftsgymnastik (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Reha-Sport (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Herzsport (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Präventionskurs (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Betriebliches Gesundheitsmanagement (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Firmenevent (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Gruppenkurs Teambuilding (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Mitgliedschaft Monat (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Mitgliedschaft Jahr (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Mitgliedschaft Tageskarte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Mitgliedschaft 10er-Karte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Aufnahmegebühr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Betreuung Einweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Handtuchservice (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Sauna / Wellness (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Getränke / Shop (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Gerätemiete (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Heimtrainer Miete (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Fitness-Gutschein (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Ernährungsberatung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Massage (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Studio Kinderbetreuung (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Fitnessgerät Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Fitnessgerät Aufbau / Montage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Fitnessgerät Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Kurse, Gruppen und Studio",
+   "text": "Fitnessgerät Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  }
+ ]
+}

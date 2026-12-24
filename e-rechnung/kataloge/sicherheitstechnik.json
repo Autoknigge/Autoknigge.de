@@ -1,0 +1,1176 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Sicherheitstechnik, Alarm- und Videoanlagen",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Videoüberwachung unterliegt dem Datenschutz (DSGVO). Anlagen für Versicherungsschutz sollten VdS-anerkannt sein.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sicherheitstechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Elektriker Errichter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Programmierer / Inbetriebnahme (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Servicetechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Berater / Planer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Notdienst-Techniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrt Wartung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hubarbeitsbühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Leitungsverlegung / Bohrungen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Aufschaltung Notruf- und Service-Leitstelle (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Gutachten / VdS-Prüfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Funk Wohnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Funk Haus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Kabel Haus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Kabel Gewerbe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Hybrid (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Videoverifikation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Zentrale (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Bedienteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Tastatur / RFID (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Magnetkontakt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Öffnungsmelder Fenster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Öffnungsmelder Tür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Glasbruchmelder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Bewegungsmelder innen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Bewegungsmelder außen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Rauchmelder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Wassermelder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Sirene innen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Sirene außen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Blitzleuchte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Notruftaster / Überfalltaster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Fernbedienung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage GSM / LTE Modul (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Notstromversorgung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage App-Anbindung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Aufschaltung Leitstelle (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Aufschaltung Polizei (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Wartung jährlich (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Wartung Gewerbe VdS (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Fehlersuche (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Erweiterung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Umbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Schulung Nutzer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Alarmanlage Beratung / Konzept (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Einbruchschutz Nachrüstung Fenster / Türen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Einbruchschutz Beratung Polizei (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Einbruchschutz Sicherheitsbeschläge (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Einbruchschutz Fenstergitter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Einbruchschutz Zusatzschloss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Einbruchmeldeanlagen und Alarmanlagen",
+   "text": "Einbruchschutz Panzerriegel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Innenbereich IP (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Außenbereich IP (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Dome-Kamera (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Bullet-Kamera (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera PTZ / Schwenk-Neige (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera 4K / Hochauflösung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Nachtsicht / IR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Wärmebild (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Kennzeichenerkennung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Türkamera / Klingel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Kamera Attrappe / Hinweisschild (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Rekorder / NVR (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Speicher / Festplatte (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Cloud-Speicherung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Verkabelung PoE (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Netzwerk-Switch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Montage / Einrichtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Fernzugriff / App (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Bildauswertung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Datenschutz-Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Videoüberwachung Notruf-Aufschaltung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Leser RFID (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Code-Tastatur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Fingerprint (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Gesichtserkennung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Transponder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Zeiterfassung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Zeiterfassung Terminal (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Schließanlage elektronisch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Türöffner (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Schleuse (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Drehkreuz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Besucherverwaltung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Software-Lizenz (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Zutrittskontrolle Schulung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Türsprechanlage Audio (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Türsprechanlage Video (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Türsprechanlage Gegensprech Mehrfamilienhaus (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Videoüberwachung und Zutrittskontrolle",
+   "text": "Türsprechanlage Umbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Zentrale (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Melder optisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Melder thermisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Handfeuermelder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Sirene / Alarmgeber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Ansteuerung Aufzug / Tür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Aufschaltung Feuerwehr (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Wartung vierteljährlich (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Wartung jährlich (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Prüfung nach DIN 14675 (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Abnahme Sachverständiger (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Erweiterung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandmeldeanlage Störungsbeseitigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder Montage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder Wartung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder Vernetzung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder Miete (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder 10 Jahre Batterie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder Hitzemelder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Rauchwarnmelder CO-Melder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Gasmelder / Gaswarnanlage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Gaswarnanlage Wartung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Hausnotruf Notruftaster (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Hausnotruf Rauchmelder gekoppelt (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Hausnotruf Basisstation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Hausnotruf Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Notrufsystem Gewerbe / Überfall (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Notrufsystem Aufschaltung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Gefahrenmeldeanlage Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Gefahrenmeldeanlage Planung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Gefahrenmeldeanlage VdS-Anerkennung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Löschanlage Feuerlöscher Prüfung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Löschanlage Wandhydrant / Prüfung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Löschanlage Sprinkleranlage Prüfung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Löschanlage Gaslöschanlage Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Fluchtwegplan / Rettungsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Fluchtwegkennzeichnung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Notbeleuchtung / Sicherheitsbeleuchtung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Brandmeldetechnik, Gefahrenmeldung und Wartung",
+   "text": "Brandschutzbeauftragter extern (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  }
+ ]
+}
