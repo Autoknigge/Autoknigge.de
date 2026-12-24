@@ -1,0 +1,1776 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Fahrradwerkstatt und Fahrradhandel",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zweiradmechaniker Meister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrradmechaniker / Geselle (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "E-Bike-Techniker / Fachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Servicehelfer / Auszubildende/r (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Verkauf / Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bikefitter / Fahrradvermessung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Mobile Werkstatt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Express / Eilauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Anfahrtspauschale mobile Werkstatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Hol- und Bringservice Fahrrad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Abholung / Lieferung Rad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Entsorgung Altteile / Reifen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Verpackung / Versand Rad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Montage vor Ort Büro / Firma (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Standgebühr / Lagerung Rad (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Winterlagerung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Nebenkosten und Service",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Sicherheitscheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Inspektion Basis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Inspektion Komfort (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Inspektion Premium (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Frühjahrscheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Wintercheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Kindergartenrad / Kinderrad Check (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Reinigung / Waschen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Fahrrad Reinigung Intensiv mit Fetten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Kettenreinigung und Ölen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Kette wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Kettenblatt wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Ritzel / Kassette wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Kassette reinigen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Schaltung einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Schaltwerk einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Umwerfer einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Schaltauge richten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Schaltzug wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Schaltung Nabenschaltung Service (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Nabenschaltung wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremse einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremsbeläge wechseln Felgenbremse (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremsbeläge wechseln Scheibenbremse (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Scheibenbremse entlüften (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Scheibenbremse Beläge und Scheibe wechseln (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremsscheibe wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremshebel wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremszug wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Bremsleitung wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Rücktritt prüfen / einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Lager einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Steuersatz einstellen / wechseln (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Tretlager wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Pedale wechseln (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Kurbel wechseln (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Sattel wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Sattelstütze wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Lenker wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Lenkergriffe wechseln (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Inspektion und Wartung",
+   "text": "Vorbau wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Schlauch wechseln Vorderrad (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Schlauch wechseln Hinterrad (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Schlauch wechseln E-Bike / Nabenmotor (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Reifen wechseln (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Reifen wechseln pannensicher (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Reifen tubeless montieren (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Reifen Dichtmilch nachfüllen (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Reifen Luftdruck prüfen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Mantel / Reifen Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Schlauch Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Laufrad zentrieren (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Laufrad einspeichen (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Speiche wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Felge wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Nabe wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Laufradsatz montieren (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Laufradsatz Verkauf (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Achse / Schnellspanner wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Flickservice / Reifenpanne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Notdienst Reifenpanne (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Felgenband erneuern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Ventil wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Räder, Reifen und Speichen",
+   "text": "Ventil Adapter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Beleuchtung vorne montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Beleuchtung hinten montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Beleuchtung Dynamo prüfen / reparieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Nabendynamo wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Dynamo Seitenläufer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "LED Scheinwerfer Nachrüstung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Rücklicht Nachrüstung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Reflektoren / Speichenreflektoren (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Klingel montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Schutzblech vorne montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Schutzblech hinten montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Schutzblech Set montieren (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Gepäckträger montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Gepäckträger Kinderrad montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Fahrradständer montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Kindersitz montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Kindersitz Fahrradanhänger Kupplung montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Fahrradkorb / Satteltasche montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Fahrradschloss Rahmenschloss montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Rückspiegel montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Handyhalterung montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Tacho / Fahrradcomputer montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Flaschenhalter montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Lenkerband montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Kettenschutz montieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Spritzschutz / Schmutzfänger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Beleuchtung, Zubehör und Anbauteile",
+   "text": "Anhängerkupplung Fahrradanhänger (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Federgabel Service klein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Federgabel Service groß (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Federgabel Dichtungen wechseln (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Dämpfer Service klein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Dämpfer Service groß (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Federgabel einstellen / Sag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Federgabel wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Rahmen vermessen / richten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Rahmen reparieren Schweißen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Rahmen reparieren Carbon (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Rahmen lackieren / Neulack (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Rahmen Umbau / Neuaufbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Fahrrad Komplettaufbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Fahrrad Montage Neurad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Fahrrad Endmontage / Übergabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Fahrrad Unfallschaden begutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Fahrrad Gutachten / Wertermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Federung, Gabel und Rahmen",
+   "text": "Sturzschaden prüfen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Inspektion (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Diagnose / Fehlerspeicher (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Software Update (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Akku Kapazitätstest (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Akku Austausch / Einbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Akku Neu (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Akku Reparatur / Zellentausch (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Ladegerät (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Motor wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Motor Service (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Display wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Sensor wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Kabelbaum prüfen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Umrüstung / Nachrüstsatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Umrüstung Nabenmotor (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Tuning-Erkennung / Rückbau (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Probefahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "E-Bike Reichweitenberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Inspektion (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Bremsen einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Lenkung einstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Reifen wechseln (je Rad)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Elektromotor Service (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "323"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Aufbau / Montage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "324"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Kindersitz / Sitzbank Nachrüstung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "325"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Lastenrad Regenverdeck Montage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "326"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Fahrradanhänger Inspektion (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "327"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Fahrradanhänger Montage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "328"
+  },
+  {
+   "kat": "300 E-Bike, Pedelec und Lastenrad",
+   "text": "Cargobike Probefahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "329"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrrad Neukauf Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrradvermessung / Bikefitting (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Bikefitting Nachanpassung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Bikefitting Kinderrad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Probefahrt Leihrad (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Probefahrt Testrad (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrrad Verkauf neu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrrad Verkauf gebraucht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "E-Bike Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Kinderrad Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Lastenrad Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Helm Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrradschloss Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrradbekleidung Verkauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Zubehör Verkauf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrradversicherung Vermittlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Diebstahlschutz / Codierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Fahrradpass / Registrierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Verkauf und Beratung",
+   "text": "Gutschein Fahrradservice (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Dienstrad-Leasing Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Dienstrad-Leasing Abwicklung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Dienstrad Übergabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Dienstrad Wartungspaket (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Fahrrad-Abo (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "E-Bike-Abo (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Wartungs-Abo Fahrrad (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Wartungs-Abo E-Bike (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Werkstattvertrag Firma (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Fahrradpool Firma Service (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Leihrad Tag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Leihrad Woche (je Woche)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Leihrad E-Bike Tag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Leihrad Lastenrad Tag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Leasing, Abo und Verleih",
+   "text": "Fahrradtour geführt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Verbrauchsmaterial / Schmierstoffe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Kettenöl / Kettenfett (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Reiniger / Pflegemittel (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Bremsflüssigkeit / Mineralöl (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Kleinteile / Schrauben (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Lager / Lagersatz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Züge / Hüllen (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Griffe / Lenkerband (Paar)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Sättel (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Pedale (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Ketten (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Kassetten / Ritzel (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Bremsbeläge (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Bremsscheiben (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Schutzbleche (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Gepäckträger (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Lampen / Beleuchtung (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "450 Material und Teile",
+   "text": "Ersatzteil nach Aufwand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Beratung / Besichtigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Gewährleistung / Garantiefall (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Steuerhinweis: Fahrrad 19 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  }
+ ]
+}
