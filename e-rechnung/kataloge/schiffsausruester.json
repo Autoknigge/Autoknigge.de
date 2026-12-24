@@ -1,0 +1,1440 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Schiffsausrüster und Bootsservice",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Lieferungen und Leistungen für die Seeschifffahrt können umsatzsteuerfrei sein (§ 8 UStG). Bitte je Position mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Schiffsausrüster / Ship Chandler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bootsbauer / Schiffbauer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bootsmechaniker / Motorenmechaniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Elektriker Marine (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Rigger / Takler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Segelmacher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Taucher (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Lieferfahrer / Disponent (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Lager / Kommissionierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung / Ausrüstungsplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Notdienst",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Lieferung an Liegeplatz / Pier (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Lieferung an Schiff auf Reede (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Lieferung per Boot / Barge (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Liegegebühr Weiterberechnung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Hafengebühr / Kaigebühr (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Zoll / Verzollung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Verpackung Seefracht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Container / Seefracht (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Kran / Hebezeug (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Lagerung / Zwischenlager (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Versicherung Transport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Anfahrt, Lieferung und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "064"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Proviant Frischware (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Proviant Trockenware (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Proviant Tiefkühlware (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Getränke / Wasser (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Backwaren / Brot (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Obst und Gemüse (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Fleisch / Fisch (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Milchprodukte (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Küchenbedarf Schiff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Verpflegungspaket Besatzung (je Besatzungsmitglied)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Verpflegung Wochenpaket (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Verpflegung Tagespaket (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Frischwasser bunkern (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Eis / Kühlmittel (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Mannschaftsverpflegung Pauschale (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Proviant und Verpflegung",
+   "text": "Messeverpflegung / Gästeverpflegung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Tauwerk / Leinen (je m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Festmacher / Festmacherleine (je m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Ankertau / Ankerkette (je m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Anker / Ankerschäkel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Fender / Fenderhülle (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Blöcke / Rollen / Taljen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Beschläge / Klampen / Poller (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Schäkel / Karabiner (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Persenning / Abdeckplane (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Segel Neu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Segel Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Rettungsweste (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Rettungsinsel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Rettungsring (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Signalmittel / Leuchtraketen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Feuerlöscher Schiff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Erste-Hilfe-Kasten Schiff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Seenotausrüstung Set (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Fernglas / Kompass (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Seekarte / Revierführer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Navigationslichter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Scheinwerfer / Suchscheinwerfer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Werkzeug Bordkasten (Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Ersatzteile Bord (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Dichtmittel / Marine-Kleber (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Schiffsfarbe / Antifouling (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Lack Marine (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Schiffspflege / Reiniger (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Werftbedarf Schrauben / Edelstahl (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Schiffsbedarf und Ausrüstung",
+   "text": "Bootshaken / Bootsausrüstung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Echolot / Fishfinder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "GPS / Kartenplotter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Seefunkgerät VHF (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Seefunkgerät portabel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Radar (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "AIS-Transponder (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Autopilot (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Kompass elektronisch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Windmesser / Wetterstation (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Lautsprecher / Bordnetz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Batterie / Starterbatterie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Landstrom-Anschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Solarpanel Marine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Wechselrichter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Kabel Marine (je m)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Montage Elektronik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Inbetriebnahme Navigation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Elektronik und Navigation",
+   "text": "Funkzeugnis / Anmeldung Funk (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Außenborder Neu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Außenborder Service (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Innenborder Service (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Motoröl / Filter Wechsel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Impeller wechseln (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Propeller Neu (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Propeller reparieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Wellenanlage / Stevenrohr (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Ruderanlage / Steuerung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Pumpen / Bilgenpumpe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Toilette / Sanitär Marine (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Kühlung / Seewasserkühlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Kraftstoffanlage / Tankinstallation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Heizung / Klima Marine (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Winsch / Ankerwinde (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Winsch Service (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Dieselkraftstoff / Betriebsstoffe (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Schmierstoffe (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Kraftstoff bunkern (je Liter)",
+   "einheit": "LTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Motoren, Antrieb und Technik",
+   "text": "Wintereinlagerung Motor (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Rumpf reinigen / Unterwasser (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Rumpf schleifen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Rumpf Antifouling streichen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Rumpf lackieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Rumpf Gelcoat reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Osmose behandeln (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Deck lackieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Holzarbeiten Teak (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Teakdeck pflegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Polsterarbeiten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Bimini / Sprayhood (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Sprayhood reparieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Kranen / Slippen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Landstellplatz (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Winterlager Boot (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Winterlager Boot (Saisonpauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Überführung Boot (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Trailer / Bootstransport (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Schiffsgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "300 Werft, Rumpf und Lackierung",
+   "text": "Hauptuntersuchung / Seetüchtigkeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Containerschiff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Frachter (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Binnenschiff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Fähre (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Fischereifahrzeug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Yacht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Schiffsbedarf Kreuzfahrtschiff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Besatzungsbedarf Ersatzteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Technische Ersatzteile Lieferung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Lebensmittel Bunkerung Seeschiff (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Hotelbedarf Bunkerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Decksbedarf Bunkerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Maschinenbedarf Bunkerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Sicherheitsausrüstung Zertifikate (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Rettungsmittel Wartung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Feuerlöscher Wartung / Prüfung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Rettungsinsel Wartung / Prüfung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Kalibrierung Instrumente (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Müllentsorgung Schiff (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Ölentsorgung / Bilge (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Handelsschifffahrt und Binnenschifffahrt",
+   "text": "Agenturgebühr / Hafenagent (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Bootscharter Tag (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Bootscharter Woche (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Skipper (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Skipper Stundensatz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Segeltörn / Ausfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Hafenmanöver / Lotsendienst (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Crew-Training / Segelschein-Kurs (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Sicherheitseinweisung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Bootsüberführung mit Skipper (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Winterservice Komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Frühjahrsservice Komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Bootsverwaltung / Betreuung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Bootsreinigung innen / außen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Fotografie / Verkaufsvorbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Ankaufsberatung / Bootsvermittlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "400 Charter, Skipper und Dienstleistungen",
+   "text": "Vermittlungsprovision Bootsverkauf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Beratung / Besichtigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Sonstiges",
+   "text": "Steuerhinweis: Lieferungen an Seeschiffe teils steuerfrei (Hinweis, § 8 UStG)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  }
+ ]
+}
