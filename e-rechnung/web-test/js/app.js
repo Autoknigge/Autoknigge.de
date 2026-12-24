@@ -6,6 +6,7 @@ import { buildXml } from "./xml.js";
 import { embedFacturX } from "./embed.js";
 import { SRGB_ICC_B64 } from "./icc.js";
 import * as OB from "./objekte.js";
+import * as ER from "./erbackup.js";
 
 let data = S.load();
 const $ = s => document.querySelector(s);
@@ -271,6 +272,32 @@ function drawPayments(inv, redraw) {
   $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
 }
 
+// ---- Datenabgleich (Zusammenführen) ----
+function mergeData(cur, inc) {
+  const out = structuredClone(cur); let newInv = 0, newCust = 0, changedInv = 0, changedCust = 0;
+  const score = i => (i.payments || []).length + (i.reminders || []).length + (i.exported ? 1 : 0) + (i.paid ? 1 : 0);
+  for (const i of inc.invoices) {
+    const k = out.invoices.findIndex(x => x.id === i.id);
+    if (k < 0) { out.invoices.push(structuredClone(i)); newInv++; }
+    else if (JSON.stringify(out.invoices[k]) !== JSON.stringify(i)) { if (score(out.invoices[k]) <= score(i)) { out.invoices[k] = structuredClone(i); } changedInv++; }
+  }
+  const key = c => (c.name + "|" + c.zip).toLowerCase();
+  for (const c of inc.customers) {
+    const k = out.customers.findIndex(x => key(x) === key(c));
+    if (k < 0) { out.customers.push(structuredClone(c)); newCust++; continue; }
+    const o = out.customers[k], m = Object.assign({}, o, c);
+    m.vehicles = [...o.vehicles]; for (const v of c.vehicles || []) { const j = m.vehicles.findIndex(x => C.sameVehicle(x, v)); if (j >= 0) m.vehicles[j] = v; else m.vehicles.push(v); }
+    m.objs = [...o.objs]; for (const ob of c.objs || []) { const j = m.objs.findIndex(x => x.id === ob.id); if (j >= 0) m.objs[j] = ob; else m.objs.push(ob); }
+    if (JSON.stringify(m) !== JSON.stringify(o)) changedCust++;
+    out.customers[k] = m;
+  }
+  if (!out.company.name && inc.company.name) out.company = inc.company;
+  if (!out.catalog.length && inc.catalog.length) { out.catalog = inc.catalog; out.catalogName = inc.catalogName; }
+  if (!out.signature && inc.signature) out.signature = inc.signature;
+  if (!out.objTypesInit && inc.objTypesInit) { out.vehicleMode = inc.vehicleMode; out.objTypes = inc.objTypes; out.objTypesInit = true; }
+  return { data: out, newInv, newCust, changedInv, changedCust };
+}
+
 // ---- Fahrzeuge & Bezugsobjekte ----
 const VEH = [["plate", "Kennzeichen"], ["make", "Hersteller / Modell"], ["fin", "FIN (17 Zeichen)"], ["ez", "Erstzulassung"], ["hsn", "HSN (Feld 2.1)"], ["tsn", "TSN (Feld 2.2)"], ["hu", "Nächste HU (MM/JJJJ)"]];
 const huBadge = hu => { const [st, tx] = C.huStatus(hu); return st ? `<p class="${st === 2 ? "bad" : "warn"}" style="font-size:13px">${esc(tx)}</p>` : ""; };
@@ -494,7 +521,7 @@ function viewSettings() {
    ${chk("vehicleMode", "Fahrzeuge (Kennzeichen, FIN, HSN/TSN, TÜV)")}${OB.OBJ_TYPES.map(t => `<label class="chk"><input type="checkbox" data-ot="${t.id}" ${data.objTypes.includes(t.id) ? "checked" : ""}>${esc(t.label)}</label>`).join("")}</div>
   <div class="card"><h3 style="margin-top:0">Sicherungsordner</h3>${folderCard()}</div>
   <div class="card"><h3 style="margin-top:0">Sicherung als Datei</h3><p class="dim">Das Format ist dasselbe wie die Sicherungsdatei <b>E-Rechnung-Daten.json</b> der Android-App. Du kannst die Datei dort einlesen und umgekehrt.</p>
-   <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="im">Sicherung einlesen …</button><input type="file" id="imf" accept=".json,application/json" style="display:none"></div>
+   <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="mg">Mit Sicherung zusammenführen …</button><button class="sec" id="im">Sicherung einlesen (ersetzt alles) …</button><input type="file" id="imf" accept=".json,.erbackup,application/json,application/octet-stream" style="display:none"></div>
    <p class="dim" style="font-size:13px">Beim Einlesen werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
   wire(app(), data, null);
@@ -502,8 +529,36 @@ function viewSettings() {
   // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
   bindFolderCard();
   $("#ex").onclick = () => { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
-  $("#im").onclick = () => $("#imf").click();
-  $("#imf").onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const d = S.importJson(await f.text()); if (!confirm(`Sicherung einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die jetzigen Daten hier werden ersetzt.`)) return; data = d; persistNow(); toast("Sicherung eingelesen"); viewSettings(); } catch (err) { toast("Fehler: " + err.message); } };
+  let mergeMode = false;
+  $("#im").onclick = () => { mergeMode = false; $("#imf").click(); };
+  $("#mg").onclick = () => { mergeMode = true; $("#imf").click(); };
+  $("#imf").onchange = async e => {
+    const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+    try {
+      const buf = new Uint8Array(await f.arrayBuffer()); let d, logoData = null;
+      if (ER.isErBackup(buf)) {
+        const pw = prompt("Das ist eine verschlüsselte Sicherung der App. Bitte das Sicherungs-Passwort eingeben:"); if (pw === null) return;
+        const plain = await ER.decryptErBackup(buf, pw); if (!plain) return toast("Passwort falsch oder Datei beschädigt.");
+        const files = await ER.unzip(plain); if (!files["daten.json"]) return toast("In der Sicherung fehlen die Daten.");
+        d = S.importJson(new TextDecoder().decode(files["daten.json"]));
+        if (files["logo.jpg"]) { let bin = ""; for (const c of files["logo.jpg"]) bin += String.fromCharCode(c); logoData = "data:image/jpeg;base64," + btoa(bin); }
+      } else d = S.importJson(new TextDecoder().decode(buf));
+      let derived = 0;
+      if (!d.customers.length && d.invoices.length) {
+        const seen = new Set(); const list = [];
+        for (const i of d.invoices) { const b = i.buyer; if (i.receipt || !b || !b.name) continue; const k = (b.name + "|" + b.zip).toLowerCase(); if (!seen.has(k)) { seen.add(k); list.push(structuredClone(b)); } }
+        if (list.length && confirm(`In dieser Datei sind 0 gespeicherte Kunden, aber ${d.invoices.length} Belege mit ${list.length} verschiedenen Kunden. Sollen diese ${list.length} Kunden aus den Belegen angelegt werden?`)) { d.customers = list; derived = list.length; }
+      }
+      if (mergeMode) {
+        const r = mergeData(data, d);
+        if (!confirm(`Zusammenführen?\nNeu hinzu: ${r.newInv} Belege, ${r.newCust} Kunden. Geändert (die Version aus der Datei bzw. mit mehr Zahlungen/Mahnungen gewinnt): ${r.changedInv} Belege, ${r.changedCust} Kunden.\nNichts wird gelöscht.`)) return;
+        data = r.data; if (logoData && !logo()) localStorage.setItem("erechnung-web-logo", logoData); persistNow(); toast("Zusammengeführt"); viewSettings(); return;
+      }
+      const info = `Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden${derived ? " (aus den Belegen angelegt)" : ""}, ${d.catalog.length} Katalogpositionen, Firma: ${d.company.name || "nicht eingetragen"}.\nDie jetzigen Daten hier werden ersetzt. Fortfahren?`;
+      if (!confirm("Sicherung einlesen?\n" + info)) return;
+      data = d; if (logoData) localStorage.setItem("erechnung-web-logo", logoData); persistNow(); toast("Sicherung eingelesen"); viewSettings();
+    } catch (err) { toast("Fehler: " + (err instanceof SyntaxError ? "Das ist keine Sicherungsdatei (JSON oder .erbackup)." : err.message)); }
+  };
   $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem("erechnung-web-logo", r.result); viewSettings(); }; r.readAsDataURL(f); };
   const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem("erechnung-web-logo"); viewSettings(); };
   $("#wipe").onclick = () => { if (confirm("Wirklich ALLE Daten in diesem Browser löschen? Das geht nicht rückgängig. Hast du eine Sicherung?")) { data = C.normalize(C.newData()); persistNow(); localStorage.removeItem("erechnung-web-logo"); go("start"); route(); } };
