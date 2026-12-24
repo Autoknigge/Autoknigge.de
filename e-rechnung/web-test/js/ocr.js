@@ -46,3 +46,41 @@ export async function readPhoto(file, progress) {
   }
   return best;
 }
+
+const pdfBase = new URL("../vendor/pdfjs/", import.meta.url).href;
+async function recognizeCanvas(c) { const w = await worker(); const { data } = await w.recognize(c, {}, { blocks: true }); return textOf(data); }
+const alnum = t => (t.match(/[\p{L}\p{N}]/gu) || []).length;
+async function pdfPageTexts(file, progress) {
+  const pdfjs = await import(pdfBase + "pdf.min.mjs"); pdfjs.GlobalWorkerOptions.workerSrc = pdfBase + "pdf.worker.min.mjs";
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise; const out = [];
+  for (let n = 1; n <= Math.min(2, doc.numPages); n++) {
+    const page = await doc.getPage(n), tc = await page.getTextContent();
+    const items = tc.items.filter(i => i.str && i.str.trim()).map(i => ({ s: i.str, x: i.transform[4], y: i.transform[5], h: Math.max(6, i.height || 10), w: i.width || 0 }));
+    items.sort((a, b) => b.y - a.y || a.x - b.x); const rows = [];
+    for (const it of items) { const r = rows[rows.length - 1]; if (r && Math.abs(r.y - it.y) < 0.5 * r.h) r.items.push(it); else rows.push({ y: it.y, h: it.h, items: [it] }); }
+    let text = rows.map(r => { r.items.sort((a, b) => a.x - b.x); let s = r.items[0].s; for (let i = 1; i < r.items.length; i++) { const p = r.items[i - 1]; s += (r.items[i].x - (p.x + p.w) > r.h * 1.2 ? "  " : " ") + r.items[i].s; } return s; }).join("\n");
+    if (alnum(text) < 40) { // Scan ohne Textebene: Seite als Bild lesen
+      progress && progress("Seite wird gelesen", 0);
+      const vp0 = page.getViewport({ scale: 1 }), sc = 2000 / Math.max(vp0.width, vp0.height), vp = page.getViewport({ scale: sc });
+      const c = document.createElement("canvas"); c.width = Math.round(vp.width); c.height = Math.round(vp.height);
+      const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
+      await page.render({ canvasContext: g, viewport: vp }).promise; text = await recognizeCanvas(c);
+    }
+    out.push(text);
+  }
+  return out.join("\n");
+}
+/** Liest den Text eines Fotos oder PDFs (Briefbogen, Rechnung, Visitenkarte). PDFs mit Textebene werden direkt gelesen. */
+export async function readDocument(file, progress) {
+  onProg = progress ? (m => { if (m.status) progress(m.status, m.progress || 0); }) : null;
+  const head = new Uint8Array(await file.slice(0, 5).arrayBuffer());
+  if (String.fromCharCode(...head.subarray(0, 4)) === "%PDF") return { text: await pdfPageTexts(file, progress), rotation: 0 };
+  const src = await toCanvas(file); let best = null;
+  for (const deg of [0, 90, 270, 180]) {
+    progress && progress("rotation", deg);
+    const t = await recognizeCanvas(rotate(src, deg)), s = alnum(t);
+    if (!best || s > best.n) best = { text: t, n: s, rotation: deg };
+    if (s >= 120) break;
+  }
+  return { text: best.text, rotation: best.rotation };
+}

@@ -14,7 +14,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 const CATALOG_BASE = "https://autoknigge.de/e-rechnung/kataloge/";
 const logo = () => localStorage.getItem("erechnung-web-logo") || "";
 
-function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = "none", 2600); }
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = "none", Math.max(2600, msg.length * 70)); }
 let saveTimer, folder = null, folderOk = false, folderMsg = "";
 const FILE = "E-Rechnung-Daten.json";
 let lastFolderText = "", folderConflict = false;
@@ -191,7 +191,7 @@ function viewBeleg(id) {
     ${inv.credit || inv.receipt ? "" : inp("dueDate", inv.offer ? "Gültig bis" : "Zahlbar bis", { type: "date" })}
     ${inv.credit ? inp("refNumber", "Zur Rechnung Nr.") : ""}${inv.receipt || inv.offer ? "" : inp("buyerRef", "Ihre Referenz (optional)")}${inv.receipt ? "" : inp("orderRef", "Bestellnummer (optional)")}
   </div></div>
-  ${inv.receipt ? "" : `<div class="card"><h3 style="margin-top:0">Kunde</h3>
+  ${inv.receipt ? "" : `<div class="card" id="buyercard"><h3 style="margin-top:0">Kunde</h3>
     <div class="row"><select id="cpick" style="max-width:360px"><option value="">– Kunde aus der Liste wählen –</option>${cust.map(([l, c]) => `<option value="${c.name ? esc(data.customers.indexOf(c)) : ""}">${esc(l)}</option>`).join("")}</select>
     <label class="chk" style="margin:0"><input type="checkbox" id="savecust">Als neuen Kunden speichern</label></div>${partyForm("buyer", "buyer")}</div>`}
   <div id="bezug"></div>
@@ -213,6 +213,7 @@ function viewBeleg(id) {
    <span class="sp"></span>${!isNew ? `<button class="danger" id="del">Löschen</button>` : ""}</div>`;
   const redraw = () => { $("#tot").innerHTML = totalsHtml(inv); $("#probs").innerHTML = C.problems(inv).length ? `<div class="notice"><b>Noch fehlt:</b><ul class="pr" style="color:#e8d9a8">${C.problems(inv).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>` : ""; };
   wire(app(), inv, redraw); drawPositions(inv, redraw); redraw(); drawBezug(inv, redraw);
+  attachLetterScan($("#buyercard"), inv.buyer, () => viewBeleg(isNew ? "neu" : id), ["iban", "bic", "bank", "taxNo"]);
   if (!inv.offer && !inv.receipt && !isNew) drawPayments(inv, redraw);
   const cp = $("#cpick"); if (cp) cp.onchange = () => { if (cp.value === "") return; inv.buyer = structuredClone(data.customers[+cp.value]); viewBeleg(isNew ? "neu" : id); };
   // Katalogsuche
@@ -285,6 +286,26 @@ function drawPayments(inv, redraw) {
    <div class="row"><input type="date" id="pdt" value="${C.today()}" style="max-width:170px"><input id="pam" inputmode="decimal" placeholder="Betrag" value="${open > 0 ? String(open).replace(".", ",") : ""}" style="max-width:130px"><button class="sec small" id="padd">Zahlung erfassen</button></div>`;
   box.querySelectorAll("[data-pd]").forEach(b => b.onclick = () => { inv.payments.splice(+b.dataset.pd, 1); inv.paid = false; persist(); drawPayments(inv, redraw); });
   $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
+}
+
+// ---- Briefbogen, Rechnung oder Visitenkarte aus Foto/PDF lesen ----
+function attachLetterScan(host, target, onDone, skip) {
+  if (!host) return;
+  host.insertAdjacentHTML("beforeend", `<div class="row" style="margin-top:10px"><button class="sec small" data-ls>📷 Aus Foto oder PDF lesen (Briefbogen, Rechnung, Visitenkarte)</button><input type="file" data-lsf accept="image/*,application/pdf" style="display:none"></div><div data-lsm></div>`);
+  const btn = host.querySelector("[data-ls]"), inpF = host.querySelector("[data-lsf]"), msg = host.querySelector("[data-lsm]");
+  btn.onclick = () => inpF.click();
+  inpF.onchange = async e => {
+    const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+    msg.innerHTML = `<p class="dim">Texterkennung wird geladen und läuft auf deinem Rechner (nichts wird hochgeladen) …</p>`;
+    try {
+      const [OCR, BB] = await Promise.all([import("./ocr.js"), import("./briefbogen.js")]);
+      const r = await OCR.readDocument(f, (st, pr) => { msg.innerHTML = `<p class="dim">Texterkennung: ${esc(st === "rotation" ? "Foto wird gedreht probiert (" + pr + "°)" : st)}${st !== "rotation" && pr ? " " + Math.round(pr * 100) + " %" : ""} …</p>`; });
+      const p = BB.parseBriefbogen(r.text); let n = 0;
+      for (const k of Object.keys(p)) { if (skip.includes(k) || !p[k] || (k === "country" && p[k] === "DE" && target.country)) continue; if (String(p[k]).trim() && target[k] !== p[k]) { target[k] = p[k]; } if (String(p[k]).trim()) n++; }
+      if (!BB.countBriefbogen(p)) { msg.innerHTML = `<p class="bad">Keine Firmendaten gefunden. Bitte ein schärferes Foto oder ein PDF versuchen oder von Hand eintragen.</p><details><summary>Erkannter Text</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text) || "(kein Text erkannt)"}</pre></details>`; return; }
+      persist(); toast(`${n} Angaben eingetragen. Bitte kurz prüfen.`); onDone();
+    } catch (err) { msg.innerHTML = `<p class="bad">Konnte nicht gelesen werden: ${esc(err.message)}</p>`; }
+  };
 }
 
 // ---- Datenabgleich (Zusammenführen) ----
@@ -470,10 +491,10 @@ function viewKunden() {
 }
 function viewKunde(idx) {
   const c = data.customers[+idx]; if (!c) return go("kunden");
-  app().innerHTML = `<div class="row"><h2 style="margin:0">Kunde</h2><span class="sp"></span><a href="#kunden" class="dim">← zurück</a></div><div class="card">${partyForm("c", "customer")}</div>
+  app().innerHTML = `<div class="row"><h2 style="margin:0">Kunde</h2><span class="sp"></span><a href="#kunden" class="dim">← zurück</a></div><div class="card" id="custcard">${partyForm("c", "customer")}</div>
    <div id="cbezug"></div>
    <div class="row"><button id="ok">Fertig</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
-  wire(app(), { c }, null); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
+  wire(app(), { c }, null); attachLetterScan($("#custcard"), c, () => viewKunde(idx), ["iban", "bic", "bank", "taxNo"]); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
   $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten.")) { data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
 }
 
@@ -548,7 +569,7 @@ function bindFolderCard() {
   const fd = $("#fdel"); if (fd) fd.onclick = async () => { await F.forget(); folder = null; folderOk = false; folderMsg = ""; status(true); viewSettings(); };
 }
 function viewSettings() {
-  app().innerHTML = `<h2>Einstellungen</h2><div class="card"><h3 style="margin-top:0">Meine Firma</h3>${partyForm("company", "company")}
+  app().innerHTML = `<h2>Einstellungen</h2><div class="card" id="firmcard"><h3 style="margin-top:0">Meine Firma</h3>${partyForm("company", "company")}
    <div class="row"><label>Logo für Belege:</label><input type="file" id="lg" accept="image/png,image/jpeg" style="max-width:260px">${logo() ? `<img src="${logo()}" style="height:36px;background:#fff;border-radius:4px"><button class="danger small" id="lgx">entfernen</button>` : ""}</div></div>
   <div class="card"><h3 style="margin-top:0">Voreinstellungen</h3><div class="grid">
    ${inp("prefix", "Rechnungsnummer beginnt mit")}${inp("payDays", "Zahlungsziel (Tage)", { t: "num", inputmode: "numeric" })}${inp("defaultVat", "Standard-USt (%)", { t: "num" })}
@@ -561,7 +582,7 @@ function viewSettings() {
    <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="mg">Mit Sicherung zusammenführen …</button><button class="sec" id="im">Sicherung einlesen (ersetzt alles) …</button><input type="file" id="imf" accept=".json,.erbackup,application/json,application/octet-stream" style="display:none"></div>
    <p class="dim" style="font-size:13px">Beim Einlesen werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
-  wire(app(), data, null);
+  wire(app(), data, null); attachLetterScan($("#firmcard"), data.company, () => { persistNow(); viewSettings(); }, []);
   app().querySelectorAll("[data-ot]").forEach(cb => cb.onchange = () => { const id = cb.dataset.ot; data.objTypes = data.objTypes.filter(x => x !== id); if (cb.checked) data.objTypes.push(id); data.objTypesInit = true; persist(); });
   // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
   bindFolderCard();
@@ -574,9 +595,13 @@ function viewSettings() {
     try {
       const buf = new Uint8Array(await f.arrayBuffer()); let d, logoData = null;
       if (ER.isErBackup(buf)) {
-        const pw = prompt("Das ist eine verschlüsselte Sicherung der App. Bitte das Sicherungs-Passwort eingeben:"); if (pw === null) return;
-        const plain = await ER.decryptErBackup(buf, pw); if (!plain) return toast("Passwort falsch oder Datei beschädigt.");
-        const files = await ER.unzip(plain); if (!files["daten.json"]) return toast("In der Sicherung fehlen die Daten.");
+        let plain = null;
+        for (let t = 1; t <= 3 && !plain; t++) {
+          const pw = prompt((t === 1 ? "Das ist eine verschlüsselte Sicherung der App (.erbackup).\nBitte das Passwort eingeben, das du in der App für die Sicherung festgelegt hast." : `Passwort falsch (Versuch ${t - 1} von 3). Bitte nochmal eingeben.\nGroß- und Kleinschreibung zählt, Leerzeichen am Ende auch.`)); if (pw === null) return;
+          plain = await ER.decryptErBackup(buf, pw);
+        }
+        if (!plain) return toast("Passwort dreimal falsch oder die Datei ist beschädigt. Tipp: Die Sicherung kann in der App unter dem Passwort geöffnet werden, das dort bei „Sicherung“ gespeichert ist.");
+        const files = await ER.unzip(plain); if (!files["daten.json"]) return toast("In der Sicherung " + f.name + " fehlt die Datei daten.json (enthalten: " + Object.keys(files).join(", ") + ").");
         d = S.importJson(new TextDecoder().decode(files["daten.json"]));
         if (files["logo.jpg"]) { let bin = ""; for (const c of files["logo.jpg"]) bin += String.fromCharCode(c); logoData = "data:image/jpeg;base64," + btoa(bin); }
       } else d = S.importJson(new TextDecoder().decode(buf));
@@ -594,7 +619,7 @@ function viewSettings() {
       const info = `Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden${derived ? " (aus den Belegen angelegt)" : ""}, ${d.catalog.length} Katalogpositionen, Firma: ${d.company.name || "nicht eingetragen"}.\nDie jetzigen Daten hier werden ersetzt. Fortfahren?`;
       if (!confirm("Sicherung einlesen?\n" + info)) return;
       data = d; if (logoData) localStorage.setItem("erechnung-web-logo", logoData); persistNow(); toast("Sicherung eingelesen"); viewSettings();
-    } catch (err) { toast("Fehler: " + (err instanceof SyntaxError ? "Das ist keine Sicherungsdatei (JSON oder .erbackup)." : err.message)); }
+    } catch (err) { toast("Fehler bei „" + f.name + "“ (" + Math.round(f.size / 1024) + " KB): " + (err instanceof SyntaxError ? "Das ist weder eine JSON-Sicherung (E-Rechnung-Daten.json) noch eine .erbackup-Datei." : err.message)); }
   };
   $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem("erechnung-web-logo", r.result); viewSettings(); }; r.readAsDataURL(f); };
   const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem("erechnung-web-logo"); viewSettings(); };
