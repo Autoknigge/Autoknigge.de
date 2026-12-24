@@ -1,0 +1,928 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Gassi-Service und Spaziergänge",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Gewerbliche Hundebetreuung braucht in der Regel eine Erlaubnis nach § 11 Tierschutzgesetz. Preise bitte selbst eintragen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Gassigänger / Hundeausführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hundebetreuer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Spazierbegleiter / Begleitservice (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Gruppenleiter Hunderudel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Helfer / Aushilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrer Hundetaxi (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag früh / spät / Nacht",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Hol- und Bringservice Hund (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Hundetaxi / Transportbox (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Schlüsselhinterlegung / Schlüsselübergabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Kotbeutel / Verbrauchsmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Abtrocknen / Pfotenreinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Aufnahmegebühr / Kennenlernen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 20 Minuten (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 30 Minuten (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 45 Minuten (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 60 Minuten (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 90 Minuten (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 2 Stunden (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Welpe kurz (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Seniorenhund langsam (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Hund mit Handicap / Rollwagen (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi mit Training / Leinenführigkeit (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Zusatzhund gleicher Haushalt (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 2 Hunde gleichzeitig (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi 3 Hunde gleichzeitig (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Abendrunde (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Morgenrunde (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Mittagsrunde (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Nachtrunde (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Notfall / kurzfristig (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Regen / Winter Zuschlag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi läufige Hündin (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi schwieriger Hund / Sonderbetreuung (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Freilauf / Wiese (je Runde)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Joggen mit Hund (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Gassi-Service Einzel",
+   "text": "Gassi Radfahren mit Hund (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Gruppenspaziergang (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Gruppenwanderung 2 Stunden (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Gruppenwanderung halber Tag (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Gruppenwanderung ganzer Tag (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Rudelwanderung Wald / Feld (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hundeausflug See / Strand (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hundeausflug Berge / Wandern (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hundespaziergang Social Walk (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hundeschwimmen / Badesee (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Freilaufgelände Besuch (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hunde-Rudel Wochenpaket 5 Tage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hunde-Rudel Monatspaket (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hunde-Rudel Abo 3 Tage / Woche (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hunde-Rudel Abo 5 Tage / Woche (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hunde-Rudel Welpengruppe (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Hunde-Rudel Seniorengruppe (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Kleinhunde-Gruppe (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Gruppen- und Rudelwanderung",
+   "text": "Mehrhundehaushalt Gruppe (je Hund)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi 5er-Karte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi 10er-Karte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi 20er-Karte (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Monatsabo 3 Termine / Woche (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Monatsabo 5 Termine / Woche (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Wochenpaket (je Woche)",
+   "einheit": "WEE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Urlaubspaket 7 Tage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Urlaubspaket 14 Tage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi + Fütterung + Pflege (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi mit Hund wiegen / Gesundheitscheck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Firmenkunde / Bürohund (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gassi Mehrhundrabatt (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Pakete, Karten und Abos",
+   "text": "Gutschein Gassi (Wert)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Fütterung / Wasser (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Medikamente geben (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Tierarztfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Hundewäsche nach Gassi (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Zecken kontrollieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Krallen / Pfoten prüfen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Fotos / Update an Besitzer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Spielstunde im Garten (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Beschäftigung / Nasenarbeit (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Training Rückruf / Leinenführigkeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Welpensozialisation (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Tagesbetreuung nach Gassi (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Katzenbetreuung Zusatz (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Pflanzen gießen / Post Zusatz (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Zusatzleistungen",
+   "text": "Hundekotbeutel / Pflegeset (Verkauf)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Senioren 30 Minuten (je Spaziergang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Senioren 60 Minuten (je Spaziergang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung mit Rollator (je Spaziergang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung mit Rollstuhl (je Spaziergang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Demenz (je Spaziergang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Gesprächsbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Einkauf / Besorgung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Arzt / Termin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Spaziergang im Park (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spaziergang mit Kind / Kinderbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Hundebesitzer mit Handicap (je Spaziergang)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Gruppe / Wandergruppe (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Wochenpaket (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Spazierbegleitung Monatsabo (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Begleitung Gesundheitswanderung (je Person)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Spazierbegleitung für Menschen",
+   "text": "Stadtführung zu Fuß (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Betreuungsvertrag / Haftung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Haftpflicht Tierhalter (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Sonstiges",
+   "text": "Erlaubnis nach § 11 TierSchG (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  }
+ ]
+}
