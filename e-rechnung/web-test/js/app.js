@@ -74,12 +74,12 @@ const partyForm = (p, kind) => `<div class="grid">
 </div>`;
 
 // ---- Navigation ----
-const NAV = [["start", "Start"], ["belege", "Belege"], ["mahnwesen", "Mahnwesen"], ["auswertung", "Auswertung"], ["kunden", "Kunden"], ["katalog", "Katalog"], ["einstellungen", "Einstellungen"]];
+const NAV = [["start", "Start"], ["belege", "Belege"], ["mahnwesen", "Mahnwesen"], ["auswertung", "Auswertung"], ["eingang", "Eingang"], ["kunden", "Kunden"], ["katalog", "Katalog"], ["einstellungen", "Einstellungen"]];
 function renderNav(cur) { $("#nav").innerHTML = NAV.map(([k, l]) => `<a href="#${k}" class="${cur === k ? "on" : ""}">${l}</a>`).join(""); }
 function route() {
   const [view, arg] = (location.hash.slice(1) || "start").split("/");
-  renderNav(view.replace(/^(beleg)$/, "belege").replace(/^kunde$/, "kunden"));
-  const v = { start: viewStart, mahnwesen: viewMahn, auswertung: viewAuswertung, belege: viewBelege, beleg: viewBeleg, kunden: viewKunden, kunde: viewKunde, katalog: viewKatalog, einstellungen: viewSettings }[view] || viewStart;
+  renderNav(view.replace(/^(beleg)$/, "belege").replace(/^kunde$/, "kunden").replace(/^eingangsbeleg$/, "eingang"));
+  const v = { start: viewStart, mahnwesen: viewMahn, auswertung: viewAuswertung, eingang: viewEingang, eingangsbeleg: viewEingangsbeleg, beleg: viewBeleg, belege: viewBelege, beleg: viewBeleg, kunden: viewKunden, kunde: viewKunde, katalog: viewKatalog, einstellungen: viewSettings }[view] || viewStart;
   window.scrollTo(0, 0); v(arg);
 }
 window.addEventListener("hashchange", route);
@@ -288,6 +288,50 @@ function drawPayments(inv, redraw) {
   $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
 }
 
+// ---- Eingangsrechnungen (Lieferanten) ----
+const eur = v => C.money(+v || 0) + " €";
+const expOpen = e => !e.paidDate;
+function viewEingang() {
+  const td = C.today(), list = [...data.expenses].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  const open = list.filter(expOpen), openSum = open.reduce((a, e) => a + (+e.gross || 0), 0), over = open.filter(e => e.dueDate && e.dueDate < td);
+  app().innerHTML = `<div class="row"><h2 style="margin:0">Eingangsrechnungen</h2><span class="sp"></span><button id="ne">＋ Neu / aus Foto oder PDF</button></div>
+   <p class="dim">Rechnungen, die du von Lieferanten bekommst. Die Seite liest sie aus einem PDF oder Foto (nur auf deinem Rechner) und trägt Nummer, Datum, Beträge und Lieferant ein. Das ist eine Hilfe zum Eintragen, keine Buchhaltung. Die Daten bleiben in der Sicherung und gehen nicht in die Android-App.</p>
+   <div class="stats" style="margin:10px 0"><div class="stat"><span class="dim">Noch zu bezahlen</span><b>${eur(openSum)}</b><span class="dim">${open.length} Rechnung(en)</span></div><div class="stat"><span class="dim">Davon überfällig</span><b class="${over.length ? "bad" : ""}">${eur(over.reduce((a, e) => a + (+e.gross || 0), 0))}</b><span class="dim">${over.length} Rechnung(en)</span></div></div>
+   ${list.length ? `<div class="card" style="padding:4px 12px;overflow:auto"><table><thead><tr><th>Lieferant</th><th>Nr.</th><th>Datum</th><th>Fällig</th><th class="r">Brutto</th><th>Status</th></tr></thead><tbody>${list.map(e => `<tr class="click" data-go="eingangsbeleg/${e.id}"><td>${esc(e.supplier.name)}</td><td>${esc(e.number)}</td><td>${C.fmtDate(e.date)}</td><td>${C.fmtDate(e.dueDate)}</td><td class="r">${eur(e.gross)}</td><td>${e.paidDate ? `<span class="pill ok">bezahlt ${C.fmtDate(e.paidDate)}</span>` : e.dueDate && e.dueDate < td ? `<span class="pill bad">überfällig</span>` : `<span class="pill warn">offen</span>`}</td></tr>`).join("")}</tbody></table></div>` : `<p class="dim">Noch keine Eingangsrechnungen.</p>`}`;
+  $("#ne").onclick = () => { const e = C.newExpense(); e.date = C.today(); data.expenses.push(e); persistNow(); go("eingangsbeleg/" + e.id + "?scan"); };
+  bindRows();
+}
+function viewEingangsbeleg(arg) {
+  const [id, q] = String(arg || "").split("?"); const e = data.expenses.find(x => x.id === id); if (!e) return go("eingang");
+  app().innerHTML = `<div class="row"><h2 style="margin:0">Eingangsrechnung</h2><span class="sp"></span><a href="#eingang" class="dim">← zurück</a></div>
+   <div class="card"><div class="row"><button id="xs">📷 Aus Foto oder PDF lesen</button><input type="file" id="xsf" accept="image/*,application/pdf" style="display:none"></div><div id="xsm"></div></div>
+   <div class="card"><h3 style="margin-top:0">Rechnung</h3><div class="grid">${inp("number", "Rechnungsnummer")}${inp("date", "Rechnungsdatum", { type: "date" })}${inp("dueDate", "Fällig am", { type: "date" })}${inp("paidDate", "Bezahlt am (leer = offen)", { type: "date" })}
+    ${inp("net", "Netto (€)", { t: "num", inputmode: "decimal" })}${inp("tax", "Umsatzsteuer (€)", { t: "num", inputmode: "decimal" })}${inp("gross", "Brutto (€)", { t: "num", inputmode: "decimal" })}${inp("rate", "Steuersatz (%)", { t: "num", inputmode: "decimal" })}</div>
+    <p class="dim" id="xchk" style="margin:6px 0 0"></p><label style="margin-top:8px">Notiz</label><textarea data-b="note"></textarea></div>
+   <div class="card"><h3 style="margin-top:0">Lieferant</h3>${partyForm("supplier", "company")}</div>
+   <div class="row"><button id="ok">Fertig</button><span class="sp"></span><button class="danger" id="del">Löschen</button></div>`;
+  const chk = () => { const d = Math.round(((+e.net || 0) + (+e.tax || 0) - (+e.gross || 0)) * 100) / 100; $("#xchk").innerHTML = (+e.gross && Math.abs(d) > 0.02) ? `<span class="warn">Netto + Steuer ergibt nicht Brutto (Differenz ${C.money(d)} €). Bitte prüfen.</span>` : ""; };
+  wire(app(), e, chk); chk();
+  $("#ok").onclick = () => { persistNow(); go("eingang"); };
+  $("#del").onclick = () => { if (confirm("Eingangsrechnung löschen?")) { data.expenses = data.expenses.filter(x => x.id !== e.id); persistNow(); go("eingang"); } };
+  $("#xs").onclick = () => $("#xsf").click();
+  $("#xsf").onchange = async ev => {
+    const f = ev.target.files[0]; ev.target.value = ""; if (!f) return; const msg = $("#xsm");
+    msg.innerHTML = `<p class="dim">Texterkennung wird geladen und läuft auf deinem Rechner (nichts wird hochgeladen) …</p>`;
+    try {
+      const [OCR, LF] = await Promise.all([import("./ocr.js"), import("./lieferant.js")]);
+      const r = await OCR.readDocument(f, (st, pr) => { msg.innerHTML = `<p class="dim">Texterkennung: ${esc(st === "rotation" ? "Foto wird gedreht probiert (" + pr + "°)" : st)}${st !== "rotation" && pr ? " " + Math.round(pr * 100) + " %" : ""} …</p>`; });
+      const x = LF.parseLieferantenrechnung(r.text);
+      if (!LF.countLieferant(x)) { msg.innerHTML = `<p class="bad">Nichts gefunden. Bitte ein schärferes Foto oder ein PDF versuchen oder von Hand eintragen.</p><details><summary>Erkannter Text</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text) || "(kein Text erkannt)"}</pre></details>`; return; }
+      for (const k of ["number", "date", "dueDate", "net", "tax", "gross", "rate"]) if (x[k]) e[k] = x[k];
+      for (const k of Object.keys(x.supplier)) if (x.supplier[k] && !(k === "country" && x.supplier[k] === "DE" && e.supplier.country)) e.supplier[k] = x.supplier[k];
+      persistNow(); toast("Gelesen. Bitte alles kurz prüfen."); viewEingangsbeleg(id);
+      $("#xsm").innerHTML = `<div class="notice"><b>Gelesen, bitte prüfen!</b> Bei mehreren Steuersätzen auf einer Rechnung bitte die Beträge von Hand zusammenrechnen. <details><summary>Erkannter Text</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text)}</pre></details></div>`;
+    } catch (err) { msg.innerHTML = `<p class="bad">Konnte nicht gelesen werden: ${esc(err.message)}</p>`; }
+  };
+  if (q === "scan") setTimeout(() => $("#xsf").click(), 50);
+}
+
 // ---- Briefbogen, Rechnung oder Visitenkarte aus Foto/PDF lesen ----
 function attachLetterScan(host, target, onDone, skip) {
   if (!host) return;
@@ -327,6 +371,7 @@ function mergeData(cur, inc) {
     if (JSON.stringify(m) !== JSON.stringify(o)) changedCust++;
     out.customers[k] = m;
   }
+  for (const e of inc.expenses || []) { const k = out.expenses.findIndex(x => x.id === e.id); if (k < 0) out.expenses.push(structuredClone(e)); else if (!out.expenses[k].paidDate && e.paidDate) out.expenses[k] = structuredClone(e); }
   if (!out.company.name && inc.company.name) out.company = inc.company;
   if (!out.catalog.length && inc.catalog.length) { out.catalog = inc.catalog; out.catalogName = inc.catalogName; }
   if (!out.signature && inc.signature) out.signature = inc.signature;
@@ -462,9 +507,10 @@ function viewAuswertung() {
   const byCust = new Map(); for (const i of inv) byCust.set(i.buyer.name, (byCust.get(i.buyer.name) || 0) + sign(i) * C.totals(i).net);
   const top = [...byCust.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
   const open = data.invoices.filter(i => !i.offer && !i.receipt && !i.credit && C.payState(i) < 2), openSum = open.reduce((a, i) => a + C.openAmount(i), 0);
+  const ex = data.expenses.filter(e => (e.date || "").startsWith(ayear)), exNet = ex.reduce((a, e) => a + (+e.net || 0), 0), exTax = ex.reduce((a, e) => a + (+e.tax || 0), 0), exGross = ex.reduce((a, e) => a + (+e.gross || 0), 0);
   const MN = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"], f = C.money;
   app().innerHTML = `<h2>Auswertung</h2><div class="row"><select id="ay" style="max-width:140px">${years.map(y => `<option ${y === ayear ? "selected" : ""}>${y}</option>`).join("")}</select><span class="sp"></span><button class="sec" id="csv">Belege als CSV (für den Steuerberater)</button></div>
-   <div class="stats" style="margin:10px 0"><div class="stat"><span class="dim">Umsatz netto ${ayear}</span><b>${f(tot.net)} €</b></div><div class="stat"><span class="dim">Umsatzsteuer ${ayear}</span><b>${f(tot.tax)} €</b></div><div class="stat"><span class="dim">Brutto ${ayear}</span><b>${f(tot.gross)} €</b></div><div class="stat"><span class="dim">Noch offen (alle Jahre)</span><b>${f(openSum)} €</b><span class="dim">${open.length} Rechnung(en)</span></div></div>
+   <div class="stats" style="margin:10px 0"><div class="stat"><span class="dim">Umsatz netto ${ayear}</span><b>${f(tot.net)} €</b></div><div class="stat"><span class="dim">Umsatzsteuer ${ayear}</span><b>${f(tot.tax)} €</b></div><div class="stat"><span class="dim">Brutto ${ayear}</span><b>${f(tot.gross)} €</b></div><div class="stat"><span class="dim">Eingangsrechnungen ${ayear} (netto)</span><b>${f(exNet)} €</b><span class="dim">Vorsteuer ${f(exTax)} € · ${ex.length} Beleg(e)</span></div><div class="stat"><span class="dim">Umsatz minus Ausgaben (netto)</span><b>${f(tot.net - exNet)} €</b><span class="dim">nur Übersicht</span></div><div class="stat"><span class="dim">Noch offen (alle Jahre)</span><b>${f(openSum)} €</b><span class="dim">${open.length} Rechnung(en)</span></div></div>
    <div class="card" style="padding:4px 12px;overflow:auto"><table><thead><tr><th>Monat</th><th class="r">Belege</th>${rates.map(r => `<th class="r">Netto ${r} %</th><th class="r">USt ${r} %</th>`).join("")}<th class="r">Netto</th><th class="r">Brutto</th></tr></thead><tbody>
    ${months.map((m, k) => `<tr><td>${MN[k]}</td><td class="r">${m.n || ""}</td>${rates.map(r => `<td class="r">${m.rates[r] ? f(m.rates[r].net) : ""}</td><td class="r">${m.rates[r] ? f(m.rates[r].tax) : ""}</td>`).join("")}<td class="r">${m.n ? f(m.net) : ""}</td><td class="r">${m.n ? f(m.gross) : ""}</td></tr>`).join("")}
    <tr><th>Summe</th><th class="r">${tot.n}</th>${rates.map(r => `<th class="r">${f(months.reduce((a, m) => a + (m.rates[r]?.net || 0), 0))}</th><th class="r">${f(months.reduce((a, m) => a + (m.rates[r]?.tax || 0), 0))}</th>`).join("")}<th class="r">${f(tot.net)}</th><th class="r">${f(tot.gross)}</th></tr></tbody></table></div>
@@ -578,15 +624,31 @@ function viewSettings() {
   <div class="card"><h3 style="margin-top:0">Fahrzeuge und Bezugsobjekte</h3><p class="dim">Was betrifft deine Rechnungen? Die gewählten Arten erscheinen in der Kundenakte und im Beleg und werden auf Rechnung und PDF vermerkt.</p>
    ${chk("vehicleMode", "Fahrzeuge (Kennzeichen, FIN, HSN/TSN, TÜV)")}${OB.OBJ_TYPES.map(t => `<label class="chk"><input type="checkbox" data-ot="${t.id}" ${data.objTypes.includes(t.id) ? "checked" : ""}>${esc(t.label)}</label>`).join("")}</div>
   <div class="card"><h3 style="margin-top:0">Sicherungsordner</h3>${folderCard()}</div>
-  <div class="card"><h3 style="margin-top:0">Sicherung als Datei</h3><p class="dim">Das Format ist dasselbe wie die Sicherungsdatei <b>E-Rechnung-Daten.json</b> der Android-App. Du kannst die Datei dort einlesen und umgekehrt.</p>
-   <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="mg">Mit Sicherung zusammenführen …</button><button class="sec" id="im">Sicherung einlesen (ersetzt alles) …</button><input type="file" id="imf" accept=".json,.erbackup,application/json,application/octet-stream" style="display:none"></div>
-   <p class="dim" style="font-size:13px">Beim Einlesen werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
+  <div class="card"><h3 style="margin-top:0">Austausch mit dem Handy (ohne Datenverlust)</h3>
+   <ol style="margin:4px 0 8px 18px"><li><b>Handy → PC:</b> In der App „Sicherung senden“ (z. B. per Telegram), am PC hier <b>„Vom Handy zusammenführen“</b> wählen. Es wird nichts ersetzt, beide Stände werden gemischt.</li>
+   <li><b>PC → Handy:</b> Hier <b>„Für das Handy erstellen“</b>, die Datei per Telegram aufs Handy schicken und in der App unter <b>Wiederherstellen</b> öffnen (Passwort wie beim Erstellen).</li></ol>
+   <p class="dim" style="font-size:13px">Wichtig: Immer erst Handy → PC, dann PC → Handy. So steckt in der Datei für das Handy beides. Löschungen werden nicht abgeglichen: ein hier gelöschter Beleg kommt vom Handy wieder.</p>
+   <div class="row"><button id="mg">Vom Handy zusammenführen …</button><button class="sec" id="mk">Für das Handy erstellen (.erbackup)</button></div>
+   <h4 style="margin:14px 0 4px">Weitere Möglichkeiten</h4><p class="dim" style="font-size:13px">Das Format der JSON-Datei ist dasselbe wie <b>E-Rechnung-Daten.json</b> der App.</p>
+   <div class="row"><button class="sec" id="ex">Sicherung als JSON herunterladen</button><button class="sec" id="im">Sicherung einlesen (ersetzt alles) …</button><input type="file" id="imf" accept=".json,.erbackup,application/json,application/octet-stream" style="display:none"></div>
+   <p class="dim" style="font-size:13px">Beim Einlesen mit „ersetzt alles“ werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
   wire(app(), data, null); attachLetterScan($("#firmcard"), data.company, () => { persistNow(); viewSettings(); }, []);
   app().querySelectorAll("[data-ot]").forEach(cb => cb.onchange = () => { const id = cb.dataset.ot; data.objTypes = data.objTypes.filter(x => x !== id); if (cb.checked) data.objTypes.push(id); data.objTypesInit = true; persist(); });
   // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
   bindFolderCard();
   $("#ex").onclick = () => { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
+  $("#mk").onclick = async () => {
+    const pw = prompt("Passwort für die Sicherung wählen (wie in der App, z. B. deine 6-stellige Zahl). Dieses Passwort brauchst du beim Wiederherstellen in der App."); if (!pw) return;
+    if (prompt("Passwort zur Kontrolle nochmal eingeben:") !== pw) return toast("Die Passwörter stimmen nicht überein.");
+    try {
+      await persistNow(); const enc = new TextEncoder(), files = { "daten.json": enc.encode(S.exportJson(data)), "info.txt": enc.encode("E-Rechnung Sicherung (Web)\nErstellt " + Date.now()) };
+      const lg = logo(); if (lg.startsWith("data:")) { const bin = atob(lg.split(",")[1]); files["logo.jpg"] = Uint8Array.from(bin, c => c.charCodeAt(0)); }
+      const out = await ER.encryptErBackup(ER.zipStore(files), pw);
+      S.download(`E-Rechnung-Sicherung-${C.today()}.erbackup`, "application/octet-stream", new Blob([out], { type: "application/octet-stream" }));
+      toast("Datei erstellt. Schick sie aufs Handy und öffne sie in der App unter „Wiederherstellen“.");
+    } catch (e) { toast("Fehler: " + e.message); }
+  };
   let mergeMode = false;
   $("#im").onclick = () => { mergeMode = false; $("#imf").click(); };
   $("#mg").onclick = () => { mergeMode = true; $("#imf").click(); };
@@ -600,7 +662,7 @@ function viewSettings() {
           const pw = prompt((t === 1 ? "Das ist eine verschlüsselte Sicherung der App (.erbackup).\nBitte das Passwort eingeben, das du in der App für die Sicherung festgelegt hast." : `Passwort falsch (Versuch ${t - 1} von 3). Bitte nochmal eingeben.\nGroß- und Kleinschreibung zählt, Leerzeichen am Ende auch.`)); if (pw === null) return;
           plain = await ER.decryptErBackup(buf, pw);
         }
-        if (!plain) return toast("Passwort dreimal falsch oder die Datei ist beschädigt. Tipp: Die Sicherung kann in der App unter dem Passwort geöffnet werden, das dort bei „Sicherung“ gespeichert ist.");
+        if (!plain) return toast(`Passwort dreimal falsch oder die Datei ist beschädigt (Datei „${f.name}“, ${buf.length} Bytes, Kopf ${[...buf.slice(0, 5)].map(b => b.toString(16).padStart(2, "0")).join("")}, erwartet 4552424b01). Tipp: Die Sicherung kann in der App unter dem Passwort geöffnet werden, das dort bei „Sicherung“ gespeichert ist.`);
         const files = await ER.unzip(plain); if (!files["daten.json"]) return toast("In der Sicherung " + f.name + " fehlt die Datei daten.json (enthalten: " + Object.keys(files).join(", ") + ").");
         d = S.importJson(new TextDecoder().decode(files["daten.json"]));
         if (files["logo.jpg"]) { let bin = ""; for (const c of files["logo.jpg"]) bin += String.fromCharCode(c); logoData = "data:image/jpeg;base64," + btoa(bin); }
