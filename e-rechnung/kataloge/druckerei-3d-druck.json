@@ -1,0 +1,1376 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Druckerei und 3D-Druck",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Bücher, Zeitungen und Zeitschriften können mit 7 % besteuert sein, übrige Druckleistungen mit 19 %. Bitte je Position mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Drucker / Mediengestalter Druck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Druckvorstufe / Reinzeichnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Weiterverarbeitung / Buchbinder (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Maschinenbediener Digitaldruck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Maschinenbediener Offsetdruck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "3D-Konstrukteur / CAD-Entwickler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "3D-Scanner / Reverse Engineering (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "3D-Drucktechniker / Druckoperator (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Nachbearbeitung / Finish (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Prototypenbau / Modellbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratung / Projektplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Express / Eilauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Versand / Verpackung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Lieferung Express (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Abholung Kunde (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Druckplatten / Rüstkosten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Farbmuster / Proof (je Entwurf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Prüfdruck / Andruck (je Entwurf)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Lagerung Druckerzeugnisse (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Fahrtkosten je km",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Flyer A6 4/0 (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Flyer A5 4/4 (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Flyer A4 4/4 (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Visitenkarten Standard (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Visitenkarten Veredelung (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Briefbogen / Geschäftsbrief (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Postkarten (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Einladungskarten (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Plakate DIN A3 (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Plakate DIN A2 (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Plakate DIN A1 (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Plakate DIN A0 (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Broschüre geheftet (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Broschüre klebegebunden (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Katalog Digitaldruck (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Menükarten / Speisekarten (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Aufkleber / Etiketten (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Aufkleber Rolle (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Banner / Plane Digitaldruck (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Roll-up Druck (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Kalender Wand (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Hochzeitszeitung / Festschrift (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Fotobuch / Fotodruck (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Fotoabzug / Leinwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Kopien / Scans S/W (je Seite)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Kopien / Scans Farbe (je Seite)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Digitaldruck und Kleinauflage",
+   "text": "Skripte / Dissertationen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Flyer 10.000 Stück (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Prospekt 10.000 Stück (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Broschüre Großauflage (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Katalog Großauflage (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Zeitung / Beilage (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Plakate Großauflage (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Verpackung Faltschachtel (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Etikett Großauflage (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Briefumschläge bedruckt (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Mappen / Präsentationsmappen (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Bücher Kleinauflage (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Bücher Offset (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Kalender Großauflage (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Formulardruck / Durchschreibesätze (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Haftnotizen / Notizblöcke (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Veredelung UV-Lack (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Veredelung Prägung / Heißfolie (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Veredelung Laminierung (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Papier Spezial / Naturpapier (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Offsetdruck und Großauflage",
+   "text": "Buchbinder Fadenheftung (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Falzen (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Schneiden / Zuschnitt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Heften / Klammerheftung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Binden Klebebindung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Binden Ringbindung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Binden Fadenheftung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Lochen / Bohren (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Laminieren (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Kaschieren auf Hartschaum (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Prägung / Heißfolie (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Stanzen / Konturschnitt (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Eckenrundung (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Perforation (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Nummerierung (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Einschweißen / Verpacken (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Kommissionieren / Konfektionieren (je 100 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Konfektionieren Mailings (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Adressierung / Versand (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Weiterverarbeitung und Veredelung",
+   "text": "Falzflyer / Wickelfalz (je 1000 Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck FDM PLA (je Gramm)",
+   "einheit": "GRM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck FDM PETG (je Gramm)",
+   "einheit": "GRM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck FDM ABS / ASA (je Gramm)",
+   "einheit": "GRM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck FDM TPU flexibel (je Gramm)",
+   "einheit": "GRM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Resin / SLA (je cm³)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Resin Standard (je cm³)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck SLS Nylon (je cm³)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Metall (je cm³)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Stunde Maschinenzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck kleine Teile bis 50 g (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck mittlere Teile bis 200 g (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck große Teile über 200 g (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Kleinserie 10 Teile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Serienfertigung (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Prototyp (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Funktionsmuster (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Architekturmodell (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Figuren / Miniaturen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Ersatzteil (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Druck Ersatzteil nach Scan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Scan Objekt klein (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Scan Objekt groß (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Scan Person / Büste (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Modell erstellen einfach (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Modell erstellen komplex (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "CAD-Konstruktion (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Reverse Engineering (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Datenaufbereitung / STL-Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Slicing / Druckvorbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Support-Entfernung / Nachbearbeitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Schleifen / Glätten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Lackieren / Grundieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Dampfglätten / Nachbehandlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Montage / Zusammenbau (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Farbdruck Mehrfarb-3D (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Materialzuschlag Spezialfilament (je Gramm)",
+   "einheit": "GRM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Express-Druck innerhalb 24 Stunden (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Beratung 3D-Druck / Machbarkeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Produktdesign (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Technische Zeichnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Skizze / Konzept (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Konstruktion nach Vorgabe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Verpackungsdesign (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Gussform (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Prototyp Pauschale (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Cosplay / Requisite (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Gehäuse / Elektronik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Entwurf Schmuck / Accessoires (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Modell Prototyp aus Holz / Kunststoff (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Modell Architektur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Modell Maßstab (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Werkzeugbau / Gussform (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Silikonform / Vakuumguss (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Kleinserie Vakuumguss (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Patentzeichnung / Skizze (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "300 Entwurf, Design und Modellbau",
+   "text": "Dokumentation Konstruktion (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Filament PLA (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Filament PETG (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Filament ABS (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Filament TPU (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Resin Standard (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Resin Spezial (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Papier Standard (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Papier Spezial / Naturpapier (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Karton / Pappe (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Folie / Aufkleber Material (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Farbe / Toner (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Rahmen / Passepartout (Stück)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Verpackungsmaterial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Druckplatten (je Satz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Material und Zubehör",
+   "text": "Zubehör / Kleinteile (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Haftung / Datenanlieferung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Urheberrecht Vorlagen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Steuerhinweis: Druckerzeugnisse z. T. 7 % (Bücher, Zeitschriften) (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  }
+ ]
+}
