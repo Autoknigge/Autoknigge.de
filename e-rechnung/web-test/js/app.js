@@ -17,10 +17,25 @@ const logo = () => localStorage.getItem("erechnung-web-logo") || "";
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = "none", 2600); }
 let saveTimer, folder = null, folderOk = false, folderMsg = "";
 const FILE = "E-Rechnung-Daten.json";
+let lastFolderText = "", folderConflict = false;
+const hhmm = () => new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+async function folderText() { try { return await F.read(folder, FILE); } catch (e) { return ""; } }
+/** Schreibt nur, wenn im Ordner nichts Fremdes (z. B. vom Handy) liegt; sonst erst abgleichen, damit nichts überschrieben wird. */
 async function writeFolder() {
   if (!folder || !folderOk) return false;
-  try { await F.write(folder, FILE, S.exportJson(data)); folderMsg = "In Ordner „" + folder.name + "“ gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }); return true; }
-  catch (e) { folderOk = false; folderMsg = "⚠ Ordner nicht beschreibbar"; return false; }
+  try {
+    const cur = await folderText();
+    if (cur && cur !== lastFolderText) { folderConflict = true; folderMsg = "⚠ Im Ordner liegen Änderungen vom Handy – bitte unter Einstellungen „Abgleichen“ tippen"; return false; }
+    const txt = S.exportJson(data); await F.write(folder, FILE, txt); lastFolderText = txt; folderConflict = false;
+    folderMsg = "In Ordner „" + folder.name + "“ gespeichert " + hhmm(); return true;
+  } catch (e) { folderOk = false; folderMsg = "⚠ Ordner nicht beschreibbar"; return false; }
+}
+/** Datei im Ordner mit den Daten hier zusammenführen und das Ergebnis zurückschreiben. Liefert die Zusammenfassung. */
+async function syncFolder() {
+  const cur = await folderText(); let r = { newInv: 0, newCust: 0, changedInv: 0, changedCust: 0 };
+  if (cur) { const m = mergeData(data, S.importJson(cur)); data = m.data; r = m; }
+  S.save(data); const txt = S.exportJson(data); await F.write(folder, FILE, txt); lastFolderText = txt; folderConflict = false;
+  folderMsg = "Abgeglichen mit Ordner „" + folder.name + "“ um " + hhmm(); status(true); return r;
 }
 function status(ok) { $("#saved").textContent = !ok ? "⚠ Speichern im Browser fehlgeschlagen – bitte Sicherung herunterladen!" : folderMsg || ("Im Browser gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })); }
 function persist() { clearTimeout(saveTimer); saveTimer = setTimeout(async () => { const ok = S.save(data); await writeFolder(); status(ok); }, 300); }
@@ -28,7 +43,7 @@ async function persistNow() { clearTimeout(saveTimer); const ok = S.save(data); 
 async function initFolder() {
   if (!F.supported()) return;
   folder = await F.getHandle(); folderOk = !!folder && await F.hasPermission(folder, false);
-  if (folderOk) { folderMsg = "Sicherungsordner: " + folder.name; status(true); }
+  if (folderOk) { folderMsg = "Sicherungsordner: " + folder.name; status(true); try { await syncFolder(); } catch (e) { folderMsg = "⚠ Abgleich mit dem Ordner fehlgeschlagen: " + e.message; status(true); } }
 }
 
 // ---- Bindung von Eingabefeldern an Objekte: data-b="pfad" data-t="num|bool" ----
@@ -493,12 +508,13 @@ function folderCard() {
    <li>Stelle im Browser ein, dass er beim Herunterladen nach dem Speicherort fragt (oder den Ordner als Download-Ordner festlegt).</li>
    <li>Lade regelmäßig, am besten nach jeder Arbeitssitzung, unten die Sicherung herunter und speichere sie in diesem Ordner.</li></ol>
    <p class="dim">Mit Chrome oder Edge am PC geht es automatisch.</p>`;
-  return `<p class="dim">Wähle einmal einen Ordner auf deinem Rechner. Die Seite schreibt dann bei jeder Änderung die Datei <b>E-Rechnung-Daten.json</b> hinein.<br>
+  return `<p class="dim"><b>Abgleich mit dem Handy:</b> Wählt die App denselben Ordner (z. B. in Google Drive, OneDrive oder Nextcloud) und du hier den synchronisierten Ordner am PC, dann gleichen beide ihre Daten über die Datei ab. Beim Öffnen der Seite und beim Zurückkehren zum Tab wird automatisch zusammengeführt. Nichts wird dabei gelöscht; ein hier gelöschter Beleg kann deshalb vom Handy wieder auftauchen.</p>
+   <p class="dim">Wähle einmal einen Ordner auf deinem Rechner. Die Seite schreibt dann bei jeder Änderung die Datei <b>E-Rechnung-Daten.json</b> hinein.<br>
    Chrome erlaubt nicht den Ordner „Dokumente“ selbst, aber einen Unterordner: lege z. B. <b>Dokumente/E-Rechnung</b> an und wähle den.</p>
    <p>${folder ? `Aktueller Ordner: <b>${esc(folder.name)}</b> – ${folderOk ? `<span class="ok">aktiv</span>` : `<span class="warn">Zugriff muss erlaubt werden</span>`}` : "Noch kein Ordner gewählt."}</p>
    <div class="row"><button id="fpick">${folder ? "Anderen Ordner wählen …" : "Ordner wählen …"}</button>
    ${folder && !folderOk ? `<button class="sec" id="fperm">Zugriff erlauben</button>` : ""}
-   ${folder && folderOk ? `<button class="sec" id="fnow">Jetzt speichern</button><button class="sec" id="fread">Aus dem Ordner einlesen</button>` : ""}
+   ${folder && folderOk ? `<button class="sec" id="fnow">Jetzt speichern</button><button class="sec" id="fsync">Abgleichen</button><button class="sec" id="fread">Aus dem Ordner einlesen (ersetzt)</button>` : ""}
    ${folder ? `<button class="danger small" id="fdel">Ordner vergessen</button>` : ""}</div><p id="fmsg" class="dim"></p>`;
 }
 function bindFolderCard() {
@@ -507,7 +523,8 @@ function bindFolderCard() {
   $("#fpick").onclick = async () => { try { const h = await F.pick(); folder = h; folderOk = await F.hasPermission(h, true); if (folderOk) { await writeFolder(); status(true); toast("Sicherungsordner gewählt"); } viewSettings(); } catch (e) { if (e.name !== "AbortError") msg(e.name === "SecurityError" ? "Diesen Ordner erlaubt der Browser nicht (z. B. „Dokumente“ selbst). Lege einen Unterordner an, z. B. „E-Rechnung“, und wähle den." : "Fehler: " + e.message); } };
   const fp = $("#fperm"); if (fp) fp.onclick = async () => { folderOk = await F.hasPermission(folder, true); if (folderOk) await writeFolder(); status(true); viewSettings(); };
   const fn = $("#fnow"); if (fn) fn.onclick = async () => { await persistNow(); toast(folderOk ? "Im Ordner gespeichert" : "Ordner nicht beschreibbar"); };
-  const fr = $("#fread"); if (fr) fr.onclick = async () => { try { const d = S.importJson(await F.read(folder, FILE)); if (!confirm(`Aus dem Ordner einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die Daten hier werden ersetzt.`)) return; data = d; await persistNow(); toast("Eingelesen"); viewSettings(); } catch (e) { msg("Keine lesbare Datei im Ordner: " + e.message); } };
+  const fs = $("#fsync"); if (fs) fs.onclick = async () => { try { const r = await syncFolder(); toast(`Abgeglichen: ${r.newInv} Belege und ${r.newCust} Kunden neu, ${r.changedInv + r.changedCust} aktualisiert`); viewSettings(); } catch (e) { toast("Fehler beim Abgleich: " + e.message); } };
+  const fr = $("#fread"); if (fr) fr.onclick = async () => { try { const txt0 = await F.read(folder, FILE); const d = S.importJson(txt0); if (!confirm(`Aus dem Ordner einlesen? Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden. Die Daten hier werden ersetzt.`)) return; data = d; lastFolderText = txt0; await persistNow(); toast("Eingelesen"); viewSettings(); } catch (e) { msg("Keine lesbare Datei im Ordner: " + e.message); } };
   const fd = $("#fdel"); if (fd) fd.onclick = async () => { await F.forget(); folder = null; folderOk = false; folderMsg = ""; status(true); viewSettings(); };
 }
 function viewSettings() {
@@ -565,4 +582,9 @@ function viewSettings() {
 }
 
 window.addEventListener("beforeunload", () => S.save(data));
+// Beim Zurückkehren zum Tab (z. B. nach der Arbeit am Handy) automatisch abgleichen, aber nie mitten in einer Eingabe
+window.addEventListener("focus", async () => {
+  if (!folder || !folderOk || !/^#?(start|belege|mahnwesen|auswertung|kunden|katalog)?$/.test(location.hash)) return;
+  try { const cur = await folderText(); if (cur && cur !== lastFolderText) { const r = await syncFolder(); if (r.newInv + r.newCust + r.changedInv + r.changedCust) { toast("Änderungen aus dem Ordner übernommen"); route(); } } } catch (e) {}
+});
 initFolder().then(route);
