@@ -1,0 +1,1192 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Hausverwaltung für Wohnungseigentümergemeinschaften (WEG)",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Die Vergütung des WEG-Verwalters richtet sich nach dem Verwaltervertrag. Verwalterleistungen sind umsatzsteuerpflichtig (19 %). Bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "WEG-Verwalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Immobilienkaufmann / Sachbearbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Buchhalter WEG (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Technischer Verwalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Objektbetreuer / Hausmeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Protokollführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Eigentümerversammlung Saalmiete (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Porto / Versand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kopien / Druck (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Schlüsselhinterlegung / Tresor (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung WEG je Einheit (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung WEG je Einheit (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung Garage / Stellplatz (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung Gewerbeeinheit (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung Grundpauschale (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung Sondereigentum (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung Mietverwaltung kombiniert (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltervergütung Stundensatz Sonderleistung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Wirtschaftsplan erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Wirtschaftsplan Aktualisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Jahresabrechnung erstellen (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Jahresabrechnung Einzelabrechnung (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Jahresabrechnung Gesamtabrechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Jahresabrechnung Vermögensbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Jahresabrechnung Rechnungslegung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Hausgeld Einzug / Lastschrift (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Hausgeld Mahnwesen (je Mahnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Hausgeld Rückstände / Rechtsanwalt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Hausgeld Zwangsverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Instandhaltungsrücklage verwalten (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Instandhaltungsrücklage Anlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Rücklage Sonderumlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Buchhaltung WEG Konto führen (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Buchhaltung WEG Belege prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Buchhaltung WEG Bankabgleich (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Buchhaltung WEG Kostenverteilung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Heizkostenabrechnung koordinieren (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Betriebskostenabrechnung für Vermieter (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Betriebskostenabrechnung Umlageschlüssel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltungsbeirat Zusammenarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verwaltungsbeirat Prüfung Abrechnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Beschluss-Sammlung führen (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Beschluss-Sammlung Aktualisierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Eigentümerliste / Stammdaten (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Eigentümerwechsel Bearbeitung (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Eigentümerwechsel Verwalterzustimmung (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Eigentümerwechsel Grundbuch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Eigentümerwechsel Zählerstand Übergabe (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Auskunft an Käufer / Bank (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Verkaufsunterlagen / Verwalterbescheinigung (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Verwaltung und laufende Leistungen",
+   "text": "Bescheinigung § 35a EStG (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Vorbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Einladung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Durchführung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Durchführung Abend (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Protokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Online (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Hybrid (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Umlaufbeschluss (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung außerordentlich (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Vollmacht prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Stimmrecht / Teilnehmerliste (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Abstimmung / Auszählung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Beschlussvorlagen (je Vorlage)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Nachbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Eigentümerversammlung Anfechtung / Beschlussanfechtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Verwaltervertrag Verhandlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Verwalterwahl Vorbereitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Verwalterwechsel Übergabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Hausordnung erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Hausordnung Änderung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Gemeinschaftsordnung prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Teilungserklärung prüfen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Teilungserklärung Änderung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "WEG-Reform Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Rechtliche Beratung / Rechtsanwalt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Mediation / Streitschlichtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Gerichtstermin / Beschlussklage (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Sonderumlage Vorbereitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltungsplan / Sanierungsfahrplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Angebote einholen (je Maßnahme)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Auftragsvergabe (je Maßnahme)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Baubegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Abnahme (je Maßnahme)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Gewährleistung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Fördermittel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Instandhaltung Energieberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Modernisierung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Modernisierung Beschlussvorlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Modernisierung Wärmepumpe / Heizung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Modernisierung PV-Anlage Dach (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Eigentümerversammlung und Beschlüsse",
+   "text": "Modernisierung Wallbox Gemeinschaft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Objektbegehung / Hausbegehung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Objektbegehung Protokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Hausmeister Dienstleister Steuerung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Hausmeister Reinigung Treppenhaus (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Hausmeister Winterdienst (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Hausmeister Gartenpflege (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Hausmeister Kleinreparaturen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge verwalten (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge Heizung (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge Aufzug (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge Rauchmelder (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge Dachrinne / Dach (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge Legionellenprüfung (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Wartungsverträge Gerüst / Brandschutz (je Vertrag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Versicherungen Gebäude (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Versicherungen Haftpflicht (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Versicherungen Leitungswasser (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Versicherungen Schadenmeldung (je Schaden)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Versicherungen Schadenbearbeitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Versicherungen Vergleich / Neuausschreibung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Notdienst 24 h Verwalter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Notdienst Wasserschaden (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Notdienst Heizungsausfall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Notdienst Zuschlag Nacht (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Notdienst Zuschlag Sonn- und Feiertag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Verkehrssicherungspflicht Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Trinkwasserverordnung Prüfung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Schornsteinfeger / Abgasmessung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Brandschutzbegehung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Digitale Verwaltung Eigentümerportal (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Digitale Verwaltung Portal Einrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Digitale Verwaltung Abstimmung online (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Digitale Verwaltung Dokumentenarchiv (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Digitale Verwaltung Datenschutz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Mietverwaltung Sondereigentum (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Mietverwaltung Neuvermietung (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Mietverwaltung Kaution verwalten (je Einheit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Mietverwaltung Mieterwechsel (je Fall)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Bauabnahme gemeinschaftliches Eigentum (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Technische Verwaltung, Versicherung und Hausmeister",
+   "text": "Gutachter / Sachverständiger beauftragen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Verwaltergebühren nach Verwaltervertrag (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  }
+ ]
+}

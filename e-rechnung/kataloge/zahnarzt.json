@@ -1,0 +1,912 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Zahnarzt und Zahnheilkunde",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Zahnärztliche Heilbehandlungen sind nach § 4 Nr. 14 UStG umsatzsteuerfrei (0 %). Bei Zahnersatz und Materialien aus dem Eigenlabor kann Umsatzsteuer anfallen. Abrechnung nach GOZ/BEMA. Bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zahnarzt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zahnärztin / Oralchirurg (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zahnmedizinische Fachangestellte (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Prophylaxe-Assistentin / ZMP (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Dentalhygienikerin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Anästhesist / Sedierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Behandlungsraum / Material (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Röntgen / Strahlenschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zahntechnik Fremdlabor (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Praxislabor Material (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Edelmetall / Legierung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Befunderhebung / Beratung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Eingehende Untersuchung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Kontrolluntersuchung halbjährlich (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Professionelle Zahnreinigung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Professionelle Zahnreinigung Kinder (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe-Set Erwachsene (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Fluoridierung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Fissurenversiegelung (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Zahnsteinentfernung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Mundhygieneberatung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Bleaching Home (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Bleaching Office (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Prophylaxe Aufbissschiene (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Röntgen Einzelbild (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Röntgen Panoramaschichtaufnahme (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Röntgen DVT / 3D (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Kunststoff einflächig (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Kunststoff mehrflächig (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Kunststoff Frontzahn (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Zement / Provisorium (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Keramikinlay (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Goldinlay (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Füllung Amalgam Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Wurzelbehandlung einwurzelig (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Wurzelbehandlung mehrwurzelig (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Wurzelbehandlung Revision (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Wurzelbehandlung mikroskopisch (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Wurzelfüllung (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Wurzelspitzenresektion (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Parodontitisbehandlung PAR (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Parodontitisbehandlung Taschenreinigung (je Quadrant)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Parodontitisbehandlung Chirurgie (je Quadrant)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Parodontitisbehandlung Nachsorge (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Kinderzahnheilkunde Behandlung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Kinderzahnheilkunde Kronen / Füllung (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Angstpatienten Beratung (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Sedierung / Lachgas (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Narkose / ITN (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Schmerzbehandlung / Notdienst (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Prophylaxe, Untersuchung und Füllungen",
+   "text": "Notdienst Nacht / Wochenende (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "140"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Krone Metall / Vollguss (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Krone Verblend (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Krone Vollkeramik (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Krone Zirkon (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Krone Provisorium (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Brücke 3-gliedrig (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Brücke Adhäsiv / Marylandbrücke (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Brücke Vollkeramik (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Teilprothese Kunststoff (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Teilprothese Modellguss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Teilprothese Klammer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Teilprothese Teleskop (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Vollprothese Oberkiefer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Vollprothese Unterkiefer (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Prothese Unterfütterung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Prothese Reparatur (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Prothese Erweiterung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Beratung / Planung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Einzelzahn (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Sofortimplantat (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Knochenaufbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Sinuslift (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Abutment / Aufbau (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Krone auf Implantat (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat All-on-4 / 4 Implantate (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Navigation / Bohrschablone (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Implantat Prophylaxe (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Veneers Keramik (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Veneers Komposit (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Zahnentfernung einfach (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Zahnentfernung operativ (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Zahnentfernung Weisheitszahn (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Zahnfleischkorrektur / Gingivektomie (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Knochenaufbau / Augmentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Frenektomie / Lippenbändchen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Aufbissschiene / Knirscherschiene (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "CMD-Therapie / Kiefergelenk (je Sitzung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Kieferorthopädie Hinweis (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Zahnspange Erwachsene transparent (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Zahnschmuck / Twinkle (je Zahn)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Kostenvoranschlag / Heil- und Kostenplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Privatleistung / GOZ-Faktor 2,3 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Privatleistung / GOZ-Faktor 3,5 (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "193"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Eigenanteil / Zuzahlung Kasse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "194"
+  },
+  {
+   "kat": "150 Zahnersatz, Implantate und Chirurgie",
+   "text": "Festzuschuss Kasse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "195"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Hinweis: Heilbehandlung nach § 4 Nr. 14 UStG umsatzsteuerfrei (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Sonstiges",
+   "text": "Hinweis: Zahnersatz Eigenlabor Anteil 19 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "210"
+  }
+ ]
+}
