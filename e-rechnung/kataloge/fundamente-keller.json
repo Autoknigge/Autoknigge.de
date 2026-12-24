@@ -1,0 +1,2424 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Fundamente, Keller und Erdarbeiten",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Bei Bauleistungen an andere Bauunternehmer kann die Steuerschuldnerschaft des Leistungsempfängers (§ 13b UStG) gelten und Bauabzugsteuer anfallen. Statik, Bewehrungsabnahme und Bauleitung sind Sache der zuständigen Fachleute. Bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Polier / Bauleiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Maurermeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Maurer / Facharbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Betonbauer / Schaler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Eisenflechter / Bewehrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bauhelfer / Hilfsarbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kranführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Baggerfahrer / Maschinist (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Vermesser / Absteckung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Statik / Bauingenieur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Putzer / Verputzer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Frost",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustelleneinrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustellencontainer / Bauwagen (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustrom / Bauwasser (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustellen-WC / Sanitär (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Kran Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Autokran mit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Turmdrehkran (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Bauaufzug / Materialaufzug (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Betonpumpe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Betonpumpe Anfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Container Entsorgung Bauschutt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Container Entsorgung Boden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "064"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustellenabsperrung / Bauzaun (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "065"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Gerüst Stellung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "066"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustelle reinigen / Endreinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "067"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Winterbau / Frostschutz (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "068"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Winterbau Beheizung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "069"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "070"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Oberboden abtragen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Oberboden lagern / wieder andecken (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube ausheben bis 1,25 m (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube ausheben 1,25 bis 2,50 m (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube ausheben über 2,50 m (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube mit Verbau / Spundwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube Böschung herstellen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube Wasserhaltung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube Wasserhaltung Pumpe (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube Sohle verdichten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Baugrube Sohle planieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Gräben ausheben (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Gräben für Leitungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Gräben für Fundamente (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Arbeitsraum verfüllen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Hinterfüllung Verfüllung lagenweise (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verfüllen mit Kies / Schotter (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verfüllen mit Boden Eigenmaterial (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodenaustausch (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodenaustausch mit Geotextil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Frostschutzschicht einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Schotter-Tragschicht einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Kiespolster unter Bodenplatte (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verdichten mit Rüttelplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verdichten mit Walze (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verdichten mit Stampfer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verdichtungsprüfung / Plattendruck (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Verdichtungskontrolle Proctor (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Planum herstellen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Feinplanum herstellen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodengutachten / Baugrundgutachten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodenaushub abfahren (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodenaushub Deponie Klasse 0 (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodenaushub Deponie Klasse 1 und höher (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bodenaushub belastet entsorgen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Fels lösen / Meißeln (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Kampfmittelsondierung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Absteckung / Schnurgerüst (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Höhenaufnahme / Nivellieren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Grundstücksvermessung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Bagger mit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Minibagger mit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Radlader / Lader (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Dumper / Transport (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "100 Erdarbeiten, Baugrube und Verdichten",
+   "text": "Lkw mit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament Aushub (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament betonieren unbewehrt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament betonieren bewehrt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament Schalung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament C25/30 (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Punktfundament Aushub (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Punktfundament betonieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Punktfundament Köcherfundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Einzelfundament bewehrt (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Stützenfundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte / Bodenplatte unbewehrt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte / Bodenplatte bewehrt d=20 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte / Bodenplatte bewehrt d=25 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte / Bodenplatte bewehrt d=30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte WU-Beton / weiße Wanne (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte mit Fußbodenheizung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamentplatte mit Frostschürze (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Frostschürze betonieren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Frostschürze Schalung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Sauberkeitsschicht (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Folie / Trennlage (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Dämmung unter Platte XPS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Randdämmung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Erdung / Fundamenterder (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Rohrdurchführungen / Leerrohre (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Schalung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Abstellen / Arbeitsfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte glätten / Flügelglätter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte Oberfläche Besenstrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte nachbehandeln / Feuchthalten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Pfahlgründung / Bohrpfahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Pfahlgründung Rammpfahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Pfahlgründung Mikropfahl (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Pfahlkopfbalken / Gründungsbalken (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament Garage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament Carport (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Streifenfundament Anbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Nebengebäude / Gartenhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Mauer / Stützmauer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Zaun / Sichtschutz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Maschine / Anlage (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Solar / Freifläche (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Silo / Behälter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Silo Rundplatte (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Rohrbrücke / Stütze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Unterfangung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Unterfangung Nachbargebäude (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament sanieren / verstärken (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundament Injektion / Verfestigung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bewehrungskorb Fundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Fundamenterder einbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "150 Fundamente und Gründung",
+   "text": "Bodenplatte schneiden / Aussparung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Beton 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Beton 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand WU-Beton 25 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand WU-Beton 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Mauerwerk Hochlochziegel 36,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Mauerwerk Kalksandstein 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Mauerwerk Betonstein 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Mauerwerk Liapor / Bimsstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Schalung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Schalung beidseitig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Bewehrung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Fugenband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Dichtschlämme (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Bitumendickbeschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Bitumenbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Dämmung XPS Perimeter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Noppenbahn / Dränagebahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Dränage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Sockelabdichtung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Lichtschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Kellerfenster einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Durchbruch / Wanddurchführung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Kernbohrung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerwand Kelleraußentreppe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellertreppe betonieren (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Ortbeton d=20 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Ortbeton d=25 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Filigrandecke / Elementdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Betonfertigteil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Stahlsteindecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Schalung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Unterstützung / Stützen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Bewehrung (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerdecke Dämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerboden Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerboden Beton glätten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerboden Beschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Weiße Wanne komplett (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Weiße Wanne Fugenband / Fugenblech (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Weiße Wanne Abdichtung Arbeitsfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Weiße Wanne Rissbreitenbeschränkung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Weiße Wanne Durchführungen dicht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Braune Wanne / Bentonit (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Schwarze Wanne / Bitumendickbeschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Schwarze Wanne / Bitumenbahnen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerabdichtung nachträglich Injektage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerabdichtung nachträglich Sperrputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerabdichtung nachträglich Außenabdichtung freilegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerabdichtung nachträglich Innenabdichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerabdichtung Dichtschlämme (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerentfeuchtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellertrocknung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerboden Hebeanlage / Pumpensumpf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Kellerentwässerung / Bodeneinlauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Rückstauklappe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Wasserschaden Sanierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Ausbau zu Wohnraum (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "307"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Lichtschacht betonieren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "308"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Kellerfenster ersetzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "309"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Schimmelsanierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "310"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Salzausblühungen entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "311"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Trockenlegung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "312"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Bodenplatte nachträglich einbauen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "313"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller tieferlegen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "314"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Keller Neubau Fertigkeller (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "315"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertigkeller Montage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "316"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertigkeller Wände Elementwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "317"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertigkeller Doppelwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "318"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertigkeller Bodenplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "319"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertiggarage Fertigteil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "320"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertiggarage Montage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "321"
+  },
+  {
+   "kat": "250 Keller und Untergeschoss",
+   "text": "Fertiggarage Fundament (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "322"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Sockel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Wand erdberührt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Bodenplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Horizontalsperre (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Mauersäge / Mauerverfahren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Injektionsverfahren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Edelstahlbleche (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Dichtschlämme zweilagig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung flexible Dichtschlämme (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Dickbeschichtung PMBC (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Verbundabdichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Abdichtungsbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Schutzlage / Noppenbahn (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Gleitfolie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Flachdach (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Balkon (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Terrasse (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauwerksabdichtung Bad / Nassraum (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Wartungsfugen Silikon (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Dehnungsfugen Fassade (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Dehnfugen Beton (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Bewegungsfugen Mauerwerk (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Fugenbänder einbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Fugenprofile einbauen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Fugenmörtel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen verpressen / Injektion (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Hinterfüllprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Fensteranschluss Compriband (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "378"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Fenster abdichten Außen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "379"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Fenster abdichten Innen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "380"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Anschlussfuge Putz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "381"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fugen Rissbänder (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "382"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Rissverpressung Epoxid (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "383"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Rissverpressung Polyurethan (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "384"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Rissverpressung Zement (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "385"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Rissverpressung Packer setzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "386"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Rissüberbrückende Beschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "387"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Betoninstandsetzung Gesamtleistung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "388"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Betoninstandsetzung Korrosionsschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "389"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Betoninstandsetzung Mörtel R3 / R4 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "390"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Betoninstandsetzung Oberflächenschutz OS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "391"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Betoninstandsetzung Kathodischer Schutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "392"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Sandstrahlen / Strahlen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "393"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Hochdruckstrahlen / HDW (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "394"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Trockeneisstrahlen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "395"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Fassadenreinigung chemisch (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "396"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Graffitientfernung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "397"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Anti-Graffiti-Beschichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "398"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Hydrophobierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "399"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Schimmelsanierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Salzsanierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Feuchtigkeitsmessung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Schadensbegutachtung / Bauschaden (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "350 Abdichtung, Fugen und Instandsetzung",
+   "text": "Bauschadenbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Beton Transportbeton (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Betonstahl (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Betonstahlmatten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Schalungsmaterial / Schalbretter (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Schalungsöl / Trennmittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Ziegel / Mauersteine (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Kalksandstein (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Porenbeton (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Verblender / Klinker (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Mörtel / Dünnbettmörtel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Putz Gips (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Putz Kalkzement (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Fertigsturz (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Filigrandecke (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Fugenband / Fugenblech (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Dämmstoff XPS / EPS (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Bitumen / Abdichtung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Dränagematerial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Kies / Schotter (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "469"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Sand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "470"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Baustahlgewebe (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "471"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Kleinteile / Befestigungsmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "472"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Ersatzteile / Einbauteile (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "473"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Lieferung Material Lkw / Kran (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "474"
+  },
+  {
+   "kat": "450 Material",
+   "text": "Lagerung Material / Palettenwechsel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "475"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Baubeschreibung / Leistungsverzeichnis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Statik / Tragwerksplanung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Prüfstatiker / Abnahme (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Bauüberwachung / Bauleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Abnahme / Abnahmeprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Bautagebuch / Dokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Fotodokumentation Bauablauf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Bauabnahme Gewährleistung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Stundenlohnarbeiten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Hinweis: Bauleistung / Steuerschuldnerschaft § 13b UStG (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "500 Sonstiges",
+   "text": "Hinweis: Bauabzugsteuer 15 % / Freistellungsbescheinigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  }
+ ]
+}

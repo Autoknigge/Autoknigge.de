@@ -1,0 +1,3912 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Maurer, Beton, Decken und Putz",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Bei Bauleistungen an andere Bauunternehmer kann die Steuerschuldnerschaft des Leistungsempfängers (§ 13b UStG) gelten und Bauabzugsteuer anfallen. Statik, Bewehrungsabnahme und Bauleitung sind Sache der zuständigen Fachleute. Bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Polier / Bauleiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Maurermeister (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Maurer / Facharbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Betonbauer / Schaler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Eisenflechter / Bewehrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bauhelfer / Hilfsarbeiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kranführer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Baggerfahrer / Maschinist (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Vermesser / Absteckung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Statik / Bauingenieur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Putzer / Verputzer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "014"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Nacht / Frost",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "015"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "016"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustelleneinrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustellencontainer / Bauwagen (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustrom / Bauwasser (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustellen-WC / Sanitär (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Kran Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Autokran mit Fahrer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Turmdrehkran (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Bauaufzug / Materialaufzug (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "060"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Betonpumpe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "061"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Betonpumpe Anfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "062"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Container Entsorgung Bauschutt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "063"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Container Entsorgung Boden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "064"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustellenabsperrung / Bauzaun (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "065"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Gerüst Stellung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "066"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Baustelle reinigen / Endreinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "067"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Winterbau / Frostschutz (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "068"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Winterbau Beheizung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "069"
+  },
+  {
+   "kat": "050 Anfahrt und Baustelle",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "070"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton C12/15 einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton C16/20 einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton C20/25 einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton C25/30 einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton C30/37 einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton C35/45 einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton WU wasserundurchlässig einbauen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Sichtbeton / Schalhaut (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Leichtbeton (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Faserbeton (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Stahlfaserbeton (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton selbstverdichtend SVB (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton pumpen (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Zusatzmittel / Verzögerer (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Winterbeton (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Wände (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Decken (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Stützen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Unterzug / Balken (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Treppen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Brüstung / Attika (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Rundschalung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Rahmenschalung Miete (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Systemschalung Miete (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Brettschalung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Fertigteil (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Abstandhalter / Spreizen (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Betontrennmittel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Ausschalen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schalung Reinigen / Aufbereiten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonieren Handarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonieren mit Rüttler (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonieren Oberfläche abziehen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonieren glätten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonieren nachbehandeln / Folie (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Arbeitsfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Dehnfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Fugenband / Fugenblech (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Aussparung / Kasten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Durchbruch / Wandöffnung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Einbauteile / Ankerplatten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Ankerschienen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Anschlussbewehrung / Rückbiegeanschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Schweißanschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "144"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Stahlbetonkonsole (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "145"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Betonstahl BSt 500 verlegen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "146"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Betonstahl BSt 500 verlegen (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "147"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Matten verlegen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "148"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Matten Q188 / Q257 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "149"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Matten R188 / R257 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "150"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Stabstahl schneiden und biegen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Körbe vorgefertigt einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Abstandhalter (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Bügel / Steckeisen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Rückbiegen (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Stoßverbindung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Schweißen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Edelstahl (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung GFK / Glasfaser (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Spannstahl (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Fugenbewehrung / Dorne (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung Verlegepläne lesen / Biegeliste (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrung abnehmen / Prüfung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Bewehrungsabnahme Prüfstatiker (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonprüfung Würfeldruckfestigkeit (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonprüfung Konsistenz Ausbreitmaß (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonprüfung Rückprallhammer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonprüfung Kernbohrung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonprüfung Überdeckung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonreparatur / Betonsanierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonreparatur Risse injizieren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonreparatur Bewehrung freilegen / Rostschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonreparatur Reprofilierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Betonreparatur Oberflächenschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton schneiden / Sägen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton bohren / Kernbohrung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Wandsägen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Seilsägen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "100 Beton, Bewehrung und Schalung",
+   "text": "Beton Fugenschneiden (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Hochlochziegel 11,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Hochlochziegel 17,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Hochlochziegel 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Hochlochziegel 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Hochlochziegel 36,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Hochlochziegel 42,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Poroton / Ziegel gedämmt 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Poroton / Ziegel gedämmt 36,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Poroton / Ziegel gedämmt 42,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Poroton / Ziegel gedämmt 49 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Kalksandstein 11,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Kalksandstein 17,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Kalksandstein 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Kalksandstein 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Porenbeton / Ytong 10 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Porenbeton / Ytong 17,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Porenbeton / Ytong 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Porenbeton / Ytong 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Porenbeton / Ytong 36,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Porenbeton / Ytong 42,5 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Betonstein / Hohlblock 24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Betonstein / Hohlblock 30 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Leichtbetonstein / Bimsstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Naturstein / Bruchstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Feldstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Trockenmauerwerk (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Lehmstein / Lehmbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Schalungsstein / Betonschalstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Schalungsstein verfüllt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Stahlbeton Schalstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Ziegel Schallschutz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Dünnbett Planziegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Dickbett (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Dünnbettmörtel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Trennwand nicht tragend (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Schornsteinmantel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Giebel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Attika / Brüstung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Sockelmauer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Pfeiler / Säulen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Mauerlatte / Ringbalken (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Ringanker (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Ringanker U-Schale (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Stürze Fertigsturz (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Stürze Rollladenkasten (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Durchbruch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Öffnung vergrößern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Maueröffnung Sturz einsetzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Stahlträger einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Wanddurchbruch tragend (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "250"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Schlitze / Aussparungen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Verbinden / Maueranker (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Anschlussbewehrung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Lagerfugenbewehrung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Dehnungsfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Bewegungsfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Mauerwerk aufstocken (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Giebel aufmauern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk reparieren / Ausbessern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk neu verfugen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk reinigen / Hochdruck (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Rissverpressung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Risssanierung / Rissverankerung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Rissvernadelung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Kernbohrung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "265"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Mauerwerk Abbruch / Abtragen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "266"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Klinker rot (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "267"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Klinker bunt / Spaltklinker (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "268"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Klinker handgeformt (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "269"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Klinker Riemchen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "270"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Vormauerziegel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "271"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Vormauerziegel NF (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "272"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Vormauerziegel DF (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "273"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Ziegel lasiert (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "274"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Kalksandstein-Verblender (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "275"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Naturstein / Bruchstein (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "276"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender 11,5 cm vor Kerndämmung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "277"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Kerndämmung 12 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "278"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Kerndämmung 16 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "279"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Luftschicht / Hinterlüftung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "280"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Drahtanker / Edelstahlanker (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "281"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Stützwinkel / Konsole (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "282"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Dehnfuge elastisch (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "283"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Fugenmörtel (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "284"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Fugen glattstreichen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "285"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Fugen ausfugen nachträglich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "286"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Zierverband / Muster (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "287"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Rollschicht / Sims (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "288"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Fensterbank Klinker (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Sturz / Segmentbogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Sturz Flachbogen / Rundbogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Sockel Klinker (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Mauerabdeckung Klinker (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Schornstein verklinkern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender reinigen / Säurereinigung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Hydrophobierung / Imprägnierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Ausblühungen entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Riemchen kleben (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Riemchen Dämmsystem (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Fassade sanieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "300"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Mauerwerk ausbessern / Einzelstein (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Steinaustausch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "200 Mauerwerk und Verblender",
+   "text": "Verblender Tropfkante / Wassernase (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Ortbeton d=18 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "351"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Ortbeton d=20 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "352"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Ortbeton d=24 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "353"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Filigrandecke / Elementdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "354"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Filigrandecke mit Aufbeton (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "355"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Fertigteildecke / Hohlkörperdecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "356"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Hohldiele / Spannbetonhohldiele (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "357"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Rippendecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "358"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Stahlbetonplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "359"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Plattenbalken (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "360"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Holzbalkendecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "361"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Holz-Beton-Verbund (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "362"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Trapezblechverbund (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "363"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Montage mit Kran (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "364"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Montage mit Autokran (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "365"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Unterstützung / Montageabstützung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "366"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Randschalung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "367"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Ortbetonergänzung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "368"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Aussparung / Schacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "369"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Treppenhaus (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "370"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Bewehrung Zulage (je kg)",
+   "einheit": "KGM",
+   "preis": 0,
+   "ust": 19,
+   "nr": "371"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Fugenverguss / Vergussmörtel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "372"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Deckenstoß vergießen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "373"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Unterseite spachteln (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "374"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Geschossdecke Auflager / Mauerlatte (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "375"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonstütze (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "376"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonbalken / Unterzug (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "377"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "378"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Sandwichwand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "379"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betontreppe Podest (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "380"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betontreppe Lauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "381"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonplatten (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "382"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Fertigsturz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "383"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Fertigsturz U-Schale (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "384"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Fertigsturz mit Dämmung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "385"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Fertigsturz Rollladenkasten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "386"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Fertigsturz mit Klinkerblende (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "387"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Ringbalken U-Schale (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "388"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonfertiggarage (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "389"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Treppenhaus (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "390"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Balkon / Auskragung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "391"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Balkonplatte mit thermischer Trennung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "392"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Kragplatte / Isokorb (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "393"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonbrüstung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "394"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Fertigteil Betonschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "395"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Ortbeton über Öffnung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "396"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Stahlträger / Doppel-T-Träger (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "397"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Stahlbeton-Sturz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "398"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Naturstein / Sandstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "399"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Holz / Sichtbalken (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "400"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Segmentbogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Rundbogen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Rollladenkasten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Fertigteilsturz einsetzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Auflager vergießen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz Montage / Verlegen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Sturz nachträglich einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "407"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Ortbeton (je Stufe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "408"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Ortbeton Podest (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "409"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Stahlbeton Lauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "410"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Außentreppe betonieren (je Stufe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "411"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Blockstufen / Fertigstufen (je Stufe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "412"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Podest herstellen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "413"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Schalung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "414"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Kelleraußentreppe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "415"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Schallschutz Entkopplung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "416"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe verputzen (je Stufe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "417"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Treppe Fliesen / Belag (je Stufe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "418"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Balkon betonieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "419"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Balkon Abdichtung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "420"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Balkon sanieren (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "421"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Balkon Brüstung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "422"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Terrasse Fundament / Frostschürze (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "423"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Terrasse Betonplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "424"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Terrasse Dränbeton (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "425"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Flachdach Betondecke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "426"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Flachdach Gefälleestrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "427"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Attika betonieren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "428"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Schornstein / Kaminfundament (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "429"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Schornstein / Kamin mauern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "430"
+  },
+  {
+   "kat": "350 Decken, Fertigteile, Stürze und Treppen",
+   "text": "Kamin Fundament (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "431"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Gips einlagig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "451"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Gips zweilagig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "452"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Kalk-Zement (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "453"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Kalk (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "454"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Lehm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "455"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Maschinenputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "456"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Kalkgips Q2 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "457"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Kalkgips Q3 (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "458"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Q4 Spachtelung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "459"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "460"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Wand (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "461"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Laibung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "462"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Kanten / Eckschutz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "463"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Putzprofile / Putzleisten (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "464"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Putzträger / Armierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "465"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Rohrputz / Rabitz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "466"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Vollwärmeschutz innen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "467"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Klimaputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "468"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Akustikputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "469"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Sanierputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "470"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Kellerputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "471"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Innenputz Brandschutzputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "472"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz mineralisch Kratzputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "473"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz mineralisch Scheibenputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "474"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz mineralisch Rillenputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "475"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Kalkzementputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "476"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Kunstharzputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "477"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Silikonharzputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "478"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Silikatputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "479"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Sockelputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "480"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Sockelputz Zementputz (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "481"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Spritzbewurf (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "482"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Grundputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "483"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Oberputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "484"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Edelputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "485"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Reibeputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "486"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Kellenwurf / Münchner Rauputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "487"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Waschputz / Spritzputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "488"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Gewebeeinbettung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "489"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Armierung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "490"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Putzleisten / Eckprofile (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "491"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Dehnfuge (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "492"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Fensterbankanschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "493"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Fassadenanstrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "494"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Fassade reinigen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "495"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz ausbessern / Flicken (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "496"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz abschlagen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "497"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Rissesanierung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "498"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Außenputz Altputz entfernen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "499"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Dämmplatte kleben EPS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "500"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Dämmplatte kleben Mineralwolle (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "501"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Dämmplatte kleben Holzfaser (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "502"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Dübeln (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "503"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Armierungsmasse (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "504"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Sockeldämmung XPS (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "505"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Fensterbank / Leibung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "506"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Sockelleiste / Starterprofil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "507"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Brandriegel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "508"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Deckenanschluss (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "509"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Putz fertig (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "510"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Fassade Komplett 14 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "511"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Fassade Komplett 16 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "512"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "WDVS Fassade Komplett 20 cm (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "513"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Stuck Fassadengliederung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "514"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Stuck Gesimse ziehen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "515"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Stuck Putzfaschen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "516"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Putz Gerüstarbeiten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "517"
+  },
+  {
+   "kat": "450 Putz, Fassade und Wärmedämmung",
+   "text": "Putz Maschine / Putzmaschine Miete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "518"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Mauerwerk (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "551"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Beton (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "552"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Stahlbeton (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "553"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Wand nicht tragend (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "554"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Wand tragend mit Abfangung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "555"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Decke (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "556"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Fundament (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "557"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Putz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "558"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Estrich (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "559"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Bodenplatte (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "560"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Schornstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "561"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Treppe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "562"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch mit Meißel / Presslufthammer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "563"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch mit Bagger / Abbruchhammer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "564"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Entsorgung Bauschutt (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "565"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Entsorgung gemischt (je t)",
+   "einheit": "TNE",
+   "preis": 0,
+   "ust": 19,
+   "nr": "566"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Rückbau Dachstuhl (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "567"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Abbruch Entkernung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "568"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Fundament (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "569"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Rohbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "570"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Anschluss an Bestand (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "571"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Verzahnung Mauerwerk (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "572"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Dehnungsfuge Bestand / Neubau (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "573"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Kernbohrung / Kernbohrung Anschluss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "574"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Aufstockung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "575"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Garage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "576"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Wintergarten Fundament (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "577"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Balkon / Terrasse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "578"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Treppenhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "579"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Aufzug / Fahrstuhlschacht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "580"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Fahrstuhlgrube (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "581"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Anbau Aufzugsschacht mauern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "582"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Aufstockung Holzbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "583"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Aufstockung Massivbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "584"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Wanddurchbruch (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "585"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Raumaufteilung Wände (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "586"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Schornsteinzug (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "587"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Treppe verlegen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "588"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Türen einbauen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "589"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Fenster vergrößern (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "590"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Brüstung entfernen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "591"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Umbau Rolladenkasten ersetzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "592"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Rissverpressung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "593"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Mauerwerk (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "594"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Fachwerk ausmauern (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "595"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Fachwerk Gefach ausfüllen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "596"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Lehmputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "597"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Kalkputz (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "598"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Denkmalschutz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "599"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Natursteinmauer (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "600"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Tragwerk / Statik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "601"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Holzbalken ersetzen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "602"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Sanierung Stahlträger einziehen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "603"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Betonfertigteil (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "604"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Naturstein (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "605"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer gemauert Klinker (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "606"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Ziegel verputzt (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "607"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Betonmauer / Schalung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "608"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Winkelstütze (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "609"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Mauerabdeckung (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "610"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Trockenmauer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "611"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Gartenmauer Fundament (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "612"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Stützmauer Betonwinkel (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "613"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Stützmauer Gabionen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "614"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Stützmauer Natursteinmauer (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "615"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Stützmauer Betonscheibe (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "616"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Stützmauer Hinterfüllung Kies (je m³)",
+   "einheit": "MTQ",
+   "preis": 0,
+   "ust": 19,
+   "nr": "617"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Stützmauer Dränage (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "618"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Grillstelle / Gartenkamin mauern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "619"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Pizzaofen / Außenküche mauern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "620"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Hochbeet mauern (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "621"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Treppe Außenbereich Mauer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "622"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Mülltonnenbox / Müllhaus mauern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "623"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Brunnenschacht / Schacht mauern (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "624"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Schacht Fertigteil setzen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "625"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Revisionsschacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "626"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Entwässerungskanal / Rinne betonieren (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "627"
+  },
+  {
+   "kat": "550 Umbau, Anbau und Sonderarbeiten",
+   "text": "Entwässerung Hofeinlauf (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "628"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Beton Transportbeton (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "651"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Betonstahl (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "652"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Betonstahlmatten (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "653"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Schalungsmaterial / Schalbretter (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "654"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Schalungsöl / Trennmittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "655"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Ziegel / Mauersteine (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "656"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Kalksandstein (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "657"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Porenbeton (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "658"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Verblender / Klinker (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "659"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Mörtel / Dünnbettmörtel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "660"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Putz Gips (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "661"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Putz Kalkzement (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "662"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Fertigsturz (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "663"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Filigrandecke (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "664"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Fugenband / Fugenblech (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "665"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Dämmstoff XPS / EPS (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "666"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Bitumen / Abdichtung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "667"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Dränagematerial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "668"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Kies / Schotter (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "669"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Sand (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "670"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Baustahlgewebe (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "671"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Kleinteile / Befestigungsmaterial (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "672"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Ersatzteile / Einbauteile (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "673"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Lieferung Material Lkw / Kran (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "674"
+  },
+  {
+   "kat": "650 Material",
+   "text": "Lagerung Material / Palettenwechsel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "675"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "701"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Baubeschreibung / Leistungsverzeichnis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "702"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Statik / Tragwerksplanung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "703"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Prüfstatiker / Abnahme (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "704"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Bauüberwachung / Bauleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "705"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Abnahme / Abnahmeprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "706"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Bautagebuch / Dokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "707"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Fotodokumentation Bauablauf (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "708"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Bauabnahme Gewährleistung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "709"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "710"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "711"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "712"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "713"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "714"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Stundenlohnarbeiten (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "715"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "716"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Hinweis: Bauleistung / Steuerschuldnerschaft § 13b UStG (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "717"
+  },
+  {
+   "kat": "700 Sonstiges",
+   "text": "Hinweis: Bauabzugsteuer 15 % / Freistellungsbescheinigung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "718"
+  }
+ ]
+}
