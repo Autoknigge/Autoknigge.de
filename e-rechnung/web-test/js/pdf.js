@@ -1,4 +1,5 @@
-import { totals, lineTotal, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2, epcPayload, reminderCalc, reminderName, paidSum } from "./core.js";
+import { objLine } from "./objekte.js";
+import { totals, lineTotal, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2, epcPayload, vehicleLine, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -105,6 +106,9 @@ export function renderPdf(inv, opts = {}) {
     para(`Betrag von ${eur(t.gross)} am ${fmtDate(inv.date)} ${payVerb(inv.payMethod) === "per Überweisung" ? "bar" : payVerb(inv.payMethod)} erhalten.`, true);
     para("Diese Quittung ist keine Rechnung im Sinne des § 14 UStG.");
   }
+  { const vl = vehicleLine(inv); if (vl) para(vl); }
+  for (const o of inv.objs || []) { const l = objLine(o); if (l) para(l); }
+  if ((inv.propertyAddr || "").trim()) para("Objekt: " + inv.propertyAddr.trim());
   if (inv.note) para(inv.note);
   if (!inv.receipt && !inv.credit && !inv.offer) {
     const sk = skontoAmount(inv);

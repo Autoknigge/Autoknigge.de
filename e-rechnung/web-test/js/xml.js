@@ -1,5 +1,6 @@
 // E-Rechnung als CII-XML (XRechnung 3.0 bzw. EN 16931 für ZUGFeRD). Port von Core.kt (buildXml).
-import { totals, lineTotal, effRate, skontoAmount, payMethodName, payVerb } from "./core.js";
+import { totals, lineTotal, effRate, skontoAmount, payMethodName, payVerb, vehicleLine } from "./core.js";
+import { objLine } from "./objekte.js";
 
 export const PROFILES = {
   xrechnung: { guideline: "urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0", label: "XRechnung" },
@@ -16,14 +17,6 @@ const or = (a, b) => blank(a) ? b : a;
 function addr(p) {
   return `<ram:PostalTradeAddress><ram:PostcodeCode>${esc(p.zip)}</ram:PostcodeCode><ram:LineOne>${esc(p.street)}</ram:LineOne><ram:CityName>${esc(p.city)}</ram:CityName><ram:CountryID>${esc(or(p.country, "DE"))}</ram:CountryID></ram:PostalTradeAddress>`;
 }
-export function vehicleLine(inv) {
-  const parts = [inv.vehMake, inv.plate && `Kennzeichen ${inv.plate.trim()}`, inv.fin && `FIN ${inv.fin.trim()}`, inv.vehEz && `EZ ${inv.vehEz.trim()}`, inv.huDate && `HU (TÜV) bis ${inv.huDate.trim()}`]
-    .map(x => (x || "").trim()).filter(Boolean);
-  const hs = [inv.hsn, inv.tsn].map(x => (x || "").trim()).filter(Boolean);
-  if (hs.length) parts.push("HSN/TSN " + hs.join("/"));
-  return parts.length ? "Fahrzeug: " + parts.join(", ") : null;
-}
-
 export function buildXml(inv, profile) {
   const prof = PROFILES[profile] || PROFILES.xrechnung;
   const t = totals(inv), s = inv.seller, b = inv.buyer;
@@ -35,6 +28,7 @@ export function buildXml(inv, profile) {
   x += `<ram:IssueDateTime><udt:DateTimeString format="102">${d8(inv.date)}</udt:DateTimeString></ram:IssueDateTime>`;
   const notes = [];
   const vl = vehicleLine(inv); if (vl) notes.push(vl);
+  for (const o of inv.objs || []) { const l = objLine(o); if (l) notes.push(l); }
   if (!blank(inv.propertyAddr)) notes.push("Objekt: " + inv.propertyAddr.trim());
   if (!blank(inv.note)) notes.push(inv.note.trim());
   if (inv.kleinunternehmer) notes.push("Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.");

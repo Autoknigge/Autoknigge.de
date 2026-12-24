@@ -129,3 +129,30 @@ export function epcPayload(inv, amount, force) {
   if (inv.credit || inv.offer || (inv.payMethod !== "transfer" && !force) || !iban || total <= 0 || !inv.seller.name) return null;
   return ["BCD", "002", "1", "SCT", (inv.seller.bic || "").replace(/ /g, "").toUpperCase(), inv.seller.name.slice(0, 70), iban, "EUR" + total.toFixed(2), "", "", ("Rechnung " + inv.number).slice(0, 140), ""].join("\n");
 }
+
+// ---- Fahrzeug / HU ----
+/** Letzter Tag des Monats, bis zu dem die HU (TÜV) gilt. Erkennt "03/2026", "3.26", "03.2026" und "15.03.2026". */
+export function huEnd(s) {
+  const m = /^(?:\d{1,2}[./\-])?(\d{1,2})[./\- ]\s?(\d{2}|\d{4})$/.exec(String(s || "").trim()); if (!m) return null;
+  const mo = +m[1]; let y = +m[2]; if (mo < 1 || mo > 12) return null; if (y < 100) y += 2000;
+  return new Date(Date.UTC(y, mo, 0));
+}
+/** 0 = in Ordnung oder unbekannt, 1 = in den nächsten 8 Wochen fällig, 2 = überzogen; dazu der Hinweistext. */
+export function huStatus(s, todayIso = today()) {
+  const end = huEnd(s); if (!end) return [0, ""];
+  const days = Math.floor((end - new Date(todayIso + "T00:00:00Z")) / 86400000), t = String(s).trim();
+  if (days < 0) return [2, `Achtung: Die Hauptuntersuchung (TÜV) war bis ${t} fällig und ist seit ${-days} Tagen überzogen. Bitte den Kunden darauf hinweisen.`];
+  if (days <= 56) return [1, `Hinweis: Die Hauptuntersuchung (TÜV) ist bald fällig (bis ${t}, noch ${days} Tage). Bitte den Kunden darauf hinweisen.`];
+  return [0, ""];
+}
+export const newVehicle = () => ({ plate: "", fin: "", make: "", ez: "", hsn: "", tsn: "", hu: "" });
+export const vehicleLabel = v => [v.make, v.plate].filter(Boolean).join(" · ") || v.fin || "Fahrzeug";
+const compact = s => String(s || "").replace(/[^A-Za-z0-9ÄÖÜäöü]/g, "").toUpperCase();
+export const sameVehicle = (a, b) => (a.plate && compact(a.plate) === compact(b.plate)) || (a.fin && a.fin.toLowerCase() === (b.fin || "").toLowerCase());
+export function vehicleLine(inv) {
+  const parts = [inv.vehMake, inv.plate && `Kennzeichen ${inv.plate.trim()}`, inv.fin && `FIN ${inv.fin.trim()}`, inv.vehEz && `EZ ${inv.vehEz.trim()}`, huEnd(inv.huDate) && `HU (TÜV) bis ${inv.huDate.trim()}`]
+    .map(x => (x || "").trim()).filter(Boolean);
+  const hs = [inv.hsn, inv.tsn].map(x => (x || "").trim()).filter(Boolean);
+  if (hs.length) parts.push("HSN/TSN " + hs.join("/"));
+  return parts.length ? "Fahrzeug: " + parts.join(", ") : null;
+}

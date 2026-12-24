@@ -5,6 +5,7 @@ import * as F from "./folder.js";
 import { buildXml } from "./xml.js";
 import { embedFacturX } from "./embed.js";
 import { SRGB_ICC_B64 } from "./icc.js";
+import * as OB from "./objekte.js";
 
 let data = S.load();
 const $ = s => document.querySelector(s);
@@ -177,6 +178,7 @@ function viewBeleg(id) {
   ${inv.receipt ? "" : `<div class="card"><h3 style="margin-top:0">Kunde</h3>
     <div class="row"><select id="cpick" style="max-width:360px"><option value="">– Kunde aus der Liste wählen –</option>${cust.map(([l, c]) => `<option value="${c.name ? esc(data.customers.indexOf(c)) : ""}">${esc(l)}</option>`).join("")}</select>
     <label class="chk" style="margin:0"><input type="checkbox" id="savecust">Als neuen Kunden speichern</label></div>${partyForm("buyer", "buyer")}</div>`}
+  <div id="bezug"></div>
   <div class="card"><h3 style="margin-top:0">Positionen</h3><div id="pos"></div>
     <div class="row"><div style="flex:1;min-width:240px;position:relative"><input id="cs" placeholder="Aus dem Katalog suchen und hinzufügen …" autocomplete="off"><div id="sg" class="sugg" style="display:none;position:absolute;left:0;right:0;z-index:4"></div></div>
     <button class="sec" id="addp">＋ Freie Position</button></div></div>
@@ -194,7 +196,7 @@ function viewBeleg(id) {
    ${!isNew && inv.offer && !inv.convertedTo ? `<button class="sec" id="toR">In Rechnung umwandeln</button>` : ""}
    <span class="sp"></span>${!isNew ? `<button class="danger" id="del">Löschen</button>` : ""}</div>`;
   const redraw = () => { $("#tot").innerHTML = totalsHtml(inv); $("#probs").innerHTML = C.problems(inv).length ? `<div class="notice"><b>Noch fehlt:</b><ul class="pr" style="color:#e8d9a8">${C.problems(inv).map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>` : ""; };
-  wire(app(), inv, redraw); drawPositions(inv, redraw); redraw();
+  wire(app(), inv, redraw); drawPositions(inv, redraw); redraw(); drawBezug(inv, redraw);
   if (!inv.offer && !inv.receipt && !isNew) drawPayments(inv, redraw);
   const cp = $("#cpick"); if (cp) cp.onchange = () => { if (cp.value === "") return; inv.buyer = structuredClone(data.customers[+cp.value]); viewBeleg(isNew ? "neu" : id); };
   // Katalogsuche
@@ -267,6 +269,58 @@ function drawPayments(inv, redraw) {
    <div class="row"><input type="date" id="pdt" value="${C.today()}" style="max-width:170px"><input id="pam" inputmode="decimal" placeholder="Betrag" value="${open > 0 ? String(open).replace(".", ",") : ""}" style="max-width:130px"><button class="sec small" id="padd">Zahlung erfassen</button></div>`;
   box.querySelectorAll("[data-pd]").forEach(b => b.onclick = () => { inv.payments.splice(+b.dataset.pd, 1); inv.paid = false; persist(); drawPayments(inv, redraw); });
   $("#padd").onclick = () => { const a = parseFloat($("#pam").value.replace(",", ".")); if (!(a > 0)) return toast("Bitte einen Betrag eingeben."); inv.payments.push({ date: $("#pdt").value, amount: a, discount: 0 }); persist(); drawPayments(inv, redraw); };
+}
+
+// ---- Fahrzeuge & Bezugsobjekte ----
+const VEH = [["plate", "Kennzeichen"], ["make", "Hersteller / Modell"], ["fin", "FIN (17 Zeichen)"], ["ez", "Erstzulassung"], ["hsn", "HSN (Feld 2.1)"], ["tsn", "TSN (Feld 2.2)"], ["hu", "Nächste HU (MM/JJJJ)"]];
+const huBadge = hu => { const [st, tx] = C.huStatus(hu); return st ? `<p class="${st === 2 ? "bad" : "warn"}" style="font-size:13px">${esc(tx)}</p>` : ""; };
+const custOf = inv => data.customers.find(c => c.name && c.name === inv.buyer.name && c.zip === inv.buyer.zip);
+const objForm = (pre, o) => `<div class="grid">${OB.objType(o.type).fields.map(f => inp(pre + ".f." + f.key, f.label)).join("")}</div>`;
+function drawBezug(inv, redraw) {
+  const box = $("#bezug"); if (!box || inv.receipt) return;
+  const cu = custOf(inv), vs = cu ? cu.vehicles : [];
+  const hasVeh = data.vehicleMode || ["plate", "fin", "vehMake", "hsn", "tsn", "vehEz", "huDate"].some(k => inv[k]);
+  const types = OB.OBJ_TYPES.filter(t => data.objTypes.includes(t.id) || inv.objs.some(o => o.type === t.id));
+  if (!hasVeh && !types.length) { box.innerHTML = ""; return; }
+  const draw = () => {
+    const sync = () => { if (!cu) return; for (const o of inv.objs) { const k = cu.objs.findIndex(x => x.id === o.id); if (k >= 0) cu.objs[k] = structuredClone(o); } };
+    box.innerHTML = `<div class="card"><h3 style="margin-top:0">Bezug zum Auftrag</h3>
+     ${hasVeh ? `<h4 style="margin:6px 0">Fahrzeug</h4>
+      ${vs.length ? `<select id="vpick" style="max-width:380px;margin-bottom:8px"><option value="">– Fahrzeug des Kunden wählen –</option>${vs.map((v, i) => `<option value="${i}">${esc(C.vehicleLabel(v))}</option>`).join("")}</select>` : ""}
+      <div class="grid">${inp("inv.plate", "Kennzeichen")}${inp("inv.vehMake", "Hersteller / Modell")}${inp("inv.fin", "FIN (17 Zeichen)")}${inp("inv.vehEz", "Erstzulassung")}${inp("inv.hsn", "HSN (Feld 2.1)")}${inp("inv.tsn", "TSN (Feld 2.2)")}${inp("inv.huDate", "Nächste HU (MM/JJJJ)")}</div>
+      <div id="hub">${huBadge(inv.huDate)}</div>
+      <div class="row"><button class="sec small" id="vsave">Fahrzeug beim Kunden speichern</button></div>` : ""}
+     ${types.map(t => { const own = cu ? cu.objs.filter(o => o.type === t.id) : []; const extra = inv.objs.filter(o => o.type === t.id && !own.some(x => x.id === o.id));
+       return `<h4 style="margin:12px 0 4px">${esc(t.plural)}</h4>${[...own, ...extra].map(o => `<label class="chk"><input type="checkbox" data-pick="${esc(o.id)}" ${inv.objs.some(x => x.id === o.id) ? "checked" : ""}>${esc(OB.objTitle(o))}</label>`).join("") || `<p class="dim" style="margin:2px 0">Noch keine gespeichert.</p>`}
+       <button class="sec small" data-new="${t.id}">＋ ${esc(t.label)} neu</button>`; }).join("")}
+     ${inv.objs.map((o, i) => `<div style="border-top:1px solid var(--line);margin-top:10px;padding-top:8px"><div class="row"><b>${esc(OB.objType(o.type)?.label || "Objekt")}</b><span class="sp"></span><button class="danger small" data-rm="${i}">Vom Beleg entfernen</button></div>${OB.objType(o.type) ? objForm("inv.objs." + i, o) : ""}</div>`).join("")}
+    </div>`;
+    wire(box, { inv }, p => { if (p.startsWith("inv.objs.")) sync(); if (p === "inv.huDate") $("#hub").innerHTML = huBadge(inv.huDate); redraw(); });
+    const vp = $("#vpick"); if (vp) vp.onchange = () => { if (vp.value === "") return; const v = vs[+vp.value]; Object.assign(inv, { plate: v.plate, fin: v.fin, vehMake: v.make, vehEz: v.ez, hsn: v.hsn, tsn: v.tsn, huDate: v.hu }); draw(); redraw(); persist(); };
+    const vs2 = $("#vsave"); if (vs2) vs2.onclick = () => { if (!cu) return toast("Bitte erst den Kunden speichern („Als neuen Kunden speichern“), dann kann das Fahrzeug bei ihm abgelegt werden."); const v = { plate: inv.plate, fin: inv.fin, make: inv.vehMake, ez: inv.vehEz, hsn: inv.hsn, tsn: inv.tsn, hu: inv.huDate };
+      if (!v.plate && !v.fin) return toast("Kennzeichen oder FIN fehlt."); const k = cu.vehicles.findIndex(x => C.sameVehicle(x, v)); if (k >= 0) cu.vehicles[k] = v; else cu.vehicles.push(v); persistNow(); toast("Fahrzeug beim Kunden gespeichert"); draw(); };
+    box.querySelectorAll("[data-pick]").forEach(cb => cb.onchange = () => { const id = cb.dataset.pick; if (cb.checked) { const o = (cu ? cu.objs : []).find(x => x.id === id); if (o && !inv.objs.some(x => x.id === id)) inv.objs.push(structuredClone(o)); } else inv.objs = inv.objs.filter(x => x.id !== id); draw(); redraw(); persist(); });
+    box.querySelectorAll("[data-new]").forEach(b => b.onclick = () => { const o = OB.newObj(b.dataset.new); inv.objs.push(o); if (cu) cu.objs.push(structuredClone(o)); draw(); redraw(); persist(); });
+    box.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { inv.objs.splice(+b.dataset.rm, 1); draw(); redraw(); persist(); });
+  };
+  draw();
+}
+function drawCustBezug(c) {
+  const box = $("#cbezug"); if (!box) return;
+  const draw = () => {
+    const types = OB.OBJ_TYPES.filter(t => data.objTypes.includes(t.id) || c.objs.some(o => o.type === t.id));
+    if (!data.vehicleMode && !c.vehicles.length && !types.length) { box.innerHTML = `<div class="card"><p class="dim">Fahrzeuge und Bezugsobjekte (Immobilie, Haustier, Pferd, Anlage …) schaltest du unter <a href="#einstellungen" style="color:var(--gold)">Einstellungen</a> ein.</p></div>`; return; }
+    box.innerHTML = `<div class="card"><h3 style="margin-top:0">Fahrzeuge</h3>${c.vehicles.map((v, i) => `<div style="border-top:1px solid var(--line);padding-top:8px;margin-top:8px"><div class="grid">${VEH.map(([k, l]) => inp(`c.vehicles.${i}.${k}`, l)).join("")}</div>${huBadge(v.hu)}<button class="danger small" data-vr="${i}">Fahrzeug löschen</button></div>`).join("") || `<p class="dim">Noch kein Fahrzeug.</p>`}
+      <div class="row"><button class="sec small" id="vadd">＋ Fahrzeug</button></div></div>
+     ${types.map(t => `<div class="card"><h3 style="margin-top:0">${esc(t.plural)}</h3>${c.objs.map((o, i) => [o, i]).filter(([o]) => o.type === t.id).map(([o, i]) => `<div style="border-top:1px solid var(--line);padding-top:8px;margin-top:8px">${objForm("c.objs." + i, o)}<button class="danger small" data-or="${i}">Löschen</button></div>`).join("") || `<p class="dim">Noch nichts gespeichert.</p>`}
+      <div class="row"><button class="sec small" data-oa="${t.id}">＋ ${esc(t.label)}</button></div></div>`).join("")}`;
+    wire(box, { c }, p => { if (p.endsWith(".hu")) { const k = +p.split(".")[2]; const el = box.querySelectorAll("[data-vr]")[k]; if (el) { const old = el.previousElementSibling; if (old && old.matches("p")) old.remove(); el.insertAdjacentHTML("beforebegin", huBadge(c.vehicles[k].hu)); } } });
+    $("#vadd").onclick = () => { c.vehicles.push(C.newVehicle()); persist(); draw(); };
+    box.querySelectorAll("[data-vr]").forEach(b => b.onclick = () => { if (confirm("Fahrzeug löschen?")) { c.vehicles.splice(+b.dataset.vr, 1); persist(); draw(); } });
+    box.querySelectorAll("[data-oa]").forEach(b => b.onclick = () => { c.objs.push(OB.newObj(b.dataset.oa)); persist(); draw(); });
+    box.querySelectorAll("[data-or]").forEach(b => b.onclick = () => { if (confirm("Löschen?")) { c.objs.splice(+b.dataset.or, 1); persist(); draw(); } });
+  };
+  draw();
 }
 
 // ---- Mahnwesen ----
@@ -355,8 +409,9 @@ function viewKunden() {
 function viewKunde(idx) {
   const c = data.customers[+idx]; if (!c) return go("kunden");
   app().innerHTML = `<div class="row"><h2 style="margin:0">Kunde</h2><span class="sp"></span><a href="#kunden" class="dim">← zurück</a></div><div class="card">${partyForm("c", "customer")}</div>
+   <div id="cbezug"></div>
    <div class="row"><button id="ok">Fertig</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
-  wire(app(), { c }, null); $("#ok").onclick = () => { persistNow(); go("kunden"); };
+  wire(app(), { c }, null); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
   $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten.")) { data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
 }
 
@@ -399,7 +454,7 @@ async function loadCatalog(file) {
     const o = await (await fetch(CATALOG_BASE + file)).json();
     if (o.format !== "e-rechnung-katalog") throw new Error("Falsches Dateiformat");
     data.catalog = o.positionen.map(c => ({ kat: c.kat || "910 Sonstiges", text: c.text, einheit: c.einheit || "C62", preis: +c.preis || 0, ust: c.ust ?? 19, nr: c.nr || "" }));
-    data.catalogName = o.name; if (Array.isArray(o.objekte) && !data.objTypesInit) { data.objTypes = o.objekte; }
+    data.catalogName = o.name; if (Array.isArray(o.objekte)) { data.vehicleMode = o.objekte.includes("fahrzeug"); data.objTypes = o.objekte.filter(t => t !== "fahrzeug" && OB.objType(t)); data.objTypesInit = true; }
     persistNow(); toast(`Katalog „${o.name}“ geladen`); viewKatalog();
   } catch (e) { toast("Fehler: " + e.message); }
 }
@@ -435,12 +490,15 @@ function viewSettings() {
    ${inp("prefix", "Rechnungsnummer beginnt mit")}${inp("payDays", "Zahlungsziel (Tage)", { t: "num", inputmode: "numeric" })}${inp("defaultVat", "Standard-USt (%)", { t: "num" })}
    ${sel("payMethod", "Standard-Zahlart", C.PAY_METHODS)}${inp("skontoPct", "Standard-Skonto (%)", { t: "num" })}${inp("skontoDays", "Skonto: Tage", { t: "num" })}</div>
    ${chk("kleinunternehmer", "Ich bin Kleinunternehmer nach § 19 UStG (keine Umsatzsteuer)")}</div>
+  <div class="card"><h3 style="margin-top:0">Fahrzeuge und Bezugsobjekte</h3><p class="dim">Was betrifft deine Rechnungen? Die gewählten Arten erscheinen in der Kundenakte und im Beleg und werden auf Rechnung und PDF vermerkt.</p>
+   ${chk("vehicleMode", "Fahrzeuge (Kennzeichen, FIN, HSN/TSN, TÜV)")}${OB.OBJ_TYPES.map(t => `<label class="chk"><input type="checkbox" data-ot="${t.id}" ${data.objTypes.includes(t.id) ? "checked" : ""}>${esc(t.label)}</label>`).join("")}</div>
   <div class="card"><h3 style="margin-top:0">Sicherungsordner</h3>${folderCard()}</div>
   <div class="card"><h3 style="margin-top:0">Sicherung als Datei</h3><p class="dim">Das Format ist dasselbe wie die Sicherungsdatei <b>E-Rechnung-Daten.json</b> der Android-App. Du kannst die Datei dort einlesen und umgekehrt.</p>
    <div class="row"><button id="ex">Sicherung herunterladen</button><button class="sec" id="im">Sicherung einlesen …</button><input type="file" id="imf" accept=".json,application/json" style="display:none"></div>
    <p class="dim" style="font-size:13px">Beim Einlesen werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
   wire(app(), data, null);
+  app().querySelectorAll("[data-ot]").forEach(cb => cb.onchange = () => { const id = cb.dataset.ot; data.objTypes = data.objTypes.filter(x => x !== id); if (cb.checked) data.objTypes.push(id); data.objTypesInit = true; persist(); });
   // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
   bindFolderCard();
   $("#ex").onclick = () => { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
