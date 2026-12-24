@@ -1,0 +1,1168 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Pflegedienst und Ambulante Pflege",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Ambulante Pflege- und Betreuungsleistungen sind nach § 4 Nr. 16 UStG in der Regel umsatzsteuerfrei (0 %). Rein private Zusatzleistungen und Hauswirtschaft können steuerpflichtig sein. Bitte mit der Steuerberatung prüfen.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Pflegefachkraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Pflegehelfer / Pflegeassistent (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Alltagsbegleiter / Betreuungskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Hauswirtschaftskraft (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Pflegedienstleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Nachtdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Hausbesuch Anfahrt (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Rufbereitschaft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Pflegehilfsmittel (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Verbrauchsmaterial (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "057"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Große Morgen-/Abendtoilette (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Kleine Morgen-/Abendtoilette (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Ganzkörperwäsche im Bett (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Teilwäsche (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Duschen / Baden (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Haarwäsche / Haarpflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Rasur / Bartpflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Mundpflege / Zahnpflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Nagelpflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Ankleiden / Entkleiden (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Lagern / Positionswechsel (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Mobilisation / Transfer (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Toilettengang / Inkontinenzversorgung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Inkontinenzversorgung Wechsel (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Nahrungsaufnahme / Essen reichen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Sondenernährung PEG (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Flüssigkeitszufuhr / Trinken (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Medikamentengabe / Richten (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Injektion s.c. (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Insulininjektion (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Blutzuckermessung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Blutdruck- / Pulskontrolle (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Verbandwechsel einfach (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Verbandwechsel komplex (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Wundversorgung / Dekubitus (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Kompressionsstrümpfe an-/ausziehen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Kompressionsverband (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Katheterwechsel (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Stomaversorgung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Trachealkanülenpflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Absaugen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Sauerstoffgerät / Beatmungspflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Infusion / Port-Pflege (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Einlauf / Darmentleerung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Inhalation (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Blutentnahme (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Schmerzmanagement / Pflaster (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "137"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Palliativversorgung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "138"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Sterbebegleitung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "139"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Krankenbeobachtung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "140"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Nachtwache / Nachtpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "141"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Nachtbereitschaft (je Nacht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "142"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Verhinderungspflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "143"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Kurzzeitpflege Betreuung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 0,
+   "nr": "144"
+  },
+  {
+   "kat": "100 Grundpflege und Behandlungspflege",
+   "text": "Tagespflege Hol- und Bringdienst (je Fahrt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "145"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Reinigung Wohnung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Wäsche waschen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Bügeln (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Einkaufen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Kochen / Mahlzeit zubereiten (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Essen auf Rädern Hilfe (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Bettwäsche wechseln (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Müll / Entsorgung (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Blumen / Haustiere (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Fensterputzen (je Fenster)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hauswirtschaft Winterdienst / Schneeräumen (je Einsatz)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Gesellschaft / Vorlesen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Spazieren / Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Arztbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Behördengänge (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Friedhofsbesuch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Veranstaltungsbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Demenz / Aktivierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Gedächtnistraining (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Spielen / Handarbeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Hobby / Musik (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Fahrdienst (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Nachtruhe / Hilfestellung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Pflegeberatung §37 SGB XI (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Betreuung Beratungsbesuch §37.3 (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Entlastungsbetrag Abrechnung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Entlastungsleistungen Abrechnung Pflegekasse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegesachleistung Abrechnung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegegeld Beratung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegegrad Beratung / Antrag (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegegrad Begleitung MDK-Begutachtung (je Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegehilfsmittel Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegehilfsmittel Bestellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hausnotruf Einrichtung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hausnotruf Betrieb (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 0,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hausnotruf Armband / Sender (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Hausnotruf Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 0,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Menüservice Lieferung (je Mahlzeit)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Menüservice Vermittlung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Fahrdienst Krankenfahrten (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 0,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflege-WG Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Wohnumfeldverbesserung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Wohnraumanpassung Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "193"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegekurs Angehörige (je Kurs)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 0,
+   "nr": "194"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Schulung pflegende Angehörige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "195"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Angehörigenberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "196"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegedokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "197"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Pflegeplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "198"
+  },
+  {
+   "kat": "150 Hauswirtschaft, Betreuung und Entlastung",
+   "text": "Qualitätsprüfung / Dokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 0,
+   "nr": "199"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Pauschale (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Vermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Betreuerin im Haushalt (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Wechsel / Rotation (je Wechsel)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Ersatzkraft (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Anreise / Abreise (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Sprachkenntnisse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "24-Stunden-Betreuung Steuern / Sozialabgaben (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Privat-Pflege Stundensatz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Privat-Pflege Tagessatz (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Privat-Pflege Nachtzuschlag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Privat-Pflege Wochenendzuschlag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Privat-Pflege Feiertagszuschlag (Zuschlag)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Privat-Pflege Zusatzleistung / Sonderwunsch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Intensivpflege Wohnung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Intensivpflege Beatmung (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Kinderkrankenpflege (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Familienentlastung / Eingliederungshilfe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Persönliches Budget / Assistenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Schulbegleitung / Integrationshelfer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Wochenendbetreuung / Wochenendpflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Urlaubsvertretung Pflege (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Begleitung Krankenhausaufenthalt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Entlassmanagement Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Einzugsbegleitung Pflegeheim (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 24-Stunden-Betreuung und Privatzahler",
+   "text": "Palliativbegleitung Angehörige (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 0,
+   "nr": "258"
+  }
+ ]
+}

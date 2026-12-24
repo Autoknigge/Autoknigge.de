@@ -1,0 +1,1152 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Architekt und Bauplanung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Honorare für Architekten- und Ingenieurleistungen richten sich nach der HOAI oder frei vereinbarten Sätzen. Bauvorlageberechtigung und Haftpflicht sind Voraussetzung.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Architekt (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bauingenieur / Statiker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bauzeichner / CAD (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bauleiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fachplaner TGA (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Brandschutzplaner (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Energieberater (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sachverständiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sekretariat / Assistenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "011"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "012"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "013"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Plot- und Druckkosten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Modellbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Visualisierung / Rendering (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Vermessung / Aufmaß (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fotodokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fremdleistungen Statik / Prüfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 1 Grundlagenermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 2 Vorplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 3 Entwurfsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 4 Genehmigungsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 5 Ausführungsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 6 Vorbereitung der Vergabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 7 Mitwirkung bei der Vergabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 8 Objektüberwachung / Bauleitung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "LP 9 Objektbetreuung / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Wohnhaus Neubau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Wohnhaus Umbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Anbau / Aufstockung (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Gewerbebau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Innenausbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Denkmal / Altbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Außenanlagen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Mehrfamilienhaus (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Nach Aufwand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Pauschal nach Absprache (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Bauleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Fachplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Gutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Besondere Leistung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Zusatzleistung / Änderungswunsch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Nachträge / Umplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Planung nach HOAI",
+   "text": "Honorar Vertrag nach HOAI (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Bauantrag erstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Bauvoranfrage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Bauvorlagen / Lageplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Lageplan amtlich (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Grundrisse / Schnitte / Ansichten (je Blatt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Baubeschreibung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Statik / Standsicherheitsnachweis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Wärmeschutznachweis / GEG (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Brandschutznachweis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Entwässerungsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Freiflächenplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Abstandsflächenplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Bauanzeige / Genehmigungsfreistellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Nutzungsänderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Abbruchantrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Denkmalrechtliche Erlaubnis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Befreiungsantrag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Nachbarschaftsabstimmung / Unterschriften (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Prüfung Bebauungsplan (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Prüfung Bodengutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Prüfung Erschließung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Werkplanung (je Blatt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Detailplanung (je Blatt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Details / Konstruktionszeichnungen (je Blatt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Schalpläne / Bewehrungspläne (je Blatt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Montageplanung (je Blatt)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Elektroplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Sanitärplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Heizungsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Lüftungsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Sonnenschutz- / Verschattungsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Möblierungsplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Küchenplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Badplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Lichtplanung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Planung und Bauantrag",
+   "text": "Farbkonzept / Materialkonzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Leistungsverzeichnis (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Kostenschätzung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Kostenberechnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Kostenanschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Kostenfeststellung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Preisspiegel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Ausschreibung Vergabeverhandlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Bauleiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Baustellenbegehung (je Besuch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Mängelprotokoll (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Bautagebuch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Terminplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Abnahme (je Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Gewährleistungsbegehung (je Termin)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Abrechnungsprüfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung Rechnungsprüfung (je Rechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauüberwachung SiGeKo (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung 3D-Ansicht (je Ansicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung Innenraum (je Ansicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung Außenansicht (je Ansicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung Animation / Rundgang (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung VR / 360° (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung Modell (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Visualisierung Foto-Montage (je Ansicht)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Modellbau Architekturmodell (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Modellbau Arbeitsmodell (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Modellbau Präsentationsmodell (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Aufmaß Bestand (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Aufmaß Bestand m² (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Aufmaß 3D-Scan (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bestandsplan erstellen (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bestandsdokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Fotodokumentation Bau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Gutachten Baumängel (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "234"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Mietflächenberechnung (je Objekt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "235"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Wohnflächenberechnung (je Objekt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "236"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Flächenberechnung DIN 277 (je Objekt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "237"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Teilungsplan / Aufteilungsplan (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "238"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Abgeschlossenheitsbescheinigung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "239"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Barrierefreiheit Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "240"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Energieberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "241"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Fördermittelberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "242"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Wettbewerb / Studie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "243"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Machbarkeitsstudie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "244"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Raumprogramm / Bedarfsplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "245"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Nutzungskonzept (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "246"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Innenarchitektur / Einrichtung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "247"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Projektsteuerung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "248"
+  },
+  {
+   "kat": "200 Bauleitung, Ausschreibung und Visualisierung",
+   "text": "Bauherrenberatung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "249"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Honorarordnung HOAI (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Hinweis: Architektenvertrag / Haftung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  }
+ ]
+}

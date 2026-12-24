@@ -1,0 +1,952 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Aufzug, Treppenlift und Barrierefreiheit",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Aufzüge unterliegen der Betriebssicherheitsverordnung. Prüfungen durch zugelassene Überwachungsstellen sind Pflicht.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Aufzugsmonteur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Servicetechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Elektriker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Statiker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Projektleiter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Notdienst-Techniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Kran / Hubarbeitsbühne (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Gerüst für Schachtmontage (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Baugenehmigung / Prüfung TÜV (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Notruf-Telefon / Verbindung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Entsorgung Altanlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift gerade Treppe Sitzlift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift kurvige Treppe Sitzlift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Außentreppe Sitzlift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Stehlift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Rollstuhllift / Plattformlift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Mehrfamilienhaus / Treppenhaus (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift mit Fernbedienung / Zubehör (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Wartungsvertrag (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Aufmaß / Besichtigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Montage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Schiene gerade (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Schiene Kurve (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Schiene Außen (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Sitz / Polster tauschen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Akku / Batterie (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Fernbedienung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Gurt / Sicherheitssystem (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Notdienst (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Rückbau / Demontage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift gebraucht verkaufen / Rücknahme (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Treppenlift Förderung / Pflegekasse (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Hublift / Hebebühne Wohnbereich (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Hublift Außen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Hublift Rollstuhl (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Plattformlift Montage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Plattformlift Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Plattformlift Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Rampe / Schwellenrampe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Rampe mobil (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Rampe Betonrampe (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Haltegriff / Handlauf barrierefrei (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Handlauf Treppenlift (je lfm)",
+   "einheit": "MTR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Türöffner barrierefrei (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Treppenlifte und Plattformlifte",
+   "text": "Barrierefreier Umbau Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Personenaufzug 4 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Personenaufzug 6 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Personenaufzug 8 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Personenaufzug 13 Personen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Bettenaufzug / Krankenhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Lastenaufzug 500 kg (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Lastenaufzug 1000 kg (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Lastenaufzug 2000 kg (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Kleingüteraufzug / Speiseaufzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Hydraulikaufzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Seilaufzug / Traktionsaufzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Maschinenraumloser Aufzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Außenaufzug / Panoramaaufzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Glasaufzug (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Treppenhaus-Aufzug / Nachrüstung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Hausaufzug Einfamilienhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Fahrstuhl Schacht anbauen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Schacht / Rohbau (je m²)",
+   "einheit": "MTK",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Schachtgrube (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Schachtgerüst (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Schachttüren (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Kabinenausbau (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Kabinentür (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Schachttürschloss (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Steuerung / Frequenzumrichter (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Notrufsystem (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Notruf / Aufschaltung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Fernüberwachung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Wartung monatlich (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Wartung jährlich (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Wartungsvertrag Vollwartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "181"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Wartungsvertrag Basiswartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "182"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Wartung Hydraulik (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "183"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Prüfung ZÜS / TÜV (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "184"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Prüfung Zwischenprüfung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "185"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Hauptprüfung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "186"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Mängelbehebung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "187"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Reparatur (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "188"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Störungsbeseitigung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "189"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Notdienst 24 h (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "190"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Notdienst Befreiung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "191"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Personenbefreiung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "192"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Modernisierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "193"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Austausch Steuerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "194"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Umbau Barrierefreiheit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "195"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Brandfallsteuerung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "196"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Rauchmelder Schacht (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "197"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Entrauchung (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "198"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Betriebsanweisung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "199"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Aufzug Notfallübung / Schulung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "200"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Fahrtreppe / Rolltreppe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Fahrtreppe Wartung (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Fahrsteig / Rollsteig (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Warenaufzug Gewerbe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Lastenaufzug Garage / Parkhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "150 Personenaufzüge, Lastenaufzüge und Wartung",
+   "text": "Hebebühne / Pkw-Lift (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  }
+ ]
+}

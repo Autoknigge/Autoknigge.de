@@ -1,0 +1,1024 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Sachverständiger und Gutachter",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Gerichtsgutachten werden nach dem JVEG (Justizvergütungs- und -entschädigungsgesetz) vergütet. Private Gutachten nach vereinbartem Stundensatz.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Sachverständiger / Gutachter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bausachverständiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Kfz-Sachverständiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Immobiliengutachter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Schreibkraft / Assistenz (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Messtechniker (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "008"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Wochenende / Feiertag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "009"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Zuschlag Eilauftrag / Express",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "010"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Anfahrtspauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fahrtkosten je km (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Messgeräte / Ausrüstung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fotodokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Drohnenbefliegung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Laboruntersuchung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Gerichtstermin Anfahrt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Fremdleistungen Labor / Prüfung (Weiterberechnung)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "058"
+  },
+  {
+   "kat": "050 Anfahrt und Nebenkosten",
+   "text": "Zuschlag Kleinauftrag / Mindestauftrag",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "059"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Neubau Abnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Baubegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Bauabnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Bestandsimmobilie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Kaufberatung / Vorkaufsprüfung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Mängelgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Schadengutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Feuchte / Schimmel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Dach / Dachstuhl (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Statik / Rissanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Wärmeschutz / Energie (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Schallschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Brandschutz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Gewährleistung / Zeitwert (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Beweissicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "115"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Selbständiges Beweisverfahren (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "116"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Gerichtsgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "117"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Ergänzungsgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "118"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Stellungnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "119"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Ortstermin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "120"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Protokoll / Fotodokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "121"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Baugutachten Kostenermittlung Sanierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "122"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Wohnhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "123"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Eigentumswohnung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "124"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Mehrfamilienhaus (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "125"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Gewerbe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "126"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Grundstück (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "127"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Erbbaurecht / Wohnrecht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "128"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Nießbrauch / Wohnrecht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "129"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Erbschaft / Scheidung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "130"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Beleihung / Bank (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "131"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Kurzgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "132"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Verkehrswertgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "133"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Wertgutachten Zwangsversteigerung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "134"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Mietwertgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "135"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Mietspiegelauskunft / Vergleichsmiete (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "136"
+  },
+  {
+   "kat": "100 Bau- und Immobiliengutachten",
+   "text": "Marktwertermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "137"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Haftpflichtschaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Kaskoschaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Kostenvoranschlag (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Bagatellschaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Wertgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Oldtimer (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Leasingrückgabe (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Totalschaden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Rückstufung / Wertminderung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Reparaturkostenkalkulation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Technische Prüfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Zwischenbericht (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Kfz-Bewertung vor Ort (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Anfahrt (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kfz-Gutachten Fotos / Dokumentation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "165"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Maschinengutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "166"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Maschinengutachten Wertermittlung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "167"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Hausrat- / Sachgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "168"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Kunstgutachten / Schmuck (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "169"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Schmuckgutachten / Wertgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "170"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Uhrengutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "171"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Teppichgutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "172"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Antiquitätengutachten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "173"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Wasserschadengutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "174"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Brandschadengutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "175"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Sturmschadengutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "176"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Leitungswasserschaden Ursachenermittlung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "177"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Bauteil-Prüfung / Materialprüfung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "178"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Schadenermittlung für Versicherung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "179"
+  },
+  {
+   "kat": "150 Kfz-, Sach- und Schadengutachten",
+   "text": "Versicherungsgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "180"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Stundensatz (JVEG) (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Ortstermin (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Schriftliches Gutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht mündliche Erläuterung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Aktenstudium (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Fahrtkosten (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Fotos / Material (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Gutachten Gericht Schreibauslagen (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Schlichtung / Mediation Sachverständiger (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Schiedsgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "210"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Privatgutachten Mandant (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "211"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Parteigutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "212"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Plausibilitätsprüfung Gutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "213"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Obergutachten / Zweitgutachten (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "214"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Fachliche Stellungnahme (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "215"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Mängelverfolgung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "216"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Bauherr (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "217"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Käufer / Verkäufer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "218"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Vermieter / Mieter (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "219"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Hausverwaltung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "220"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung WEG / Eigentümer (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "221"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Versicherungsfall (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "222"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Beratung Prozessbegleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "223"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Messung Raumluft / Schadstoffe (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "224"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Messung Schimmel / Sporen (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "225"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Messung Radon (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "226"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Messung Asbest / Schadstoffe (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "227"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Messung Holzschutzmittel (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "228"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Probenentnahme / Labor (Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "229"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Laboranalyse (je Probe)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "230"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Bericht / Prüfbericht (je Seite)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "231"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Zertifikat / Prüfsiegel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "232"
+  },
+  {
+   "kat": "200 Fachgutachten, Gerichts- und Beratungsleistung",
+   "text": "Archivierung Gutachten (je Jahr)",
+   "einheit": "ANN",
+   "preis": 0,
+   "ust": 19,
+   "nr": "233"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Rabatt",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Abschlagszahlung / Anzahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Schlussrechnung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gutschrift",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Mehraufwand nach Absprache",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Stornierung / Ausfallgebühr",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Sonstiges",
+   "text": "Gewährleistung / Garantie (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  }
+ ]
+}
