@@ -792,11 +792,13 @@ function renderProf() {
   const sel = document.getElementById("prof"); if (!sel) return;
   const n = S.count(), act = S.active();
   let h = ""; for (let i = 0; i < n; i++) h += `<option value="${i}" ${i === act ? "selected" : ""}>${esc(i === act && data.company.name.trim() ? data.company.name.trim() : S.nameOf(i))}</option>`;
+  h += `<option value="cfg">✎ Meine Firmenangaben bearbeiten</option>`;
   if (n < S.MAX) h += `<option value="neu">＋ Weiteres Unternehmen anlegen</option>`;
   if (n > 1) h += `<option value="weg">Zuletzt angelegtes entfernen …</option>`;
   sel.innerHTML = h;
   sel.onchange = () => {
     const v = sel.value; S.save(data);
+    if (v === "cfg") { location.hash = "einstellungen"; renderProf(); return; }
     if (v === "neu") { S.setCount(n + 1); S.setActive(n); }
     else if (v === "weg") { { const t = prompt("„" + S.nameOf(n - 1) + "“ wird mit allen Kunden, Belegen und dem Katalog entfernt (eine Kopie bleibt nur versteckt im Browser). Hast du eine Sicherung?\n\nZur Bestätigung tippe das Wort ENTFERNEN:"); if ((t || "").trim().toUpperCase() !== "ENTFERNEN") { sel.value = String(act); if (t !== null) toast("Nicht entfernt."); return; } } S.removeLast(); }
     else S.setActive(+v);
