@@ -179,7 +179,7 @@ function lizenzCard() {
   const h = L.holder();
   return `<div class="card"><h3 style="margin-top:0">Vollversion</h3>${h
     ? `<p>✓ Freigeschaltet${h.label ? " für " + esc(h.label) : ""}${h.until ? ", gültig bis " + h.until.split("-").reverse().join(".") : ""}.</p><button class="small danger" id="lzx">Code entfernen</button>`
-    : `<p class="dim">Kostenlose Version: ${L.FREE_PER_MONTH} Belege pro Monat, ein Unternehmen, keine Mahnungen. Die Vollversion kaufst du in der Android-App und bekommst dort den Zugangscode für diese Web-Version.</p><button class="primary" id="lzin">Zugangscode eingeben</button>`}</div>`;
+    : `<p class="dim">Kostenlose Version: ${L.FREE_PER_MONTH} Belege pro Monat, ein Unternehmen, keine Mahnungen. Die Vollversion kaufst du in der Android-App und bekommst dort den Zugangscode für diese Web-Version.</p><button class="primary" id="lzin">Zugangscode eingeben</button>`}<p class="dim" style="margin-bottom:0"><a href="https://autoknigge.de/e-rechnung/web-anleitung.html" target="_blank" rel="noopener">Anleitung: Browser, Zugangscode und Abgleich mit dem Handy (Syncthing)</a></p></div>`;
 }
 function bindLizenz() {
   const a = $("#lzin"); if (a) a.onclick = () => paywall("Gib deinen Zugangscode ein.");

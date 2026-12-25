@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung im Browser und Abgleich mit Syncthing – autoknigge.de</title>
+<style>
+:root{color-scheme:light dark;--embg:#e8edf4;--bg:#ffffff;--fg:#1a2430;--muted:#5a6675;--line:#d9e0e8;--link:#1f4fd8;--tile:#f3f6fa;--btn:#1f4fd8;--btnfg:#ffffff}
+@media (prefers-color-scheme:dark){:root{--embg:#243142;--bg:#10161d;--fg:#e6ebf1;--muted:#9aa7b6;--line:#26323f;--link:#8fa3ff;--tile:#18212b;--btn:#8fa3ff;--btnfg:#10161d}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 .5rem}
+h2{font-size:1.1rem;margin:1.6rem 0 .4rem}
+p{margin:.5rem 0}
+.lead{color:var(--muted)}
+ol{padding-left:1.3rem;margin:.4rem 0}
+li{margin:.4rem 0}
+.app{background:var(--tile);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:.9rem 0}
+.app h3{display:flex;align-items:center;gap:.6rem;font-size:1.1rem;margin:0 0 .3rem}
+.app h3 .em{flex:none;width:2.3rem;height:2.3rem;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;background:var(--embg)}
+.app p{margin:.25rem 0 .7rem;color:var(--fg)}
+.app ul{margin:0 0 .8rem;padding-left:1.2rem;color:var(--muted);font-size:.95rem}
+.app li{margin:.15rem 0}
+.hero{display:grid;gap:.6rem;margin:1rem 0}
+.hero div{display:flex;gap:.7rem;align-items:flex-start}
+.hero .ic{flex:none;width:2rem;text-align:center;font-size:1.3rem}
+.btn{display:inline-block;background:var(--btn);color:var(--btnfg);text-decoration:none;font-weight:600;border-radius:10px;padding:.6rem 1rem;white-space:nowrap}
+.btn:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.tip{display:flex;gap:.8rem;align-items:flex-start;border-radius:14px;padding:.9rem 1rem;margin-top:1rem;font-size:.97rem;color:var(--tipfg)}
+.tip .ico{flex:none;width:2.5rem;height:2.5rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;background:var(--icobg)}
+.tip b{display:block;margin-bottom:.15rem;color:var(--tipfg)}
+.tip p{margin:0}
+.t-mail{--tipbg:#e3f5ec;--icobg:#bfe8d3;--tipfg:#12372a}
+.t-friend{--tipbg:#e6edff;--icobg:#c6d5ff;--tipfg:#14274f}
+.t-help{--tipbg:#fff1d6;--icobg:#ffdc99;--tipfg:#4a3000}
+.t-safe{--tipbg:#eee9fb;--icobg:#d8cdf5;--tipfg:#2c1f5c}
+.t-key{--tipbg:#ffe4e1;--icobg:#ffc4bd;--tipfg:#5a1710}
+.tip{background:var(--tipbg)}
+@media (prefers-color-scheme:dark){
+.t-mail{--tipbg:#14302a;--icobg:#1f4d41;--tipfg:#d7f2e6}
+.t-friend{--tipbg:#182545;--icobg:#27407a;--tipfg:#dbe5ff}
+.t-help{--tipbg:#382a0e;--icobg:#5c4311;--tipfg:#ffe8b8}
+.t-safe{--tipbg:#271f45;--icobg:#41337a;--tipfg:#e6defc}
+.t-key{--tipbg:#40201d;--icobg:#6b2f2a;--tipfg:#ffdcd8}}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+a{color:var(--link)}
+</style>
+</head>
+<body>
+<main>
+<h1>E-Rechnung im Browser und Abgleich mit dem Handy</h1>
+<p class="lead">Zusatznutzen der Vollversion: Du kannst deine Rechnungen auch am Computer schreiben und hast auf Handy und Computer dieselben Daten.</p>
+
+<h2>Was du brauchst</h2>
+<ul>
+<li><b>Die Vollversion</b> der App „E-Rechnung für Selbstständige“ (Jahresabo oder Einmalkauf bei Google Play).</li>
+<li><b>Einen Zugangscode</b> für die Web-Version. Schick mir die Bestellnummer aus Google Play (Google-Play-Konto, Bestellungen), die Kontaktdaten stehen im <a href="/impressum.html">Impressum</a>. Du bekommst den Code von mir. Er enthält deinen Namen.</li>
+<li><b>Einen Browser, der Ordner speichern kann:</b> <b>Google Chrome</b> oder <b>Microsoft Edge</b> am Computer (Windows, Mac oder Linux). Firefox und Safari können keinen Sicherungsordner auswählen. Die Web-Version läuft dort zwar, aber du müsstest die Daten von Hand als Datei hin- und herschieben. Am Handy-Browser geht der Ordner-Abgleich ebenfalls nicht, dafür gibt es die App.</li>
+<li><b>Syncthing</b> (nur nötig, wenn Handy und Computer dieselben Daten haben sollen). Das ist ein kostenloses Programm, das Ordner direkt zwischen deinen Geräten abgleicht, ohne Cloud und ohne Konto.</li>
+</ul>
+
+<h2>Web-Version öffnen</h2>
+<ol>
+<li>Öffne <b>autoknigge.de/e-rechnung/web-test/</b> in Chrome oder Edge. Die Adresse kann sich ändern, aktuell steht sie hier.</li>
+<li>Gehe auf <b>Einstellungen</b> und gib bei <b>Vollversion</b> deinen Zugangscode ein.</li>
+<li>Trage deine Firmendaten ein oder hole sie über den Ordner-Abgleich (unten) vom Handy.</li>
+</ol>
+
+<h2>Handy und Computer mit Syncthing abgleichen</h2>
+<p>Die App und die Web-Version speichern dieselbe Datei <b>E-Rechnung-Daten.json</b> in einem Sicherungsordner. Syncthing hält diesen Ordner auf beiden Geräten gleich. Beide Programme übernehmen Änderungen vom jeweils anderen automatisch, die neuere Änderung gewinnt, nichts wird dabei still gelöscht.</p>
+<ol>
+<li><b>Syncthing am Computer installieren:</b> Auf <b>syncthing.net</b> unter „Downloads“ die Version für dein System laden. Nach dem Start öffnet sich eine Seite im Browser (die Oberfläche von Syncthing).</li>
+<li><b>Syncthing am Handy installieren:</b> Die offizielle Android-App wird nicht mehr über Google Play gepflegt. Eine aktuelle Android-Version findest du über die Seite syncthing.net oder als „Syncthing-Fork“ (z. B. über F-Droid). Prüfe den aktuellen Stand dort.</li>
+<li><b>Geräte koppeln:</b> In der Syncthing-Oberfläche am Computer unter „Aktionen → Meine ID anzeigen“ den QR-Code anzeigen. Am Handy in Syncthing das Gerät hinzufügen und den QR-Code scannen. Dann am Computer die Anfrage bestätigen.</li>
+<li><b>Sicherungsordner in der App wählen:</b> In der App unter <b>Archiv und Sicherung → Sicherungsordner wählen</b> einen Ordner im Handy-Speicher aussuchen, zum Beispiel „Dokumente/E-Rechnung“.</li>
+<li><b>Denselben Ordner in Syncthing freigeben:</b> Am Handy in Syncthing einen Ordner hinzufügen, der genau dieser Ordner ist, und ihn für den Computer freigeben. Am Computer die Freigabe annehmen und einen Zielordner wählen, zum Beispiel „Dokumente/E-Rechnung“.</li>
+<li><b>Ordner in der Web-Version wählen:</b> In der Web-Version unter <b>Einstellungen → Sicherungsordner → Ordner wählen …</b> den Zielordner vom Computer auswählen und den Zugriff erlauben.</li>
+<li><b>Fertig:</b> Änderungen auf einem Gerät erscheinen nach kurzer Zeit auf dem anderen. In der App kannst du mit <b>„Jetzt mit dem Ordner abgleichen“</b> nachhelfen.</li>
+</ol>
+
+<div class="tip t-help"><span class="ico" aria-hidden="true">⚠️</span><div><b>Gut zu wissen</b><p>Arbeite nicht gleichzeitig an derselben Rechnung auf beiden Geräten. Erlaube Syncthing am Handy, im Hintergrund zu laufen (Akku-Optimierung ausnehmen), sonst gleicht es nur ab, wenn es geöffnet ist. Wenn Syncthing Dateien mit „sync-conflict“ im Namen anlegt, wurde dieselbe Datei auf beiden Seiten zugleich geändert. Mach vorher eine Sicherung, bevor du das erste Mal abgleichst.</p></div></div>
+<div class="tip t-safe"><span class="ico" aria-hidden="true">🔒</span><div><b>Datenschutz</b><p>Syncthing gleicht direkt zwischen deinen Geräten ab. Deine Rechnungen laufen nicht über meinen Server. Die Web-Version prüft den Zugangscode im Browser und speichert deine Daten nur im Browser und im gewählten Ordner.</p></div></div>
+<p class="lead" style="margin-top:1.2rem">Angaben ohne Gewähr. Syncthing ist ein eigenständiges Programm anderer Entwickler, Bedienung und Bezugsquellen können sich ändern.</p>
+
+<footer>
+<p><a href="/">autoknigge.de</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
+</footer>
+</main>
+</body>
+</html>
