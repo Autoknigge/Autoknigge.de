@@ -10,7 +10,7 @@ export const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "id-" + Date
 export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:"", country:"DE", vatId:"", taxNo:"", email:"", phone:"", mobile:"", iban:"", bic:"", bank:"", leitweg:"", kind:"", payMethods:[], vehicles:[], objs:[], discountPct:0, hourlyRate:0 });
 export const newExpense = () => ({ id:uid(), supplier:newParty(), number:"", date:"", dueDate:"", net:0, tax:0, gross:0, rate:19, paidDate:"", note:"" });
 export const newPosition = (vat = 19) => ({ desc:"", qty:1, unit:"C62", price:0, vat });
-export const newData = () => ({ company:newParty(), customers:[], invoices:[], vehicleMode:false, objTypes:[], objTypesInit:false, prefix:"RE-", kleinunternehmer:false, payDays:14,
+export const newData = () => ({ company:newParty(), customers:[], invoices:[], vehicleMode:false, objTypes:[], objTypesInit:false, prefix:"", prefixV2:true, kleinunternehmer:false, payDays:14,
   catalog:[], expenses:[], trash:[], defaultVat:19, autoCatalog:true, catalogName:"", signature:"", skontoPct:0, skontoDays:14, payMethod:"transfer", payMethods:[], freeNumbers:[] });
 export const newInvoice = () => ({ id:uid(), number:"", date:"", serviceDate:"", dueDate:"", seller:newParty(), buyer:newParty(), positions:[newPosition()], note:"", kleinunternehmer:false,
   buyerRef:"", orderRef:"", plate:"", fin:"", vehMake:"", vehEz:"", huDate:"", objs:[], hsn:"", tsn:"", propertyAddr:"", paid:false, credit:false, refNumber:"", exported:false,
@@ -21,6 +21,7 @@ export const newInvoice = () => ({ id:uid(), number:"", date:"", serviceDate:"",
 export function normalize(d) {
   const base = newData();
   const out = Object.assign(base, d || {});
+  if (!out.prefixV2) { if (out.prefix === "RE-") out.prefix = ""; out.prefixV2 = true; } // früherer Standard „RE-“ ist nicht mehr voreingestellt
   out.company = Object.assign(newParty(), out.company || {});
   out.customers = (out.customers || []).map(c => Object.assign(newParty(), c));
   out.expenses = (out.expenses || []).map(e => Object.assign(newExpense(), e, { supplier: Object.assign(newParty(), e.supplier || {}) }));
@@ -63,7 +64,7 @@ export const docName = inv => inv.receipt ? "Quittung" : inv.offer ? "Angebot" :
 
 export function nextNumber(data, { credit = false, offer = false, receipt = false } = {}) {
   const t = today(), ym = t.slice(2, 4) + t.slice(5, 7); // JJMM, z. B. 2606 für Juni 2026
-  const pre = receipt ? "QU-" : offer ? "AN-" : credit ? "GS-" : (data.prefix && data.prefix !== "RE-" ? data.prefix : "");
+  const pre = receipt ? "QU-" : offer ? "AN-" : credit ? "GS-" : (data.prefix || "");
   const base = `${pre}${ym}`;
   const same = data.invoices.filter(i => !!i.credit === credit && !!i.offer === offer && !!i.receipt === receipt && i.number.startsWith(base) && /^\d{3,}$/.test(i.number.slice(base.length)));
   const max = Math.max(0, ...same.map(i => parseInt(i.number.slice(base.length), 10)).filter(n => !isNaN(n)));
