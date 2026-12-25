@@ -135,6 +135,14 @@ function drawQr(doc, payload, x, y, size) {
   for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) doc.rect(x + c * cell, y + r * cell, cell + 0.2, cell + 0.2, "F");
 }
 
+/** Anrede: Ansprechpartner namentlich, sonst bei erkennbarer Privatperson deren Name, sonst die allgemeine Anrede. */
+export function salutation(b) {
+  const person = (b.contact || "").trim();
+  if (person) { const m = /^(Herr|Frau)\s+(.+)$/.exec(person); return m ? `Sehr geehrte${m[1] === "Herr" ? "r" : ""} ${person},` : `Guten Tag ${person},`; }
+  const n = (b.name || "").trim(), w = n.split(/\s+/);
+  const looksPerson = b.kind === "consumer" || (b.kind !== "business" && w.length >= 2 && w.length <= 4 && !/\d|&|@/.test(n) && w.every(x => /^\p{Lu}[\p{L}.\-]*$/u.test(x)) && !/\b(GmbH|UG|KG|AG|OHG|GbR|e\.K\.|eG|Co|Gesellschaft|Verein|Stadt|Gemeinde|Service|Handel|Bau|Technik)\b/i.test(n));
+  return looksPerson ? `Guten Tag ${n},` : "Sehr geehrte Damen und Herren,";
+}
 /** Zahlungserinnerung (level 1) oder Mahnung (2, 3) zu einer überfälligen Rechnung, eine A4-Seite. */
 export function renderReminder(inv, opts) {
   const { level, todayIso, deadlineIso, ratePct, fee } = opts;
@@ -145,14 +153,14 @@ export function renderReminder(inv, opts) {
   if (opts.logo) { try { const p = doc.getImageProperties(opts.logo); const sc = Math.min(190 / p.width, 48 / p.height); doc.addImage(opts.logo, p.fileType, ML, y - 12, p.width * sc, p.height * sc); } catch (e) {} }
   font("bold", 12); doc.text(s.name, MR, y, { align: "right" }); font("normal", 10);
   doc.text(`${s.street}, ${s.zip} ${s.city}`, MR, y + 13, { align: "right" });
-  font("normal", 7.5, 110); doc.text(`${s.street} · ${s.zip} ${s.city}`, ML, y + 50);
+  font("normal", 7.5, 110); doc.text([s.name, s.street, `${s.zip} ${s.city}`.trim()].filter(Boolean).join(" · "), ML, y + 50);
   font("normal", 10.5); let by = y + 68;
   for (const l of [b.name, b.street, `${b.zip} ${b.city}`.trim()]) if (l) { doc.text(l, ML, by); by += 13; }
   doc.text(fmtDate(todayIso), MR, y + 68, { align: "right" });
   y = by + 34;
-  font("bold", 20); doc.text(`${reminderName(level)} zur Rechnung ${inv.number}`, ML, y); y += 28;
+  font("bold", 14); doc.text(`${reminderName(level)} zur Rechnung ${inv.number}`, ML, y); y += 24;
   const para = str => { font("normal", 10.5); for (const l of doc.splitTextToSize(str, 500)) { doc.text(l, ML, y); y += 14; } y += 6; };
-  para("Sehr geehrte Damen und Herren,");
+  para(salutation(b));
   para(`zu unserer Rechnung Nr. ${inv.number} vom ${fmtDate(inv.date)} über ${money(gross)} € (fällig am ${fmtDate(inv.dueDate || inv.date)}) konnten wir bis heute keinen vollständigen Zahlungseingang feststellen.`);
   if (level >= 3) para(`Trotz unserer Zahlungserinnerung und Mahnung ist der Betrag weiterhin offen. Dies ist unsere letzte Mahnung. Wir fordern Sie auf, den unten genannten Gesamtbetrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Nach fruchtlosem Ablauf der Frist werden wir die Forderung ohne weitere Ankündigung gerichtlich geltend machen bzw. ein Inkassounternehmen beauftragen.`);
   else if (level === 2) para(`Trotz unserer Zahlungserinnerung ist der Betrag noch offen. Wir bitten Sie, den unten genannten Gesamtbetrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Andernfalls behalten wir uns weitere Schritte vor.`);

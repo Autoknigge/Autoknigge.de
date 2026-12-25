@@ -11,3 +11,4 @@ export async function hasPermission(h, ask) {
 }
 export async function write(h, name, text) { const fh = await h.getFileHandle(name, { create: true }); const w = await fh.createWritable(); await w.write(text); await w.close(); }
 export async function read(h, name) { const fh = await h.getFileHandle(name); return await (await fh.getFile()).text(); }
+export async function readDataUrl(h, name) { const fh = await h.getFileHandle(name); const f = await fh.getFile(); return await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(f); }); }

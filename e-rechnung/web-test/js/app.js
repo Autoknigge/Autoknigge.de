@@ -47,6 +47,8 @@ async function persistNow() { clearTimeout(saveTimer); const ok = S.save(data); 
 async function initFolder() {
   if (!F.supported()) return;
   folder = await F.getHandle(); folderOk = !!folder && await F.hasPermission(folder, false);
+  // Logo der App aus dem Ordner übernehmen, wenn hier noch keins hinterlegt ist
+  if (folderOk && !logo()) { try { const u = await F.readDataUrl(folder, S.TAG + "E-Rechnung-Logo.jpg"); if (u && u.startsWith("data:image")) localStorage.setItem(S.LOGO, u); } catch (e) {} }
   if (folderOk) { folderMsg = "Sicherungsordner: " + folder.name; status(true); try { await syncFolder(); } catch (e) { folderMsg = "⚠ Abgleich mit dem Ordner fehlgeschlagen: " + e.message; status(true); } }
 }
 
@@ -496,7 +498,7 @@ function reminderDialog(inv) {
   ov.querySelector("#rok").onclick = () => {
     const days = Math.min(60, Math.max(1, Math.round(num("#rd")) || 7)), ri = ov.querySelector("#ri").checked, rf = ov.querySelector("#rf").checked, deadline = C.plusDays(td, days);
     try {
-      const doc = renderReminder(inv, { level, todayIso: td, deadlineIso: deadline, ratePct: ri ? num("#rr") : 0, fee: rf ? 40 : 0, logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" });
+      const doc = renderReminder(inv, { level, todayIso: td, deadlineIso: deadline, ratePct: ri ? num("#rr") : 0, fee: rf ? 40 : 0, logo: logo(), signature: data.signature ? "data:image/png;base64," + data.signature : "" });
       const k = data.invoices.findIndex(i => i.id === inv.id);
       if (k >= 0) { data.invoices[k].reminders = [...(data.invoices[k].reminders || []), `${td}|${level}|${deadline}`]; inv.reminders = data.invoices[k].reminders; persistNow(); }
       doc.save(`${String(inv.number).replace(/[^A-Za-z0-9_.-]/g, "_")}_${C.reminderName(level).toLowerCase().replace(/ /g, "_")}_${td}.pdf`);
