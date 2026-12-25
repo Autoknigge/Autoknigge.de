@@ -560,7 +560,7 @@ function viewKunde(idx) {
   const c = data.customers[+idx]; if (!c) return go("kunden");
   app().innerHTML = `<div class="row"><h2 style="margin:0">Kunde</h2><span class="sp"></span><a href="#kunden" class="dim">← zurück</a></div><div class="card" id="custcard">${partyForm("c", "customer")}</div>
    <div id="cbezug"></div>
-   <div class="row"><button id="ok">Fertig</button><button class="sec" id="vcf">Als Kontakt speichern (.vcf)</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
+   <div class="row"><button id="ok">Fertig</button><button class="sec" id="vcf">Als Kontakt speichern (.vcf)</button><button class="sec" id="mgb">Mit anderem Kunden zusammenlegen</button><span class="sp"></span><button class="danger" id="del">Kunden löschen</button></div>`;
   $("#vcf").onclick = () => {
     if (!c.name) return toast("Bitte einen Namen eintragen.");
     const e = t => String(t || "").replace(/\\/g, "\\\\").replace(/[;,]/g, m => "\\" + m).replace(/\r?\n/g, "\\n");
@@ -571,6 +571,24 @@ function viewKunde(idx) {
     L.push("END:VCARD"); S.download((c.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9_-]+/g, "_").replace(/^_+|_+$/g, "") || "Kontakt") + ".vcf", "text/vcard;charset=utf-8", L.join("\r\n") + "\r\n");
   };
   wire(app(), { c }, null); attachLetterScan($("#custcard"), c, () => viewKunde(idx), ["iban", "bic", "bank", "taxNo"]); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
+  $("#mgb").onclick = () => {
+    const others = data.customers.map((o, i) => [o, i]).filter(([, i]) => i !== +idx);
+    if (!others.length) return toast("Es gibt keinen zweiten Kunden.");
+    const box = document.createElement("div"); box.className = "card";
+    box.innerHTML = `<b>Welcher Kunde soll in „${esc(c.name)}“ hinein?</b><div class="row"><select id="mgs">${others.map(([o, i]) => `<option value="${i}">${esc(o.name + (o.city ? " · " + o.city : ""))}</option>`).join("")}</select><button id="mgo">Zusammenlegen</button></div><p class="dim" style="font-size:13px">Fehlende Angaben, Fahrzeuge und Zusatzangaben kommen dazu. Der andere Kunde verschwindet aus der Liste (30 Tage im Papierkorb). Schon erstellte Belege bleiben unverändert.</p>`;
+    $("#mgb").after(box); $("#mgb").style.display = "none";
+    $("#mgo").onclick = () => {
+      const oi = +$("#mgs").value, o = data.customers[oi]; if (!o) return;
+      if (!confirm("„" + o.name + "“ wirklich in „" + c.name + "“ zusammenlegen?")) return;
+      for (const k of ["contact", "street", "zip", "city", "vatId", "taxNo", "email", "phone", "mobile", "iban", "bic", "bank", "leitweg", "kind"]) if (!String(c[k] || "").trim() && o[k]) c[k] = o[k];
+      if (!(+c.discountPct > 0) && +o.discountPct > 0) c.discountPct = o.discountPct; if (!(+c.hourlyRate > 0) && +o.hourlyRate > 0) c.hourlyRate = o.hourlyRate;
+      const cp = x => String(x || "").replace(/[^A-Za-z0-9ÄÖÜäöü]/g, "").toUpperCase();
+      c.vehicles = c.vehicles || []; for (const v of o.vehicles || []) if (!c.vehicles.some(w => (cp(v.plate) && cp(v.plate) === cp(w.plate)) || (v.fin && String(v.fin).toUpperCase() === String(w.fin).toUpperCase()))) c.vehicles.push(v);
+      c.objs = c.objs || []; for (const v of o.objs || []) if (!c.objs.some(w => w.id === v.id)) c.objs.push(v);
+      toTrash("customer", o.name + " (zusammengelegt)", o);
+      data.customers.splice(oi, 1); persistNow(); toast("Zusammengelegt."); go("kunden");
+    };
+  };
   $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten. Du kannst ihn 30 Tage lang aus dem Papierkorb zurückholen.")) { toTrash("customer", c.name, c); data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
 }
 
