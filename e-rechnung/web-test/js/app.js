@@ -458,7 +458,7 @@ function drawCustBezug(c) {
   const box = $("#cbezug"); if (!box) return;
   const draw = () => {
     const types = OB.OBJ_TYPES.filter(t => data.objTypes.includes(t.id) || c.objs.some(o => o.type === t.id));
-    if (!data.vehicleMode && !c.vehicles.length && !types.length) { box.innerHTML = `<div class="card"><p class="dim">Fahrzeuge und Bezugsobjekte (Immobilie, Haustier, Pferd, Anlage …) schaltest du unter <a href="#einstellungen" style="color:var(--gold)">Einstellungen</a> ein.</p></div>`; return; }
+    if (!data.vehicleMode && !c.vehicles.length && !types.length) { box.innerHTML = `<div class="card"><p class="dim">Zusatzangaben (Fahrzeug, Immobilie, Haustier, Pferd, Trauerfall …) schaltest du unter <a href="#einstellungen" style="color:var(--gold)">Einstellungen</a> ein.</p></div>`; return; }
     box.innerHTML = `<div class="card"><h3 style="margin-top:0">Fahrzeuge</h3>${c.vehicles.map((v, i) => `<div style="border-top:1px solid var(--line);padding-top:8px;margin-top:8px"><div class="grid">${VEH.map(([k, l]) => inp(`c.vehicles.${i}.${k}`, l)).join("")}</div>${huBadge(v.hu)}<button class="danger small" data-vr="${i}">Fahrzeug löschen</button></div>`).join("") || `<p class="dim">Noch kein Fahrzeug.</p>`}
       <div class="row"><button class="sec small" id="vadd">＋ Fahrzeug</button></div></div>
      ${types.map(t => `<div class="card"><h3 style="margin-top:0">${esc(t.plural)}</h3>${c.objs.map((o, i) => [o, i]).filter(([o]) => o.type === t.id).map(([o, i]) => `<div style="border-top:1px solid var(--line);padding-top:8px;margin-top:8px">${objForm("c.objs." + i, o)}<button class="danger small" data-or="${i}">Löschen</button></div>`).join("") || `<p class="dim">Noch nichts gespeichert.</p>`}
@@ -651,7 +651,7 @@ function viewSettings() {
    ${inp("prefix", "Rechnungsnummer beginnt mit")}${inp("payDays", "Zahlungsziel (Tage)", { t: "num", inputmode: "numeric" })}${inp("defaultVat", "Standard-USt (%)", { t: "num" })}
    ${sel("payMethod", "Standard-Zahlart", C.PAY_METHODS)}${inp("skontoPct", "Standard-Skonto (%)", { t: "num" })}${inp("skontoDays", "Skonto: Tage", { t: "num" })}</div>
    ${chk("kleinunternehmer", "Ich bin Kleinunternehmer nach § 19 UStG (keine Umsatzsteuer)")}</div>
-  <div class="card"><h3 style="margin-top:0">Fahrzeuge und Bezugsobjekte</h3><p class="dim">Was betrifft deine Rechnungen? Die gewählten Arten erscheinen in der Kundenakte und im Beleg und werden auf Rechnung und PDF vermerkt.</p>
+  <div class="card"><h3 style="margin-top:0">Zusatzangaben zu Kunden und Rechnungen</h3><p class="dim">Hier legst du fest, was du zusätzlich festhalten willst, z. B. Fahrzeug, Immobilie, Pferd, Trauerfall oder Schadensfall. Die gewählten Angaben erscheinen bei Kunde und Beleg. Auf Rechnung und PDF steht nur der dafür vorgesehene Teil.</p>
    ${chk("vehicleMode", "Fahrzeuge (Kennzeichen, FIN, HSN/TSN, TÜV)")}${OB.OBJ_TYPES.map(t => `<label class="chk"><input type="checkbox" data-ot="${t.id}" ${data.objTypes.includes(t.id) ? "checked" : ""}>${esc(t.label)}</label>`).join("")}</div>
   <div class="card"><h3 style="margin-top:0">Sicherungsordner</h3>${folderCard()}</div>
   <div class="card"><h3 style="margin-top:0">Austausch mit dem Handy (ohne Datenverlust)</h3>
