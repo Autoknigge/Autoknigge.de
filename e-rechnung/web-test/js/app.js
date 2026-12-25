@@ -672,14 +672,14 @@ function viewSettings() {
   <div class="card"><h3 style="margin-top:0">Zusatzangaben zu Kunden und Rechnungen</h3><p class="dim">Hier legst du fest, was du zusätzlich festhalten willst, z. B. Fahrzeug, Immobilie, Pferd, Trauerfall oder Schadensfall. Die gewählten Angaben erscheinen bei Kunde und Beleg. Auf Rechnung und PDF steht nur der dafür vorgesehene Teil.</p>
    ${chk("vehicleMode", "Fahrzeuge (Kennzeichen, FIN, HSN/TSN, TÜV)")}${OB.OBJ_TYPES.map(t => `<label class="chk"><input type="checkbox" data-ot="${t.id}" ${data.objTypes.includes(t.id) ? "checked" : ""}>${esc(t.label)}</label>`).join("")}</div>
   <div class="card"><h3 style="margin-top:0">Sicherungsordner</h3>${folderCard()}</div>
-  <div class="card"><h3 style="margin-top:0">Austausch mit dem Handy (ohne Datenverlust)</h3>
+  <div class="card">${folderOk ? `<details><summary style="cursor:pointer"><b>Weitere Möglichkeiten: manueller Austausch und Sicherung</b> <span class="dim" style="font-size:13px">(nicht nötig, solange der Sicherungsordner verbunden ist)</span></summary>` : ""}<h3 style="margin-top:0">Austausch mit dem Handy (ohne Datenverlust)</h3>
    <ol style="margin:4px 0 8px 18px"><li><b>Handy → PC:</b> In der App „Sicherung senden“ (z. B. per Telegram), am PC hier <b>„Vom Handy zusammenführen“</b> wählen. Es wird nichts ersetzt, beide Stände werden gemischt.</li>
    <li><b>PC → Handy:</b> Hier <b>„Für das Handy erstellen“</b>, die Datei per Telegram aufs Handy schicken und in der App unter <b>Wiederherstellen</b> öffnen (Passwort wie beim Erstellen).</li></ol>
    <p class="dim" style="font-size:13px">Wichtig: Immer erst Handy → PC, dann PC → Handy. So steckt in der Datei für das Handy beides. Löschungen werden nicht abgeglichen: ein hier gelöschter Beleg kommt vom Handy wieder.</p>
    <div class="row"><button id="mg">Vom Handy zusammenführen …</button><button class="sec" id="mk">Für das Handy erstellen (.erbackup)</button></div>
    <h4 style="margin:14px 0 4px">Weitere Möglichkeiten</h4><p class="dim" style="font-size:13px">Das Format der JSON-Datei ist dasselbe wie <b>E-Rechnung-Daten.json</b> der App.</p>
    <div class="row"><button class="sec" id="ex">Sicherung als JSON herunterladen</button><button class="sec" id="im">Sicherung einlesen (ersetzt alles) …</button><input type="file" id="imf" accept=".json,.erbackup,application/json,application/octet-stream" style="display:none"></div>
-   <p class="dim" style="font-size:13px">Beim Einlesen mit „ersetzt alles“ werden alle jetzigen Daten in diesem Browser ersetzt.</p></div>
+   <p class="dim" style="font-size:13px">Beim Einlesen mit „ersetzt alles“ werden alle jetzigen Daten in diesem Browser ersetzt.</p>${folderOk ? "</details>" : ""}</div>
   ${trashCard()}
   <div class="card"><h3 style="margin-top:0">Alles löschen</h3><button class="danger" id="wipe">Alle Daten in diesem Browser löschen</button></div>`;
   wire(app(), data, null); attachLetterScan($("#firmcard"), data.company, () => { persistNow(); viewSettings(); }, []);
