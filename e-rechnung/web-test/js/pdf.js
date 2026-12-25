@@ -1,5 +1,5 @@
 import { objLine } from "./objekte.js";
-import { totals, lineTotal, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2, epcPayload, vehicleLine, reminderCalc, reminderName, paidSum } from "./core.js";
+import { totals, lineTotal, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -116,6 +116,7 @@ export function renderPdf(inv, opts = {}) {
     else para(`Zahlungsart: ${payMethodName(inv.payMethod)}.`);
     if (sk > 0) para(`Bei Zahlung ${payVerb(inv.payMethod)} innerhalb von ${inv.skontoDays} Tagen gewähren wir ${qtyText(inv.skontoPct)} % Skonto (${eur(sk)}). Zu zahlen sind dann ${eur(r2(t.gross - sk))}.`);
   }
+  { const hn = huNotice(inv); if (hn) para(hn); }
   if (inv.credit) para("Der Betrag wird mit offenen Forderungen verrechnet bzw. auf Ihr Konto erstattet.");
   if (inv.offer) para(`Dieses Angebot ist gültig bis ${fmtDate(inv.dueDate)}.`);
   { const payload = epcPayload(inv); if (payload) { ensure(100); try { drawQr(doc, payload, ML, y, 78); font("normal", 9, 0); text("GiroCode: Mit der Banking-App scannen,", ML + 90, y + 34); text("dann sind IBAN, Betrag und Verwendungszweck ausgefüllt.", ML + 90, y + 47); y += 90; } catch (e) {} } }

@@ -135,6 +135,15 @@ export function epcPayload(inv, amount, force) {
 
 // ---- Fahrzeug / HU ----
 /** Letzter Tag des Monats, bis zu dem die HU (TÜV) gilt. Erkennt "03/2026", "3.26", "03.2026" und "15.03.2026". */
+/** Hinweis zur nächsten Hauptuntersuchung für Rechnungen (null, wenn kein HU-Termin bekannt oder bei Gutschrift/Angebot). */
+export function huNotice(inv, todayIso = today()) {
+  if (inv.credit || inv.offer) return null;
+  const end = huEnd(inv.huDate); if (!end) return null;
+  const m = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"][end.getUTCMonth()] + " " + end.getUTCFullYear();
+  return end < new Date(todayIso + "T00:00:00Z")
+    ? `Die Hauptuntersuchung (HU/TÜV) Ihres Fahrzeugs war im ${m} fällig. Gern kümmern wir uns darum. Melden Sie sich einfach bei uns.`
+    : `Ihr Fahrzeug muss im ${m} zur Hauptuntersuchung (HU/TÜV). Wenn Sie möchten, schauen wir gern vorher einmal danach. Melden Sie sich dazu gern frühzeitig bei uns.`;
+}
 export function huEnd(s) {
   const m = /^(?:\d{1,2}[./\-])?(\d{1,2})[./\- ]\s?(\d{2}|\d{4})$/.exec(String(s || "").trim()); if (!m) return null;
   const mo = +m[1]; let y = +m[2]; if (mo < 1 || mo > 12) return null; if (y < 100) y += 2000;
