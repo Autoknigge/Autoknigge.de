@@ -127,7 +127,12 @@ export function renderPdf(inv, opts = {}) {
   return doc;
 }
 
-export const pdfFileName = inv => `${docName(inv)}-${inv.number || "Entwurf"}.pdf`.replace(/[^\w.\-äöüÄÖÜß]+/g, "_");
+/** Bis zu 6 Buchstaben des (Nach-)Namens für Dateinamen; Rechtsformen werden übersprungen. */
+export function nameKey(name) {
+  const w = String(name || "").split(/\s+/).map(x => x.replace(/[^\p{L}]/gu, "")).filter(x => x && !/^(gmbh|ug|kg|ag|ohg|gbr|ek|eg|co|mbh|und|e|v)$/i.test(x));
+  return (w[w.length - 1] || "").slice(0, 6);
+}
+export const pdfFileName = inv => `${docName(inv)}-${inv.number || "Entwurf"}${nameKey(inv.buyer && inv.buyer.name) ? "-" + nameKey(inv.buyer.name) : ""}.pdf`.replace(/[^\w.\-äöüÄÖÜß]+/g, "_");
 
 function drawQr(doc, payload, x, y, size) {
   const qr = window.qrcode(0, "M"); qr.stringToBytes = window.qrcode.stringToBytesFuncs["UTF-8"]; qr.addData(payload, "Byte"); qr.make();
@@ -162,6 +167,8 @@ export function renderReminder(inv, opts) {
   const para = str => { font("normal", 10.5); for (const l of doc.splitTextToSize(str, 500)) { doc.text(l, ML, y); y += 14; } y += 6; };
   para(salutation(b));
   para(`zu unserer Rechnung Nr. ${inv.number} vom ${fmtDate(inv.date)} über ${money(gross)} € (fällig am ${fmtDate(inv.dueDate || inv.date)}) konnten wir bis heute keinen vollständigen Zahlungseingang feststellen.`);
+  if (level === 2) para("Leider haben wir auf unsere Rechnung und unsere Zahlungserinnerung bisher keine Rückmeldung von Ihnen erhalten. Deshalb wenden wir uns nun mit diesem Schreiben noch einmal freundlich an Sie. Sicher handelt es sich nur um ein Versehen.");
+  if (level >= 3) para("Leider haben wir auf unsere Rechnung, unsere Zahlungserinnerung und unsere Mahnung bisher keine Rückmeldung von Ihnen erhalten. Deshalb wenden wir uns nun mit diesem Schreiben ein letztes Mal an Sie. Wir würden die Angelegenheit gern in Ruhe mit Ihnen klären. Bitte melden Sie sich bei uns, falls es Rückfragen gibt.");
   if (level >= 3) para(`Trotz unserer Zahlungserinnerung und Mahnung ist der Betrag weiterhin offen. Dies ist unsere letzte Mahnung. Wir fordern Sie auf, den unten genannten Gesamtbetrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Nach fruchtlosem Ablauf der Frist werden wir die Forderung ohne weitere Ankündigung gerichtlich geltend machen bzw. ein Inkassounternehmen beauftragen.`);
   else if (level === 2) para(`Trotz unserer Zahlungserinnerung ist der Betrag noch offen. Wir bitten Sie, den unten genannten Gesamtbetrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Andernfalls behalten wir uns weitere Schritte vor.`);
   else para(`Möglicherweise haben Sie die Zahlung übersehen. Wir bitten Sie, den offenen Betrag bis zum ${fmtDate(deadlineIso)} zu begleichen. Falls sich Ihre Zahlung mit diesem Schreiben überschnitten hat, betrachten Sie es bitte als gegenstandslos.`);

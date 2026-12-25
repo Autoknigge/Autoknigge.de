@@ -62,10 +62,10 @@ export const daysBetween = (a, b) => Math.round((new Date(b + "T12:00:00") - new
 export const docName = inv => inv.receipt ? "Quittung" : inv.offer ? "Angebot" : inv.credit ? "Gutschrift" : "Rechnung";
 
 export function nextNumber(data, { credit = false, offer = false, receipt = false } = {}) {
-  const year = today().slice(0, 4);
-  const pre = receipt ? "QU-" : offer ? "AN-" : credit ? "GS-" : data.prefix;
-  const base = `${pre}${year}-`;
-  const same = data.invoices.filter(i => !!i.credit === credit && !!i.offer === offer && !!i.receipt === receipt && i.number.startsWith(base));
+  const t = today(), ym = t.slice(2, 4) + t.slice(5, 7); // JJMM, z. B. 2606 für Juni 2026
+  const pre = receipt ? "QU-" : offer ? "AN-" : credit ? "GS-" : (data.prefix && data.prefix !== "RE-" ? data.prefix : "");
+  const base = `${pre}${ym}`;
+  const same = data.invoices.filter(i => !!i.credit === credit && !!i.offer === offer && !!i.receipt === receipt && i.number.startsWith(base) && /^\d{3,}$/.test(i.number.slice(base.length)));
   const max = Math.max(0, ...same.map(i => parseInt(i.number.slice(base.length), 10)).filter(n => !isNaN(n)));
   const used = new Set(data.invoices.map(i => i.number));
   const free = (data.freeNumbers || []).filter(n => n.startsWith(base) && !used.has(n) && parseInt(n.slice(base.length), 10) < max).sort()[0];

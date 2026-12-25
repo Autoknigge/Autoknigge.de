@@ -1,6 +1,6 @@
 import * as C from "./core.js";
 import * as S from "./store.js";
-import { renderPdf, renderReminder, pdfFileName } from "./pdf.js";
+import { renderPdf, renderReminder, pdfFileName, nameKey } from "./pdf.js";
 import * as F from "./folder.js";
 import { buildXml } from "./xml.js";
 import { embedFacturX } from "./embed.js";
@@ -247,7 +247,7 @@ function viewBeleg(id) {
       const icc = Uint8Array.from(atob(SRGB_ICC_B64), c => c.charCodeAt(0));
       const out = await embedFacturX(pdf, buildXml(inv, "zugferd"), icc, C.docName(inv) + " " + inv.number);
       if (!out) return toast("Das ZUGFeRD-PDF konnte nicht erzeugt werden. Bitte XRechnung (XML) nutzen.");
-      S.download(`${safe(inv.number)}_zugferd.pdf`, "application/pdf", new Blob([out], { type: "application/pdf" })); markExported(); toast("ZUGFeRD-PDF erzeugt");
+      S.download(`${safe(inv.number)}${nameKey(inv.buyer.name) ? "_" + nameKey(inv.buyer.name) : ""}_zugferd.pdf`, "application/pdf", new Blob([out], { type: "application/pdf" })); markExported(); toast("ZUGFeRD-PDF erzeugt");
     } catch (e) { toast("Fehler: " + e.message); }
   };
   const mh = $("#mh"); if (mh) mh.onclick = () => reminderDialog(inv);
@@ -501,7 +501,7 @@ function reminderDialog(inv) {
       const doc = renderReminder(inv, { level, todayIso: td, deadlineIso: deadline, ratePct: ri ? num("#rr") : 0, fee: rf ? 40 : 0, logo: logo(), signature: data.signature ? "data:image/png;base64," + data.signature : "" });
       const k = data.invoices.findIndex(i => i.id === inv.id);
       if (k >= 0) { data.invoices[k].reminders = [...(data.invoices[k].reminders || []), `${td}|${level}|${deadline}`]; inv.reminders = data.invoices[k].reminders; persistNow(); }
-      doc.save(`${String(inv.number).replace(/[^A-Za-z0-9_.-]/g, "_")}_${C.reminderName(level).toLowerCase().replace(/ /g, "_")}_${td}.pdf`);
+      doc.save(`${String(inv.number).replace(/[^A-Za-z0-9_.-]/g, "_")}_${["", "ZahlErinn", "Mahn1", "Mahn2"][level]}_${nameKey(inv.buyer.name) || "Kunde"}_${td}.pdf`);
       ov.remove(); toast(C.reminderName(level) + " erstellt"); route();
     } catch (e) { toast("Fehler: " + e.message); }
   };
