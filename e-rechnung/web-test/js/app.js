@@ -42,7 +42,7 @@ async function syncFolder() {
   folderMsg = "Abgeglichen mit Ordner „" + folder.name + "“ um " + hhmm(); status(true); return r;
 }
 function status(ok) { $("#saved").textContent = !ok ? "⚠ Speichern im Browser fehlgeschlagen – bitte Sicherung herunterladen!" : folderMsg || ("Im Browser gespeichert " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })); }
-function persist() { clearTimeout(saveTimer); saveTimer = setTimeout(async () => { const ok = S.save(data); await writeFolder(); status(ok); }, 300); }
+function persist() { clearTimeout(saveTimer); saveTimer = setTimeout(async () => { const ok = S.save(data); await writeFolder(); status(ok); renderProf(); }, 300); }
 async function persistNow() { clearTimeout(saveTimer); const ok = S.save(data); await writeFolder(); status(ok); }
 async function initFolder() {
   if (!F.supported()) return;
@@ -753,10 +753,10 @@ setInterval(() => { if (!document.hidden) autoSync(); }, 30000);
 initFolder().then(route);
 
 // ---- Unternehmen (Profile) umschalten ----
-(function () {
+function renderProf() {
   const sel = document.getElementById("prof"); if (!sel) return;
   const n = S.count(), act = S.active();
-  let h = ""; for (let i = 0; i < n; i++) h += `<option value="${i}" ${i === act ? "selected" : ""}>${esc(S.nameOf(i))}</option>`;
+  let h = ""; for (let i = 0; i < n; i++) h += `<option value="${i}" ${i === act ? "selected" : ""}>${esc(i === act && data.company.name.trim() ? data.company.name.trim() : S.nameOf(i))}</option>`;
   if (n < S.MAX) h += `<option value="neu">＋ Weiteres Unternehmen anlegen</option>`;
   if (n > 1) h += `<option value="weg">Zuletzt angelegtes entfernen …</option>`;
   sel.innerHTML = h;
@@ -767,4 +767,5 @@ initFolder().then(route);
     else S.setActive(+v);
     location.hash = "start"; location.reload();
   };
-})();
+}
+renderProf();
