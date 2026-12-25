@@ -745,7 +745,7 @@ initFolder().then(route);
   sel.onchange = () => {
     const v = sel.value; S.save(data);
     if (v === "neu") { S.setCount(n + 1); S.setActive(n); }
-    else if (v === "weg") { if (!confirm("„" + S.nameOf(n - 1) + "“ entfernen? Die Daten bleiben als Kopie im Browser erhalten. Hast du eine Sicherung?")) { sel.value = String(act); return; } S.removeLast(); }
+    else if (v === "weg") { { const t = prompt("„" + S.nameOf(n - 1) + "“ wird mit allen Kunden, Belegen und dem Katalog entfernt (eine Kopie bleibt nur versteckt im Browser). Hast du eine Sicherung?\n\nZur Bestätigung tippe das Wort ENTFERNEN:"); if ((t || "").trim().toUpperCase() !== "ENTFERNEN") { sel.value = String(act); if (t !== null) toast("Nicht entfernt."); return; } } S.removeLast(); }
     else S.setActive(+v);
     location.hash = "start"; location.reload();
   };
