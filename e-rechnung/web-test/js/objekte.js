@@ -1,5 +1,5 @@
 // Bezugsobjekte (Immobilie, Haustier, Pferd, Anlage …): Port von Objekte.kt, gleiches Datenformat wie die App.
-const F = (key, label, caps = false) => ({ key, label, caps });
+const F = (key, label, caps = false, intern = false) => ({ key, label, caps, intern });
 export const OBJ_TYPES = [
   { id: "immobilie", label: "Immobilie / Mietobjekt", plural: "Immobilien und Mietobjekte", fields: [F("bez", "Lage / Bezeichnung (z. B. Whg. 3, 2. OG links)"), F("str", "Straße und Hausnummer"), F("plz", "PLZ"), F("ort", "Ort"), F("nr", "Objekt- oder Wohnungsnummer"), F("fl", "Fläche in m²"), F("hin", "Hinweis")] },
   { id: "einsatzort", label: "Einsatzort / Baustelle", plural: "Einsatzorte und Baustellen", fields: [F("bez", "Bezeichnung (Baustelle, Projekt)"), F("str", "Straße und Hausnummer"), F("plz", "PLZ"), F("ort", "Ort"), F("nr", "Auftrags- oder Bauvorhaben-Nr."), F("hin", "Hinweis")] },
@@ -11,6 +11,34 @@ export const OBJ_TYPES = [
   { id: "nutztier", label: "Nutztier / Herde", plural: "Nutztiere und Herden", fields: [F("art", "Tierart"), F("kz", "Ohrmarke / Kennzeichen"), F("anz", "Anzahl"), F("ort", "Standort / Betriebsnummer"), F("hin", "Hinweis")] },
   { id: "person", label: "Teilnehmer / Schüler / Patient", plural: "Teilnehmer, Schüler und Patienten", fields: [F("name", "Name"), F("geb", "Geburtsdatum (TT.MM.JJJJ)"), F("kurs", "Kurs / Klasse / Anlass"), F("vnr", "Versichertennummer o. Ä."), F("hin", "Hinweis")] },
   { id: "veranstaltung", label: "Veranstaltung / Anlass", plural: "Veranstaltungen und Anlässe", fields: [F("bez", "Anlass (z. B. Hochzeit, Firmenfeier)"), F("datum", "Datum (TT.MM.JJJJ)"), F("ort", "Ort / Location"), F("anz", "Personenzahl"), F("hin", "Hinweis")] },
+  { id: "trauerfall", label: "Trauerfall / Bestattung", plural: "Trauerfälle und Bestattungen", fields: [
+    F("name", "Name der verstorbenen Person", false, false),
+    F("geb", "Geburtsdatum (TT.MM.JJJJ)", false, true),
+    F("sterbe", "Sterbedatum (TT.MM.JJJJ)", false, false),
+    F("sterbeort", "Sterbeort", false, true),
+    F("anschr", "Letzte Anschrift", false, true),
+    F("rel", "Religion / Konfession", false, true),
+    F("art", "Art der Bestattung (Erd-, Feuer-, See-, Naturbestattung)", false, true),
+    F("a1", "Angehörige/r 1: Name und Verhältnis", false, true),
+    F("a1t", "Angehörige/r 1: Telefon", false, true),
+    F("a1z", "Angehörige/r 1: erreichbar (Tage, Zeiten)", false, true),
+    F("a2", "Angehörige/r 2: Name und Verhältnis", false, true),
+    F("a2t", "Angehörige/r 2: Telefon", false, true),
+    F("a2z", "Angehörige/r 2: erreichbar (Tage, Zeiten)", false, true),
+    F("a3", "Angehörige/r 3: Name und Verhältnis", false, true),
+    F("a3t", "Angehörige/r 3: Telefon", false, true),
+    F("a3z", "Angehörige/r 3: erreichbar (Tage, Zeiten)", false, true),
+    F("aufb", "Aufbahrung: Ort und Zeit", false, true),
+    F("tfdat", "Trauerfeier: Datum und Uhrzeit", false, false),
+    F("tfort", "Trauerfeier: Kapelle / Ort", false, true),
+    F("redner", "Trauerfeier: Redner / Pfarrer", false, true),
+    F("musik", "Trauerfeier: Musik / Lieder", false, true),
+    F("blumen", "Blumen / Schmuck", false, true),
+    F("anzeige", "Traueranzeige / Trauerkarten", false, true),
+    F("bdat", "Beisetzung: Datum und Uhrzeit", false, false),
+    F("fried", "Friedhof", false, true),
+    F("grab", "Grabstelle / Grabart (z. B. Wahlgrab, Urnengrab)", false, true),
+    F("hin", "Wünsche der Familie / Hinweise", false, true)] }
 ];
 export const objType = id => OBJ_TYPES.find(t => t.id === id);
 const val = (o, k) => String((o.f || {})[k] ?? "").trim();
@@ -23,7 +51,7 @@ export function objTitle(o) {
 }
 export function objLine(o) {
   const t = objType(o.type); if (!t) return "";
-  const parts = t.fields.map(fd => { const v = val(o, fd.key); if (!v) return ""; return fd.key === "name" || fd.key === "bez" ? v : fd.label.split(" (")[0].split(":")[0] + " " + v; }).filter(Boolean);
+  const parts = t.fields.filter(fd => !fd.intern).map(fd => { const v = val(o, fd.key); if (!v) return ""; return fd.key === "name" || fd.key === "bez" ? v : fd.label.split(" (")[0].split(":")[0] + " " + v; }).filter(Boolean);
   return parts.length ? t.label.split(" /")[0].split(" (")[0] + ": " + parts.join(", ") : "";
 }
 export const objHay = o => Object.values(o.f || {}).join(" ");
