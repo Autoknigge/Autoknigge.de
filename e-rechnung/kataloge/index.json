@@ -286,7 +286,8 @@
    "objekte": [
     "immobilie",
     "einsatzort",
-    "fahrt"
+    "fahrt",
+    "umzug"
    ]
   },
   {
@@ -736,7 +737,8 @@
    "synonyme": "kieferorthopäde kieferorthopädie kfo zahnspange zahnspangen brackets aligner invisalign retainer zahnregulierung zahnfehlstellung spange gaumennaht zahnarzt zahnarztpraxis kinderzahnspange multiband herausnehmbare spange",
    "objekte": [
     "person",
-    "patient"
+    "patient",
+    "kind"
    ]
   },
   {
@@ -917,7 +919,8 @@
    "synonyme": "messe messestand messeauftritt standbau ausstellung messebauer exponate eventbau präsentationssysteme roll-up counter standgestaltung messelogistik",
    "objekte": [
     "einsatzort",
-    "immobilie"
+    "immobilie",
+    "messe"
    ]
   },
   {
@@ -959,7 +962,8 @@
    "stichworte": "kinderunterricht einzelunterricht auftritte unterricht instrumente unterrichtsvertrag prüfungen vertrag einheit schüler gruppen musikalische noten instrument instrumentenmiete minuten gebühren gruppenunterricht kind zubehör verkauf ausfallhonorar schule teilnehmer hausbesuch gruppe monat vorbereitung erstellen",
    "synonyme": "musiklehrer musiklehrerin musikschule musikunterricht instrumentalunterricht klavierunterricht gitarrenunterricht schlagzeugunterricht gesangsunterricht gesangslehrer geigenunterricht früherziehung chorleiter privatunterricht musikpädagoge",
    "objekte": [
-    "person"
+    "person",
+    "kind"
    ]
   },
   {
@@ -969,7 +973,8 @@
    "stichworte": "schulfächer lerntherapie studium hochschule nachhilfe sprachen integration materialien grundschule mathematik sekundarstufe kurse förderung gruppen oberstufe deutsch unterricht englisch lehrbuch physik informatik sachunterricht konzentrationstraining förderunterricht zweitsprache hochbegabung konversation sprache schülerhilfe verwaltung betreuen arbeitsblätter lernplattform französisch spanisch russisch chemie wirtschaft lerncoaching förderplan schulbegleitung schüler abitur prüfungsangst medizin fremdsprache kleingruppe probestunde schreiben begleitung vorbereitung antrag diagnostik prüfungsvorbereitung schule zubehör teilnehmer therapie unterstützung kurs paket online workshop gruppe termin gutschein monat",
    "synonyme": "nachhilfe nachhilfelehrer bildung unterricht kurs seminar schulung training coaching weiterbildung dozent trainer lehrer sprachkurs musikunterricht hausaufgabenhilfe volkshochschule workshop fahrschule",
    "objekte": [
-    "person"
+    "person",
+    "kind"
    ]
   },
   {
@@ -1074,7 +1079,8 @@
    "synonyme": "pflegeeltern pflegefamilie pflegekind pflegekinder pflegegeld bereitschaftspflege vollzeitpflege erziehungsstelle jugendamt inobhutnahme kurzzeitpflege",
    "objekte": [
     "person",
-    "mandat"
+    "mandat",
+    "kind"
    ]
   },
   {
@@ -1195,7 +1201,8 @@
     "fahrzeug",
     "immobilie",
     "schaden",
-    "mandat"
+    "mandat",
+    "geraet"
    ]
   },
   {
@@ -1253,7 +1260,8 @@
    "synonyme": "schiffsausrüster ship chandler bootsausrüster yachtausrüster bootsbedarf schiffsbedarf proviant bunkern segeln boot yacht schiff marine werft bootsservice skipper charter anker fender rettungsweste außenborder",
    "objekte": [
     "fahrzeug",
-    "geraet"
+    "geraet",
+    "boot"
    ]
   },
   {
@@ -1411,7 +1419,8 @@
    "stichworte": "aktivitäten qualifizierung eingewöhnung weiterbildung bedarf vertretung förderung windeln platzhaltung kindertagespflege großtagespflege verwaltung ausflug babysitter jugendamt verpflegung betreuung kita betreuungsvertrag jahre schule kind woche stunden monat kurzfristig",
    "synonyme": "tagesmutter tagesvater tagespflege kindertagespflege kinderbetreuung kinderfrau babysitter betreuung kinder großtagespflege eingewöhnung",
    "objekte": [
-    "person"
+    "person",
+    "kind"
    ]
   },
   {
@@ -1530,7 +1539,7 @@
    "objekte": [
     "immobilie",
     "einsatzort",
-    "fahrt"
+    "umzug"
    ]
   },
   {
@@ -1625,7 +1634,8 @@
    "synonyme": "werbung werbetechniker beschriftung fahrzeugbeschriftung schilder leuchtreklame folien aufkleber banner druck digitaldruck aufsteller design entwurf logo fassadenwerbung messewerbung folierung lichtwerbung",
    "objekte": [
     "einsatzort",
-    "immobilie"
+    "immobilie",
+    "fahrzeug"
    ]
   },
   {
