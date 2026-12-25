@@ -9,6 +9,7 @@ import { SRGB_ICC_B64 } from "./icc.js";
 import * as OB from "./objekte.js";
 import * as ER from "./erbackup.js";
 import { mergeSync } from "./sync.js";
+import * as L from "./lizenz.js";
 
 let data = S.load();
 function purgeTrashAtStart() { const n = data.trash.length; data.trash = data.trash.filter(t => Date.now() - t.deletedAt < 30 * 86400000); }
@@ -150,6 +151,41 @@ function makeInvoice(kind) {
   return inv;
 }
 
+// ---- Vollversion (Zugangscode) ----
+function belegOk() {
+  if (L.isPro()) return true;
+  const month = C.today().slice(0, 7), n = data.invoices.filter(i => i.date.startsWith(month)).length;
+  if (n < L.FREE_PER_MONTH) return true;
+  paywall(`In der kostenlosen Version sind ${L.FREE_PER_MONTH} Belege pro Monat möglich (diesen Monat: ${n}).`);
+  return false;
+}
+function paywall(msg) {
+  const ov = document.createElement("div"); ov.style.cssText = "position:fixed;inset:0;background:#000a;z-index:40;display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto";
+  ov.innerHTML = `<div class="card" style="max-width:480px;width:100%;margin:auto"><h2 style="margin-top:0">Vollversion</h2><p>${esc(msg)}</p>
+   <p class="dim">Die Vollversion enthält beliebig viele Belege, bis zu 3 Unternehmen sowie Zahlungserinnerungen und Mahnungen. Du bekommst sie in der Android-App „E-Rechnung für Selbstständige“ (Jahresabo oder Einmalkauf) und erhältst dort den Zugangscode für diese Web-Version.</p>
+   <p><a href="${L.PLAY_URL}" target="_blank" rel="noopener">App bei Google Play ansehen</a></p>
+   <label>Zugangscode</label><input id="pwc" placeholder="ER1-…" autocomplete="off"><p id="pwm" class="dim" style="min-height:1.2em"></p>
+   <div class="row"><button class="primary" id="pwok">Freischalten</button><button id="pwx">Schließen</button></div></div>`;
+  document.body.appendChild(ov);
+  ov.querySelector("#pwx").onclick = () => ov.remove();
+  ov.querySelector("#pwok").onclick = async () => {
+    const r = await L.activate(ov.querySelector("#pwc").value);
+    if (!r.ok) { ov.querySelector("#pwm").textContent = r.why; return; }
+    ov.remove(); toast("Vollversion freigeschaltet"); route();
+  };
+}
+function lizenzCard() {
+  if (!L.gated()) return "";
+  const h = L.holder();
+  return `<div class="card"><h3 style="margin-top:0">Vollversion</h3>${h
+    ? `<p>✓ Freigeschaltet${h.label ? " für " + esc(h.label) : ""}${h.until ? ", gültig bis " + h.until.split("-").reverse().join(".") : ""}.</p><button class="small danger" id="lzx">Code entfernen</button>`
+    : `<p class="dim">Kostenlose Version: ${L.FREE_PER_MONTH} Belege pro Monat, ein Unternehmen, keine Mahnungen. Die Vollversion kaufst du in der Android-App und bekommst dort den Zugangscode für diese Web-Version.</p><button class="primary" id="lzin">Zugangscode eingeben</button>`}</div>`;
+}
+function bindLizenz() {
+  const a = $("#lzin"); if (a) a.onclick = () => paywall("Gib deinen Zugangscode ein.");
+  const x = $("#lzx"); if (x) x.onclick = () => { if (confirm("Zugangscode von diesem Browser entfernen? Du kannst ihn später erneut eingeben.")) { L.remove(); route(); } };
+}
+
 // ---- Start ----
 function viewStart() {
   const inv = data.invoices.filter(i => !i.offer && !i.receipt);
@@ -191,7 +227,7 @@ function belegTable(list) {
 }
 function bindRows() { document.querySelectorAll("[data-go]").forEach(r => r.onclick = () => go(r.dataset.go)); }
 let draft = null; // Beleg im Editor (Kopie)
-function newBeleg(kind) { draft = makeInvoice(kind); draft._new = true; go("beleg/neu"); }
+function newBeleg(kind) { if (!belegOk()) return; draft = makeInvoice(kind); draft._new = true; go("beleg/neu"); }
 
 // ---- Belegliste ----
 let bq = "", bf = "all";
@@ -284,8 +320,8 @@ function viewBeleg(id) {
   };
   const mh = $("#mh"); if (mh) mh.onclick = () => reminderDialog(inv);
   const del = $("#del"); if (del) del.onclick = () => { if (confirm("Diesen Beleg wirklich löschen?")) { toTrash("invoice", `${inv.number || "Entwurf"} · ${inv.buyer.name || ""}`, inv); data.invoices = data.invoices.filter(i => i.id !== inv.id); data.freeNumbers.push(inv.number); draft = null; persistNow(); go("belege"); } };
-  const gs = $("#gs"); if (gs) gs.onclick = () => { const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; for (const k of ["orderRef", "buyerRef", "plate", "fin", "vehMake", "vehEz", "huDate", "hsn", "tsn", "propertyAddr", "payMethod"]) g[k] = inv[k]; g.objs = structuredClone(inv.objs || []); g.discountPct = inv.discountPct; g._new = true; draft = g; go("beleg/neu"); route(); };
-  const toR = $("#toR"); if (toR) toR.onclick = () => { saveBeleg(inv, false, true); const r = makeInvoice("invoice"); r.buyer = structuredClone(inv.buyer); r.positions = structuredClone(inv.positions); r.offerRef = inv.number; r.discountPct = inv.discountPct; r.note = inv.note; r.kleinunternehmer = inv.kleinunternehmer; r._new = true; draft = r; go("beleg/neu"); route(); };
+  const gs = $("#gs"); if (gs) gs.onclick = () => { if (!belegOk()) return; const g = makeInvoice("credit"); g.buyer = structuredClone(inv.buyer); g.refNumber = inv.number; g.positions = structuredClone(inv.positions); g.kleinunternehmer = inv.kleinunternehmer; for (const k of ["orderRef", "buyerRef", "plate", "fin", "vehMake", "vehEz", "huDate", "hsn", "tsn", "propertyAddr", "payMethod"]) g[k] = inv[k]; g.objs = structuredClone(inv.objs || []); g.discountPct = inv.discountPct; g._new = true; draft = g; go("beleg/neu"); route(); };
+  const toR = $("#toR"); if (toR) toR.onclick = () => { if (!belegOk()) return; saveBeleg(inv, false, true); const r = makeInvoice("invoice"); r.buyer = structuredClone(inv.buyer); r.positions = structuredClone(inv.positions); r.offerRef = inv.number; r.discountPct = inv.discountPct; r.note = inv.note; r.kleinunternehmer = inv.kleinunternehmer; r._new = true; draft = r; go("beleg/neu"); route(); };
 }
 function saveBeleg(inv, isNew, quiet) {
   const copy = structuredClone(inv); delete copy._new;
@@ -508,6 +544,7 @@ function drawCustBezug(c) {
 
 // ---- Mahnwesen ----
 function reminderDialog(inv) {
+  if (!L.isPro()) return paywall("Zahlungserinnerungen und Mahnungen gehören zur Vollversion.");
   const td = C.today(), kind = inv.buyer.kind || (data.customers.find(c => c.name === inv.buyer.name && c.zip === inv.buyer.zip) || {}).kind || "";
   const business = kind === "business", add = business ? 9 : 5, rate0 = Math.round((C.basisZins(td) + add) * 100) / 100;
   let level = C.nextReminderLevel(inv);
@@ -730,7 +767,7 @@ function bindFolderCard() {
   const fd = $("#fdel"); if (fd) fd.onclick = async () => { await F.forget(); folder = null; folderOk = false; folderMsg = ""; status(true); viewSettings(); };
 }
 function viewSettings() {
-  app().innerHTML = `<h2>Einstellungen</h2><div class="card" id="firmcard"><h3 style="margin-top:0">Meine Firma</h3>${partyForm("company", "company")}
+  app().innerHTML = `<h2>Einstellungen</h2>${lizenzCard()}<div class="card" id="firmcard"><h3 style="margin-top:0">Meine Firma</h3>${partyForm("company", "company")}
    <div class="row"><label>Logo für Belege:</label><input type="file" id="lg" accept="image/png,image/jpeg" style="max-width:260px">${logo() ? `<img src="${logo()}" style="height:36px;background:#fff;border-radius:4px"><button class="danger small" id="lgx">entfernen</button>` : ""}</div></div>
   <div class="card"><h3 style="margin-top:0">Voreinstellungen</h3><div class="grid">
    ${inp("prefix", "Rechnungsnummer beginnt mit")}${inp("payDays", "Zahlungsziel (Tage)", { t: "num", inputmode: "numeric" })}${inp("defaultVat", "Standard-USt (%)", { t: "num" })}
@@ -804,6 +841,7 @@ function viewSettings() {
   const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem(S.LOGO); viewSettings(); };
   document.querySelectorAll("[data-tr]").forEach(b => b.onclick = () => { if (restoreTrash(b.dataset.tr)) { persistNow(); toast("Zurückgeholt"); } else toast("Gibt es schon wieder."); viewSettings(); });
   $("#wipe").onclick = () => { if (confirm("Wirklich ALLE Daten in diesem Browser löschen? Das geht nicht rückgängig. Hast du eine Sicherung?")) { data = C.normalize(C.newData()); persistNow(); localStorage.removeItem(S.LOGO); go("start"); route(); } };
+  bindLizenz();
 }
 
 window.addEventListener("beforeunload", () => S.save(data));
@@ -817,7 +855,7 @@ async function autoSync() {
 window.addEventListener("focus", autoSync);
 // alle 30 Sekunden nachsehen, solange die Seite sichtbar ist
 setInterval(() => { if (!document.hidden) autoSync(); }, 30000);
-initFolder().then(route);
+Promise.all([initFolder(), L.init()]).then(route);
 
 // ---- Unternehmen (Profile) umschalten ----
 function renderProf() {
@@ -831,7 +869,7 @@ function renderProf() {
   sel.onchange = () => {
     const v = sel.value; S.save(data);
     if (v === "cfg") { location.hash = "einstellungen"; renderProf(); return; }
-    if (v === "neu") { S.setCount(n + 1); S.setActive(n); }
+    if (v === "neu") { if (!L.isPro()) { sel.value = String(act); return paywall("Mehrere Unternehmen gehören zur Vollversion."); } S.setCount(n + 1); S.setActive(n); }
     else if (v === "weg") { { const t = prompt("„" + S.nameOf(n - 1) + "“ wird mit allen Kunden, Belegen und dem Katalog entfernt (eine Kopie bleibt nur versteckt im Browser). Hast du eine Sicherung?\n\nZur Bestätigung tippe das Wort ENTFERNEN:"); if ((t || "").trim().toUpperCase() !== "ENTFERNEN") { sel.value = String(act); if (t !== null) toast("Nicht entfernt."); return; } } S.removeLast(); }
     else S.setActive(+v);
     location.hash = "start"; location.reload();
