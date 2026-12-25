@@ -1,0 +1,629 @@
+{
+ "format": "e-rechnung-katalog",
+ "version": 1,
+ "name": "Arbeitsvermittlung und Personalvermittlung",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Vermittlungsleistungen sind in der Regel umsatzsteuerpflichtig (19 %). Maßnahmen nach Aktivierungs- und Vermittlungsgutschein können je nach Zulassung und Ausgestaltung anders zu behandeln sein, bitte mit der Steuerberatung prüfen. Private Arbeitsvermittlung ist je nach Fall erlaubnis-, anzeige- oder zulassungspflichtig. Das ist keine Rechtsberatung.",
+ "positionen": [
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Arbeitsvermittler / Personalberater (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "001"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Recruiter / Sourcing (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "002"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Bewerbungscoach / Jobcoach (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "003"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Beratungsgespräch Erstgespräch (je Gespräch)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "004"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Verwaltung / Dokumentation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "005"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Assistenz / Terminorganisation (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "006"
+  },
+  {
+   "kat": "000 Arbeitszeit",
+   "text": "Wartezeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "007"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Fahrtkosten (je km)",
+   "einheit": "KMT",
+   "preis": 0,
+   "ust": 19,
+   "nr": "051"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Fahrtzeit (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "052"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Porto und Versand (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "053"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Telefon- und Videokonferenz-Pauschale",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "054"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Auslagen Stellenbörse / Jobportal (nach Aufwand)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "055"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Auslagen Unterlagen / Kopien / Druck (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "056"
+  },
+  {
+   "kat": "050 Nebenkosten",
+   "text": "Auslagen Eignungstest / Assessment (nach Aufwand)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "057"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlungshonorar Helfer / Hilfskraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "101"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlungshonorar Fachkraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "102"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlungshonorar Führungskraft / Spezialist (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "103"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Erfolgshonorar nach Vertragsabschluss (Hinweis auf Prozentsatz des Jahresbruttos)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "104"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Erfolgshonorar Teilzahlung nach Arbeitsbeginn (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "105"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Erfolgshonorar Restzahlung nach Ablauf der Probezeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "106"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlungsgutschein Teilzahlung nach 6 Wochen Beschäftigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "107"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlungsgutschein Restzahlung nach 6 Monaten Beschäftigung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "108"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlung Praktikum / Hospitation (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "109"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlung Ausbildungsplatz (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "110"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlung Minijob / Teilzeit (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "111"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Vermittlung Zeitarbeit / befristet (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "112"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Honorar Exklusivauftrag Retainer (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "113"
+  },
+  {
+   "kat": "100 Vermittlung und Honorare",
+   "text": "Garantiezeit / Nachbesetzung (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "114"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Profiling / Potenzialanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "151"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Einzelcoaching Bewerbung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "152"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Gruppencoaching Bewerbung (je Teilnehmer und Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "153"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Bewerbungstraining Vorstellungsgespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "154"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Bewerbungstraining Telefoninterview / Videointerview (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "155"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Karriereberatung / Berufsorientierung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "156"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Stellensuche und Stellenrecherche für Bewerber (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "157"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Arbeitgeberkontakte herstellen / Direktansprache (je Kontakt)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "158"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Begleitung zum Vorstellungsgespräch (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "159"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Jobcoaching nach Arbeitsbeginn (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "160"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Nachbetreuung Beschäftigung (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "161"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Aktivierungs- und Vermittlungsgutschein: Maßnahme (je Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "162"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Maßnahmepaket Aktivierung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "163"
+  },
+  {
+   "kat": "150 Aktivierung und Coaching",
+   "text": "Bildungsberatung / Qualifizierungsplanung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "164"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Lebenslauf erstellen / überarbeiten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "201"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Anschreiben erstellen (je Anschreiben)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "202"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Bewerbungsmappe komplett (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "203"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Online-Profil erstellen (Xing, LinkedIn) (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "204"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Zeugnisanalyse / Zeugnisprüfung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "205"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Bewerbungsfoto-Beratung (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "206"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Bewerbungen versenden (je Bewerbung)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "207"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Bewerbungsportal einrichten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "208"
+  },
+  {
+   "kat": "200 Bewerberservice",
+   "text": "Anerkennung ausländischer Abschlüsse: Beratung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "209"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Stellenprofil erstellen / Anforderungsanalyse (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "251"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Stellenanzeige gestalten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "252"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Stellenanzeige schalten (Pauschale zzgl. Portalkosten)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "253"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Direktansprache / Active Sourcing (je Kandidat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "254"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Vorauswahl / Screening (je Kandidat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "255"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Telefoninterview (je Kandidat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "256"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Interviewbegleitung beim Arbeitgeber (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "257"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Assessment-Center (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "258"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Referenzcheck (je Kandidat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "259"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Kandidatenpräsentation / Kurzprofil (je Kandidat)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "260"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Headhunting Führungskraft (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "261"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Onboarding-Begleitung (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "262"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Arbeitgeberberatung Förderung / Lohnkostenzuschuss (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "263"
+  },
+  {
+   "kat": "250 Arbeitgeberservice",
+   "text": "Antragsunterstützung Eingliederungszuschuss (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "264"
+  },
+  {
+   "kat": "300 Auslagen und Weiterberechnung",
+   "text": "Jobbörsen-Anzeige Weiterberechnung (nach Aufwand)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "301"
+  },
+  {
+   "kat": "300 Auslagen und Weiterberechnung",
+   "text": "Eignungstest / Testverfahren (je Test)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "302"
+  },
+  {
+   "kat": "300 Auslagen und Weiterberechnung",
+   "text": "Seminarraum / Raummiete (je Tag)",
+   "einheit": "DAY",
+   "preis": 0,
+   "ust": 19,
+   "nr": "303"
+  },
+  {
+   "kat": "300 Auslagen und Weiterberechnung",
+   "text": "Teilnehmerunterlagen / Materialien (je Teilnehmer)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "304"
+  },
+  {
+   "kat": "300 Auslagen und Weiterberechnung",
+   "text": "Dolmetscher bei Gesprächen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "305"
+  },
+  {
+   "kat": "300 Auslagen und Weiterberechnung",
+   "text": "Zugang Bewerberportal (je Monat)",
+   "einheit": "MON",
+   "preis": 0,
+   "ust": 19,
+   "nr": "306"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Kostenvoranschlag / Angebot",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "401"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Termin nicht wahrgenommen / Stornogebühr (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "402"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Rabatt / Nachlass",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "403"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Anzahlung / Abschlagszahlung",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "404"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Steuerhinweis: Vermittlung 19 % (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "405"
+  },
+  {
+   "kat": "400 Sonstiges",
+   "text": "Steuerhinweis: zugelassene Bildungs- und Maßnahmeleistungen können steuerfrei sein, bitte mit der Steuerberatung prüfen (Hinweis)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "406"
+  }
+ ],
+ "objekte": [
+  "person",
+  "foerderung",
+  "mandat"
+ ]
+}

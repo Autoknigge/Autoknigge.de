@@ -96,6 +96,26 @@ export const OBJ_TYPES = [
     F("verord", "Verordnung vom (TT.MM.JJJJ)", false, false),
     F("arzt", "Verordnender Arzt / Praxis", false, true),
     F("diag", "Diagnose / Indikation (nur wenn nötig)", false, true),
+    F("hin", "Hinweis", false, true)] },
+  { id: "betreuung", label: "Betreute Person / Ansprechpartner", plural: "Betreute Personen", fields: [
+    F("name", "Name der betreuten Person", false, false),
+    F("geb", "Geburtsdatum (TT.MM.JJJJ)", false, true),
+    F("anschr", "Anschrift / Einrichtung", false, true),
+    F("az", "Aktenzeichen (Betreuungsgericht)", false, false),
+    F("gericht", "Betreuungsgericht", false, true),
+    F("kreis", "Aufgabenkreise", false, true),
+    F("a1", "Ansprechpartner 1: Name und Verhältnis", false, true),
+    F("a1t", "Ansprechpartner 1: Telefon", false, true),
+    F("a1z", "Ansprechpartner 1: erreichbar (Tage, Zeiten)", false, true),
+    F("a2", "Ansprechpartner 2: Name und Verhältnis", false, true),
+    F("a2t", "Ansprechpartner 2: Telefon", false, true),
+    F("a2z", "Ansprechpartner 2: erreichbar (Tage, Zeiten)", false, true),
+    F("a3", "Ansprechpartner 3: Name und Verhältnis", false, true),
+    F("a3t", "Ansprechpartner 3: Telefon", false, true),
+    F("a3z", "Ansprechpartner 3: erreichbar (Tage, Zeiten)", false, true),
+    F("arzt", "Hausarzt / Facharzt und Telefon", false, true),
+    F("pflege", "Pflegedienst / Einrichtung und Telefon", false, true),
+    F("kasse", "Krankenkasse / Versichertennummer", false, true),
     F("hin", "Hinweis", false, true)] }
 ];
 export const objType = id => OBJ_TYPES.find(t => t.id === id);

@@ -7,7 +7,8 @@
    "stichworte": "gebäudeabbruch innenabbruch betonabbruch schadstoffe entkernung recycling sondermüll erdarbeiten abbruch entsorgt maschinen gestellt ausbauen trennen entsorgen abbrechen schere rückbau bagger hydraulikhammer aufbrechen erdaushub rodung belastet genehmigung demontieren abschlagen kernbohrung planung radlader staubschutz verfüllen wände asbest bauschutt bodenplatte container entfernen gebäude fahrt boden komplett holz transport gutachten",
    "synonyme": "abbruch abbruchunternehmen abbrucharbeiten rückbau entkernung entkernen gebäudeabbruch betonabbruch betonschneiden kernbohrung asbest asbestsanierung schadstoffsanierung demontage abriss abrissunternehmen bagger sprengung container bauschutt",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -16,6 +17,18 @@
    "beschreibung": "151 Positionen. Hosen und Röcke, Sakkos, Jacken und Mäntel, Hemden, Blusen und Kleider, Reparaturen, Heimtextilien und Sonstiges, Material",
    "stichworte": "kleider blusen hosen röcke jacken mäntel sakkos hemden reparaturen heimtextilien ändern weiter machen enger sakko hose jeans ärmel kürzen reißverschluss hemd jacke kleid rock gürtelschlaufen säumen bund brautkleid originalsaum knopfloch kragen schürze gummiband aufnäher saum nähen flicken mantel bluse dirndl pullover druckknöpfe beine länge annähen knöpfe kleidung futter ersetzen erneuern naht haken paar vorhänge taschen reparieren hausbesuch packung",
    "synonyme": "änderungsschneiderei änderungsschneider schneiderei schneider schneiderin nähstube näherei kleidung ändern hose kürzen saum reißverschluss knopf annähen reparatur brautkleid änderung dirndl abholservice"
+  },
+  {
+   "name": "Arbeitsvermittlung und Personalvermittlung",
+   "datei": "arbeitsvermittlung.json",
+   "beschreibung": "77 Positionen. Vermittlung und Honorare, Aktivierung und Coaching, Bewerberservice, Arbeitgeberservice, Auslagen und Weiterberechnung, Sonstiges",
+   "stichworte": "arbeitsvermittlung personalvermittlung arbeitsvermittler vermittlungsgutschein aktivierungsgutschein avgs bewerbungstraining bewerbungscoaching coaching profiling lebenslauf anschreiben stellenanzeige active sourcing headhunting recruiting erfolgshonorar retainer onboarding eingliederungszuschuss jobcoaching",
+   "synonyme": "arbeitsvermittler arbeitsvermittlung personalvermittlung personalvermittler personalberater personalberatung headhunter recruiter recruiting jobvermittlung jobcoach bewerbungscoach karrierecoach stellenvermittlung avgs vermittlungsgutschein",
+   "objekte": [
+    "person",
+    "foerderung",
+    "mandat"
+   ]
   },
   {
    "name": "Architekt und Bauplanung",
@@ -88,7 +101,8 @@
    "stichworte": "bauwerksabdichtung terrassenüberdachung anbauten markisen trockenbau wintergarten sonnenschutz ausbau fugen trockenbauwand abbruch außenanlagen markise mauerwerk fliesen fundament platten sonnenschirm silikonfugen beton sonnensensor flachdachabdichtung beschattung umbau putz abdichten mauern betonieren stuckateur innenwand ständerwerk beplankt gipskartonplatte gipsfaserplatte funksteuerung bitumendickbeschichtung fassadenfugen tonne abdichtung sack fassade spachteln pergola kauf dichtschlämme dichtstoff maschinenstunde kalksandstein durchbruch dachgeschoss revisionsklappe raffstore isolierglas horizontalsperre balkonsanierung parkdeck kellerabdichtung rollladen insektenschutz sanierung verlegen stegplatten balkonverglasung rissverpressung schimmelsanierung montieren ziegel drainage bitumenbahn fugenband",
    "synonyme": "bauunternehmen bauunternehmer maurer maurerarbeiten rohbau hochbau neubau anbau umbau sanierung trockenbau stuckateur putzer verputzer estrich bauhandwerk generalunternehmer bauleiter baufirma abdichtung abbruch entkernung betonbau",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -112,7 +126,8 @@
    "synonyme": "betreuer betreuerin berufsbetreuer rechtliche betreuung gesetzlicher betreuer betreuungsgericht vormund vormundschaft behinderte betreuung geschäftsunfähig vbvg vorsorgevollmacht",
    "objekte": [
     "person",
-    "mandat"
+    "mandat",
+    "betreuung"
    ]
   },
   {
@@ -134,7 +149,8 @@
    "stichworte": "holzböden designböden textile fußleisten profile parkett vinyl holzboden designbelag renovierung untergrund teppichboden laminat beläge linoleum bodenschleifen belag bahnenware treppen gummiboden übergangsprofil verklebt parkettschleifmaschine dielenboden altbelag kork massivparkett vollflächig randleisten sportboden treppenkantenprofil parkettkleber klick maschinen profil trittschalldämmung siegel hohlkehle stufe spachteln industrieboden estrich eiche parkettleger fertigparkett hartwachsöl fugenkitt pflegeöl abschlussprofile teppichfliesen sisal stufenmatten nahtverbindung kleberreste fließspachtel parkettlack kappsäge verlegen grundierung vorbereitung dielen eimer rand naturfaser kokos sperrgrund nivelliergerät treppe schwimmend pflege",
    "synonyme": "parkett parkettleger laminat vinyl teppich teppichboden linoleum pvc designboden fußboden boden verlegen parkett schleifen versiegeln dielen kork raumausstatter bodenbelag fußbodenleger",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -162,7 +178,8 @@
    "synonyme": "brunnen brunnenbau brunnenbohrer bohrung tiefbohrung bohrunternehmen erdwärme erdwärmesonde geothermie sonde wärmepumpe bohren grundwasser pumpe hauswasserwerk gartenbrunnen schlagbrunnen rammbrunnen",
    "objekte": [
     "einsatzort",
-    "anlage"
+    "anlage",
+    "immobilie"
    ]
   },
   {
@@ -172,7 +189,8 @@
    "stichworte": "außenbauten terrassendach pergola vordach gartenhaus carport terrassenüberdachung dielen garage balkon holz terrasse bausatz pfostenträger polycarbonat seitenwand mülltonnenbox überdachung punktfundament dachpappe lasieren dach eingang windschutz fundament haustür unterkonstruktion sichtschutz geländer streichen stufe beleuchtung glas folie verlegen treppe pflege",
    "synonyme": "carport terrasse holzterrasse pergola terrassenüberdachung vordach gartenhaus gartenlaube balkon holzbau holzdielen geräteschuppen blockhaus tiny house wpc carportbau überdachung",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -203,7 +221,8 @@
    "synonyme": "dach dachdeckerei dacharbeiten dachsanierung ziegel dachziegel schiefer flachdach steildach dachrinne gauben dachfenster velux dämmung abdichtung bitumen unterspannbahn solardach reet reetdach dachstuhl firstziegel velux dachinspektion drohne thermografie rwa dachwartung moos algen leckortung blitzschutz anschlagpunkte",
    "objekte": [
     "einsatzort",
-    "schaden"
+    "schaden",
+    "immobilie"
    ]
   },
   {
@@ -234,7 +253,8 @@
    "synonyme": "elektro elektroinstallation elektroinstallateur elektrotechniker elektromeister elektrik strom stromanschluss verteiler sicherungskasten zählerschrank steckdose licht beleuchtung smart home knx e-check dguv v3 prüfung wallbox ladestation photovoltaik netzwerk e-check dguv v3 beleuchtung led notdienst prüfung blitzschutz zählerschrank",
    "objekte": [
     "einsatzort",
-    "anlage"
+    "anlage",
+    "immobilie"
    ]
   },
   {
@@ -287,7 +307,8 @@
    "stichworte": "estricharten sonderverfahren sonderböden belegreife instandsetzung estrich abbruch oberfläche heizestrich fließestrich zementestrich estrichpumpe verharzen schwimmend maschinen kunstharzestrich hartstoff estrichzusatz schnellestrich industrie dämmung trennlage bautrockner industrieboden zement dämmschüttung scheinfugen estrichprofile höhen calciumsulfatestrich fräsen estrichleger fugenprofile spachtelung risse randdämmstreifen vorbereitung gefälleestrich flügelglätter ausgleichsmasse verpressen untergrund bewegungsfugen estrichmörtel dämmplatten reparatur aufheizprotokoll abbrechen beschichtung trittschalldämmung grundierung ausbesserung abdecken stufe setzen balkon schneiden messung folie schleifen terrasse boden aufmaß prüfen",
    "synonyme": "estrich estrichleger estrichbau estrichbauer estrichleger zementestrich fließestrich calciumsulfatestrich heizestrich fußbodenheizung estrichpumpe industrieestrich trockenestrich dämmung trittschall randdämmstreifen belegreife cm-messung estrich schleifen estrich fräsen bodenaufbau fließestrich schnellestrich gussasphalt belegreifheizen cm-messung gefälleestrich epoxidharz",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -351,7 +372,8 @@
    "synonyme": "fenster türen haustür fensterbauer fensterbau rollläden rolladen jalousien insektenschutz kunststofffenster holzfenster alufenster verglasung glaserei wintergarten fensterbank fenstertausch einbruchschutz haustüren balkontür terrassentür einbruchschutz haustür terrassentür schallschutzfenster kastenfenster fensterwartung insektenschutz fensterbank",
    "objekte": [
     "einsatzort",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -363,7 +385,8 @@
    "objekte": [
     "einsatzort",
     "anlage",
-    "schaden"
+    "schaden",
+    "immobilie"
    ]
   },
   {
@@ -394,7 +417,8 @@
    "stichworte": "estricharbeiten silikonfugen silikonfuge mosaik großformat untergrund dusche ausgleich pool feinsteinzeug einfliesen barrierefrei wandfliesen bodenfliesen profile fliesen diagonal verlegemuster abbruch estrich badewanne abdichtung fliese wellness altfliesen bodengleich naturstein balkon schwimmbad fliesenspiegel verlegen treppe terrasse fugen ausgleichsmasse sockel außenbereich heizung fliesenboden profilleiste dichtmanschetten entkopplungsmatte duschrinne überfliesen stelzlager großformatfliesen ausgleichsspachtel schlüter bauplatten silikonentferner verbundabdichtung duschwanne ablage dekor gefälle abschlussprofil wartungsfugen fliesenkleber wandflächen rutschhemmende aufheizen altbelag wand abschlagen bodenablauf spritzschutz quadratmeter schwelle silikon grundieren",
    "synonyme": "fliesen fliesenlegerarbeiten fliese platten plattenleger naturstein mosaik bad badsanierung badezimmer verfugen silikonfugen estrich abdichtung wandfliesen bodenfliesen terrasse keramik fliesen fliesenleger plattenleger fliesenarbeiten großformat naturstein mosaik bad fliesen bodengleiche dusche barrierefrei terrasse balkon treppe fußbodenheizung pool wellness abbruch entkopplung estrich ausgleich estrich zementestrich fließestrich estrich einbringen heizestrich belegreife silikonfuge silikonfugen silikon verfugen fugen erneuern dusche silikon wanne silikon sanitärsilikon",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -415,7 +439,8 @@
    "stichworte": "holzernte waldbau waldpflege forstplanung sonderfällung hektar forstbedarf baumpflege festmeter baum wildschaden fällung forstpflanzen jagd sturmholz laubholz pflanzung verbissschutz maschinen maschinenstunde raummeter nadelholz naturschutz wald seilkran sägekette käferholz borkenkäfer holzverkauf wuchshülle baumkontrolle baumgutachten baumfällung forstwirt waldarbeiter holztransport wildschutzzaun betreuung brennholz seilwinde hubsteiger aufarbeitung hecke forst kraftstoff rücken monitoring räumen bauen kontrolle fahrt gruppe jahr entfernen gutachten",
    "synonyme": "forst wald holz holzeinschlag baumfällung baumpflege baumfäller forstwirt waldbesitzer brennholz rundholz holzernte aufforstung sturmholz durchforstung seilklettertechnik harvester rückepferd fällung",
    "objekte": [
-    "gebaeude"
+    "gebaeude",
+    "immobilie"
    ]
   },
   {
@@ -456,7 +481,8 @@
    "stichworte": "spezialfugen mörtelfugen fliesenfugen dichtstofffugen spezialwerkzeug silikonfuge silikonfugen instandhaltung fassadenfugen betonfugen fugen fugenschnitt pflasterfugen bewegungsfuge fugenfarbe dusche schallschutzfuge fuge schwimmbad sanierung fugenmörtel acrylfuge brandschutzfuge fugenreinigung auskratzen vergießen sanieren polymer fugenband verfugen parkdeck elastisch industrieboden kartusche primer pflaster dichtstoff naturstein silikon erneuern zubehör tiefgarage acryl epoxid verkauf sanitär küche fassade terrasse boden estrich fenster balkon treppe wartungsvertrag entfernen aufmaß jahr",
    "synonyme": "fugen fugenunternehmen fugenservice fugenbauer silikonfuge silikonfugen verfugen verfugung mörtelfuge fliesenfuge fliesenfugen fugenerneuerung fugensanierung wartungsfuge dehnungsfuge acrylfuge dichtstoff silikon fugenmasse bad fugen dusche fugen fassadenfugen dehnfugen betonfugen brandschutzfuge pflasterfugen fugensanierung",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -466,7 +492,8 @@
    "stichworte": "untergeschoss baugrube fundamente gründung verdichten instandsetzung bauwerksabdichtung kellerwand erdarbeiten betoninstandsetzung keller abdichtung weiße fugen kellerboden fundamentplatte bodenplatte bewehrt fertigkeller streifenfundament kellerdecke bodenaushub kellerabdichtung betonieren baustelle wanne ausheben schalung frostschürze pfahlgründung fertiggarage rissverpressung deponie unterfangung schwarze fundament gräben mauerwerk nachträglich dichtschlämme punktfundament unbewehrt arbeitsfuge bitumendickbeschichtung noppenbahn ortbeton fugenblech fugenband beton oberboden wasserhaltung sohle bodenaustausch fundamenterder kalksandstein kellerfenster filigrandecke verfüllen absteckung winterbau klasse schimmelsanierung schotter betonpumpe bewehrung lichtschacht beschichtung aushub einbauen kies",
    "synonyme": "fundament fundamente gründung streifenfundament bodenplatte keller kellerbau weiße wanne schwarze wanne verdichten verdichtung baugrube aushub erdarbeiten unterfangung pfahlgründung kellerabdichtung fertigkeller fertiggarage frostschürze bodenaustausch rohbau",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -478,7 +505,8 @@
    "objekte": [
     "haustier",
     "pferd",
-    "nutztier"
+    "nutztier",
+    "immobilie"
    ]
   },
   {
@@ -488,7 +516,8 @@
    "stichworte": "landschaftsbau sonderflächen wege terrassen pflanzenmaterial mauern erdbau beete hecken bäume natursteinplatten natursteinpflaster natursteinmauer gartenpflege teich rasen rollrasen mähroboter beet gartenplanung pflanzen naturstein garten anlegen pflaster erdarbeiten hecke maschinenstunde baum palisaden wasserspiel pflasterfläche zaun splitt landschaftsgärtner staudenbeet spielgerät bewässerungsanlage gartenbewässerung gartenbeleuchtung erdaushub hochbeet anliefern sträucher blockstufen winterfest trockenmauer winterdienst wasser fundament technik rindenmulch mulchen randsteine errichten mutterboden dachbegrünung rodung unkraut fällen brunnen einfassung kies verlegen setzen einfahrt mauer drainage granit gartenhaus",
    "synonyme": "garten gartenbau galabau garten- und landschaftsbau landschaftsgärtner rasen rasenpflege heckenschnitt baumschnitt pflasterarbeiten pflanzen bepflanzung gartenpflege gartengestaltung teich zaun terrasse bewässerung mähroboter rollrasen gärtnerei zierpflanzen gemüse obst baumschule friedhofsgärtner natursteinpflaster natursteinplatten natursteinmauer trockenmauer findlinge blockstufen",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -519,7 +548,8 @@
    "stichworte": "standzeiten sonderfälle gerüstmiete fassadengerüst schornstein sonderleistungen einhausung gerüstprüfung sicherung treppenturm raumgerüst fahrgerüst schutz sturm abbau dach dachfanggerüst gerüst stahlrohr höhenstufen vorsprünge innengerüst traggerüst gerüstumsetzung gerüstnetz gerüstteile gerüstbeläge gerüstrohr schutzdach fassade erker überbrückung gerüstplane gefahr standzeit fußgängerschutz bauaufzug arbeitsbühne seitenschutz materialaufzug absperrung materialtransport reparatur zubehör woche leiter zugang industrie abbauen austauschen einweisung notdienst statik rolle aufbau aufmaß planung prüfung dokumentation",
    "synonyme": "gerüst gerüste gerüstbauer fassadengerüst arbeitsgerüst rollgerüst gerüstverleih absturzsicherung treppenturm schutzgerüst dachfanggerüst gerüstmontage",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -530,7 +560,8 @@
    "synonyme": "glaser glasbau verglasung isolierglas scheibe tauschen duschwand duschabtrennung spiegel glastür glasgeländer glasdach küchenrückwand plexiglas notverglasung glasbruch bleiverglasung",
    "objekte": [
     "einsatzort",
-    "schaden"
+    "schaden",
+    "immobilie"
    ]
   },
   {
@@ -682,7 +713,8 @@
    "synonyme": "kanalreinigung rohrreinigung rohrsanierung inliner kamerabefahrung dichtheitsprüfung rohrbruch leckortung fettabscheider kanalinspektion abflussreinigung verstopfung",
    "objekte": [
     "einsatzort",
-    "anlage"
+    "anlage",
+    "immobilie"
    ]
   },
   {
@@ -725,7 +757,8 @@
    "synonyme": "klempnerei spenglerei spengler flaschner blechner blecharbeiten dachrinnen regenrinne fallrohre kupfer zink alu aluminium titanzink schornsteineinfassung verwahrung kehlen dachentwässerung",
    "objekte": [
     "einsatzort",
-    "schaden"
+    "schaden",
+    "immobilie"
    ]
   },
   {
@@ -737,7 +770,8 @@
    "objekte": [
     "einsatzort",
     "anlage",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -777,7 +811,8 @@
    "stichworte": "küchenmontage küchenverkauf arbeitsplatte anschlüsse küchenplanung einbaugerät form altküche front verkauf rückwand küche aufmaß ausschnitt dunstabzug planung zeile spüle kochfeld theke geschirrspüler kühlschrank anschluss elektro wasser anpassen entwurf naturstein kunststoff komplett anzahlung",
    "synonyme": "küche küchenstudio küchenplanung küchenmontage arbeitsplatte einbaugeräte küchenverkauf küchenbau kochinsel küchenmonteur",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -798,7 +833,8 @@
    "synonyme": "lager lagerhaus lagerhalle lagerhallen einlagerung einlagern lagerung lagerraum lagerbox selfstorage self-storage selfstorage möbellager möbel einlagern palette paletten palettenlager hochregal logistik logistikdienstleister spedition kommissionierung fulfillment archiv aktenlager winterlager wohnmobil boot lagerplatz stellplatz",
    "objekte": [
     "einsatzort",
-    "fahrt"
+    "fahrt",
+    "immobilie"
    ]
   },
   {
@@ -830,7 +866,8 @@
    "stichworte": "isolieren silikonarbeiten innenanstrich sperren wandgestaltung spezialtechniken tapezieren lackierarbeiten grundieren untergrund wärmeschutz silikonfuge tapete acrylfuge spachteln fugen raufasertapete altanstrich vliestapete wdvs streichen grundierung haftgrund innendämmung auftragen dämmung überstreichbar akzentwand akustikplatten nikotinsperre tapeziergrund isoliergrund malen wärmedämmverbundsystem abkleben fassade wand dämmen raufaser wischtechnik überstreichen tapezierarbeiten ecken vlies zugang außen decke boden tapeten wandbild eckschutz lackieren wärmedämmung lackierung dehnungsfuge stuck akustikputz lasur fototapete haftbrücke armierung putz gerüst trockenbau alte kalkputz kellerwand anstrich dämmplatten fensterlaibung",
    "synonyme": "malerbetrieb malermeister malerarbeiten maler und lackierer anstreicher streichen tapezieren tapeten spachteln wände decken fassade fassadenanstrich lackieren innenanstrich außenanstrich renovierung farbe wärmedämmverbundsystem wdvs tapezieren tapezierer tapete raufaser vliestapete fototapete isolieren isolierfarbe sperrgrund nikotinflecken wasserflecken grundieren grundierung tiefengrund haftgrund spachteln glätten wärmedämmung wdvs fassadendämmung innendämmung dämmen lasur wischtechnik venezianisch stuck farbberatung silikon silikonfuge silikonfugen acrylfuge acryl fugen dichtstoff fugenband dehnungsfuge",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -857,7 +894,8 @@
    "stichworte": "stürze fertigteile sonderarbeiten verblender bewehrung schalung mauerwerk anbau wärmedämmung decken außenputz treppen fertigteil innenputz geschossdecke ytong gartenmauer sturz betonreparatur fertigsturz umbau beton putz hochlochziegel ortbeton stahlbeton abbruch betonieren wdvs betonprüfung kalksandstein porenbeton mauern fassade ziegel dehnfuge riemchen vormauerziegel mineralisch gedämmt poroton baustelle stützmauer klinker brüstung betonstahl matten kerndämmung dämmplatte tragend unterzug abstandhalter anschlussbewehrung hohlblock bruchstein schalungsstein ringbalken ringanker vergrößern segmentbogen auflager putzleisten filigrandecke aufstockung attika schale stuck kernbohrung treppe fugenblech",
    "synonyme": "maurer maurerarbeiten rohbau betonbau beton betonieren bewehrung bewehren eisenflechter schalung einschalen mauern mauerwerk verblender klinker vormauern verputzen putz putzer fertigdecke filigrandecke elementdecke sturz stürze fertigsturz ringanker stahlbeton wdvs treppe betontreppe gartenmauer stützmauer",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -878,7 +916,8 @@
    "stichworte": "standbau individual individualstand systemstand messeservice standbetreuung standgrafik standgut messegelände holzbau logistik medientechnik standbauplatte standbetreuer messestand grafik stand standreinigung spedition strom messebau messeteppich licht ausstattung beschriftung octanorm counter spannstoff wandbekleidung messegut lager druck möbel messe kranleistung standplanung reihenstand eckstand wandsystem abgehängt sonderbau lead standkonzept packkisten technik gabelstapler vitrine monitor folierung druckluft internet lichtdecke prospektständer wochenendmiete messewand regal rücktransport wiederverwendung rigips wochenmiete tagesmiete sammeltransport konstruktionsholz theke konstruktion mieten entwurf profil zoll decke",
    "synonyme": "messe messestand messeauftritt standbau ausstellung messebauer exponate eventbau präsentationssysteme roll-up counter standgestaltung messelogistik",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -899,7 +938,8 @@
    "stichworte": "möbelmontage einbauten küchenmontage deckenmontage innenausbau laden haushalt türig türen aufbauen küche schreibtisch empfangstheke verschieben montieren wand umbauen innentür arbeitsplatte büro eckschrank wandregal bilder kleiderschrank wandhalterung gewerbe rückwand möbel raumteiler badmöbel einbauschrank hängeschrank ausschnitt armatur justieren anschließen bett spüle monitor installateur kochfeld sonnenschirm einrichtung demontieren einbauen regal feld etage herd griffe schiebetür aufhängen theke zubehör wechseln fachbetrieb zoll kühlschrank geschirrspüler waschmaschine aufstellen elektriker groß tisch austauschen beschläge garderobe einfach spiegel kartusche",
    "synonyme": "monteur monteurin montageservice möbelmontage möbelmonteur küchenmontage küchenmonteur möbel aufbauen möbelaufbau küche aufbauen ikea montage schrank aufbauen bett aufbauen regal montieren tv wandhalterung bilder aufhängen lampe montieren innentür einbauen montagedienst aufbauservice handwerkerservice hausmeisterservice",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -958,7 +998,8 @@
    "objekte": [
     "einsatzort",
     "anlage",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -1021,7 +1062,8 @@
    "objekte": [
     "immobilie",
     "person",
-    "patient"
+    "patient",
+    "betreuung"
    ]
   },
   {
@@ -1064,7 +1106,8 @@
    "stichworte": "neubezug bodenbeläge polstern rollos wandbespannung heimtextilien tapezieren gardinen vorhänge raumausstattung hochzeitsdekoration nähen tapezierarbeiten dekoration lampenschirm stoff beziehen verdunkelung kederband paspel holzgestell kräuselband gardinenschiene schiebevorhang schutzhülle zeltplane paravent vorhangband schaumstoff leder sitz fenster stelle polsterer sitzer federkern polsterwatte zierstifte polsternägel polsterfüße faltenband raffrollo stuhlhussen kunstleder gartenmöbel raumausstatter sitzkissen gardinenstange filz bodenbelag hussen bezug stickerei raumgestaltung vlies sonnenschirm teppichboden meterware haken stuhl zierleisten plissee jalousie sonnenschutz reißverschluss sonnensegel bettwäsche taschen sofa banner",
    "synonyme": "polsterer polsterei raumausstatter gardinen vorhänge dekoration dekorateur dekorationsnäher polstermöbel sofa sessel neu beziehen rollos plissee sonnenschutz tapezierer näherin heimtextilien",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1075,7 +1118,8 @@
    "synonyme": "pool schwimmbad schwimmbecken poolbau poolpflege poolreinigung whirlpool sauna schwimmteich gartenteich poolheizung wärmepumpe pool liner filter chlor winterfest",
    "objekte": [
     "einsatzort",
-    "anlage"
+    "anlage",
+    "immobilie"
    ]
   },
   {
@@ -1114,7 +1158,8 @@
    "stichworte": "haushaltsreinigung wohnungsreinigung außenreinigung spezialreinigung grund unterhaltsreinigung spezial teppichreinigung polster verbrauch endreinigung teppich hygiene kehren fassade grundreinigung desinfektion jalousien glas reinigen privat backofen böden fensterreinigung messie winterdienst kühlschrank räumen reinigungsmittel wäsche wintergarten auto küche innen balkon wohnung terrasse außen hausbesuch reinigung",
    "synonyme": "gebäudereinigung gebäudereiniger reinigungsfirma putzfirma putzen reinigungskraft büroreinigung glasreinigung fensterputzer fensterreinigung grundreinigung unterhaltsreinigung teppichreinigung baureinigung treppenhausreinigung hausreinigung praxisreinigung backofen teppichreinigung polsterreinigung messie wohnungsreinigung haushaltsreinigung parkettreinigung",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1136,7 +1181,8 @@
    "synonyme": "rollladen rolladen jalousie raffstore markise sonnenschutz sonnensegel insektenschutz fliegengitter plissee garagentor sektionaltor rolltor torantrieb terrassendach windschutz balkonverglasung fensterläden",
    "objekte": [
     "einsatzort",
-    "anlage"
+    "anlage",
+    "immobilie"
    ]
   },
   {
@@ -1160,7 +1206,8 @@
    "synonyme": "sand kies schotter splitt mörtel putz estrichkies baustoffhandel baustoffe baustoffhändler zement kalk bindemittel sackware bigbag lieferung betonsand mauersand edelsplitt recycling schüttgut kiesgrube kieswerk",
    "objekte": [
     "einsatzort",
-    "fahrt"
+    "fahrt",
+    "immobilie"
    ]
   },
   {
@@ -1172,7 +1219,8 @@
    "objekte": [
     "einsatzort",
     "anlage",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -1215,7 +1263,8 @@
    "stichworte": "tragwerke stahlkonstruktion stahlbau antriebe tore fenstergitter stahltreppe treppen geländer stahltür fertigung stahl schweißarbeiten aluminium sonderanfertigung oberflächen schlüsseldienst fluchttreppe gitterrost türen edelstahl schweißen metall metallbau wendeltreppe lichtschachtabdeckung riffelblech feuerverzinken schmiedeeisen stahlstütze stahlrahmen biegen zuschnitt vordach meter metallzaun panikschloss abkanten pulverbeschichten schiebetor sandstrahlen stahlträger handlauf blech treppengeländer hoftor rollgitter türschließer türöffnung fahrradständer drehtor reparatur außentreppe garagentor verzinkt zeichnung rostschutz antrieb notdienst schweißer prototyp podest wartung treppenstufen gastro fräsen bohren konstruktion einbauen schloss",
    "synonyme": "schlosserei metallbau metallbauer schweißen schweißer stahlbau geländer treppen tore zäune stahltreppe edelstahl kunstschmiede schmied konstruktionsmechaniker toranlagen gitter vordach carport balkon treppe geländer stahlbau stahlträger edelstahl aluminium metallbau tor antrieb brandschutztür kunstschmied laserschneiden",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1225,7 +1274,8 @@
    "stichworte": "schlösser sonderöffnung einbruch notöffnung fluchtwege schließanlagen notsicherung schlüssel autoschlüssel garagen zutritt öffnen zuschläge notverschluss zylinder elektronik schloss einbruchschutz tore schließanlage aufbohren möbelschloss sicherheitsschlüssel panikschloss nachmachen tresor fahrzeug schaden türöffnung brandschutz sicherheitszylinder vorhängeschloss mehrfachverriegelung programmieren sonderanfertigung autotür schlüsselverlust einsteckschloss briefkastenschloss sicherheitsbeschlag schutzbeschlag möbelschlüssel briefkastenschlüssel schlüsselkasten nachfertigen code sicherheit einsatzpauschale kopien garagentor transponder stadtgebiet beschädigung wohnungstür zusatzschloss türspion schließblech schlüsseltresor riegel gewerbe sichern tauschen beschlag kellertür terrassentür umstellen schlüsselanhänger fluchttür kopieren schwachstellenanalyse",
    "synonyme": "schlüsseldienst schlüssel schloss schlossnotdienst türöffnung türnotöffnung aufsperrdienst zylinder schließanlage tresor sicherheitstechnik einbruchschutz nachschlüssel aufsperren ausgesperrt notdienst schlüsselnotdienst aufsperrdienst türöffnung aussperrung ausgesperrt tür zugefallen autoöffnung tresoröffnung notöffnung notverschluss einbruch nachtdienst 24 stunden",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1260,7 +1310,8 @@
    "objekte": [
     "immobilie",
     "person",
-    "patient"
+    "patient",
+    "betreuung"
    ]
   },
   {
@@ -1270,7 +1321,8 @@
    "stichworte": "revierdienst großveranstaltung stundensätze veranstaltungssicherheit streifendienst türsteher detektei ladendiebstahl personenschutz spezialdienste objektschutz handel sonderdienste monatssätze sicherheitstechnik ordner ausrüstung tages ordnerdienst ladendetektiv alarmverfolgung personal einlasskontrolle revierfahrt sicherheitsmitarbeiter sicherheitsberatung geldtransport begleitung kontrollgang pförtner kaufhausdetektiv detektiv einsatzleiter baustellenbewachung begleitfahrer hundeführer streifenfahrzeug einsatzbericht wächterkontrollsystem empfangsdienst sicherheitsrundgang brandwache taschenkontrolle sicherheitsschleuse metalldetektor flüchtlingsunterkunft begleitschutz privatpersonen gefährdungsanalyse zivil ladenüberwachung hausverbot observation ermittlung platzverweis deeskalationstraining bauwache videoüberwachung sicherheitskonzept einlass sicherheitsdienst technik sicherheitsberater diensthund wachdienst schließdienst sportveranstaltung veranstaltung baustelle sicherheit",
    "synonyme": "security wachdienst sicherheit objektschutz werkschutz pförtner empfangsdienst veranstaltungsschutz personenschutz ordner doorman streifendienst alarmaufschaltung revierdienst bewachung wachdienst wachschutz security ordner ordnungsdienst ordnerdienst veranstaltungsschutz bewachung türsteher objektschutz revierdienst werttransport stadion fußball bauwache ladendetektiv kaufhausdetektiv detektiv detektei ermittler",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1281,7 +1333,8 @@
    "synonyme": "alarmanlage einbruchmeldeanlage videoüberwachung kamera zutrittskontrolle brandmeldeanlage rauchwarnmelder hausnotruf türsprechanlage sicherheitstechnik vds überwachung",
    "objekte": [
     "einsatzort",
-    "anlage"
+    "anlage",
+    "immobilie"
    ]
   },
   {
@@ -1293,7 +1346,8 @@
    "objekte": [
     "einsatzort",
     "anlage",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -1312,7 +1366,8 @@
    "objekte": [
     "einsatzort",
     "anlage",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -1323,7 +1378,8 @@
    "synonyme": "steinmetz steinmetzbetrieb steinbildhauer grabstein grabmal grabmale grabplatte grabeinfassung schrift gravur inschrift naturstein restaurierung friedhof grabanlage urnengrab denkmal marmor granit sandstein",
    "objekte": [
     "trauerfall",
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1344,7 +1400,8 @@
    "stichworte": "zierelemente spezialtechniken trockenlegung wärmedämmverbundsystem innenputz stuck außenputz oberflächen stuckleiste wdvs dämmplatten stuckprofil kalkzementputz estrich deckenputz mineralputz fassadenputz stuckrosette gesims fassade lehmputz sanierung putzgrund putzprofile verputzen kunstharzputz silikatputz silikonharzputz stucco boden gips putz wärmedämmputz sperrputz rissanierung innendämmung gewebe gipsputz haftbrücke kratzputz reibeputz verpressen fachwerk kalkputz restaurieren kellerwand muster abschlagen grundierung einbringen profil glätten streichen mineralwolle oberfläche innen dämmung altbau treppenhaus wand fugen groß montieren fenster gerüst entfernen",
    "synonyme": "stuckateur stuckateurbetrieb verputzer putzer putzarbeiten innenputz außenputz fassadenputz wdvs wärmedämmverbundsystem wärmedämmung stuck stuckleisten stuckrosette gipser gipserarbeiten kalkputz lehmputz sanierputz estrich venezianischer putz estrich zementestrich fließestrich",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1371,7 +1428,8 @@
    "stichworte": "fahrbahnmarkierung straßenbau ampelanlagen verkehrstechnik kanalisation leitungsbau pflasterarbeiten gerätemiete kanalbau asphalt beschilderung kanalrohr ampelanlage lichtsignalanlage aushub erdarbeiten pflaster signalgeber ausheben rohrgraben bordstein fahrbahn verkehrsschild verlegen gussdeckel mulde kanalsanierung asphaltdeckschicht kaltasphalt radfahrer markierungsfolie bodenmarkierung leitplanke fußgänger ampelmast ampel pflasterstein verdichten verbau geotextil mobilbagger verkehrsflächen markierung kleinflächen kanal wasserhaltung revisionsschacht kettenbagger aufbrechen baustelle beton herstellen bagger graben fertigteil steuergerät stellplatz parkplatz planum leerrohr mast störungsdienst gehweg pumpen dichtheitsprüfung schacht splitt verfüllen hausanschluss bett",
    "synonyme": "tiefbau straßenbau erdarbeiten kanalbau kanalisation asphalt pflaster pflasterarbeiten bagger baggerarbeiten fahrbahnmarkierung ampel ampelanlagen leitungsbau rohrleitungsbau wegebau erschließung kabelgraben tiefbauer kanalbau kanal kanalbauer rohrgraben baggerarbeiten bagger baggerstunden kanalisation rohrleitungsbau",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1415,7 +1473,8 @@
    "stichworte": "küchenbau einbaumöbel plattenmaterial innentüren massivholz haustüren einbauschrank sonderanfertigung böden oberflächen restaurierung ladenbau möbel decken treppen demontage außenbereich esstisch lohn arbeitsplatte küche furnier sideboard parkett restaurieren holz büromöbel innentür theke fenster bett schreibtisch auszug sockelleiste regal haustür aufarbeiten montieren verlegen schiebetür laminat ölen behandeln reparatur schleifen schloss zubehör bauen einbauen tisch aufbauen beschläge garderobe einstellen fensterbank demontieren platte lackieren reparieren standard ersetzen tauschen treppe terrasse beleuchtung liter planung packung aufmaß",
    "synonyme": "schreiner schreinerei tischlerei möbelbauer möbel küche einbauküche einbauschrank treppe treppenbau holz holzarbeiten innenausbau türen fenster parkett restaurierung holzbau möbelschreiner küche nach maß einbauschrank ladenbau esstisch bett bücherwand möbel restaurieren",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1426,7 +1485,8 @@
    "synonyme": "transportbeton fertigbeton betonlieferung betonwerk betonpumpe pumpbeton estrich estrichbeton gussasphalt asphalt fertigteile betonwaren betonprüfung betonwerk betonpumpe pumpbeton gussasphalt granitsplit estrichkies putzsand spielsand betonprüfung körnung baustoffhändler",
    "objekte": [
     "einsatzort",
-    "fahrt"
+    "fahrt",
+    "immobilie"
    ]
   },
   {
@@ -1447,7 +1507,8 @@
    "stichworte": "ständerwand wände decken oberflächen sonderarbeiten spachteln instandsetzung schallschutz abgehängte trockenbau flächenspachtelung metallständerwand ausbau beplankt unterdecke gipskartonplatte oberfläche brandschutz verspachteln rigips decke rasterdecke brandschutzwand boden akustikdecke verkleiden hohlraumboden vorsatzschale estrich gipskarton feuchtraum glaswand zugang doppelt spanndecke lichtvoute doppelboden kellerausbau brandschutzverkleidung installationsschacht gipsfaserplatte bekleidung dach trockenbauer installationswand mineralfaser revisionsklappe bodenaufbau verstärkung brandschutzdecke schallschutzwand fugen trockenestrich rollgerüst dämmung gerüst stahlträger revisionsöffnung dachschräge kantenschutz trennwand dämmen wandverkleidung risse profil dachboden mineralwolle platten wand einfach",
    "synonyme": "trockenbau trockenbauer trockenbaumonteur rigips gipskarton ständerwand vorsatzschale abgehängte decke unterdecke akustikdecke rasterdecke dachausbau dachbodenausbau kellerausbau brandschutz schallschutz spachteln trennwand innenausbau trockenestrich brandschutz schallschutz akustikdecke abgehängte decke vorwandinstallation spachteln q3 q4 glaswand",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1535,7 +1596,8 @@
    "synonyme": "isolierung isolierer dämmung dämmer wärmedämmung kältedämmung schallschutz trittschalldämmung rohrisolierung rohrdämmung fassadendämmung dachdämmung einblasdämmung brandschutz akustik akustikdecke trockenbau industrieisolierung kälteisolierung isolierer isolierung dämmer dämmung dämmarbeiten dämmen wärmedämmung kälteisolierung rohrdämmung rollladenkasten gefälledämmung wärmepumpe leitungsdämmung",
    "objekte": [
     "einsatzort",
-    "foerderung"
+    "foerderung",
+    "immobilie"
    ]
   },
   {
@@ -1562,7 +1624,8 @@
    "stichworte": "leuchtwerbung displays stick werbeartikel plott schild schilder textil leuchtreklame fahrzeugbeschriftung textildruck gravur digitaldruck folierung fahnen plotterfolie direktdruck banner leuchtbuchstaben fahnenmast beschriftung grafik lichtwerbung gestaltung leuchtkasten buchstabe forex reflexfolie werbeanlage plakat dibond stele motiv display stickerei aufkleber druckdatenaufbereitung mesh klebefolie hohlsaum übertragungsfolie milchglasfolie pylon infotafel hohlkammerplatte großfläche trikot plexiglas sticker signage roll schriftzug service logo folie schriften fahne bauzaunbanner acrylglas aufsteller leitsystem typenschild ausleger neon messewand visitenkarten geschäftsausstattung tapete messestand druck",
    "synonyme": "werbung werbetechniker beschriftung fahrzeugbeschriftung schilder leuchtreklame folien aufkleber banner druck digitaldruck aufsteller design entwurf logo fassadenwerbung messewerbung folierung lichtwerbung",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1604,7 +1667,8 @@
    "stichworte": "zäune schranken spezialzäune gabionen tore holzzaun sichtschutz instandhaltung stabmattenzaun pfosten erdarbeiten gabionenzaun tierzaun stahl einfahrtstor stein erdbohrer doppelstabmattenzaun maschendrahtzaun zaun zaunpfosten beton metall türen hoch wildzaun gitterzaun einbetonieren lattenzaun holzelemente flechtstreifen mauerzaun steinfüllung baustellenzaun sichtschutzwand holz feld hecke wildschutzzaun zaunfeld betonzaun betonsockel gewerbe gartentür bauzaun freistehend lasieren liefern streifenfundament streichen gewebe bohren kombi aushub fundament zubehör demontieren setzen lackieren entsorgen reparieren rolle montieren",
    "synonyme": "zaunbau zaun zäune zaunbauer sichtschutz sichtschutzzaun gabionen gabionenzaun doppelstabmatte stabmattenzaun maschendraht holzzaun jägerzaun gartentor einfahrtstor schiebetor bauzaun weidezaun grundstücksabgrenzung",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
@@ -1614,7 +1678,8 @@
    "stichworte": "gauben abbund holzrahmenbau brettsperrholz dachkonstruktion schädlinge dachstuhl dachausbau fachwerk dachgaube holzschutz anbau holzbau materialien innenausbau dachfenster böden sichtdachstuhl instandhaltung treppen sparren abbruch dachüberstand brandschutz blockhaus brettschichtholz altholz errichten bekämpfen holzfassade dachschalung türen balken kehlbalken zangen sparrenköpfe windbrett ortgangbrett stirnbrett entkernen holzliste pfette fertiggaube schwingfenster dachbalkon fußboden dachloggia holzbock zimmererarbeiten dachziegel holzkonstruktion aufstockung eindeckrahmen holzschutzmittel sanierung dach verkleidung holzbalkendecke holzbalken kran walmdach pultdach auswechseln zwischensparrendämmung untersparrendämmung holzdielen tiny innenwand faserzement profilholz",
    "synonyme": "zimmerer zimmerei holzbau dachstuhl carport gartenhaus fachwerk dachsanierung holzhaus aufstockung balkon pergola terrassendach dachstuhlsanierung abbund holzkonstruktion abbund sichtdachstuhl dachstuhl holzrahmenbau brettsperrholz clt fachwerk gaube dachgaube dachfenster dachausbau holzschutz hausbock holzwurm hausschwamm aufstockung blockhaus",
    "objekte": [
-    "einsatzort"
+    "einsatzort",
+    "immobilie"
    ]
   },
   {
