@@ -1,5 +1,6 @@
 import * as C from "./core.js";
 import * as S from "./store.js";
+import { MAKES, fixMake } from "./makes.js";
 import { renderPdf, renderReminder, pdfFileName, nameKey } from "./pdf.js";
 import * as F from "./folder.js";
 import { buildXml } from "./xml.js";
@@ -86,6 +87,11 @@ function normMonthYear(raw, kind) {
 function vehicleInput(el, path) {
   const k = path.split(".").pop(); if (el.tagName !== "INPUT") return;
   const setVal = v => { el.value = v; el.dispatchEvent(new Event("input", { bubbles: true })); };
+  if (k === "vehMake" || k === "make") {
+    if (!document.getElementById("makes")) { const dl = document.createElement("datalist"); dl.id = "makes"; dl.innerHTML = MAKES.map(m => `<option value="${m}">`).join(""); document.body.appendChild(dl); }
+    el.setAttribute("list", "makes"); el.setAttribute("autocomplete", "off");
+    el.addEventListener("change", () => { const n = fixMake(el.value); if (n !== el.value) setVal(n); });
+  }
   if (["plate", "fin", "hsn", "tsn"].includes(k)) el.addEventListener("input", () => { let v = el.value.toUpperCase(); if (k === "fin") v = v.replace(/[^A-Z0-9]/g, ""); if (v !== el.value) { const p = el.selectionStart; el.value = v; try { el.setSelectionRange(p, p); } catch (e) {} } });
   if (k === "fin") el.addEventListener("change", () => { const t = el.value; el.setCustomValidity(""); if (!t) return; if (t.length !== 17) alert(`Eine FIN hat 17 Zeichen, hier sind es ${t.length}. Bitte prüfen.`); else if (/[IOQ]/.test(t)) alert("In einer FIN gibt es kein I, O und Q. Bitte prüfen."); });
   if (k === "vehEz" || k === "ez" || k === "huDate" || k === "hu") {
