@@ -15,11 +15,11 @@ purgeTrashAtStart();
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const CATALOG_BASE = "https://autoknigge.de/e-rechnung/kataloge/";
-const logo = () => localStorage.getItem("erechnung-web-logo") || "";
+const logo = () => localStorage.getItem(S.LOGO) || "";
 
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = "none", Math.max(2600, msg.length * 70)); }
 let saveTimer, folder = null, folderOk = false, folderMsg = "";
-const FILE = "E-Rechnung-Daten.json";
+const FILE = S.TAG + "E-Rechnung-Daten.json";
 let lastFolderText = "", folderConflict = false;
 const hhmm = () => new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
 async function folderText() { try { return await F.read(folder, FILE); } catch (e) { return ""; } }
@@ -668,7 +668,7 @@ function viewSettings() {
   app().querySelectorAll("[data-ot]").forEach(cb => cb.onchange = () => { const id = cb.dataset.ot; data.objTypes = data.objTypes.filter(x => x !== id); if (cb.checked) data.objTypes.push(id); data.objTypesInit = true; persist(); });
   // Firmendaten auch in neuen Belegen: werden beim Anlegen kopiert
   bindFolderCard();
-  $("#ex").onclick = () => { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download("E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
+  $("#ex").onclick = () => { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download(S.TAG + "E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen"); };
   $("#mk").onclick = async () => {
     const pw = prompt("Passwort für die Sicherung wählen (wie in der App, z. B. deine 6-stellige Zahl). Dieses Passwort brauchst du beim Wiederherstellen in der App."); if (!pw) return;
     if (prompt("Passwort zur Kontrolle nochmal eingeben:") !== pw) return toast("Die Passwörter stimmen nicht überein.");
@@ -708,17 +708,17 @@ function viewSettings() {
         const hasSync = d.sync && d.sync.meta && Object.keys(d.sync.meta).length;
         const r = hasSync ? (m => ({ data: m.data, newInv: m.stats.added, newCust: m.stats.removed, changedInv: m.stats.updated, changedCust: 0, sy: true }))(mergeSync(data, d)) : mergeData(data, d);
         if (!confirm(r.sy ? `Zusammenführen?\nNeu vom Handy: ${r.newInv}. Von dort aktualisiert (neuere Änderung gewinnt): ${r.changedInv}. Dort gelöscht, hier entfernt: ${r.newCust}. Gilt für Belege, Kunden, Firma, Katalog und Einstellungen.` : `Zusammenführen?\nNeu hinzu: ${r.newInv} Belege, ${r.newCust} Kunden. Geändert (die Version aus der Datei bzw. mit mehr Zahlungen/Mahnungen gewinnt): ${r.changedInv} Belege, ${r.changedCust} Kunden.\nNichts wird gelöscht.`)) return;
-        data = r.data; if (logoData && !logo()) localStorage.setItem("erechnung-web-logo", logoData); persistNow(); toast("Zusammengeführt"); viewSettings(); return;
+        data = r.data; if (logoData && !logo()) localStorage.setItem(S.LOGO, logoData); persistNow(); toast("Zusammengeführt"); viewSettings(); return;
       }
       const info = `Enthalten: ${d.invoices.length} Belege, ${d.customers.length} Kunden${derived ? " (aus den Belegen angelegt)" : ""}, ${d.catalog.length} Katalogpositionen, Firma: ${d.company.name || "nicht eingetragen"}.\nDie jetzigen Daten hier werden ersetzt. Fortfahren?`;
       if (!confirm("Sicherung einlesen?\n" + info)) return;
-      data = d; if (logoData) localStorage.setItem("erechnung-web-logo", logoData); persistNow(); toast("Sicherung eingelesen"); viewSettings();
+      data = d; if (logoData) localStorage.setItem(S.LOGO, logoData); persistNow(); toast("Sicherung eingelesen"); viewSettings();
     } catch (err) { toast("Fehler bei „" + f.name + "“ (" + Math.round(f.size / 1024) + " KB): " + (err instanceof SyntaxError ? "Das ist weder eine JSON-Sicherung (E-Rechnung-Daten.json) noch eine .erbackup-Datei." : err.message)); }
   };
-  $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem("erechnung-web-logo", r.result); viewSettings(); }; r.readAsDataURL(f); };
-  const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem("erechnung-web-logo"); viewSettings(); };
+  $("#lg").onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { localStorage.setItem(S.LOGO, r.result); viewSettings(); }; r.readAsDataURL(f); };
+  const lx = $("#lgx"); if (lx) lx.onclick = () => { localStorage.removeItem(S.LOGO); viewSettings(); };
   document.querySelectorAll("[data-tr]").forEach(b => b.onclick = () => { if (restoreTrash(b.dataset.tr)) { persistNow(); toast("Zurückgeholt"); } else toast("Gibt es schon wieder."); viewSettings(); });
-  $("#wipe").onclick = () => { if (confirm("Wirklich ALLE Daten in diesem Browser löschen? Das geht nicht rückgängig. Hast du eine Sicherung?")) { data = C.normalize(C.newData()); persistNow(); localStorage.removeItem("erechnung-web-logo"); go("start"); route(); } };
+  $("#wipe").onclick = () => { if (confirm("Wirklich ALLE Daten in diesem Browser löschen? Das geht nicht rückgängig. Hast du eine Sicherung?")) { data = C.normalize(C.newData()); persistNow(); localStorage.removeItem(S.LOGO); go("start"); route(); } };
 }
 
 window.addEventListener("beforeunload", () => S.save(data));
@@ -733,3 +733,20 @@ window.addEventListener("focus", autoSync);
 // alle 30 Sekunden nachsehen, solange die Seite sichtbar ist
 setInterval(() => { if (!document.hidden) autoSync(); }, 30000);
 initFolder().then(route);
+
+// ---- Unternehmen (Profile) umschalten ----
+(function () {
+  const sel = document.getElementById("prof"); if (!sel) return;
+  const n = S.count(), act = S.active();
+  let h = ""; for (let i = 0; i < n; i++) h += `<option value="${i}" ${i === act ? "selected" : ""}>${esc(S.nameOf(i))}</option>`;
+  if (n < S.MAX) h += `<option value="neu">＋ Weiteres Unternehmen anlegen</option>`;
+  if (n > 1) h += `<option value="weg">Zuletzt angelegtes entfernen …</option>`;
+  sel.innerHTML = h;
+  sel.onchange = () => {
+    const v = sel.value; S.save(data);
+    if (v === "neu") { S.setCount(n + 1); S.setActive(n); }
+    else if (v === "weg") { if (!confirm("„" + S.nameOf(n - 1) + "“ entfernen? Die Daten bleiben als Kopie im Browser erhalten. Hast du eine Sicherung?")) { sel.value = String(act); return; } S.removeLast(); }
+    else S.setActive(+v);
+    location.hash = "start"; location.reload();
+  };
+})();
