@@ -66,7 +66,33 @@ function wire(root, obj, onChange) {
       setp(obj, path, val); if (onChange) onChange(path); persist();
     };
     el.addEventListener(el.tagName === "SELECT" || el.type === "checkbox" ? "change" : "input", h);
+    vehicleInput(el, path);
   });
+}
+/** Eingabehilfen: Kennzeichen/FIN/HSN/TSN groß; FIN 17 Zeichen; Erstzulassung/HU als MM/JJJJ mit automatischem „/“. */
+const MONTHS = { jan: 1, feb: 2, mär: 3, mar: 3, mae: 3, apr: 4, mai: 5, jun: 6, jul: 7, aug: 8, sep: 9, okt: 10, nov: 11, dez: 12 };
+function normMonthYear(raw, kind) {
+  const t = String(raw || "").trim().toLowerCase(); if (!t) return "";
+  let mo, yr, m;
+  if ((m = /^([a-zäöü]+)\.?[\s/.\-]*(\d{2}|\d{4})$/.exec(t))) { mo = MONTHS[m[1].slice(0, 3)]; yr = m[2]; }
+  else if ((m = /^(\d{1,2})[\s/.\-]*(\d{2}|\d{4})$/.exec(t))) { mo = +m[1]; yr = m[2]; }
+  if (!mo || mo < 1 || mo > 12) return null;
+  const now = new Date(), cy = now.getFullYear(), cm = now.getMonth() + 1; let y = +yr;
+  if (yr.length === 2) y = kind === "ez" ? (2000 + y > cy ? 1900 + y : 2000 + y) : 2000 + y;
+  if (kind === "ez" && (y < 1900 || y > cy || (y === cy && mo > cm))) return null;
+  if (kind === "hu" && (y < 2000 || y > cy + 10)) return null;
+  return String(mo).padStart(2, "0") + "/" + y;
+}
+function vehicleInput(el, path) {
+  const k = path.split(".").pop(); if (el.tagName !== "INPUT") return;
+  const setVal = v => { el.value = v; el.dispatchEvent(new Event("input", { bubbles: true })); };
+  if (["plate", "fin", "hsn", "tsn"].includes(k)) el.addEventListener("input", () => { let v = el.value.toUpperCase(); if (k === "fin") v = v.replace(/[^A-Z0-9]/g, ""); if (v !== el.value) { const p = el.selectionStart; el.value = v; try { el.setSelectionRange(p, p); } catch (e) {} } });
+  if (k === "fin") el.addEventListener("change", () => { const t = el.value; el.setCustomValidity(""); if (!t) return; if (t.length !== 17) alert(`Eine FIN hat 17 Zeichen, hier sind es ${t.length}. Bitte prüfen.`); else if (/[IOQ]/.test(t)) alert("In einer FIN gibt es kein I, O und Q. Bitte prüfen."); });
+  if (k === "vehEz" || k === "ez" || k === "huDate" || k === "hu") {
+    const kind = k === "vehEz" || k === "ez" ? "ez" : "hu";
+    el.addEventListener("input", ev => { if (ev.inputType && ev.inputType.startsWith("delete")) return; if (/^\d{2}$/.test(el.value) && +el.value >= 1 && +el.value <= 12) { el.value += "/"; } });
+    el.addEventListener("change", () => { const n = normMonthYear(el.value, kind); if (n === null) alert(kind === "ez" ? "Bitte Monat/Jahr der Erstzulassung eintragen, z. B. 03/2012 (nicht in der Zukunft)." : "Bitte Monat/Jahr der nächsten HU eintragen, z. B. 07/2026."); else if (n !== el.value) setVal(n); });
+  }
 }
 const inp = (path, label, o = {}) => `<div><label>${esc(label)}</label><input data-b="${path}" ${o.t ? `data-t="${o.t}"` : ""} ${o.type ? `type="${o.type}"` : ""} ${o.ph ? `placeholder="${esc(o.ph)}"` : ""} ${o.step ? `step="${o.step}"` : ""} ${o.inputmode ? `inputmode="${o.inputmode}"` : ""}></div>`;
 const sel = (path, label, opts, o = {}) => `<div><label>${esc(label)}</label><select data-b="${path}" ${o.t ? `data-t="${o.t}"` : ""}>${opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("")}</select></div>`;
