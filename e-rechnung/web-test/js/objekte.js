@@ -38,7 +38,65 @@ export const OBJ_TYPES = [
     F("bdat", "Beisetzung: Datum und Uhrzeit", false, false),
     F("fried", "Friedhof", false, true),
     F("grab", "Grabstelle / Grabart (z. B. Wahlgrab, Urnengrab)", false, true),
-    F("hin", "Wünsche der Familie / Hinweise", false, true)] }
+    F("hin", "Wünsche der Familie / Hinweise", false, true)] },
+  { id: "schaden", label: "Schadensfall / Versicherung", plural: "Schadensfälle und Versicherungsfälle", fields: [
+    F("snr", "Schadennummer / Vorgangsnummer", false, false),
+    F("vers", "Versicherung", false, false),
+    F("vnr", "Versicherungsnummer / Police", false, true),
+    F("sdat", "Schadentag (TT.MM.JJJJ)", false, false),
+    F("art", "Art des Schadens (z. B. Wasser, Sturm, Unfall, Brand)", false, true),
+    F("ort", "Schadenort / Anschrift", false, true),
+    F("sb", "Sachbearbeiter und Telefon", false, true),
+    F("sbet", "Selbstbeteiligung (€)", false, true),
+    F("gegner", "Unfallgegner / Verursacher", false, true),
+    F("kz", "Kennzeichen / Objekt", false, true),
+    F("hin", "Hinweis", false, true)] },
+  { id: "mandat", label: "Mandat / Akte", plural: "Mandate und Akten", fields: [
+    F("az", "Aktenzeichen / Mandatsnummer", false, false),
+    F("art", "Mandatsart / Sache (z. B. Betreuung, Vertrag, Steuer)", false, false),
+    F("gericht", "Gericht / Behörde / Amt", false, true),
+    F("gaz", "Gerichtliches Aktenzeichen", false, true),
+    F("gegner", "Gegenseite / Beteiligte", false, true),
+    F("beginn", "Beginn (TT.MM.JJJJ)", false, true),
+    F("frist", "Nächste Frist / Termin (TT.MM.JJJJ)", false, true),
+    F("hin", "Hinweis", false, true)] },
+  { id: "fahrt", label: "Fahrt / Transport / Umzug", plural: "Fahrten, Transporte und Umzüge", fields: [
+    F("von", "Abholort / Beladestelle", false, false),
+    F("nach", "Zielort / Entladestelle", false, false),
+    F("datum", "Datum und Uhrzeit", false, false),
+    F("km", "Strecke (km)", false, true),
+    F("fracht", "Ladung / Personenzahl / Tiere", false, true),
+    F("etage", "Etage / Zugang / Aufzug (Be- und Entladestelle)", false, true),
+    F("fzg", "Fahrzeug / Fahrer", false, true),
+    F("kont", "Ansprechpartner vor Ort und Telefon", false, true),
+    F("hin", "Hinweis", false, true)] },
+  { id: "reise", label: "Reise / Buchung", plural: "Reisen und Buchungen", fields: [
+    F("ziel", "Reiseziel / Leistung", false, false),
+    F("von", "Beginn (TT.MM.JJJJ)", false, false),
+    F("bis", "Ende (TT.MM.JJJJ)", false, false),
+    F("bnr", "Buchungsnummer", false, false),
+    F("anz", "Teilnehmer (Anzahl)", false, true),
+    F("namen", "Namen der Teilnehmer", false, true),
+    F("veranst", "Veranstalter / Anbieter", false, true),
+    F("hin", "Hinweis", false, true)] },
+  { id: "foerderung", label: "Förderantrag", plural: "Förderanträge", fields: [
+    F("prog", "Förderprogramm (z. B. BEG, BAFA, KfW)", false, false),
+    F("antrag", "Antragsnummer / Vorhabennummer", false, false),
+    F("stelle", "Bewilligungsstelle", false, true),
+    F("summe", "Fördersumme / Zuschuss (€)", false, true),
+    F("bdat", "Bewilligung vom (TT.MM.JJJJ)", false, true),
+    F("objekt", "Vorhaben / Standort", false, true),
+    F("hin", "Hinweis", false, true)] },
+  { id: "patient", label: "Patient / Kasse / Verordnung", plural: "Patienten mit Kasse oder Verordnung", fields: [
+    F("name", "Name", false, false),
+    F("geb", "Geburtsdatum (TT.MM.JJJJ)", false, true),
+    F("kasse", "Krankenkasse / Kostenträger", false, true),
+    F("vnr", "Versichertennummer", false, true),
+    F("pflege", "Pflegegrad", false, true),
+    F("verord", "Verordnung vom (TT.MM.JJJJ)", false, false),
+    F("arzt", "Verordnender Arzt / Praxis", false, true),
+    F("diag", "Diagnose / Indikation (nur wenn nötig)", false, true),
+    F("hin", "Hinweis", false, true)] }
 ];
 export const objType = id => OBJ_TYPES.find(t => t.id === id);
 const val = (o, k) => String((o.f || {})[k] ?? "").trim();
@@ -51,7 +109,7 @@ export function objTitle(o) {
 }
 export function objLine(o) {
   const t = objType(o.type); if (!t) return "";
-  const parts = t.fields.filter(fd => !fd.intern).map(fd => { const v = val(o, fd.key); if (!v) return ""; return fd.key === "name" || fd.key === "bez" ? v : fd.label.split(" (")[0].split(":")[0] + " " + v; }).filter(Boolean);
+  const parts = t.fields.filter(fd => !fd.intern).map(fd => { const v = val(o, fd.key); if (!v) return ""; return fd.key === "name" || fd.key === "bez" ? v : fd.label.split(" (")[0].split(":")[0].split(" /")[0] + " " + v; }).filter(Boolean);
   return parts.length ? t.label.split(" /")[0].split(" (")[0] + ": " + parts.join(", ") : "";
 }
 export const objHay = o => Object.values(o.f || {}).join(" ");

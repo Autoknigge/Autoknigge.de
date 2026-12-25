@@ -2,7 +2,7 @@
  "format": "e-rechnung-katalog",
  "version": 1,
  "name": "Druckerei und 3D-Druck",
- "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Bücher, Zeitungen und Zeitschriften können mit 7 % besteuert sein, übrige Druckleistungen mit 19 %. Bitte je Position mit der Steuerberatung prüfen.",
+ "hinweis": "Alle Preise sind leer und werden vom Betrieb selbst eingetragen. Netto, in Euro. Bücher, Zeitungen und Zeitschriften können mit 7 % besteuert sein, übrige Druckleistungen mit 19 %. Bitte je Position mit der Steuerberatung prüfen. Hinweis zu Nachbauten und Kopien: Geschützte Werke, Marken und Designs dürfen nur mit Erlaubnis der Rechteinhaber kopiert werden. Das ist keine Rechtsberatung.",
  "positionen": [
   {
    "kat": "000 Arbeitszeit",
@@ -1029,6 +1029,94 @@
    "nr": "288"
   },
   {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Scan Objekt mittel (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "289"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Scan Datenaufbereitung / Netz bereinigen (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "290"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "3D-Scan vor Ort beim Kunden (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "291"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Fotogrammetrie-Scan großes Objekt (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "292"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Replik / Nachbau nach Vorlage (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "293"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Replik / Kopie in Kleinserie nach Scan (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "294"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Ersatzteil-Nachbau nach defektem Original (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "295"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Silikonform für Abguss herstellen (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "296"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Abguss Resin / Gießharz als Replik (je Stück)",
+   "einheit": "C62",
+   "preis": 0,
+   "ust": 19,
+   "nr": "297"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Vermessung / Abgleich Scan gegen Original (Stunde)",
+   "einheit": "HUR",
+   "preis": 0,
+   "ust": 19,
+   "nr": "298"
+  },
+  {
+   "kat": "250 3D-Druck und Prototyping",
+   "text": "Archivierung Scan- und CAD-Daten (Pauschale)",
+   "einheit": "LS",
+   "preis": 0,
+   "ust": 19,
+   "nr": "299"
+  },
+  {
    "kat": "300 Entwurf, Design und Modellbau",
    "text": "Entwurf Produktdesign (Stunde)",
    "einheit": "HUR",
@@ -1372,5 +1460,8 @@
    "ust": 19,
    "nr": "410"
   }
+ ],
+ "objekte": [
+  "geraet"
  ]
 }
