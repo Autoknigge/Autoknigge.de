@@ -1,6 +1,6 @@
 // Liest Firmendaten (Name, Anschrift, Steuer- und Bankdaten) aus dem erkannten Text eines Briefbogens, einer Rechnung oder
 // Visitenkarte. Port von LetterParser.kt. Es werden nur Felder gefüllt, die sicher erkannt wurden.
-const LEGAL = /\b(GmbH(?:\s*&\s*Co\.?\s*KG)?|UG(?:\s*\(haftungsbeschränkt\))?|e\.\s?K\.|e\.\s?Kfm\.|e\.\s?Kfr\.|KG|OHG|GbR|AG|eG|SE|PartG(?:\s*mbB)?|mbB|Ltd\.?|GmbH\s*&\s*Co)(?![\p{L}])/iu;
+const LEGAL = /\b(GmbH(?:\s*&\s*Co\.?\s*KG)?|UG(?:\s*\(haftungsbeschränkt\))?|e\.\s?K\.|e\.\s?Kfm\.|e\.\s?Kfr\.|KG|OHG|GbR|AG|eG|SE|PartG(?:\s*mbB)?|mbB|Ltd\.?|GmbH\s*&\s*Co|a\.\s?G\.|VVaG)(?![\p{L}])/iu;
 const EMAIL = /[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}/;
 const ZIP_CITY = /(?:(?:D|DE|A|AT|CH)\s?[-–]\s?)?\b(\d{4,5})\s+([A-ZÄÖÜ][\p{L}.\-]*(?:[ \-/][\p{L}.\-/()]+){0,4})/u;
 const STREET_WORD = /(?:str\.|straße|strasse|weg|platz|allee|gasse|ring|damm|ufer|chaussee|steig|pfad|hof|markt|berg|anger|zeile|park|stieg|kai|brücke|winkel|graben|tor)\s*\d{1,4}\s?[A-Za-z]?(?:\s?[-/]\s?\d{1,4}\s?[A-Za-z]?)?$/i;
@@ -49,6 +49,43 @@ function isStreet(s) {
   return STREET_WORD.test(t) || STREET_GENERIC.test(t);
 }
 
+const TITLE = /(leiter(in)?|beauftragte[rn]?|geschäftsführ\w*|inhaber(in)?|berater(in)?|manager(in)?|sachbearbeit\w*|vertrieb\w*|verkäufer(in)?|verkauf\w*|direktor(in)?|meister(in)?|techniker(in)?|assistent(in)?|referent(in)?|vorstand|prokurist(in)?|außendienst\w*|disponent(in)?|einkäufer(in)?|ingenieur(in)?|architekt(in)?|projekt\w*|mitarbeiter(in)?|kundenbetreu\w*|abteilung\w*|produktion\w*|bereichs\w*|regulier\w*|gebietsleit\w*|fachberater\w*|werkstatt\w*)/i;
+const SLOGAN = /^(ihr|ihre|ihr\s+partner|wir\s|seit\s\d{4}|partner$)/i;
+const LABELS_CUT = /\s+(tel\.?|telefon|fon|fax|telefax|direkt|mobil|handy|e-?mail|www\.?)(?![\p{L}]).*$/iu;
+/** Alles-Großbuchstaben-Zeilen (Visitenkarten) hübscher schreiben: "JOH. MEYER" -> "Joh. Meyer". */
+function nice(s) {
+  if ([...s].some(c => c !== c.toUpperCase()) || [...s].filter(isL).length < 4) return s;
+  const special = { GMBH: "GmbH", MBH: "mbH", KG: "KG", AG: "AG", OHG: "OHG", UG: "UG", GBR: "GbR", SE: "SE", EG: "eG" };
+  return s.split(" ").map(w => { const key = w.replace(/^[,.()]+|[,.()]+$/g, ""); if (special[key]) return special[key]; const x = w.toLowerCase(); return (x.charAt(0).toUpperCase() + x.slice(1)).replace(/(?<=-)\p{Ll}/gu, c => c.toUpperCase()); }).join(" ");
+}
+function looksLikePerson(l) {
+  const t = l.trim().replace(/^(Dr\.|Prof\.|Dipl\.-\w+\.?|Herr|Frau)\s+/, "");
+  const w = t.split(" ").filter(Boolean);
+  if (w.length < 2 || w.length > 4 || /\d/.test(l) || l.includes("@")) return false;
+  if (!w.every(x => x.length >= 2 && x[0] !== x[0].toLowerCase() && [...x].every(c => isL(c) || c === "-" || c === "."))) return false;
+  return !LEGAL.test(l) && !TITLE.test(l);
+}
+function domainTokens(text) {
+  const doms = [];
+  for (const m of text.matchAll(new RegExp(EMAIL.source, "g"))) doms.push(m[0].split("@")[1]);
+  for (const m of text.matchAll(/(?:www\.)([a-z0-9.\-]+)/gi)) doms.push(m[1]);
+  const generic = new Set(["www", "mail", "info", "net", "com", "de", "org", "eu", "gmbh", "web", "email", "gmx", "t-online", "online", "gmail", "yahoo", "outlook", "hotmail"]);
+  const out = new Set();
+  for (const d of doms) d.toLowerCase().split(/[.\-]/).forEach(x => { if (x.length >= 4 && !generic.has(x) && [...x].every(isL)) out.add(x); });
+  return [...out];
+}
+/** "Holzgroßhandel Görlitzer Str. 8-10" -> "Görlitzer Str. 8-10" (Spalten einer Visitenkarte werden oft zu einer Zeile gelesen). */
+function streetOf(line) {
+  const m = STREET_WORD.exec(line); if (!m) return null;
+  let i = m.index; const start = i;
+  while (i > 0 && (isL(line[i - 1]) || line[i - 1] === "-")) i--;
+  if (i === start && i > 0 && line[i - 1] === " ") { let j = i - 1; while (j > 0 && (isL(line[j - 1]) || line[j - 1] === "-" || line[j - 1] === ".")) j--; i = j; }
+  const st = line.slice(i, m.index + m[0].length).trim();
+  return st.length >= 4 && st.length <= 45 ? st : null;
+}
+/** Telefonnummern ohne Klammern und Schrägstriche, dafür Leerzeichen. */
+export const phoneClean = s => String(s || "").replace(/[()/]/g, " ").replace(/\s+/g, " ").trim();
+
 export function parseBriefbogen(raw) {
   const lines = raw.split(/\r\n|\n|\r/).map(cleanLine).filter(Boolean);
   const text = lines.join("\n");
@@ -86,13 +123,13 @@ export function parseBriefbogen(raw) {
   let street = "", zip = "", city = "", country = "DE", nameFromSender = "";
   const bad = /\b(iban|bic|swift|steuer\w*|ust|ust-?id\w*|konto\w*|blz|tel|tel\.|telefon|fax|fon|hrb|hra|amtsgericht|registergericht|bankleitzahl|seite|rechnung|datum|nr\.?)(?![\p{L}])/iu;
   for (let idx = 0; idx < lines.length; idx++) {
-    const l = lines[idx], segs = l.split(/\s*[·|•]\s*|\s+[–-]\s+|,\s*/).map(x => x.trim()).filter(Boolean);
+    const l = lines[idx], segs = l.split(/\s*[·|•]\s*|\s+[–-]\s+|,\s*/).map(x => x.replace(LABELS_CUT, "").trim()).filter(Boolean);
     const zi = segs.findIndex(x => ZIP_CITY.test(x) && !bad.test(x) && x.length < 45);
     if (zi < 0) continue;
     const m = ZIP_CITY.exec(segs[zi]);
     const before = trimEnd(segs[zi].substring(0, m.index).trim(), ",");
-    const st = isStreet(before) ? before : zi > 0 && isStreet(segs[zi - 1]) ? segs[zi - 1] : idx > 0 && isStreet(lines[idx - 1]) ? lines[idx - 1] : "";
-    zip = m[1]; city = trimEnd(m[2].trim(), ".,"); street = trimEnd(st.trim(), ",;");
+    const st = isStreet(before) ? before : zi > 0 && isStreet(segs[zi - 1]) ? segs[zi - 1] : idx > 0 && isStreet(lines[idx - 1]) ? (() => { const so = streetOf(lines[idx - 1]); return so && so.length < lines[idx - 1].length ? so : lines[idx - 1]; })() : idx > 0 && streetOf(lines[idx - 1]) ? streetOf(lines[idx - 1]) : "";
+    zip = m[1]; city = nice(trimEnd(m[2].trim(), ".,")); street = nice(trimEnd(st.trim(), ",;"));
     if (segs.length >= 3 && zi >= 2 && isStreet(segs[zi - 1])) nameFromSender = segs[0];
     else if (segs.length >= 2 && zi >= 1 && isStreet(before || segs[zi - 1]) && zi >= 2) nameFromSender = segs[0];
     break;
@@ -105,17 +142,42 @@ export function parseBriefbogen(raw) {
 
   const nameOk = l => l.length >= 3 && l.length <= 70 && [...l].filter(isL).length >= 3 && !l.includes("@") && !bad.test(l) && !ZIP_CITY.test(l) && !isStreet(l) && !/^(www\.|http)/i.test(l) && !/\d{5,}/.test(l);
   const cutName = l => { let n = l.split(/\s*[·|•]\s*|,\s*/)[0].trim(); n = n.replace(/\s+(inh\.|inhaber(in)?)\b.*$/i, "").trim(); n = trimEnd(n, "-–,.").trim(); return n.endsWith("e.K") ? n + "." : n; };
-  let name = "";
-  if (nameFromSender && nameOk(nameFromSender)) name = cutName(nameFromSender);
+  let name = "", cardPerson = "";
+  // Visitenkarte: Ansprechpartner (Name über oder unter der Funktion) und Firma (Zeile, die zur Web-/Mail-Adresse passt)
+  const cardMode = lines.length <= 24 && !iban && !vat && !taxNo;
+  const skip = new Set();
+  if (cardMode) {
+    const ti = lines.findIndex(l => l.length <= 45 && TITLE.test(l) && !l.includes("@") && !/\d/.test(l) && !isStreet(l));
+    if (ti >= 0) { const c = [ti - 1, ti + 1].filter(i => i >= 0 && i < lines.length && looksLikePerson(lines[i])); if (c.length) { cardPerson = nice(lines[c[0]]); skip.add(c[0]); skip.add(ti); } }
+    if (!cardPerson && lines.length <= 14) { const pi = lines.findIndex(l => looksLikePerson(l) && !LEGAL.test(l)); if (pi >= 0) { cardPerson = nice(lines[pi]); skip.add(pi); } }
+    const toks = domainTokens(text);
+    if (toks.length) {
+      let best = -1, bestScore = 0;
+      lines.forEach((l, i) => {
+        if (skip.has(i) || !nameOk(l) || SLOGAN.test(l) || TITLE.test(l) || /www/i.test(l)) return;
+        const low = l.toLowerCase().replace(/[^\p{L}]/gu, "");
+        const sc = toks.filter(t => low.includes(t)).reduce((a, t) => a + t.length, 0);
+        if (sc > bestScore) { bestScore = sc; best = i; }
+      });
+      if (best >= 0) {
+        let n = nice(cutName(lines[best])); const nx = lines[best + 1];
+        if (nx !== undefined && !skip.has(best + 1) && nameOk(nx) && nx.length <= 40 && !/\d/.test(nx) && (LEGAL.test(nx) || /gesellschaft|versicherung/i.test(nx))) n += " " + nice(nx);
+        else if (nx !== undefined && new RegExp("^(" + LEGAL.source + ")$", "iu").test(nx.trim())) n += " " + nice(nx.trim());
+        name = n.trim();
+      }
+    }
+  }
+  if (!name && nameFromSender && nameOk(nameFromSender)) name = cutName(nameFromSender);
   if (!name) {
     const first = l => l.split(/\s*[·|•,]\s*/)[0];
     const legalLine = lines.slice(0, 14).find(l => LEGAL.test(l) && nameOk(first(l))) || lines.find(l => LEGAL.test(l) && nameOk(first(l)));
     if (legalLine) name = cutName(legalLine);
   }
-  if (!name) { const f = lines.slice(0, 6).find(nameOk); if (f) name = cutName(f); }
+  if (!name) { const f = lines.slice(0, 6).find(l => nameOk(l) && !SLOGAN.test(l) && !(cardMode && looksLikePerson(l))); if (f) name = nice(cutName(f)); }
   if (name.toLowerCase() === street.toLowerCase() || name.toLowerCase() === city.toLowerCase()) name = "";
 
   let contact = ((CONTACT.exec(text) || [])[1] || "").trim();
+  if (!contact && cardPerson) contact = cardPerson;
   if (contact && contact.toLowerCase() === name.toLowerCase()) contact = "";
   if (/\b(GmbH|UG|KG|AG)\b/i.test(contact)) contact = "";
   if (!contact) { const inh = /\binh\.?[ \t]+((?:Dr\.[ \t]*)?[A-ZÄÖÜ][\p{L}.\-]+(?:[ \t]+[A-ZÄÖÜ][\p{L}.\-]+){1,3})/iu.exec(text); if (inh) contact = inh[1].trim(); }
@@ -129,6 +191,6 @@ export function parseBriefbogen(raw) {
     cand = trimEnd(cand, ",;|·-").trim().replace(/^bank(verbindung)?\s*[:\-]\s*/i, "").trim();
     if (cand.length >= 3 && cand.length <= 45 && [...cand].filter(isL).length >= 3) { bank = cand; break; }
   }
-  return { name, contact, street, zip, city, country, vatId: vat, taxNo, email, phone, mobile, iban: iban ? iban.iban : "", bic, bank };
+  return { name, contact, street, zip, city, country, vatId: vat, taxNo, email, phone: phoneClean(phone), mobile: phoneClean(mobile), iban: iban ? iban.iban : "", bic, bank };
 }
 export const countBriefbogen = p => ["name", "contact", "street", "zip", "city", "vatId", "taxNo", "email", "phone", "mobile", "iban", "bic", "bank"].filter(k => p[k] && String(p[k]).trim()).length;

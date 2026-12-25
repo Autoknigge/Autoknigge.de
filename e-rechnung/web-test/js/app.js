@@ -356,7 +356,7 @@ function viewEingangsbeleg(arg) {
 // ---- Briefbogen, Rechnung oder Visitenkarte aus Foto/PDF lesen ----
 function attachLetterScan(host, target, onDone, skip) {
   if (!host) return;
-  host.insertAdjacentHTML("beforeend", `<div class="row" style="margin-top:10px"><button class="sec small" data-ls>📷 Aus Foto oder PDF lesen (Briefbogen, Rechnung, Visitenkarte)</button><input type="file" data-lsf accept="image/*,application/pdf" style="display:none"></div><div data-lsm></div>`);
+  host.insertAdjacentHTML("beforeend", `<div class="row" style="margin-top:10px"><button class="sec small" data-ls>📷 Brief/Visitenkarte fotografieren oder PDF lesen</button><input type="file" data-lsf accept="image/*,application/pdf" style="display:none"></div><div data-lsm></div>`);
   const btn = host.querySelector("[data-ls]"), inpF = host.querySelector("[data-lsf]"), msg = host.querySelector("[data-lsm]");
   btn.onclick = () => inpF.click();
   inpF.onchange = async e => {
