@@ -74,7 +74,7 @@ const partyForm = (p, kind) => `<div class="grid">
  ${inp(p + ".street", "Straße und Nr.")}${inp(p + ".zip", "PLZ", { inputmode: "numeric" })}${inp(p + ".city", "Ort")}${inp(p + ".country", "Land (Kürzel, z. B. DE)")}
  ${inp(p + ".phone", "Telefon Festnetz")}${inp(p + ".mobile", "Telefon Mobil")}${inp(p + ".email", "E-Mail", { type: "email" })}
  ${kind === "company" ? `${inp(p + ".vatId", "USt-IdNr.")}${inp(p + ".taxNo", "Steuernummer")}${inp(p + ".iban", "IBAN")}${inp(p + ".bic", "BIC")}${inp(p + ".bank", "Bank")}`
- : `${inp(p + ".vatId", "USt-IdNr. (falls vorhanden)")}${inp(p + ".leitweg", "Leitweg-ID / Käuferreferenz (Behörden)")}${sel(p + ".kind", "Kundenart", [["", "nicht festgelegt"], ["business", "Unternehmer"], ["consumer", "Privatperson"]])}`}
+ : `${inp(p + ".vatId", "USt-IdNr. (falls vorhanden)")}${inp(p + ".leitweg", "Leitweg-ID / Käuferreferenz (Behörden)")}${sel(p + ".kind", "Kundenart", [["", "nicht festgelegt"], ["business", "Unternehmer"], ["consumer", "Privatperson"]])}${inp(p + ".discountPct", "Rabatt auf die Gesamtsumme in % (leer = keiner)", { t: "num", inputmode: "decimal" })}${inp(p + ".hourlyRate", "Stundensatz netto in € (leer = Katalogpreis)", { t: "num", inputmode: "decimal" })}`}
 </div>`;
 
 // ---- Navigation ----
@@ -219,7 +219,7 @@ function viewBeleg(id) {
   wire(app(), inv, redraw); drawPositions(inv, redraw); redraw(); drawBezug(inv, redraw);
   attachLetterScan($("#buyercard"), inv.buyer, () => viewBeleg(isNew ? "neu" : id), ["iban", "bic", "bank", "taxNo"]);
   if (!inv.offer && !inv.receipt && !isNew) drawPayments(inv, redraw);
-  const cp = $("#cpick"); if (cp) cp.onchange = () => { if (cp.value === "") return; inv.buyer = structuredClone(data.customers[+cp.value]); viewBeleg(isNew ? "neu" : id); };
+  const cp = $("#cpick"); if (cp) cp.onchange = () => { if (cp.value === "") return; inv.buyer = structuredClone(data.customers[+cp.value]); if (!(+inv.discountPct > 0) && +inv.buyer.discountPct > 0) inv.discountPct = +inv.buyer.discountPct; viewBeleg(isNew ? "neu" : id); };
   // Katalogsuche
   const cs = $("#cs"), sg = $("#sg");
   cs.oninput = () => {
@@ -228,7 +228,7 @@ function viewBeleg(id) {
     sg.innerHTML = hits.map((c, i) => `<div data-i="${data.catalog.indexOf(c)}"><b>${esc(c.text)}</b><br><span class="dim" style="font-size:12px">${esc(c.kat)} · ${C.unitName(c.einheit)} · ${C.money(c.preis)} € · ${c.ust} %</span></div>`).join("") || `<div class="dim">Nichts gefunden${data.catalog.length ? "" : " – lade zuerst einen Katalog"}</div>`;
     sg.style.display = "block";
     sg.querySelectorAll("[data-i]").forEach(d => d.onclick = () => { const c = data.catalog[+d.dataset.i]; const first = inv.positions.length === 1 && !inv.positions[0].desc && !inv.positions[0].price;
-      const np = { desc: c.text, qty: 1, unit: c.einheit, price: c.preis, vat: c.ust }; if (first) inv.positions = [np]; else inv.positions.push(np);
+      const hr = +inv.buyer.hourlyRate > 0 && c.einheit === "HUR" ? +inv.buyer.hourlyRate : c.preis; const np = { desc: c.text, qty: 1, unit: c.einheit, price: hr, vat: c.ust }; if (first) inv.positions = [np]; else inv.positions.push(np);
       cs.value = ""; sg.style.display = "none"; drawPositions(inv, redraw); redraw(); persist(); });
   };
   $("#addp").onclick = () => { inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); };

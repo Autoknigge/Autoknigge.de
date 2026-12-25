@@ -7,7 +7,7 @@ export const payVerb = c => ({cash:"bar",card:"per EC-/Girocard",credit:"per Kre
 
 export const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "id-" + Date.now() + "-" + Math.random().toString(16).slice(2));
 
-export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:"", country:"DE", vatId:"", taxNo:"", email:"", phone:"", mobile:"", iban:"", bic:"", bank:"", leitweg:"", kind:"", payMethods:[], vehicles:[], objs:[] });
+export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:"", country:"DE", vatId:"", taxNo:"", email:"", phone:"", mobile:"", iban:"", bic:"", bank:"", leitweg:"", kind:"", payMethods:[], vehicles:[], objs:[], discountPct:0, hourlyRate:0 });
 export const newExpense = () => ({ id:uid(), supplier:newParty(), number:"", date:"", dueDate:"", net:0, tax:0, gross:0, rate:19, paidDate:"", note:"" });
 export const newPosition = (vat = 19) => ({ desc:"", qty:1, unit:"C62", price:0, vat });
 export const newData = () => ({ company:newParty(), customers:[], invoices:[], vehicleMode:false, objTypes:[], objTypesInit:false, prefix:"RE-", kleinunternehmer:false, payDays:14,
