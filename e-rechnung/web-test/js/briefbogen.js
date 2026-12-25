@@ -84,7 +84,7 @@ function streetOf(line) {
   return st.length >= 4 && st.length <= 45 ? st : null;
 }
 /** Telefonnummern ohne Klammern und Schrägstriche, dafür Leerzeichen. */
-export const phoneClean = s => String(s || "").replace(/[()/]/g, " ").replace(/\s+/g, " ").trim();
+export const phoneClean = s => String(s || "").replace(/[()/\-–]/g, " ").replace(/\s+/g, " ").trim();
 
 export function parseBriefbogen(raw) {
   const lines = raw.split(/\r\n|\n|\r/).map(cleanLine).filter(Boolean);

@@ -551,12 +551,37 @@ function viewAuswertung() {
 
 // ---- Kunden ----
 let kq = "";
+const newCust = new WeakSet();
 function viewKunden() {
   app().innerHTML = `<h2>Kunden</h2><div class="row"><input id="q" placeholder="Suchen: Name, Ort …" style="max-width:340px" value="${esc(kq)}"><span class="sp"></span><button id="nk">＋ Neuer Kunde</button></div><div id="list"></div>`;
   const draw = () => { const q = kq.toLowerCase(); const l = data.customers.map((c, i) => [c, i]).filter(([c]) => !q || [c.name, c.city, c.street, c.email, c.phone, c.mobile, c.vehicles.map(v => v.plate).join(" ")].join(" ").toLowerCase().includes(q)).sort((a, b) => a[0].name.localeCompare(b[0].name, "de"));
     $("#list").innerHTML = l.length ? `<div class="card" style="padding:4px 12px"><table><thead><tr><th>Name</th><th>Ort</th><th>Kontakt</th></tr></thead><tbody>${l.map(([c, i]) => `<tr class="click" data-go="kunde/${i}"><td>${esc(c.name)}</td><td>${esc(c.zip + " " + c.city)}</td><td>${esc(c.email || c.phone || c.mobile)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="dim">Keine Kunden.</p>`; bindRows(); };
   $("#q").oninput = e => { kq = e.target.value; draw(); };
-  $("#nk").onclick = () => { data.customers.push(C.newParty()); persist(); go("kunde/" + (data.customers.length - 1)); }; draw();
+  $("#nk").onclick = () => { const np0 = C.newParty(); newCust.add(np0); data.customers.push(np0); persist(); go("kunde/" + (data.customers.length - 1)); }; draw();
+}
+/** Führt Kunde o in Kunde c zusammen: c hat Vorrang, Lücken werden aus o gefüllt, Fahrzeuge und Zusatzangaben kommen dazu. */
+function mergeCustomerInto(c, o) {
+  for (const k of ["contact", "street", "zip", "city", "vatId", "taxNo", "email", "phone", "mobile", "iban", "bic", "bank", "leitweg", "kind"]) if (!String(c[k] || "").trim() && o[k]) c[k] = o[k];
+  if (!(+c.discountPct > 0) && +o.discountPct > 0) c.discountPct = o.discountPct; if (!(+c.hourlyRate > 0) && +o.hourlyRate > 0) c.hourlyRate = o.hourlyRate;
+  const cp = x => String(x || "").replace(/[^A-Za-z0-9ÄÖÜäöü]/g, "").toUpperCase();
+  c.vehicles = c.vehicles || []; for (const v of o.vehicles || []) if (!c.vehicles.some(w => (cp(v.plate) && cp(v.plate) === cp(w.plate)) || (v.fin && String(v.fin).toUpperCase() === String(w.fin).toUpperCase()))) c.vehicles.push(v);
+  c.objs = c.objs || []; for (const v of o.objs || []) if (!c.objs.some(w => w.id === v.id)) c.objs.push(v);
+}
+/** Gibt es schon einen ähnlichen Kunden (gleicher oder fast gleicher Name, gleiche E-Mail oder Telefonnummer)? */
+function similarCustomerIndex(c, selfIdx) {
+  const norm = x => String(x || "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const tok = x => new Set(String(x || "").toLowerCase().split(/[^a-zäöüß0-9]+/).filter(t => t.length >= 3));
+  const dig = x => String(x || "").replace(/\D/g, "").slice(-9);
+  const nn = norm(c.name), nt = tok(c.name);
+  return data.customers.findIndex((o, i) => {
+    if (i === selfIdx) return false;
+    const on = norm(o.name), ot = tok(o.name);
+    const sub = (a, b) => [...a].every(x => b.has(x));
+    return (nn && (nn === on || (Math.min(nn.length, on.length) >= 6 && (nn.includes(on) || on.includes(nn))))) ||
+      (nt.size >= 2 && ot.size >= 2 && (sub(nt, ot) || sub(ot, nt))) ||
+      (c.email && o.email && c.email.toLowerCase() === o.email.toLowerCase()) ||
+      [c.phone, c.mobile].some(p => dig(p).length >= 7 && [o.phone, o.mobile].some(q => dig(q) === dig(p)));
+  });
 }
 function viewKunde(idx) {
   const c = data.customers[+idx]; if (!c) return go("kunden");
@@ -572,7 +597,19 @@ function viewKunde(idx) {
     if (c.street || c.zip || c.city) L.push(`ADR;TYPE=WORK:;;${e(c.street)};${e(c.city)};;${e(c.zip)};${e(c.country || "DE")}`);
     L.push("END:VCARD"); S.download((c.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9_-]+/g, "_").replace(/^_+|_+$/g, "") || "Kontakt") + ".vcf", "text/vcard;charset=utf-8", L.join("\r\n") + "\r\n");
   };
-  wire(app(), { c }, null); attachLetterScan($("#custcard"), c, () => viewKunde(idx), ["iban", "bic", "bank", "taxNo"]); drawCustBezug(c); $("#ok").onclick = () => { persistNow(); go("kunden"); };
+  wire(app(), { c }, null); attachLetterScan($("#custcard"), c, () => viewKunde(idx), ["iban", "bic", "bank", "taxNo"]); drawCustBezug(c); $("#ok").onclick = () => {
+    if (newCust.has(c) && c.name) {
+      const di = similarCustomerIndex(c, +idx);
+      if (di >= 0) {
+        const d = data.customers[di];
+        if (confirm(`Ist das derselbe Kunde wie „${d.name}“${d.city ? " (" + d.zip + " " + d.city + ")" : ""}?\n\nOK = Angaben dort ergänzen (vorhandene bleiben, Lücken werden gefüllt, Fahrzeuge kommen dazu).\nAbbrechen = als neuen Kunden behalten.`)) {
+          mergeCustomerInto(d, c); data.customers.splice(+idx, 1); newCust.delete(c); persistNow(); toast("Bei „" + d.name + "“ ergänzt."); return go("kunden");
+        }
+      }
+      newCust.delete(c);
+    }
+    persistNow(); go("kunden");
+  };
   $("#mgb").onclick = () => {
     const others = data.customers.map((o, i) => [o, i]).filter(([, i]) => i !== +idx);
     if (!others.length) return toast("Es gibt keinen zweiten Kunden.");
@@ -582,11 +619,7 @@ function viewKunde(idx) {
     $("#mgo").onclick = () => {
       const oi = +$("#mgs").value, o = data.customers[oi]; if (!o) return;
       if (!confirm("„" + o.name + "“ wirklich in „" + c.name + "“ zusammenlegen?")) return;
-      for (const k of ["contact", "street", "zip", "city", "vatId", "taxNo", "email", "phone", "mobile", "iban", "bic", "bank", "leitweg", "kind"]) if (!String(c[k] || "").trim() && o[k]) c[k] = o[k];
-      if (!(+c.discountPct > 0) && +o.discountPct > 0) c.discountPct = o.discountPct; if (!(+c.hourlyRate > 0) && +o.hourlyRate > 0) c.hourlyRate = o.hourlyRate;
-      const cp = x => String(x || "").replace(/[^A-Za-z0-9ÄÖÜäöü]/g, "").toUpperCase();
-      c.vehicles = c.vehicles || []; for (const v of o.vehicles || []) if (!c.vehicles.some(w => (cp(v.plate) && cp(v.plate) === cp(w.plate)) || (v.fin && String(v.fin).toUpperCase() === String(w.fin).toUpperCase()))) c.vehicles.push(v);
-      c.objs = c.objs || []; for (const v of o.objs || []) if (!c.objs.some(w => w.id === v.id)) c.objs.push(v);
+      mergeCustomerInto(c, o);
       toTrash("customer", o.name + " (zusammengelegt)", o);
       data.customers.splice(oi, 1); persistNow(); toast("Zusammengelegt."); go("kunden");
     };
