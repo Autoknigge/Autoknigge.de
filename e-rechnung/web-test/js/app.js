@@ -826,9 +826,9 @@ async function loadCatalog(file) {
     const same = data.catalog.length && ((data.catalogName || "").toLowerCase() === String(o.name).toLowerCase() || (data.catalogId && data.catalogId === id));
     if (data.catalog.length && !same) {
       const keep = structuredClone(data.catalog), [pt, pn] = K.preview(keep, items);
-      const ind = K.individual(keep).length;
-      if (ind) {
-        const w = await choiceDialog("Erst eine Datensicherung machen?", `<p>In deinem Katalog stehen ${ind} eigene Preise oder Einträge. Beim Wechsel werden sie zwar gemerkt, aber eine Datensicherung ist der sicherste Weg, nichts zu verlieren. Sie dauert einen Moment.</p>`,
+      const ind = K.individual(keep).length, pk = (data.pakete || []).length;
+      if (ind || pk) {
+        const w = await choiceDialog("Erst eine Datensicherung machen?", `<p>Du hast schon Eigenes eingetragen: ${[ind ? ind + " eigene Preise oder Einträge im Katalog" : "", pk ? pk + " Pakete" : ""].filter(Boolean).join(" und ")}. Preise und Einträge werden beim Wechsel gemerkt, Pakete bleiben erhalten. Eine Datensicherung ist trotzdem der sicherste Weg, nichts zu verlieren. Sie dauert einen Moment.</p>`,
           [{ label: "Sicherung jetzt herunterladen", cls: "", val: "backup" }, { label: "Trotzdem wechseln", val: "go" }, { label: "Abbrechen", val: null }]);
         if (!w) return;
         if (w === "backup") { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download(S.TAG + "E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen. Wähle den Katalog danach noch einmal."); return; }
