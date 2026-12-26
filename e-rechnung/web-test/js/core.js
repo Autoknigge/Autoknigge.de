@@ -11,7 +11,7 @@ export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:""
 export const newExpense = () => ({ id:uid(), supplier:newParty(), number:"", date:"", dueDate:"", net:0, tax:0, gross:0, rate:19, paidDate:"", note:"" });
 export const newPosition = (vat = 19) => ({ desc:"", qty:1, unit:"C62", price:0, vat });
 export const newData = () => ({ company:newParty(), customers:[], invoices:[], vehicleMode:false, objTypes:[], objTypesInit:false, prefix:"", prefixV2:true, kleinunternehmer:false, payDays:14,
-  catalog:[], pakete:[], expenses:[], trash:[], defaultVat:19, autoCatalog:true, catalogName:"", signature:"", skontoPct:0, skontoDays:14, payMethod:"transfer", payMethods:[], freeNumbers:[] });
+  catalog:[], pakete:[], expenses:[], trash:[], defaultVat:19, autoCatalog:true, catalogName:"", catalogId:"", catalogMerker:{}, signature:"", skontoPct:0, skontoDays:14, payMethod:"transfer", payMethods:[], freeNumbers:[] });
 export const newInvoice = () => ({ id:uid(), number:"", date:"", serviceDate:"", dueDate:"", seller:newParty(), buyer:newParty(), positions:[newPosition()], note:"", kleinunternehmer:false,
   buyerRef:"", orderRef:"", plate:"", fin:"", vehMake:"", vehEz:"", huDate:"", objs:[], hsn:"", tsn:"", propertyAddr:"", paid:false, credit:false, refNumber:"", exported:false,
   offer:false, receipt:false, offerRef:"", convertedTo:"", discountPct:0, skontoPct:0, skontoDays:0, payments:[], sign:false, custSig:"", custSigDate:"", payMethod:"transfer",
@@ -29,6 +29,8 @@ export function normalize(d) {
   out.pakete = (Array.isArray(out.pakete) ? out.pakete : []).map(k => ({ id: k.id || uid(), nr: String(k.nr || "").trim(), name: String(k.name || "").trim(), zus: !!k.zus,
     pos: (Array.isArray(k.pos) ? k.pos : []).map(x => ({ desc: String(x.desc || ""), qty: +x.qty || 0, unit: x.unit || "C62", price: +x.price || 0, vat: x.vat === undefined ? 19 : +x.vat })).filter(x => x.desc.trim()) })).filter(k => k.name && k.pos.length);
   out.catalog = (out.catalog || []).map(c => ({ kat: c.kat || "910 Sonstiges", text: c.text || "", einheit: c.einheit || "C62", preis: +c.preis || 0, ust: c.ust === undefined ? 19 : +c.ust, nr: c.nr || "" })).filter(c => c.text);
+  out.catalogId = String(out.catalogId || "");
+  out.catalogMerker = out.catalogMerker && typeof out.catalogMerker === "object" && !Array.isArray(out.catalogMerker) ? out.catalogMerker : {};
   return out;
 }
 

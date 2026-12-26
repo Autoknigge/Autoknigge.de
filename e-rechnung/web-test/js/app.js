@@ -1,4 +1,5 @@
 import * as C from "./core.js";
+import * as K from "./katalog.js";
 import * as S from "./store.js";
 import { MAKES, fixMake } from "./makes.js";
 import { renderPdf, renderReminder, pdfFileName, nameKey } from "./pdf.js";
@@ -467,7 +468,8 @@ function mergeData(cur, inc) {
   }
   for (const e of inc.expenses || []) { const k = out.expenses.findIndex(x => x.id === e.id); if (k < 0) out.expenses.push(structuredClone(e)); else if (!out.expenses[k].paidDate && e.paidDate) out.expenses[k] = structuredClone(e); }
   if (!out.company.name && inc.company.name) out.company = inc.company;
-  if (!out.catalog.length && inc.catalog.length) { out.catalog = inc.catalog; out.catalogName = inc.catalogName; }
+  if (!out.catalog.length && inc.catalog.length) { out.catalog = inc.catalog; out.catalogName = inc.catalogName; out.catalogId = inc.catalogId || ""; }
+  out.catalogMerker = Object.assign({}, inc.catalogMerker || {}, out.catalogMerker || {});
   { const have = new Set((out.pakete || []).map(k => k.id)); out.pakete = (out.pakete || []).concat((inc.pakete || []).filter(k => !have.has(k.id))); }
   if (!out.signature && inc.signature) out.signature = inc.signature;
   if (!out.objTypesInit && inc.objTypesInit) { out.vehicleMode = inc.vehicleMode; out.objTypes = inc.objTypes; out.objTypesInit = true; }
@@ -755,7 +757,8 @@ function addPaket(inv, k) {
 let catIndex = null, kqs = "";
 async function viewKatalog() {
   app().innerHTML = `<h2>Katalog</h2><div class="card"><p>Aktueller Katalog: <b>${data.catalogName ? esc(data.catalogName) : "keiner geladen"}</b> (${data.catalog.length} Positionen). Die Preise sind leer und werden von dir eingetragen (netto).</p>
-   <div class="row"><button id="lc">Katalog für meine Branche laden …</button></div><div id="cl"></div></div>
+   <div class="row"><button id="lc">${data.catalog.length ? "Katalogauswahl online …" : "Katalog für meine Branche laden …"}</button></div><div id="cl"></div>
+   <p class="dim">Jedes Unternehmen nutzt einen Katalog. Wählst du einen anderen, fragt die Seite, ob deine Preise und eigenen Einträge übernommen werden sollen. Sie werden außerdem gemerkt und lassen sich später wieder einspielen. Die Kataloge enthalten keine Preise, Preise und Steuersätze trägst und prüfst du selbst.</p></div>
    <div class="card" id="pk"></div>
    <div class="row"><input id="q" placeholder="Positionen suchen …" style="max-width:340px" value="${esc(kqs)}"><span class="sp"></span><button class="sec" id="addc">＋ Eigene Position</button></div><div id="tbl"></div>`;
   const drawPk = () => {
@@ -781,7 +784,7 @@ async function viewKatalog() {
     wire($("#tbl"), { c: data.catalog }, null);
   };
   $("#q").oninput = e => { kqs = e.target.value; drawTbl(); };
-  $("#addc").onclick = () => { const t = prompt("Bezeichnung der neuen Position:"); if (!t) return; data.catalog.unshift({ kat: "910 Sonstiges", text: t, einheit: "C62", preis: 0, ust: data.defaultVat, nr: C.nextCatalogNr(data.catalog, "910") }); persist(); drawTbl(); };
+  $("#addc").onclick = () => { const t = prompt("Bezeichnung der neuen Position:"); if (!t) return; data.catalog.unshift({ kat: "950 Eigene Positionen", text: t, einheit: "C62", preis: 0, ust: data.defaultVat, nr: C.nextCatalogNr(data.catalog, "950") }); persist(); drawTbl(); };
   $("#lc").onclick = async () => {
     $("#cl").innerHTML = `<p class="dim">Lade Liste …</p>`;
     try {
@@ -794,14 +797,54 @@ async function viewKatalog() {
   };
   drawTbl();
 }
+/** Auswahldialog mit mehreren Knöpfen; liefert den Wert des gedrückten Knopfes (null bei Schließen). */
+function choiceDialog(title, html, buttons) {
+  return new Promise(res => {
+    const ov = document.createElement("div"); ov.style.cssText = "position:fixed;inset:0;background:#000a;z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:14px;overflow:auto";
+    ov.innerHTML = `<div class="card" style="max-width:620px;width:100%;margin:auto"><h2 style="margin-top:0">${esc(title)}</h2>${html}<div class="row" style="margin-top:12px">${buttons.map((b, i) => `<button class="${b.cls || "sec"}" data-i="${i}">${esc(b.label)}</button>`).join("")}</div></div>`;
+    document.body.appendChild(ov);
+    const done = v => { ov.remove(); res(v); };
+    ov.querySelectorAll("button").forEach(b => b.onclick = () => done(buttons[+b.dataset.i].val));
+    ov.onclick = e => { if (e.target === ov) done(null); };
+  });
+}
+async function offerMerker(name, id) {
+  const saved = K.findMerker(data.catalogMerker, name, id);
+  if (!saved) return;
+  const yes = await choiceDialog("Frühere Preise einspielen?", `<p>Für „${esc(name)}“ hast du schon einmal Preise und eigene Einträge gespeichert (${saved.length} Positionen). Sollen sie wieder eingespielt werden? Schon eingetragene Preise im Katalog bleiben dabei unverändert.</p>`, [{ label: "Ja, einspielen", cls: "", val: true }, { label: "Nein", val: false }]);
+  if (!yes) return;
+  const r = K.carry(data.catalog, saved, true);
+  persistNow(); toast(`Eingespielt: ${r.prices} Preise, ${r.own} eigene Einträge`);
+}
 async function loadCatalog(file) {
-  if (data.catalog.length && !confirm("Der bisherige Katalog (mit deinen Preisen) wird ersetzt. Fortfahren?")) return;
   try {
     const o = await (await fetch(CATALOG_BASE + file)).json();
     if (o.format !== "e-rechnung-katalog") throw new Error("Falsches Dateiformat");
-    data.catalog = o.positionen.map(c => ({ kat: c.kat || "910 Sonstiges", text: c.text, einheit: c.einheit || "C62", preis: +c.preis || 0, ust: c.ust ?? 19, nr: c.nr || "" }));
-    data.catalogName = o.name; if (Array.isArray(o.objekte)) { data.vehicleMode = o.objekte.includes("fahrzeug"); data.objTypes = o.objekte.filter(t => t !== "fahrzeug" && OB.objType(t)); data.objTypesInit = true; }
-    persistNow(); toast(`Katalog „${o.name}“ geladen`); viewKatalog();
+    const id = file.replace(/\.json$/, "");
+    const items = o.positionen.map(c => ({ kat: c.kat || "910 Sonstiges", text: c.text, einheit: c.einheit || "C62", preis: +c.preis || 0, ust: c.ust ?? 19, nr: c.nr || "" }));
+    const applyTypes = () => { if (Array.isArray(o.objekte)) { data.vehicleMode = o.objekte.includes("fahrzeug"); data.objTypes = o.objekte.filter(t => t !== "fahrzeug" && OB.objType(t)); data.objTypesInit = true; } };
+    const same = data.catalog.length && ((data.catalogName || "").toLowerCase() === String(o.name).toLowerCase() || (data.catalogId && data.catalogId === id));
+    if (data.catalog.length && !same) {
+      const keep = structuredClone(data.catalog), [pt, pn] = K.preview(keep, items);
+      const choice = await choiceDialog("Katalog wechseln", `<p>Geladen ist schon ${data.catalogName ? "„" + esc(data.catalogName) + "“" : "ein anderer Katalog"} mit ${keep.length} Einträgen. Ein Unternehmen sollte nur einen Katalog nutzen, damit alle Positionen auf der Rechnung im selben Nummernsystem stehen.</p>
+        <p>Soll er durch „${esc(o.name)}“ ersetzt werden? Deine Rechnungen und Pakete bleiben unverändert. Deine Preise und eigenen Einträge im bisherigen Katalog werden gemerkt. Wählst du ihn später wieder, kannst du sie einspielen.</p>
+        <p><b>Mit meinen Preisen:</b> Eingetragene Preise, Einheiten und Steuersätze kommen in den neuen Katalog, wenn die Bezeichnung oder die Artikelnummer gleich ist. Bei dir wären das ${pt} Preise nach Bezeichnung und ${pn} nach Nummer. Die Nummer gilt nur dann als gleiche Leistung, wenn der neue Katalog dieselbe Nummerierung nutzt (z. B. eine neue Fassung desselben Katalogs). Bei einem Katalog für ein anderes Gewerbe lieber „Ohne Übernahme“ wählen. Eigene Einträge und Positionen mit Preis, die es dort nicht gibt, kommen in „950 Eigene Positionen“.</p>
+        <p><b>Ohne Übernahme:</b> Der neue Katalog kommt unverändert.</p>`,
+        [{ label: "Mit meinen Preisen", cls: "", val: "carry" }, { label: "Ohne Übernahme", val: "plain" }, { label: "Abbrechen", val: null }]);
+      if (!choice) return;
+      K.saveMerker(data.catalogMerker, data.catalogName, data.catalogId, keep);
+      data.catalog = items; data.catalogName = o.name; data.catalogId = id; applyTypes();
+      if (choice === "carry") { const r = K.carry(data.catalog, keep, false); toast(`Übernommen: ${r.prices} Preise, ${r.own} eigene Einträge`); }
+      else toast(`Katalog „${o.name}“ geladen`);
+      persistNow(); viewKatalog(); await offerMerker(o.name, id); viewKatalog(); return;
+    }
+    if (same) {
+      applyTypes(); data.catalogName = o.name; data.catalogId = id;
+      const r = K.update(data.catalog, items);
+      persistNow(); toast(`${o.name}: ${r.fresh} neue Einträge, ${r.updated} aktualisiert, ${r.same} schon vorhanden${r.renumbered ? ", " + r.renumbered + " eigene neu nummeriert" : ""}`); viewKatalog(); return;
+    }
+    data.catalog = items; data.catalogName = o.name; data.catalogId = id; applyTypes();
+    persistNow(); toast(`Katalog „${o.name}“ geladen`); viewKatalog(); await offerMerker(o.name, id); viewKatalog();
   } catch (e) { toast("Fehler: " + e.message); }
 }
 
