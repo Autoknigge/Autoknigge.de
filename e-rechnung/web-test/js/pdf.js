@@ -151,7 +151,7 @@ export function salutation(b) {
   const person = (b.contact || "").trim();
   if (person) { const m = /^(Herr|Frau)\s+(.+)$/.exec(person); return m ? `Sehr geehrte${m[1] === "Herr" ? "r" : ""} ${person},` : `Guten Tag ${person},`; }
   const n = (b.name || "").trim(), w = n.split(/\s+/);
-  const looksPerson = b.kind === "consumer" || (b.kind !== "business" && w.length >= 2 && w.length <= 4 && !/\d|&|@/.test(n) && w.every(x => /^\p{Lu}[\p{L}.\-]*$/u.test(x)) && !/\b(GmbH|UG|KG|AG|OHG|GbR|e\.K\.|eG|Co|Gesellschaft|Verein|Stadt|Gemeinde|Service|Handel|Bau|Technik)\b/i.test(n));
+  const looksPerson = b.kind === "consumer" || (!String(b.kind || "").startsWith("business") && w.length >= 2 && w.length <= 4 && !/\d|&|@/.test(n) && w.every(x => /^\p{Lu}[\p{L}.\-]*$/u.test(x)) && !/\b(GmbH|UG|KG|AG|OHG|GbR|e\.K\.|eG|Co|Gesellschaft|Verein|Stadt|Gemeinde|Service|Handel|Bau|Technik)\b/i.test(n));
   return looksPerson ? `Guten Tag ${n},` : "Sehr geehrte Damen und Herren,";
 }
 /** Zahlungserinnerung (level 1) oder Mahnung (2, 3) zu einer überfälligen Rechnung, eine A4-Seite. */

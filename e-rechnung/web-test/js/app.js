@@ -110,7 +110,7 @@ const partyForm = (p, kind) => `<div class="grid">
  ${inp(p + ".street", "Straße und Nr.")}${inp(p + ".zip", "PLZ", { inputmode: "numeric" })}${inp(p + ".city", "Ort")}${inp(p + ".country", "Land (Kürzel, z. B. DE)")}
  ${inp(p + ".phone", "Telefon Festnetz")}${inp(p + ".mobile", "Telefon Mobil")}${inp(p + ".email", "E-Mail", { type: "email" })}
  ${kind === "company" ? `${inp(p + ".vatId", "USt-IdNr.")}${inp(p + ".taxNo", "Steuernummer")}${inp(p + ".iban", "IBAN")}${inp(p + ".bic", "BIC")}${inp(p + ".bank", "Bank")}`
- : `${inp(p + ".vatId", "USt-IdNr. (falls vorhanden)")}${inp(p + ".leitweg", "Leitweg-ID / Käuferreferenz (Behörden)")}${sel(p + ".kind", "Kundenart", [["", "nicht festgelegt"], ["business", "Unternehmer"], ["consumer", "Privatperson"]])}${inp(p + ".discountPct", "Rabatt auf die Gesamtsumme in % (leer = keiner)", { t: "num", inputmode: "decimal" })}${inp(p + ".hourlyRate", "Stundensatz netto in € (leer = Katalogpreis)", { t: "num", inputmode: "decimal" })}`}
+ : `${inp(p + ".vatId", "USt-IdNr. (falls vorhanden)")}${inp(p + ".leitweg", "Leitweg-ID / Käuferreferenz (Behörden)")}${sel(p + ".kind", "Kundenart", [["", "nicht festgelegt"], ["business", "Unternehmer (mit Vorsteuerabzug)"], ["business_nodeduct", "Unternehmer ohne Vorsteuerabzug (z. B. Kleinunternehmer)"], ["consumer", "Privatperson"]])}${inp(p + ".discountPct", "Rabatt auf die Gesamtsumme in % (leer = keiner)", { t: "num", inputmode: "decimal" })}${inp(p + ".hourlyRate", "Stundensatz netto in € (leer = Katalogpreis)", { t: "num", inputmode: "decimal" })}`}
 </div>`;
 
 // ---- Navigation ----
@@ -552,7 +552,7 @@ function drawCustBezug(c) {
 function reminderDialog(inv) {
   if (!L.isPro()) return paywall("Zahlungserinnerungen und Mahnungen gehören zur Vollversion.");
   const td = C.today(), kind = inv.buyer.kind || (data.customers.find(c => c.name === inv.buyer.name && c.zip === inv.buyer.zip) || {}).kind || "";
-  const business = kind === "business", add = business ? 9 : 5, rate0 = Math.round((C.basisZins(td) + add) * 100) / 100;
+  const business = String(kind || "").startsWith("business"), add = business ? 9 : 5, rate0 = Math.round((C.basisZins(td) + add) * 100) / 100;
   let level = C.nextReminderLevel(inv);
   const ov = document.createElement("div"); ov.style.cssText = "position:fixed;inset:0;background:#000a;z-index:30;display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto";
   ov.innerHTML = `<div class="card" style="max-width:520px;width:100%;margin:auto"><h2 style="margin-top:0">${esc(C.reminderName(level))}</h2>
