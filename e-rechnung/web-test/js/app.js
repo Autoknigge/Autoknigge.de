@@ -811,7 +811,7 @@ function choiceDialog(title, html, buttons) {
 async function offerMerker(name, id) {
   const saved = K.findMerker(data.catalogMerker, name, id);
   if (!saved) return;
-  const yes = await choiceDialog("Frühere Preise einspielen?", `<p>Für „${esc(name)}“ hast du schon einmal Preise und eigene Einträge gespeichert (${saved.length} Positionen). Sollen sie wieder eingespielt werden? Schon eingetragene Preise im Katalog bleiben dabei unverändert.</p>`, [{ label: "Ja, einspielen", cls: "", val: true }, { label: "Nein", val: false }]);
+  const yes = await choiceDialog("Frühere Änderungen und Preise einspielen?", `<p>Für „${esc(name)}“ hast du schon einmal Preise und eigene Einträge gespeichert (${saved.length} Positionen). Sollen sie wieder eingespielt werden? Schon eingetragene Preise im Katalog bleiben dabei unverändert.</p>`, [{ label: "Ja, einspielen", cls: "", val: true }, { label: "Nein", val: false }]);
   if (!yes) return;
   const r = K.carry(data.catalog, saved, true);
   persistNow(); toast(`Eingespielt: ${r.prices} Preise, ${r.own} eigene Einträge`);
@@ -826,6 +826,13 @@ async function loadCatalog(file) {
     const same = data.catalog.length && ((data.catalogName || "").toLowerCase() === String(o.name).toLowerCase() || (data.catalogId && data.catalogId === id));
     if (data.catalog.length && !same) {
       const keep = structuredClone(data.catalog), [pt, pn] = K.preview(keep, items);
+      const ind = K.individual(keep).length;
+      if (ind) {
+        const w = await choiceDialog("Erst eine Datensicherung machen?", `<p>In deinem Katalog stehen ${ind} eigene Preise oder Einträge. Beim Wechsel werden sie zwar gemerkt, aber eine Datensicherung ist der sicherste Weg, nichts zu verlieren. Sie dauert einen Moment.</p>`,
+          [{ label: "Sicherung jetzt herunterladen", cls: "", val: "backup" }, { label: "Trotzdem wechseln", val: "go" }, { label: "Abbrechen", val: null }]);
+        if (!w) return;
+        if (w === "backup") { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download(S.TAG + "E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen. Wähle den Katalog danach noch einmal."); return; }
+      }
       const choice = await choiceDialog("Katalog wechseln", `<p>Geladen ist schon ${data.catalogName ? "„" + esc(data.catalogName) + "“" : "ein anderer Katalog"} mit ${keep.length} Einträgen. Ein Unternehmen sollte nur einen Katalog nutzen, damit alle Positionen auf der Rechnung im selben Nummernsystem stehen.</p>
         <p>Soll er durch „${esc(o.name)}“ ersetzt werden? Deine Rechnungen und Pakete bleiben unverändert. Deine Preise und eigenen Einträge im bisherigen Katalog werden gemerkt. Wählst du ihn später wieder, kannst du sie einspielen.</p>
         <p><b>Mit meinen Preisen:</b> Eingetragene Preise, Einheiten und Steuersätze kommen in den neuen Katalog, wenn die Bezeichnung oder die Artikelnummer gleich ist. Bei dir wären das ${pt} Preise nach Bezeichnung und ${pn} nach Nummer. Die Nummer gilt nur dann als gleiche Leistung, wenn der neue Katalog dieselbe Nummerierung nutzt (z. B. eine neue Fassung desselben Katalogs). Bei einem Katalog für ein anderes Gewerbe lieber „Ohne Übernahme“ wählen. Eigene Einträge und Positionen mit Preis, die es dort nicht gibt, kommen in „950 Eigene Positionen“.</p>

@@ -3,7 +3,7 @@
 const numOk = n => !!n && /^\d+$/.test(String(n));
 const count = (list, f) => { const m = new Map(); for (const x of list) if (numOk(x.nr)) m.set(f(x), (m.get(f(x)) || 0) + 1); return m; };
 export const mkey = name => String(name || "").trim().toLowerCase() || "eigener katalog";
-export const isOwn = c => String(c.kat || "").trim().startsWith("950");
+export const isOwn = c => String(c.kat || "").trim() === "950 Eigene Positionen";
 /** Individuelles: Positionen mit Preis und alles in „950 Eigene Positionen“. */
 export const individual = items => items.filter(c => (+c.preis || 0) !== 0 || isOwn(c));
 
