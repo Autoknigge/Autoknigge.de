@@ -1,5 +1,5 @@
 import { objLine } from "./objekte.js";
-import { totals, lineTotal, lineGross, unitGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, payLinkUrl, payState, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
+import { totals, lineTotal, lineGross, unitGross, effKind, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, payLinkUrl, payState, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -67,7 +67,7 @@ export function renderPdf(inv, opts = {}) {
   // Tabelle
   // Bei allen Kunden je Position Netto, Steuersatz und Brutto ausweisen (nicht bei Quittungen und Kleinunternehmern ohne USt)
   const gross = !inv.receipt && !inv.kleinunternehmer;
-  const cons = gross && inv.buyer && inv.buyer.kind === "consumer"; // Privatperson: nur Brutto-Spalten, Aufschlüsselung unten
+  const cons = gross && inv.buyer && effKind(inv.buyer) === "consumer"; // Privatperson: nur Brutto-Spalten, Aufschlüsselung unten
   const COL = cons ? { pos: ML, desc: ML + 24, qty: 366, unit: 376, price: 470, vat: 0, tot: MR } : gross ? { pos: ML, desc: ML + 24, qty: 315, unit: 323, price: 406, vat: 432, net: 494, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
   const head = () => {
     font("bold", 9, 0); doc.setFillColor(240, 240, 240); doc.rect(ML, y - 10, MR - ML, gross ? 27 : 16, "F");

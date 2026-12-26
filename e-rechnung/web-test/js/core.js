@@ -51,6 +51,19 @@ export function normalize(d) {
 export const r2 = v => { const s = v < 0 ? -1 : 1; return s * Math.round((Math.abs(v) + 1e-9) * 100) / 100; };
 export const lineTotal = p => r2((+p.qty || 0) * (+p.price || 0));
 /** Bruttobetrag einer Position (nur zur Anzeige; die Summen auf dem Beleg bleiben maßgeblich) */
+const RECHTSFORM = /(\b(gmbh|ug|ag|kg|ohg|gbr|se|mbh|e\.?\s?k\.?|e\.?\s?v\.?|co\.?|inc|ltd)\b|&)/i;
+const FIRMENWORT = /\b(autohaus|werkstatt|service|handel|bau|technik|praxis|hotel|gasthof|büro|verein|stadt|gemeinde|kreis|firma|partner|gruppe|center|zentrum|studio|salon|apotheke|bank|versicherung|verwaltung|schule|kirche|stiftung|und)\b/i;
+/** Vorschlag für die Kundenart aus Name und USt-IdNr.: "business", "consumer" oder "" (unklar). */
+export function guessKind(name, vatId) {
+  const n = (name || "").trim(); if (!n) return "";
+  if ((vatId || "").trim() || RECHTSFORM.test(n) || FIRMENWORT.test(n)) return "business";
+  const words = n.split(/\s+/);
+  if (/^(herr|frau|hr\.|fr\.)(\s|$)/i.test(n)) return "consumer";
+  if (words.length >= 2 && words.length <= 4 && !/\d/.test(n)) return "consumer";
+  return "";
+}
+/** Kundenart des Kunden, bei "nicht festgelegt" der Vorschlag aus Name und USt-IdNr. */
+export const effKind = p => p.kind || guessKind(p.name, p.vatId);
 /** Einzelpreis brutto (für Privatkunden), auf Cent gerundet. */
 export const unitGross = (inv, p) => r2(p.price * (1 + effRate(inv, p) / 100));
 export const lineGross = (inv, p) => r2(lineTotal(p) * (1 + effRate(inv, p) / 100));
