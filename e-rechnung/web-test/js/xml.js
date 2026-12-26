@@ -1,5 +1,5 @@
 // E-Rechnung als CII-XML (XRechnung 3.0 bzw. EN 16931 für ZUGFeRD). Port von Core.kt (buildXml).
-import { totals, lineTotal, effRate, skontoAmount, payMethodName, payVerb, vehicleLine } from "./core.js";
+import { totals, lineTotal, effRate, skontoAmount, payMethodName, payVerb, payAltText, vehicleLine } from "./core.js";
 import { objLine } from "./objekte.js";
 
 export const PROFILES = {
@@ -106,7 +106,7 @@ export function buildXml(inv, profile) {
   }
   const due = or(inv.dueDate, inv.date);
   const skonto = skontoAmount(inv) > 0 ? `\n#SKONTO#TAGE=${inv.skontoDays}#PROZENT=${num(inv.skontoPct)}#\n` : "";
-  const terms = method !== "transfer" ? `Zahlbar ${payVerb(method)} bei Übergabe bzw. Fertigstellung.` : `Zahlbar bis ${due.split("-").reverse().join(".")} ohne Abzug.`;
+  const terms = (method !== "transfer" ? `Zahlbar ${payVerb(method)} bei Übergabe bzw. Fertigstellung.` : `Zahlbar bis ${due.split("-").reverse().join(".")} ohne Abzug.`) + (payAltText(inv) ? " " + payAltText(inv) : "");
   x += `<ram:SpecifiedTradePaymentTerms><ram:Description>${esc(terms)}${skonto}</ram:Description>`;
   x += `<ram:DueDateDateTime><udt:DateTimeString format="102">${d8(due)}</udt:DateTimeString></ram:DueDateDateTime></ram:SpecifiedTradePaymentTerms>`;
   x += "<ram:SpecifiedTradeSettlementHeaderMonetarySummation>";

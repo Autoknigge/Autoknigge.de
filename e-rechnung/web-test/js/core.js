@@ -2,6 +2,8 @@
 export const UNITS = [["C62","Stück"],["HUR","Stunde"],["DAY","Tag"],["LS","Pauschale"],["SET","Satz"],["KMT","km"],["KGM","kg"],["MTR","m"],["MTK","m²"],["LTR","Liter"]];
 export const PAY_METHODS = [["transfer","Überweisung"],["cash","Barzahlung bei Übergabe"],["card","EC-/Girocard vor Ort"],["credit","Kreditkarte"],["wallet","Google Pay / Apple Pay"],["paypal","PayPal"],["instant","Sofortüberweisung"],["other","Andere Online-Zahlung"]];
 export const unitName = c => (UNITS.find(u => u[0] === c) || [0, c])[1];
+/** Satz mit den zusätzlich erlaubten Zahlarten, leer wenn keine. */
+export const payAltText = inv => { const l = (inv.payAlt || []).filter(c => c !== inv.payMethod && PAY_METHODS.some(m => m[0] === c)); return !l.length || inv.credit || inv.offer || inv.receipt ? "" : "Alternativ ist auch möglich: " + l.map(payVerb).join(", ") + "."; };
 export const payMethodName = c => (PAY_METHODS.find(u => u[0] === c) || [0, "Überweisung"])[1];
 export const payVerb = c => ({cash:"bar",card:"per EC-/Girocard",credit:"per Kreditkarte",wallet:"per Google Pay / Apple Pay",instant:"per Sofortüberweisung",paypal:"per PayPal",other:"online"})[c] || "per Überweisung";
 
@@ -14,7 +16,7 @@ export const newData = () => ({ company:newParty(), customers:[], invoices:[], v
   catalog:[], pakete:[], expenses:[], trash:[], defaultVat:19, autoCatalog:true, catalogName:"", catalogId:"", catalogMerker:{}, signature:"", skontoPct:0, skontoDays:14, payMethod:"transfer", payMethods:[], freeNumbers:[] });
 export const newInvoice = () => ({ id:uid(), number:"", date:"", serviceDate:"", dueDate:"", seller:newParty(), buyer:newParty(), positions:[newPosition()], note:"", kleinunternehmer:false,
   buyerRef:"", orderRef:"", plate:"", fin:"", vehMake:"", vehEz:"", huDate:"", objs:[], hsn:"", tsn:"", propertyAddr:"", paid:false, credit:false, refNumber:"", exported:false,
-  offer:false, receipt:false, offerRef:"", convertedTo:"", discountPct:0, skontoPct:0, skontoDays:0, payments:[], sign:false, custSig:"", custSigDate:"", payMethod:"transfer",
+  offer:false, receipt:false, offerRef:"", convertedTo:"", discountPct:0, skontoPct:0, skontoDays:0, payments:[], sign:false, custSig:"", custSigDate:"", payMethod:"transfer", payAlt:[],
   reminders:[], cashSale:false });
 
 // Fehlende Felder aus älteren/anderen Sicherungen ergänzen

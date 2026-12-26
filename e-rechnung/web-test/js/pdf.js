@@ -1,5 +1,5 @@
 import { objLine } from "./objekte.js";
-import { totals, lineTotal, lineGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
+import { totals, lineTotal, lineGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -122,6 +122,7 @@ export function renderPdf(inv, opts = {}) {
     const sk = skontoAmount(inv);
     if (inv.payMethod === "transfer") para(s.iban ? `Bitte überweisen Sie den Betrag bis ${fmtDate(inv.dueDate)} unter Angabe der Rechnungsnummer ${inv.number} auf das unten genannte Konto.` : `Bitte zahlen Sie den Betrag bis ${fmtDate(inv.dueDate)} unter Angabe der Rechnungsnummer ${inv.number}.`);
     else para(`Zahlungsart: ${payMethodName(inv.payMethod)}.`);
+    { const alt = payAltText(inv); if (alt) para(alt); }
     if (sk > 0) para(`Bei Zahlung ${payVerb(inv.payMethod)} innerhalb von ${inv.skontoDays} Tagen gewähren wir ${qtyText(inv.skontoPct)} % Skonto (${eur(sk)}). Zu zahlen sind dann ${eur(r2(t.gross - sk))}.`);
   }
   { const hn = huNotice(inv); if (hn) para(hn); }

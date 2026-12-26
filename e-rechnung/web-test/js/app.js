@@ -274,7 +274,7 @@ function viewBeleg(id) {
     <div class="row"><div style="flex:1;min-width:240px;position:relative"><input id="cs" placeholder="Aus dem Katalog suchen und hinzufügen …" autocomplete="off"><div id="sg" class="sugg" style="display:none;position:absolute;left:0;right:0;z-index:4"></div></div>
     <button class="sec" id="addp">＋ Freie Position</button><button class="sec" id="savepk" title="Positionen dieses Belegs als wiederverwendbares Paket speichern">📦 Als Paket speichern</button></div></div>
   <div class="grid"><div class="card"><div class="grid">
-    ${inp("discountPct", "Rabatt auf alles (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.receipt ? "" : sel("payMethod", "Zahlart", C.PAY_METHODS)}
+    ${inp("discountPct", "Rabatt auf alles (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.receipt ? "" : sel("payMethod", "Zahlart", C.PAY_METHODS)}${inv.credit || inv.offer || inv.receipt ? "" : `<div id="alt"></div>`}
     ${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoPct", "Skonto (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoDays", "Skonto: Tage", { t: "num", inputmode: "numeric" })}
     </div>${chk("kleinunternehmer", "Kleinunternehmer (§ 19 UStG, keine Umsatzsteuer)")}${data.signature ? chk("sign", "Meine Unterschrift aufs Dokument") : ""}
     <label style="margin-top:8px">Hinweis / Bemerkung (steht auf dem Dokument)</label><textarea data-b="note"></textarea></div>
@@ -306,6 +306,13 @@ function viewBeleg(id) {
   };
   $("#savepk").onclick = () => { const pos = inv.positions.filter(x => String(x.desc).trim()); if (!pos.length) { toast("Erst Positionen mit Beschreibung eintragen."); return; } paketDialog({ pos: structuredClone(pos) }, null); };
   $("#addp").onclick = () => { inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); };
+  const drawAlt = () => {
+    const box = $("#alt"); if (!box) return;
+    inv.payAlt = (inv.payAlt || []).filter(c => c !== inv.payMethod);
+    box.innerHTML = `<label>Weitere Zahlarten (zusätzlich erlaubt)</label><div style="display:flex;flex-wrap:wrap;gap:4px 14px">${C.PAY_METHODS.filter(m => m[0] !== inv.payMethod).map(m => `<label class="chk" style="margin:0"><input type="checkbox" data-alt="${m[0]}" ${inv.payAlt.includes(m[0]) ? "checked" : ""}>${esc(m[1])}</label>`).join("")}</div>`;
+    box.querySelectorAll("[data-alt]").forEach(c => c.onchange = () => { inv.payAlt = [...box.querySelectorAll("[data-alt]")].filter(x => x.checked).map(x => x.dataset.alt); persist(); });
+  };
+  drawAlt(); { const pm = document.querySelector('[data-b="payMethod"]'); if (pm) pm.addEventListener("change", drawAlt); }
   $("#sv").onclick = () => saveBeleg(inv, isNew);
   $("#pdf").onclick = () => { try { const d = renderPdf(inv, { logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" }); d.save(pdfFileName(inv)); } catch (e) { toast("PDF-Fehler: " + e.message); } };
   const safe = x => String(x).replace(/[^A-Za-z0-9_.-]/g, "_");
