@@ -67,7 +67,7 @@ export function renderPdf(inv, opts = {}) {
   // Tabelle
   // Bei allen Kunden je Position Netto, Steuersatz und Brutto ausweisen (nicht bei Quittungen und Kleinunternehmern ohne USt)
   const gross = !inv.receipt && !inv.kleinunternehmer;
-  const COL = gross ? { pos: ML, desc: ML + 24, qty: 315, unit: 323, price: 406, vat: 428, net: 494, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
+  const COL = gross ? { pos: ML, desc: ML + 24, qty: 315, unit: 323, price: 406, vat: 432, net: 494, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
   const head = () => {
     font("bold", 9, 0); doc.setFillColor(240, 240, 240); doc.rect(ML, y - 10, MR - ML, gross ? 27 : 16, "F");
     text("Pos.", COL.pos + 2, y + 1); text("Beschreibung", COL.desc, y + 1); text("Menge", COL.qty, y + 1, { align: "right" }); text("Einheit", COL.unit, y + 1);
