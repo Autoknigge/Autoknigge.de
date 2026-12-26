@@ -274,7 +274,7 @@ function viewBeleg(id) {
     <div class="row"><div style="flex:1;min-width:240px;position:relative"><input id="cs" placeholder="Aus dem Katalog suchen und hinzufügen …" autocomplete="off"><div id="sg" class="sugg" style="display:none;position:absolute;left:0;right:0;z-index:4"></div></div>
     <button class="sec" id="addp">＋ Freie Position</button><button class="sec" id="savepk" title="Positionen dieses Belegs als wiederverwendbares Paket speichern">📦 Als Paket speichern</button></div></div>
   <div class="grid"><div class="card"><div class="grid">
-    ${inp("discountPct", "Rabatt auf alles (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.receipt ? "" : sel("payMethod", "Zahlart", C.PAY_METHODS)}${inv.credit || inv.offer || inv.receipt ? "" : `<div id="alt"></div>`}
+    ${inp("discountPct", "Rabatt auf alles (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.receipt ? "" : `<div><label>Zahlarten</label><button type="button" class="zbtn" id="zbtn"></button></div>`}
     ${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoPct", "Skonto (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoDays", "Skonto: Tage", { t: "num", inputmode: "numeric" })}
     </div>${chk("kleinunternehmer", "Kleinunternehmer (§ 19 UStG, keine Umsatzsteuer)")}${data.signature ? chk("sign", "Meine Unterschrift aufs Dokument") : ""}
     <label style="margin-top:8px">Hinweis / Bemerkung (steht auf dem Dokument)</label><textarea data-b="note"></textarea></div>
@@ -307,12 +307,27 @@ function viewBeleg(id) {
   $("#savepk").onclick = () => { const pos = inv.positions.filter(x => String(x.desc).trim()); if (!pos.length) { toast("Erst Positionen mit Beschreibung eintragen."); return; } paketDialog({ pos: structuredClone(pos) }, null); };
   $("#addp").onclick = () => { inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); };
   const drawAlt = () => {
-    const box = $("#alt"); if (!box) return;
+    const b = $("#zbtn"); if (!b) return;
     inv.payAlt = (inv.payAlt || []).filter(c => c !== inv.payMethod);
-    box.innerHTML = `<label>Weitere Zahlarten (zusätzlich erlaubt)</label><div style="display:flex;flex-wrap:wrap;gap:4px 14px">${C.PAY_METHODS.filter(m => m[0] !== inv.payMethod).map(m => `<label class="chk" style="margin:0"><input type="checkbox" data-alt="${m[0]}" ${inv.payAlt.includes(m[0]) ? "checked" : ""}>${esc(m[1])}</label>`).join("")}</div>`;
-    box.querySelectorAll("[data-alt]").forEach(c => c.onchange = () => { inv.payAlt = [...box.querySelectorAll("[data-alt]")].filter(x => x.checked).map(x => x.dataset.alt); persist(); });
+    b.innerHTML = `<span>${[inv.payMethod, ...inv.payAlt].map(c => `${PAY_ICON[c] || "•"} ${esc(C.payMethodName(c))}`).join(" · ")}</span><span class="dim">ändern ▾</span>`;
   };
-  drawAlt(); { const pm = document.querySelector('[data-b="payMethod"]'); if (pm) pm.addEventListener("change", drawAlt); }
+  if ($("#zbtn")) $("#zbtn").onclick = async () => {
+    const single = inv.offer; let main = inv.payMethod; const sel = new Set([main, ...(inv.payAlt || [])]);
+    const draw = box => {
+      box.innerHTML = C.PAY_METHODS.map(([c, n]) => `<div class="zrow ${sel.has(c) ? "on" : ""}" data-c="${c}"><span class="zic">${PAY_ICON[c] || "•"}</span><span class="znm">${esc(n)}</span>${sel.has(c) ? (c === main ? `<span class="chip gold">★ Haupt</span>` : `<span class="chip" data-h="${c}">als Haupt</span>`) : ""}<span class="zck">${sel.has(c) ? "✓" : ""}</span></div>`).join("")
+        + `<p class="dim" style="font-size:12px;margin:10px 2px 0">★ Haupt bestimmt Fälligkeit, GiroCode und E-Rechnung. Alle angehakten Zahlarten stehen auf der Rechnung.</p>`;
+      box.querySelectorAll(".zrow").forEach(r => r.onclick = e => {
+        const c = r.dataset.c;
+        if (e.target.dataset.h) { main = e.target.dataset.h; draw(box); return; }
+        if (single) { sel.clear(); sel.add(c); main = c; } else if (sel.has(c)) { if (sel.size > 1) sel.delete(c); } else sel.add(c);
+        if (!sel.has(main)) main = [...sel][0];
+        draw(box);
+      });
+    };
+    const w = await choiceDialog("Zahlarten", `<div id="zbox"></div>`, [{ label: "Übernehmen", cls: "", val: "ok" }, { label: "Abbrechen", val: null }], box => draw(box.querySelector("#zbox")));
+    if (w === "ok") { inv.payMethod = main; inv.payAlt = [...sel].filter(c => c !== main); drawAlt(); redraw(); persist(); }
+  };
+  drawAlt();
   $("#sv").onclick = () => saveBeleg(inv, isNew);
   $("#pdf").onclick = () => { try { const d = renderPdf(inv, { logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" }); d.save(pdfFileName(inv)); } catch (e) { toast("PDF-Fehler: " + e.message); } };
   const safe = x => String(x).replace(/[^A-Za-z0-9_.-]/g, "_");
@@ -828,16 +843,18 @@ async function viewKatalog() {
   drawTbl();
 }
 /** Auswahldialog mit mehreren Knöpfen; liefert den Wert des gedrückten Knopfes (null bei Schließen). */
-function choiceDialog(title, html, buttons) {
+function choiceDialog(title, html, buttons, onOpen) {
   return new Promise(res => {
-    const ov = document.createElement("div"); ov.style.cssText = "position:fixed;inset:0;background:#000a;z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:14px;overflow:auto";
-    ov.innerHTML = `<div class="card" style="max-width:620px;width:100%;margin:auto"><h2 style="margin-top:0">${esc(title)}</h2>${html}<div class="row" style="margin-top:12px">${buttons.map((b, i) => `<button class="${b.cls || "sec"}" data-i="${i}">${esc(b.label)}</button>`).join("")}</div></div>`;
+    const ov = document.createElement("div"); ov.className = "ov";
+    ov.innerHTML = `<div class="dlg"><h2>${esc(title)}</h2>${html}<div class="row" style="margin-top:14px">${buttons.map((b, i) => `<button class="${b.cls || "sec"}" data-i="${i}">${esc(b.label)}</button>`).join("")}</div></div>`;
     document.body.appendChild(ov);
     const done = v => { ov.remove(); res(v); };
-    ov.querySelectorAll("button").forEach(b => b.onclick = () => done(buttons[+b.dataset.i].val));
+    ov.querySelectorAll("button[data-i]").forEach(b => b.onclick = () => done(buttons[+b.dataset.i].val));
     ov.onclick = e => { if (e.target === ov) done(null); };
+    if (onOpen) onOpen(ov);
   });
 }
+const PAY_ICON = { transfer: "🏦", cash: "💶", card: "💳", credit: "💳", wallet: "📱", paypal: "🅿️", instant: "⚡", other: "🌐" };
 /** Sind eigene Preise, Einträge oder Pakete vorhanden, vorher eine Datensicherung vorschlagen. true = weitermachen. */
 async function suggestBackup() {
   const ind = K.individual(data.catalog).length, pk = (data.pakete || []).length;
