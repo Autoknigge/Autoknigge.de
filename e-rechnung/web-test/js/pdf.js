@@ -69,11 +69,14 @@ export function renderPdf(inv, opts = {}) {
   const gross = !inv.receipt && !inv.kleinunternehmer;
   const COL = gross ? { pos: ML, desc: ML + 24, qty: 290, unit: 298, price: 385, vat: 408, net: 470, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
   const head = () => {
-    font("bold", 9, 0); doc.setFillColor(240, 240, 240); doc.rect(ML, y - 10, MR - ML, 16, "F");
+    font("bold", 9, 0); doc.setFillColor(240, 240, 240); doc.rect(ML, y - 10, MR - ML, gross ? 27 : 16, "F");
     text("Pos.", COL.pos + 2, y + 1); text("Beschreibung", COL.desc, y + 1); text("Menge", COL.qty, y + 1, { align: "right" }); text("Einheit", COL.unit, y + 1);
-    text(gross ? "Einzel netto" : "Einzelpreis", COL.price, y + 1, { align: "right" }); text("USt", COL.vat + 10, y + 1, { align: "right" });
-    if (gross) { text("Netto", COL.net, y + 1, { align: "right" }); text("Brutto", COL.tot, y + 1, { align: "right" }); } else text("Gesamt", COL.tot, y + 1, { align: "right" });
-    y += 18;
+    text("Einzelpreis", COL.price, y + 1, { align: "right" }); text("USt", COL.vat + 10, y + 1, { align: "right" });
+    if (gross) {
+      text("Betrag", COL.net, y + 1, { align: "right" }); text("Betrag", COL.tot, y + 1, { align: "right" });
+      text("netto", COL.price, y + 12, { align: "right" }); text("netto", COL.net, y + 12, { align: "right" }); text("brutto", COL.tot, y + 12, { align: "right" });
+      y += 29;
+    } else { text("Gesamt", COL.tot, y + 1, { align: "right" }); y += 18; }
   };
   head();
   inv.positions.forEach((p, i) => {
