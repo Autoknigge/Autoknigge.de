@@ -109,7 +109,7 @@ const partyForm = (p, kind) => `<div class="grid">
  ${inp(p + ".name", kind === "company" ? "Firmenname / Name" : "Name / Firma")}${inp(p + ".contact", "Ansprechpartner / Inhaber")}
  ${inp(p + ".street", "Straße und Nr.")}${inp(p + ".zip", "PLZ", { inputmode: "numeric" })}${inp(p + ".city", "Ort")}${inp(p + ".country", "Land (Kürzel, z. B. DE)")}
  ${inp(p + ".phone", "Telefon Festnetz")}${inp(p + ".mobile", "Telefon Mobil")}${inp(p + ".email", "E-Mail", { type: "email" })}
- ${kind === "company" ? `${inp(p + ".vatId", "USt-IdNr.")}${inp(p + ".taxNo", "Steuernummer")}${inp(p + ".iban", "IBAN")}${inp(p + ".bic", "BIC")}${inp(p + ".bank", "Bank")}`
+ ${kind === "company" ? `${inp(p + ".vatId", "USt-IdNr.")}${inp(p + ".taxNo", "Steuernummer")}${inp(p + ".iban", "IBAN")}${inp(p + ".bic", "BIC")}${inp(p + ".bank", "Bank")}${inp(p + ".payLink", "PayPal-Link (z. B. paypal.me/DeinName)", { ph: "paypal.me/DeinName" })}`
  : `${inp(p + ".vatId", "USt-IdNr. (falls vorhanden)")}${inp(p + ".leitweg", "Leitweg-ID / Käuferreferenz (Behörden)")}${sel(p + ".kind", "Kundenart", [["", "nicht festgelegt"], ["business", "Unternehmer (mit Vorsteuerabzug)"], ["business_nodeduct", "Unternehmer ohne Vorsteuerabzug (z. B. Kleinunternehmer)"], ["consumer", "Privatperson"]])}${inp(p + ".discountPct", "Rabatt auf die Gesamtsumme in % (leer = keiner)", { t: "num", inputmode: "decimal" })}${inp(p + ".hourlyRate", "Stundensatz netto in € (leer = Katalogpreis)", { t: "num", inputmode: "decimal" })}`}
 </div>`;
 

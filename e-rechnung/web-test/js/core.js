@@ -2,6 +2,17 @@
 export const UNITS = [["C62","Stück"],["HUR","Stunde"],["DAY","Tag"],["LS","Pauschale"],["SET","Satz"],["KMT","km"],["KGM","kg"],["MTR","m"],["MTK","m²"],["LTR","Liter"]];
 export const PAY_METHODS = [["transfer","Überweisung"],["cash","Barzahlung bei Übergabe"],["card","EC-/Girocard vor Ort"],["credit","Kreditkarte"],["wallet","Google Pay / Apple Pay"],["paypal","PayPal"],["instant","Sofortüberweisung"],["other","Andere Online-Zahlung"]];
 export const unitName = c => (UNITS.find(u => u[0] === c) || [0, c])[1];
+/** Zahlungslink (PayPal.Me o. Ä.) für den Beleg, mit Betrag bei PayPal.Me; null, wenn keiner nötig oder hinterlegt. */
+export const payLinkUrl = inv => {
+  let l = ((inv.seller && inv.seller.payLink) || "").trim();
+  if (!l || inv.credit || inv.offer || inv.receipt) return null;
+  if (inv.payMethod !== "paypal" && !(inv.payAlt || []).includes("paypal")) return null;
+  if (!/^https?:\/\//i.test(l)) l = "https://" + l;
+  const total = totals(inv).gross; if (!(total > 0)) return null;
+  const rest = /paypal\.me\//i.test(l) ? l.replace(/\/+$/, "").split(/paypal\.me\//i)[1] : null;
+  if (rest && !rest.includes("/")) l = l.replace(/\/+$/, "") + "/" + total.toFixed(2) + "EUR";
+  return l;
+};
 /** Satz mit den zusätzlich erlaubten Zahlarten, leer wenn keine. */
 export const payAltText = inv => { const l = (inv.payAlt || []).filter(c => c !== inv.payMethod && PAY_METHODS.some(m => m[0] === c)); return !l.length || inv.credit || inv.offer || inv.receipt ? "" : "Alternativ ist auch möglich: " + l.map(payVerb).join(", ") + "."; };
 export const payMethodName = c => (PAY_METHODS.find(u => u[0] === c) || [0, "Überweisung"])[1];
@@ -9,7 +20,7 @@ export const payVerb = c => ({cash:"bar",card:"per EC-/Girocard",credit:"per Kre
 
 export const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "id-" + Date.now() + "-" + Math.random().toString(16).slice(2));
 
-export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:"", country:"DE", vatId:"", taxNo:"", email:"", phone:"", mobile:"", iban:"", bic:"", bank:"", leitweg:"", kind:"", payMethods:[], vehicles:[], objs:[], discountPct:0, hourlyRate:0 });
+export const newParty = () => ({ name:"", contact:"", street:"", zip:"", city:"", country:"DE", vatId:"", taxNo:"", email:"", phone:"", mobile:"", iban:"", bic:"", bank:"", payLink:"", leitweg:"", kind:"", payMethods:[], vehicles:[], objs:[], discountPct:0, hourlyRate:0 });
 export const newExpense = () => ({ id:uid(), supplier:newParty(), number:"", date:"", dueDate:"", net:0, tax:0, gross:0, rate:19, paidDate:"", note:"" });
 export const newPosition = (vat = 19) => ({ desc:"", qty:1, unit:"C62", price:0, vat });
 export const newData = () => ({ company:newParty(), customers:[], invoices:[], vehicleMode:false, objTypes:[], objTypesInit:false, prefix:"", prefixV2:true, kleinunternehmer:false, payDays:14,

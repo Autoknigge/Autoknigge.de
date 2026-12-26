@@ -1,5 +1,5 @@
 import { objLine } from "./objekte.js";
-import { totals, lineTotal, lineGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
+import { totals, lineTotal, lineGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, payLinkUrl, payState, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -96,7 +96,7 @@ export function renderPdf(inv, opts = {}) {
 
   // Summen
   ensure(90 + t.taxes.length * 15);
-  const row = (label, val, bold) => { font(bold ? "bold" : "normal", bold ? 11.5 : 10, 0); text(label, 400, y); text(val, MR, y, { align: "right" }); y += bold ? 17 : 15; };
+  const row = (label, val, bold) => { font(bold ? "bold" : "normal", bold ? 11.5 : 10, 0); text(label, 452, y, { align: "right" }); text(val, MR, y, { align: "right" }); y += bold ? 17 : 15; };
   if (t.allowance > 0) { row("Zwischensumme", eur(t.lineSum)); row(`Rabatt ${qtyText(inv.discountPct)} %`, "− " + eur(t.allowance)); }
   if (inv.kleinunternehmer) row(inv.receipt ? "Gesamtbetrag" : "Gesamtbetrag (ohne USt)", eur(t.gross), true);
   else {
@@ -122,13 +122,17 @@ export function renderPdf(inv, opts = {}) {
     const sk = skontoAmount(inv);
     if (inv.payMethod === "transfer") para(s.iban ? `Bitte überweisen Sie den Betrag bis ${fmtDate(inv.dueDate)} unter Angabe der Rechnungsnummer ${inv.number} auf das unten genannte Konto.` : `Bitte zahlen Sie den Betrag bis ${fmtDate(inv.dueDate)} unter Angabe der Rechnungsnummer ${inv.number}.`);
     else para(`Zahlungsart: ${payMethodName(inv.payMethod)}.`);
-    { const alt = payAltText(inv); if (alt) para(alt); }
+    { const alt = payAltText(inv); if (alt) para(alt); const pl = payLinkUrl(inv); if (pl && payState(inv) !== 2) para("Zahlung per PayPal: " + pl); }
     if (sk > 0) para(`Bei Zahlung ${payVerb(inv.payMethod)} innerhalb von ${inv.skontoDays} Tagen gewähren wir ${qtyText(inv.skontoPct)} % Skonto (${eur(sk)}). Zu zahlen sind dann ${eur(r2(t.gross - sk))}.`);
   }
   { const hn = huNotice(inv); if (hn) para(hn); }
   if (inv.credit) para("Der Betrag wird mit offenen Forderungen verrechnet bzw. auf Ihr Konto erstattet.");
   if (inv.offer) para(`Dieses Angebot ist gültig bis ${fmtDate(inv.dueDate)}.`);
-  { const payload = epcPayload(inv); if (payload) { ensure(100); try { drawQr(doc, payload, ML, y, 78); font("normal", 9, 0); text("GiroCode: Mit der Banking-App scannen,", ML + 90, y + 34); text("dann sind IBAN, Betrag und Verwendungszweck ausgefüllt.", ML + 90, y + 47); y += 90; } catch (e) {} } }
+  { const giro = epcPayload(inv), pl = payLinkUrl(inv);
+    if (giro || pl) { ensure(100); font("normal", 9, 0);
+      if (giro) { try { drawQr(doc, giro, ML, y, 78); text("GiroCode für die Überweisung:", ML + 90, y + 34); text("mit der Banking-App scannen.", ML + 90, y + 47); } catch (e) {} }
+      if (pl) { const x0 = giro ? 310 : ML; try { drawQr(doc, pl, x0, y, 78); text("PayPal: Scannen und bezahlen.", x0 + 90, y + 34); text("Der Betrag ist eingetragen.", x0 + 90, y + 47); } catch (e) {} }
+      y += 90; } }
   ensure(40); y += 6; font("normal", 10); text("Mit freundlichen Grüßen", ML, y); y += 14;
   if (opts.signature) { try { const p = doc.getImageProperties(opts.signature); const sc = Math.min(140 / p.width, 50 / p.height); ensure(60); doc.addImage(opts.signature, p.fileType, ML, y, p.width * sc, p.height * sc); y += p.height * sc + 4; } catch (e) {} }
   else y += 22;
