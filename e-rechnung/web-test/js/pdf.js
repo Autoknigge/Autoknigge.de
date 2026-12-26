@@ -65,8 +65,8 @@ export function renderPdf(inv, opts = {}) {
   y += 6;
 
   // Tabelle
-  // Je Position Netto, Steuersatz und Brutto ausweisen, außer der Kunde ist ausdrücklich als Geschäftskunde festgelegt (Privatkunden und im Zweifel)
-  const gross = b.kind !== "business" && !inv.receipt;
+  // Bei allen Kunden je Position Netto, Steuersatz und Brutto ausweisen (nicht bei Quittungen und Kleinunternehmern ohne USt)
+  const gross = !inv.receipt && !inv.kleinunternehmer;
   const COL = gross ? { pos: ML, desc: ML + 24, qty: 290, unit: 298, price: 385, vat: 408, net: 470, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
   const head = () => {
     font("bold", 9, 0); doc.setFillColor(240, 240, 240); doc.rect(ML, y - 10, MR - ML, 16, "F");
