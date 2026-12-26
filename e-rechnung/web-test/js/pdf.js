@@ -1,5 +1,5 @@
 import { objLine } from "./objekte.js";
-import { totals, lineTotal, lineGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, payLinkUrl, payState, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
+import { totals, lineTotal, lineGross, unitGross, money, fmtDate, unitName, docName, skontoAmount, payVerb, payMethodName, payAltText, payLinkUrl, payState, effRate, r2, epcPayload, vehicleLine, huNotice, reminderCalc, reminderName, paidSum } from "./core.js";
 
 const ML = 48, MR = 547, W = 595, H = 842;
 const qtyText = v => Number.isInteger(+v) ? String(+v) : String(+(+v).toFixed(3)).replace(".", ",");
@@ -67,10 +67,16 @@ export function renderPdf(inv, opts = {}) {
   // Tabelle
   // Bei allen Kunden je Position Netto, Steuersatz und Brutto ausweisen (nicht bei Quittungen und Kleinunternehmern ohne USt)
   const gross = !inv.receipt && !inv.kleinunternehmer;
-  const COL = gross ? { pos: ML, desc: ML + 24, qty: 315, unit: 323, price: 406, vat: 432, net: 494, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
+  const cons = gross && inv.buyer && inv.buyer.kind === "consumer"; // Privatperson: nur Brutto-Spalten, Aufschlüsselung unten
+  const COL = cons ? { pos: ML, desc: ML + 24, qty: 366, unit: 376, price: 470, vat: 0, tot: MR } : gross ? { pos: ML, desc: ML + 24, qty: 315, unit: 323, price: 406, vat: 432, net: 494, tot: MR } : { pos: ML, desc: ML + 24, qty: 330, unit: 340, price: 440, vat: 470, tot: MR };
   const head = () => {
     font("bold", 9, 0); doc.setFillColor(240, 240, 240); doc.rect(ML, y - 10, MR - ML, gross ? 27 : 16, "F");
     text("Pos.", COL.pos + 2, y + 1); text("Beschreibung", COL.desc, y + 1); text("Menge", COL.qty, y + 1, { align: "right" }); text("Einheit", COL.unit, y + 1);
+    if (cons) {
+      text("Einzelpreis", COL.price, y + 1, { align: "right" }); text("Betrag", COL.tot, y + 1, { align: "right" });
+      text("brutto", COL.price, y + 12, { align: "right" }); text("brutto", COL.tot, y + 12, { align: "right" });
+      y += 29; return;
+    }
     text("Einzelpreis", COL.price, y + 1, { align: "right" }); text("USt", COL.vat + 10, y + 1, { align: "right" });
     if (gross) {
       text("Betrag", COL.net, y + 1, { align: "right" }); text("Betrag", COL.tot, y + 1, { align: "right" });
@@ -87,6 +93,7 @@ export function renderPdf(inv, opts = {}) {
     text(String(i + 1), COL.pos + 2, y);
     dl.forEach((l, k) => text(l, COL.desc, y + k * 12));
     text(qtyText(p.qty), COL.qty, y, { align: "right" }); text(unitName(p.unit), COL.unit, y);
+    if (cons) { text(money(unitGross(inv, p)), COL.price, y, { align: "right" }); text(money(lineGross(inv, p)), COL.tot, y, { align: "right" }); y += dl.length * 12 + 4; doc.setDrawColor(225); doc.setLineWidth(0.4); doc.line(ML, y - 8, MR, y - 8); return; }
     text(money(p.price), COL.price, y, { align: "right" }); text(inv.kleinunternehmer ? "–" : `${qtyText(effRate(inv, p))} %`, COL.vat + 10, y, { align: "right" });
     if (gross) { text(money(lineTotal(p)), COL.net, y, { align: "right" }); text(money(lineGross(inv, p)), COL.tot, y, { align: "right" }); }
     else text(money(lineTotal(p)), COL.tot, y, { align: "right" });
@@ -109,6 +116,7 @@ export function renderPdf(inv, opts = {}) {
 
   const para = (str, bold) => { font(bold ? "bold" : "normal", 10, 0); for (const l of lines(str, 500)) { ensure(14); text(l, ML, y); y += 13.5; } y += 4; };
   if (inv.kleinunternehmer) para("Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.");
+  else if (cons) para("Alle Positionspreise enthalten die gesetzliche Umsatzsteuer. Maßgeblich sind die Summen oben.")
   else if (gross) para("Die Bruttobeträge je Position enthalten die Umsatzsteuer und sind rechnerisch gerundet" + (t.allowance > 0 ? " (vor Rabatt)" : "") + ". Maßgeblich sind die Summen oben.");
   if (inv.receipt) {
     para(`Betrag von ${eur(t.gross)} am ${fmtDate(inv.date)} ${payVerb(inv.payMethod) === "per Überweisung" ? "bar" : payVerb(inv.payMethod)} erhalten.`, true);

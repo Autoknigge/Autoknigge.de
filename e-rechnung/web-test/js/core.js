@@ -51,6 +51,8 @@ export function normalize(d) {
 export const r2 = v => { const s = v < 0 ? -1 : 1; return s * Math.round((Math.abs(v) + 1e-9) * 100) / 100; };
 export const lineTotal = p => r2((+p.qty || 0) * (+p.price || 0));
 /** Bruttobetrag einer Position (nur zur Anzeige; die Summen auf dem Beleg bleiben maßgeblich) */
+/** Einzelpreis brutto (für Privatkunden), auf Cent gerundet. */
+export const unitGross = (inv, p) => r2(p.price * (1 + effRate(inv, p) / 100));
 export const lineGross = (inv, p) => r2(lineTotal(p) * (1 + effRate(inv, p) / 100));
 export const effRate = (inv, p) => inv.kleinunternehmer ? 0 : (+p.vat || 0);
 
