@@ -758,6 +758,7 @@ let catIndex = null, kqs = "";
 async function viewKatalog() {
   app().innerHTML = `<h2>Katalog</h2><div class="card"><p>Aktueller Katalog: <b>${data.catalogName ? esc(data.catalogName) : "keiner geladen"}</b> (${data.catalog.length} Positionen). Die Preise sind leer und werden von dir eingetragen (netto).</p>
    <div class="row"><button id="lc">${data.catalog.length ? "Katalogauswahl online …" : "Katalog für meine Branche laden …"}</button></div><div id="cl"></div>
+   ${data.catalog.length ? `<div class="row"><button class="sec" id="kreset">Meine Änderungen aus dem Katalog entfernen</button>${data.catalogId ? "" : `<button class="sec" id="kren">Katalog umbenennen</button>`}<button class="sec" id="kown">Eigenen Katalog neu beginnen</button></div>${data.catalogId ? "" : `<p class="dim">Dein eigener Katalog kann nicht mit Standardkatalogen vermischt werden. Lädst du später einen Standardkatalog, ersetzt er deinen. Du wirst vorher gefragt, und deine Einträge werden gemerkt.</p>`}` : `<p class="dim">Du hast noch keinen Katalog. Lade einen fertigen Katalog für deine Branche oder baue deinen eigenen auf: Mit „＋ Eigene Position“ legst du Gruppen, Nummern, Preise und Einheiten selbst an. Ein eigener Katalog kann nicht mit Standardkatalogen vermischt werden.</p>`}
    <p class="dim">Jedes Unternehmen nutzt einen Katalog. Wählst du einen anderen, fragt die Seite, ob deine Preise und eigenen Einträge übernommen werden sollen. Sie werden außerdem gemerkt und lassen sich später wieder einspielen. Die Kataloge enthalten keine Preise, Preise und Steuersätze trägst und prüfst du selbst.</p></div>
    <div class="card" id="pk"></div>
    <div class="row"><input id="q" placeholder="Positionen suchen …" style="max-width:340px" value="${esc(kqs)}"><span class="sp"></span><button class="sec" id="addc">＋ Eigene Position</button></div><div id="tbl"></div>`;
@@ -784,7 +785,29 @@ async function viewKatalog() {
     wire($("#tbl"), { c: data.catalog }, null);
   };
   $("#q").oninput = e => { kqs = e.target.value; drawTbl(); };
-  $("#addc").onclick = () => { const t = prompt("Bezeichnung der neuen Position:"); if (!t) return; data.catalog.unshift({ kat: "950 Eigene Positionen", text: t, einheit: "C62", preis: 0, ust: data.defaultVat, nr: C.nextCatalogNr(data.catalog, "950") }); persist(); drawTbl(); };
+  $("#addc").onclick = () => { const t = prompt("Bezeichnung der neuen Position:"); if (!t) return; const wasEmpty = !data.catalog.length; data.catalog.unshift({ kat: "950 Eigene Positionen", text: t, einheit: "C62", preis: 0, ust: data.defaultVat, nr: C.nextCatalogNr(data.catalog, "950") }); persist(); if (wasEmpty) viewKatalog(); else drawTbl(); };
+  if ($("#kreset")) $("#kreset").onclick = async () => {
+    if (!await suggestBackup()) return;
+    const ok = await choiceDialog("Meine Änderungen entfernen?", `<p>Alle von dir eingetragenen Preise werden wieder leer, und deine eigenen Einträge in „950 Eigene Positionen“ werden gelöscht. Der Katalog bleibt. Deine Rechnungen und Pakete bleiben unverändert. Die Änderungen werden nicht gemerkt.</p><p class="dim">Hinweis: Hast du bei einem Eintrag nur die Einheit oder den Steuersatz geändert, bleibt das stehen. Für den vollen Auslieferungszustand lade den Katalog über die Katalogauswahl neu, mit „Ohne Übernahme“.</p>`, [{ label: "Entfernen", cls: "danger", val: true }, { label: "Abbrechen", val: false }]);
+    if (!ok) return;
+    const n = data.catalog.filter(c => (+c.preis || 0) !== 0 || K.isOwn(c)).length;
+    data.catalog = data.catalog.filter(c => !K.isOwn(c)).map(c => (+c.preis ? Object.assign({}, c, { preis: 0 }) : c));
+    delete data.catalogMerker[K.mkey(data.catalogName)];
+    persistNow(); toast(`${n} Änderungen entfernt`); viewKatalog();
+  };
+  if ($("#kown")) $("#kown").onclick = async () => {
+    if (!await suggestBackup()) return;
+    const ok = await choiceDialog("Eigenen Katalog neu beginnen?", `<p>Der geladene Katalog (${data.catalog.length} Einträge) wird entfernt, und du baust danach deinen eigenen auf. Deine Preise und eigenen Einträge werden gemerkt. Deine Rechnungen und Pakete bleiben unverändert.</p><p>Einen Standardkatalog kannst du jederzeit wieder über „Katalogauswahl online“ laden, die Auswahl bleibt bestehen. Ein eigener Katalog kann nicht mit Standardkatalogen vermischt werden: Lädst du später einen, ersetzt er deinen, nach einer Rückfrage.</p>`, [{ label: "Neu beginnen", cls: "danger", val: true }, { label: "Abbrechen", val: false }]);
+    if (!ok) return;
+    K.saveMerker(data.catalogMerker, data.catalogName, data.catalogId, data.catalog);
+    data.catalog = []; data.catalogName = ""; data.catalogId = "";
+    persistNow(); toast("Katalog entfernt. Lege jetzt eigene Positionen an."); viewKatalog();
+  };
+  if ($("#kren")) $("#kren").onclick = () => {
+    const n = (prompt("Name des Katalogs (z. B. Mein Katalog Werkstatt):", data.catalogName || "") || "").trim();
+    if (!n) return;
+    delete data.catalogMerker[K.mkey(data.catalogName)]; data.catalogName = n; persistNow(); viewKatalog();
+  };
   $("#lc").onclick = async () => {
     $("#cl").innerHTML = `<p class="dim">Lade Liste …</p>`;
     try {
@@ -807,6 +830,16 @@ function choiceDialog(title, html, buttons) {
     ov.querySelectorAll("button").forEach(b => b.onclick = () => done(buttons[+b.dataset.i].val));
     ov.onclick = e => { if (e.target === ov) done(null); };
   });
+}
+/** Sind eigene Preise, Einträge oder Pakete vorhanden, vorher eine Datensicherung vorschlagen. true = weitermachen. */
+async function suggestBackup() {
+  const ind = K.individual(data.catalog).length, pk = (data.pakete || []).length;
+  if (!ind && !pk) return true;
+  const w = await choiceDialog("Erst eine Datensicherung machen?", `<p>Du hast schon Eigenes eingetragen: ${[ind ? ind + " eigene Preise oder Einträge im Katalog" : "", pk ? pk + " Pakete" : ""].filter(Boolean).join(" und ")}. Eine Datensicherung ist der sicherste Weg, nichts zu verlieren. Sie dauert einen Moment.</p>`,
+    [{ label: "Sicherung jetzt herunterladen", cls: "", val: "backup" }, { label: "Weiter ohne Sicherung", val: "go" }, { label: "Abbrechen", val: null }]);
+  if (!w) return false;
+  if (w === "backup") { persistNow(); localStorage.setItem("erechnung-web-lastdl", String(Date.now())); S.download(S.TAG + "E-Rechnung-Daten.json", "application/json", S.exportJson(data)); toast("Sicherung heruntergeladen. Starte die Aktion danach noch einmal."); return false; }
+  return true;
 }
 async function offerMerker(name, id) {
   const saved = K.findMerker(data.catalogMerker, name, id);
