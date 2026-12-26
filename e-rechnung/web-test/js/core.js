@@ -37,6 +37,8 @@ export function normalize(d) {
 // ---- Rechnen (kaufmännisch auf 2 Stellen, halbe Cent aufrunden) ----
 export const r2 = v => { const s = v < 0 ? -1 : 1; return s * Math.round((Math.abs(v) + 1e-9) * 100) / 100; };
 export const lineTotal = p => r2((+p.qty || 0) * (+p.price || 0));
+/** Bruttobetrag einer Position (nur zur Anzeige; die Summen auf dem Beleg bleiben maßgeblich) */
+export const lineGross = (inv, p) => r2(lineTotal(p) * (1 + effRate(inv, p) / 100));
 export const effRate = (inv, p) => inv.kleinunternehmer ? 0 : (+p.vat || 0);
 
 export function totals(inv) {
