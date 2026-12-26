@@ -3,14 +3,14 @@
 const SECTIONS = {
   "s:company": d => d.company,
   "s:catalog": d => ({ catalog: d.catalog, catalogName: d.catalogName }),
-  "s:pakete": d => d.pakete || [],
+  "s:pakete": d => ({ pakete: d.pakete || [] }),
   "s:signature": d => d.signature,
   "s:settings": d => ({ prefix: d.prefix, kleinunternehmer: d.kleinunternehmer, payDays: d.payDays, defaultVat: d.defaultVat, autoCatalog: d.autoCatalog, skontoPct: d.skontoPct, skontoDays: d.skontoDays, payMethod: d.payMethod, payMethods: d.payMethods, vehicleMode: d.vehicleMode, objTypes: d.objTypes, objTypesInit: d.objTypesInit, freeNumbers: d.freeNumbers }),
 };
 const SECTION_APPLY = {
   "s:company": (d, v) => { d.company = v; },
   "s:catalog": (d, v) => { d.catalog = v.catalog; d.catalogName = v.catalogName; },
-  "s:pakete": (d, v) => { d.pakete = v; },
+  "s:pakete": (d, v) => { d.pakete = v.pakete || []; },
   "s:signature": (d, v) => { d.signature = v; },
   "s:settings": (d, v) => { Object.assign(d, v); },
 };
