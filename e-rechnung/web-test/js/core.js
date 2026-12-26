@@ -163,7 +163,7 @@ export function reminderCalc(inv, todayIso, ratePct, fee) {
 /** Inhalt des GiroCodes (EPC-QR, Version 002); null wenn keine Zahlung nötig oder Angaben fehlen. */
 export function epcPayload(inv, amount, force) {
   const iban = (inv.seller.iban || "").replace(/ /g, "").toUpperCase(), total = amount ?? totals(inv).gross;
-  if (inv.credit || inv.offer || (inv.payMethod !== "transfer" && !(inv.payAlt || []).includes("transfer") && !force) || !iban || total <= 0 || !inv.seller.name) return null;
+  if (inv.credit || inv.offer || (inv.payMethod !== "transfer" && !(inv.payAlt || []).includes("transfer") && !(inv.payAlt || []).includes("instant") && !force) || !iban || total <= 0 || !inv.seller.name) return null;
   return ["BCD", "002", "1", "SCT", (inv.seller.bic || "").replace(/ /g, "").toUpperCase(), inv.seller.name.slice(0, 70), iban, "EUR" + total.toFixed(2), "", "", ("Rechnung " + inv.number).slice(0, 140), ""].join("\n");
 }
 
