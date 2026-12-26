@@ -57,7 +57,7 @@ async function initFolder() {
 // ---- Bindung von Eingabefeldern an Objekte: data-b="pfad" data-t="num|bool" ----
 function getp(o, path) { return path.split(".").reduce((a, k) => a == null ? a : a[k], o); }
 function setp(o, path, v) { const ks = path.split("."); const last = ks.pop(); const t = ks.reduce((a, k) => a[k], o); t[last] = v; }
-function wire(root, obj, onChange) {
+function wire(root, obj, onChange, noPersist) {
   root.querySelectorAll("[data-b]").forEach(el => {
     const path = el.dataset.b, type = el.dataset.t;
     const v = getp(obj, path);
@@ -65,7 +65,7 @@ function wire(root, obj, onChange) {
     const h = () => {
       let val = el.type === "checkbox" ? el.checked : el.value;
       if (type === "num") val = parseFloat(String(val).replace(",", ".")) || 0;
-      setp(obj, path, val); if (onChange) onChange(path); persist();
+      setp(obj, path, val); if (onChange) onChange(path); if (!noPersist) persist();
     };
     el.addEventListener(el.tagName === "SELECT" || el.type === "checkbox" ? "change" : "input", h);
     vehicleInput(el, path);
@@ -271,7 +271,7 @@ function viewBeleg(id) {
   <div id="bezug"></div>
   <div class="card"><h3 style="margin-top:0">Positionen</h3><div id="pos"></div>
     <div class="row"><div style="flex:1;min-width:240px;position:relative"><input id="cs" placeholder="Aus dem Katalog suchen und hinzufügen …" autocomplete="off"><div id="sg" class="sugg" style="display:none;position:absolute;left:0;right:0;z-index:4"></div></div>
-    <button class="sec" id="addp">＋ Freie Position</button></div></div>
+    <button class="sec" id="addp">＋ Freie Position</button><button class="sec" id="savepk" title="Positionen dieses Belegs als wiederverwendbares Paket speichern">📦 Als Paket speichern</button></div></div>
   <div class="grid"><div class="card"><div class="grid">
     ${inp("discountPct", "Rabatt auf alles (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.receipt ? "" : sel("payMethod", "Zahlart", C.PAY_METHODS)}
     ${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoPct", "Skonto (%)", { t: "num", inputmode: "decimal" })}${inv.credit || inv.offer || inv.receipt ? "" : inp("skontoDays", "Skonto: Tage", { t: "num", inputmode: "numeric" })}
@@ -295,12 +295,15 @@ function viewBeleg(id) {
   cs.oninput = () => {
     const q = cs.value.trim().toLowerCase(); if (!q) { sg.style.display = "none"; return; }
     const words = q.split(/\s+/); const hits = data.catalog.filter(c => words.every(w => (c.text + " " + c.kat + " " + c.nr).toLowerCase().includes(w))).slice(0, 40);
-    sg.innerHTML = hits.map((c, i) => `<div data-i="${data.catalog.indexOf(c)}"><b>${esc(c.text)}</b><br><span class="dim" style="font-size:12px">${esc(c.kat)} · ${C.unitName(c.einheit)} · ${C.money(c.preis)} € · ${c.ust} %</span></div>`).join("") || `<div class="dim">Nichts gefunden${data.catalog.length ? "" : " – lade zuerst einen Katalog"}</div>`;
+    const pk = data.pakete.filter(k => words.every(w => (k.name + " " + k.nr + " " + k.pos.map(x => x.desc).join(" ")).toLowerCase().includes(w))).slice(0, 10);
+    sg.innerHTML = pk.map(k => `<div data-p="${esc(k.id)}"><b>📦 ${esc(k.name)}</b><br><span class="dim" style="font-size:12px">Paket ${esc(k.nr)} · ${k.pos.length} Positionen · ${C.money(C.paketSum(k))} € netto${k.zus ? " · zusammengefasst" : ""}</span></div>`).join("") + hits.map((c, i) => `<div data-i="${data.catalog.indexOf(c)}"><b>${esc(c.text)}</b><br><span class="dim" style="font-size:12px">${esc(c.kat)} · ${C.unitName(c.einheit)} · ${C.money(c.preis)} € · ${c.ust} %</span></div>`).join("") || (pk.length ? "" : `<div class="dim">Nichts gefunden${data.catalog.length ? "" : " – lade zuerst einen Katalog"}</div>`);
     sg.style.display = "block";
+    sg.querySelectorAll("[data-p]").forEach(d => d.onclick = () => { const k = data.pakete.find(o => o.id === d.dataset.p); if (!k) return; addPaket(inv, k); cs.value = ""; sg.style.display = "none"; drawPositions(inv, redraw); redraw(); persist(); });
     sg.querySelectorAll("[data-i]").forEach(d => d.onclick = () => { const c = data.catalog[+d.dataset.i]; const first = inv.positions.length === 1 && !inv.positions[0].desc && !inv.positions[0].price;
       const hr = +inv.buyer.hourlyRate > 0 && c.einheit === "HUR" ? +inv.buyer.hourlyRate : c.preis; const np = { desc: c.text, qty: 1, unit: c.einheit, price: hr, vat: c.ust }; if (first) inv.positions = [np]; else inv.positions.push(np);
       cs.value = ""; sg.style.display = "none"; drawPositions(inv, redraw); redraw(); persist(); });
   };
+  $("#savepk").onclick = () => { const pos = inv.positions.filter(x => String(x.desc).trim()); if (!pos.length) { toast("Erst Positionen mit Beschreibung eintragen."); return; } paketDialog({ pos: structuredClone(pos) }, null); };
   $("#addp").onclick = () => { inv.positions.push(C.newPosition(data.defaultVat)); drawPositions(inv, redraw); redraw(); };
   $("#sv").onclick = () => saveBeleg(inv, isNew);
   $("#pdf").onclick = () => { try { const d = renderPdf(inv, { logo: logo(), signature: inv.sign && data.signature ? "data:image/png;base64," + data.signature : "" }); d.save(pdfFileName(inv)); } catch (e) { toast("PDF-Fehler: " + e.message); } };
@@ -465,6 +468,7 @@ function mergeData(cur, inc) {
   for (const e of inc.expenses || []) { const k = out.expenses.findIndex(x => x.id === e.id); if (k < 0) out.expenses.push(structuredClone(e)); else if (!out.expenses[k].paidDate && e.paidDate) out.expenses[k] = structuredClone(e); }
   if (!out.company.name && inc.company.name) out.company = inc.company;
   if (!out.catalog.length && inc.catalog.length) { out.catalog = inc.catalog; out.catalogName = inc.catalogName; }
+  { const have = new Set((out.pakete || []).map(k => k.id)); out.pakete = (out.pakete || []).concat((inc.pakete || []).filter(k => !have.has(k.id))); }
   if (!out.signature && inc.signature) out.signature = inc.signature;
   if (!out.objTypesInit && inc.objTypesInit) { out.vehicleMode = inc.vehicleMode; out.objTypes = inc.objTypes; out.objTypesInit = true; }
   return { data: out, newInv, newCust, changedInv, changedCust };
@@ -696,12 +700,73 @@ function viewKunde(idx) {
   $("#del").onclick = () => { if (confirm("Kunden löschen? Bereits geschriebene Belege bleiben erhalten. Du kannst ihn 30 Tage lang aus dem Papierkorb zurückholen.")) { toTrash("customer", c.name, c); data.customers.splice(+idx, 1); persistNow(); go("kunden"); } };
 }
 
+// ---- Eigene Pakete ----
+/** Dialog zum Anlegen/Ändern eines Pakets. pos: vorbelegte Positionen (z. B. aus dem Beleg). */
+function paketDialog(k, onSave) {
+  const isNew = !k.id; const w = { id: k.id || C.uid(), nr: k.nr || C.nextPaketNr(data.pakete), name: k.name || "", zus: !!k.zus, pos: structuredClone(k.pos && k.pos.length ? k.pos : [C.newPosition(data.defaultVat)]) };
+  const ov = document.createElement("div"); ov.style.cssText = "position:fixed;inset:0;background:#000a;z-index:40;display:flex;align-items:flex-start;justify-content:center;padding:14px;overflow:auto";
+  ov.innerHTML = `<div class="card" style="max-width:760px;width:100%;margin:auto"><h2 style="margin-top:0">${isNew ? "Neues Paket" : "Paket bearbeiten"}</h2>
+   <p class="dim">Ein Paket fasst Positionen zusammen, die immer wieder zusammen vorkommen (z. B. Ölwechsel). Beim Schreiben einer Rechnung fügst du das Paket mit einem Tipp ein und kannst danach jede Zeile noch ändern.</p>
+   <div class="grid"><div><label>Nummer oder Kürzel (frei wählbar, z. B. A, B, P1)</label><input data-b="nr"></div><div><label>Name des Pakets</label><input data-b="name" placeholder="z. B. Ölwechsel-Service"></div></div>
+   <label class="chk"><input type="radio" name="zus" value="0" ${w.zus ? "" : "checked"}>Auf der Rechnung aufgelistet (jede Zeile einzeln, empfohlen)</label>
+   <label class="chk"><input type="radio" name="zus" value="1" ${w.zus ? "checked" : ""}>Auf der Rechnung zusammengefasst (eine Zeile mit der Summe)</label>
+   <div id="pkpos"></div><div class="row"><button class="sec" id="pkadd">＋ Position</button><span class="sp"></span><b id="pksum"></b></div>
+   <p id="pkmsg" class="dim" style="min-height:1.2em"></p>
+   <div class="row"><button class="primary" id="pkok">Speichern</button><button id="pkx">Abbrechen</button></div></div>`;
+  document.body.appendChild(ov);
+  const sum = () => { ov.querySelector("#pksum").textContent = "Summe netto: " + C.money(C.paketSum({ pos: w.pos })) + " €"; };
+  const drawPos = () => {
+    const box = ov.querySelector("#pkpos");
+    box.innerHTML = `<table class="pos"><thead><tr><th style="width:38%">Beschreibung</th><th>Menge</th><th>Einheit</th><th>Preis netto</th><th>USt %</th><th class="r">Summe</th><th></th></tr></thead><tbody>${w.pos.map((x, i) => `<tr>
+     <td class="poscell"><textarea data-b="pos.${i}.desc" style="min-height:44px"></textarea></td>
+     <td class="poscell"><input data-b="pos.${i}.qty" data-t="num" inputmode="decimal" style="width:80px"></td>
+     <td class="poscell"><select data-b="pos.${i}.unit">${C.UNITS.map(([v, l]) => `<option value="${v}">${l}</option>`).join("")}</select></td>
+     <td class="poscell"><input data-b="pos.${i}.price" data-t="num" inputmode="decimal" style="width:100px"></td>
+     <td class="poscell"><input data-b="pos.${i}.vat" data-t="num" inputmode="decimal" style="width:64px"></td>
+     <td class="r" id="pl${i}">${C.money(C.lineTotal(x))}</td><td><button class="danger small" data-rm="${i}">✕</button></td></tr>`).join("")}</tbody></table>`;
+    wire(box, w, () => { w.pos.forEach((x, i) => { const e = ov.querySelector("#pl" + i); if (e) e.textContent = C.money(C.lineTotal(x)); }); sum(); }, true);
+    box.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { w.pos.splice(+b.dataset.rm, 1); if (!w.pos.length) w.pos.push(C.newPosition(data.defaultVat)); drawPos(); });
+    sum();
+  };
+  wire(ov.querySelector(".grid"), w, null, true);
+  ov.querySelectorAll('input[name="zus"]').forEach(r => r.onchange = () => { w.zus = r.value === "1"; });
+  ov.querySelector("#pkadd").onclick = () => { w.pos.push(C.newPosition(data.defaultVat)); drawPos(); };
+  ov.querySelector("#pkx").onclick = () => ov.remove();
+  ov.querySelector("#pkok").onclick = () => {
+    const pos = w.pos.filter(x => String(x.desc).trim()), msg = ov.querySelector("#pkmsg");
+    if (!w.name.trim()) { msg.textContent = "Bitte einen Namen eintragen."; return; }
+    if (!pos.length) { msg.textContent = "Bitte mindestens eine Position mit Beschreibung eintragen."; return; }
+    const nr = String(w.nr).trim();
+    if (nr && data.pakete.some(o => o.id !== w.id && o.nr.toLowerCase() === nr.toLowerCase())) { msg.textContent = "Die Nummer „" + nr + "“ gibt es schon. Bitte eine andere wählen."; return; }
+    const out = { id: w.id, nr, name: w.name.trim(), zus: w.zus, pos: pos.map(x => ({ desc: String(x.desc).trim(), qty: +x.qty || 0, unit: x.unit, price: +x.price || 0, vat: +x.vat })) };
+    const i = data.pakete.findIndex(o => o.id === w.id); if (i >= 0) data.pakete[i] = out; else data.pakete.push(out);
+    persistNow(); ov.remove(); toast("Paket gespeichert"); if (onSave) onSave(out);
+  };
+  drawPos();
+}
+/** Fügt ein Paket in den Beleg ein. Der Stundensatz des Kunden gilt für Zeilen in Stunden. */
+function addPaket(inv, k) {
+  const hr = +inv.buyer.hourlyRate > 0 ? +inv.buyer.hourlyRate : 0, np = C.paketPositionen(k, hr);
+  const first = inv.positions.length === 1 && !inv.positions[0].desc && !inv.positions[0].price;
+  if (first) inv.positions = np; else inv.positions.push(...np);
+}
+
 // ---- Katalog ----
 let catIndex = null, kqs = "";
 async function viewKatalog() {
   app().innerHTML = `<h2>Katalog</h2><div class="card"><p>Aktueller Katalog: <b>${data.catalogName ? esc(data.catalogName) : "keiner geladen"}</b> (${data.catalog.length} Positionen). Die Preise sind leer und werden von dir eingetragen (netto).</p>
    <div class="row"><button id="lc">Katalog für meine Branche laden …</button></div><div id="cl"></div></div>
+   <div class="card" id="pk"></div>
    <div class="row"><input id="q" placeholder="Positionen suchen …" style="max-width:340px" value="${esc(kqs)}"><span class="sp"></span><button class="sec" id="addc">＋ Eigene Position</button></div><div id="tbl"></div>`;
+  const drawPk = () => {
+    $("#pk").innerHTML = `<h3 style="margin-top:0">Meine Pakete</h3><p class="dim">Eigene Pauschalen aus mehreren Positionen (z. B. Ölwechsel mit Öl, Filter, Arbeitszeit und Entsorgung). Im Beleg suchst du sie wie Katalogpositionen. Nummer oder Kürzel wählst du frei, auch A, B, C.</p>
+     ${data.pakete.length ? `<table><thead><tr><th>Nr.</th><th>Name</th><th>Pos.</th><th class="r">Summe netto</th><th>Rechnung</th><th></th></tr></thead><tbody>${data.pakete.map((k, i) => `<tr><td>${esc(k.nr)}</td><td>${esc(k.name)}</td><td>${k.pos.length}</td><td class="r">${C.money(C.paketSum(k))}</td><td>${k.zus ? "zusammengefasst" : "aufgelistet"}</td><td><button class="small sec" data-pe="${i}">Bearbeiten</button> <button class="danger small" data-pd="${i}">✕</button></td></tr>`).join("")}</tbody></table>` : `<p class="dim">Noch keine Pakete.</p>`}
+     <div class="row"><button class="sec" id="newpk">＋ Neues Paket</button></div>`;
+    $("#newpk").onclick = () => paketDialog({}, drawPk);
+    $("#pk").querySelectorAll("[data-pe]").forEach(b => b.onclick = () => paketDialog(data.pakete[+b.dataset.pe], drawPk));
+    $("#pk").querySelectorAll("[data-pd]").forEach(b => b.onclick = () => { const k = data.pakete[+b.dataset.pd]; if (confirm("Paket „" + k.name + "“ löschen? Bestehende Belege bleiben unverändert.")) { data.pakete.splice(+b.dataset.pd, 1); persistNow(); drawPk(); } });
+  };
+  drawPk();
   const open = viewKatalog.open || (viewKatalog.open = new Set());
   const drawTbl = () => {
     const q = kqs.toLowerCase().split(/\s+/).filter(Boolean);
